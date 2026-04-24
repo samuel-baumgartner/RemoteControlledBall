@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Ball Controller</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: system-ui, sans-serif; margin: 0; background: #111; color: #eee; }
+    main { padding: 1rem; max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 1.2rem; margin: 0 0 1rem 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .card { background: #1d1d1d; border-radius: 12px; padding: 1rem; }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+    input[type="range"] { width: 100%; }
+    .row { display: flex; justify-content: space-between; margin-top: 0.5rem; font-size: 0.95rem; }
+    .center { text-align: center; margin-top: 1rem; }
+    button { border: 0; border-radius: 10px; padding: 0.8rem 1.2rem; font-weight: 700; }
+    .stop { background: #e53935; color: #fff; }
+    .muted { color: #9aa0a6; font-size: 0.9rem; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ESP8266 Ball Controller</h1>
+    <p class="muted">Forward/backward controls the stepper axis. Left/right controls the ZK-BM1 axis.</p>
+    <div class="grid">
+      <section class="card">
+        <label for="fb">Forward / Backward</label>
+        <input id="fb" type="range" min="-100" max="100" value="0" />
+        <div class="row"><span>Backward</span><span id="fbValue">0</span><span>Forward</span></div>
+      </section>
+      <section class="card">
+        <label for="lr">Left / Right</label>
+        <input id="lr" type="range" min="-100" max="100" value="0" />
+        <div class="row"><span>Left</span><span id="lrValue">0</span><span>Right</span></div>
+      </section>
+    </div>
+    <div class="center">
+      <button id="stop" class="stop">Emergency Stop</button>
+      <p id="status" class="muted">Connecting...</p>
+    </div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
