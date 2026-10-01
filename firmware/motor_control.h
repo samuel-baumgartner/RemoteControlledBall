@@ -1,6 +1,7 @@
 #pragma once
 
 #include <Arduino.h>
+#include <math.h>
 #include "config.h"
 
 class StepDirMotor {
@@ -15,32 +16,39 @@ class StepDirMotor {
     digitalWrite(dir_pin_, LOW);
   }
 
-  void setCommand(int16_t command_percent) {
-    command_percent = constrain(command_percent, cfg::CMD_MIN, cfg::CMD_MAX);
-
-    if (command_percent == 0) {
-      steps_per_sec_ = 0.0f;
+  // 0 = stop. Else run forward at given STEP half-period (µs); see cfg STEPPER_HALF_PERIOD_*.
+  void setStepHalfPeriodUs(uint32_t half_period_us) {
+    if (half_period_us == 0) {
+      stepping_ = false;
       pulse_state_high_ = false;
       digitalWrite(step_pin_, LOW);
       return;
     }
-
-    const bool forward = command_percent > 0;
-    digitalWrite(dir_pin_, forward ? HIGH : LOW);
-
-    const float normalized = fabsf(static_cast<float>(command_percent)) / 100.0f;
-    steps_per_sec_ = normalized * cfg::STEPPER_MAX_STEPS_PER_SEC;
-    half_period_us_ =
-        static_cast<uint32_t>(1000000.0f / (steps_per_sec_ * 2.0f));
-    if (half_period_us_ == 0) {
-      half_period_us_ = 1;
-    }
+    half_period_us_ = constrain(half_period_us, cfg::STEPPER_HALF_PERIOD_US_MIN,
+                                  cfg::STEPPER_HALF_PERIOD_US_MAX);
+    stepping_ = true;
   }
 
-  void stop() { setCommand(0); }
+  void stop() { setStepHalfPeriodUs(0); }
+
+  void setDirection(bool forward) { digitalWrite(dir_pin_, forward ? HIGH : LOW); }
+
+  // Returns false when caller marks this direction as blocked by a limit switch.
+  bool pulseOnceBlocking(uint32_t half_period_us, bool blocked_by_limit = false) {
+    if (blocked_by_limit) {
+      return false;
+    }
+    half_period_us =
+        constrain(half_period_us, cfg::STEPPER_HALF_PERIOD_US_MIN, cfg::STEPPER_HALF_PERIOD_US_MAX);
+    digitalWrite(step_pin_, HIGH);
+    delayMicroseconds(half_period_us);
+    digitalWrite(step_pin_, LOW);
+    delayMicroseconds(half_period_us);
+    return true;
+  }
 
   void update(uint32_t now_us) {
-    if (steps_per_sec_ <= 0.0f) {
+    if (!stepping_) {
       return;
     }
 
@@ -51,65 +59,98 @@ class StepDirMotor {
     }
   }
 
+  uint32_t halfPeriodUs() const { return half_period_us_; }
+  bool isStepping() const { return stepping_; }
+
  private:
   uint8_t step_pin_;
   uint8_t dir_pin_;
-  float steps_per_sec_ = 0.0f;
   uint32_t half_period_us_ = 500;
   uint32_t last_toggle_us_ = 0;
   bool pulse_state_high_ = false;
+  bool stepping_ = false;
 };
 
-class ZkBm1Motor {
+// BTS7960 (43A module): sign-magnitude on RPWM / LPWM. Tie R_EN and L_EN high on the module
+// (3.3V or 5V per your board — ESP8266 GPIO is 3.3V). Only one PWM line active at a time.
+class Bts7960Motor {
  public:
-  ZkBm1Motor(uint8_t in1_pin, uint8_t in2_pin)
-      : in1_pin_(in1_pin), in2_pin_(in2_pin) {}
+  Bts7960Motor(uint8_t rpwm_pin, uint8_t lpwm_pin)
+      : rpwm_pin_(rpwm_pin), lpwm_pin_(lpwm_pin) {}
 
   void begin() {
-    pinMode(in1_pin_, OUTPUT);
-    pinMode(in2_pin_, OUTPUT);
-    digitalWrite(in1_pin_, LOW);
-    digitalWrite(in2_pin_, LOW);
-    pwm_period_us_ = static_cast<uint32_t>(1000000UL / cfg::ZKBM1_PWM_FREQ_HZ);
+    pinMode(rpwm_pin_, OUTPUT);
+    pinMode(lpwm_pin_, OUTPUT);
+    analogWriteRange(1023);
+    analogWriteFreq(cfg::BTS7960_PWM_FREQ_HZ);
+    stop();
   }
 
   void setCommand(int16_t command_percent) {
     command_percent = constrain(command_percent, cfg::CMD_MIN, cfg::CMD_MAX);
     command_ = command_percent;
-    duty_us_ = map(abs(command_), 0, 100, 0, static_cast<int>(pwm_period_us_));
+    const int mag = abs(command_);
+    if (mag == 0) {
+      pwm1023_ = 0;
+      return;
+    }
+    const float t = mag / 100.0f;
+    const float shaped = powf(t, cfg::BTS7960_THROTTLE_EXPONENT);
+    int v = static_cast<int>(shaped * 1023.0f + 0.5f);
+    const int vmin = (1023 * static_cast<int>(cfg::BTS7960_MIN_DUTY_PERCENT)) / 100;
+    if (v < vmin) {
+      v = vmin;
+    }
+    pwm1023_ = static_cast<uint16_t>(constrain(v, 0, 1023));
   }
 
   void stop() {
     command_ = 0;
-    duty_us_ = 0;
-    digitalWrite(in1_pin_, LOW);
-    digitalWrite(in2_pin_, LOW);
+    pwm1023_ = 0;
+    active_dir_ = 0;
+    coast_left_ = 0;
+    analogWrite(rpwm_pin_, 0);
+    analogWrite(lpwm_pin_, 0);
   }
 
   void update(uint32_t now_us) {
+    (void)now_us;
     if (command_ == 0) {
-      digitalWrite(in1_pin_, LOW);
-      digitalWrite(in2_pin_, LOW);
+      analogWrite(rpwm_pin_, 0);
+      analogWrite(lpwm_pin_, 0);
+      active_dir_ = 0;
+      coast_left_ = 0;
       return;
     }
 
-    const uint32_t phase_us = now_us % pwm_period_us_;
-    const bool output_on = phase_us < duty_us_;
-    const bool forward = command_ > 0;
+    const int8_t want_dir = command_ > 0 ? 1 : -1;
+    if (active_dir_ != 0 && want_dir != active_dir_) {
+      analogWrite(rpwm_pin_, 0);
+      analogWrite(lpwm_pin_, 0);
+      active_dir_ = 0;
+      coast_left_ = cfg::BTS7960_DIR_CHANGE_COAST_CYCLES;
+      return;
+    }
+    if (coast_left_ > 0) {
+      --coast_left_;
+      return;
+    }
 
-    if (forward) {
-      digitalWrite(in1_pin_, output_on ? HIGH : LOW);
-      digitalWrite(in2_pin_, LOW);
+    active_dir_ = want_dir;
+    if (want_dir > 0) {
+      analogWrite(lpwm_pin_, 0);
+      analogWrite(rpwm_pin_, pwm1023_);
     } else {
-      digitalWrite(in1_pin_, LOW);
-      digitalWrite(in2_pin_, output_on ? HIGH : LOW);
+      analogWrite(rpwm_pin_, 0);
+      analogWrite(lpwm_pin_, pwm1023_);
     }
   }
 
  private:
-  uint8_t in1_pin_;
-  uint8_t in2_pin_;
+  uint8_t rpwm_pin_;
+  uint8_t lpwm_pin_;
   int16_t command_ = 0;
-  uint32_t pwm_period_us_ = 5000;
-  uint32_t duty_us_ = 0;
+  uint16_t pwm1023_ = 0;
+  int8_t active_dir_ = 0;
+  uint8_t coast_left_ = 0;
 };

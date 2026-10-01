@@ -21,9 +21,9 @@ Use this checklist before mounting electronics inside the ball.
    - Negative command rotates in reverse direction.
    - Releasing slider returns command to zero and motor stops.
 
-## 3) ZK-BM1 Axis Test (Left/Right)
+## 3) Forward/Back Axis Test (BTS7960, Left/Right on UI)
 
-1. Connect only ZK-BM1 motor path.
+1. Connect only the BTS7960 module + forward/back motor. Tie **R_EN** and **L_EN** high; **RPWM → D6**, **LPWM → D5**; motor on **M+/M−**; battery on **B+/B−** (common GND with ESP).
 2. Move Left/Right slider from 0 to +/-30, then +/-100.
 3. Confirm:
    - Positive command drives one direction.
@@ -34,7 +34,7 @@ Use this checklist before mounting electronics inside the ball.
 
 1. Apply non-zero command on either axis.
 2. Disable phone Wi-Fi or close browser tab.
-3. Confirm motors stop within ~`COMMAND_TIMEOUT_MS` (default 300 ms).
+3. If `COMMAND_TIMEOUT_MS` is not 0, confirm motors stop after that many ms without a control packet.
 
 ## 5) Thermal and Power Sanity
 
