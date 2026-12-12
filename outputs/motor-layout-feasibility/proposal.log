@@ -1,0 +1,618 @@
+Collision batch: 2286 pairs, 2243 bounding-box rejects, 1 worker processes
+Collision progress: 2256/2286 complete (5.4s)
+Collision progress: 2264/2286 complete (10.4s)
+Collision progress: 2271/2286 complete (15.5s)
+Collision progress: 2284/2286 complete (20.5s)
+Collision batch finished: 2286 pairs in 21.24s
+{
+  "status": "BLOCKED_CONDITIONAL_LAYOUT_NOT_FEASIBLE_AS_INSTALLED",
+  "source_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b",
+  "pose_matrix": [
+    1.0,
+    0.0,
+    0.0,
+    -11.0,
+    0.0,
+    1.0,
+    0.0,
+    48.5,
+    0.0,
+    0.0,
+    1.0,
+    24.5,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "body_center": [
+    32,
+    21.5,
+    45.5
+  ],
+  "shaft_axis": [
+    1,
+    0,
+    0
+  ],
+  "motor_bounds": [
+    15.0,
+    52.800000000000004,
+    0.5,
+    42.5,
+    24.5,
+    66.5
+  ],
+  "body_dimensions": [
+    34,
+    42,
+    42
+  ],
+  "translation_norm": 55.43915583772899,
+  "belt": {
+    "plane_x": 62.3,
+    "centers_yz": [
+      [
+        0,
+        0
+      ],
+      [
+        21.5,
+        45.5
+      ]
+    ],
+    "pitch_radius": 5.05,
+    "diameter": 1,
+    "center_distance": 50.32395056034453,
+    "nominal_pitch_length": 132.37798692194596,
+    "ratio": 1,
+    "groove_bottom_radius": 4.55,
+    "flange_radius": 6.15
+  },
+  "bearings": {
+    "type": "MR84 dimensional concept, unselected vendor",
+    "bore": 4,
+    "OD": 8,
+    "width": 3,
+    "axis_yz": [
+      21.5,
+      45.5
+    ],
+    "x_intervals": [
+      [
+        54.7,
+        57.7
+      ],
+      [
+        58,
+        61
+      ]
+    ]
+  },
+  "mount_domain_bounds": [
+    14.0,
+    53.800000000000004,
+    -3.5,
+    46.5,
+    20.5,
+    70.5
+  ],
+  "collisions": [
+    {
+      "pair": [
+        "proposed-motor",
+        "GBoard_stepdown"
+      ],
+      "volume_mm3": 2156.6985123021764,
+      "bounds": [
+        15.0,
+        31.850000000000005,
+        28.072139213105988,
+        42.5,
+        49.70672426672581,
+        66.5
+      ]
+    },
+    {
+      "pair": [
+        "proposed-motor",
+        "GCncShield1"
+      ],
+      "volume_mm3": 4217.46,
+      "bounds": [
+        14.999999999999996,
+        34.5,
+        0.5,
+        27.0,
+        58.0,
+        66.5
+      ]
+    },
+    {
+      "pair": [
+        "proposed-motor",
+        "GSwitchA"
+      ],
+      "volume_mm3": 125.16364929996976,
+      "bounds": [
+        29.45,
+        36.55,
+        25.5,
+        31.5,
+        24.5,
+        31.25
+      ]
+    },
+    {
+      "pair": [
+        "proposed-motor",
+        "GSwitchKeeperA"
+      ],
+      "volume_mm3": 256.6839999999987,
+      "bounds": [
+        26.0,
+        40.0,
+        16.5,
+        32.900000000000006,
+        24.5,
+        35.85
+      ]
+    },
+    {
+      "pair": [
+        "proposed-motor",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 11286.848157518858,
+      "bounds": [
+        15.0,
+        52.8,
+        0.49999999999997047,
+        42.5,
+        24.499999999999996,
+        66.5
+      ]
+    },
+    {
+      "pair": [
+        "belt",
+        "CapR"
+      ],
+      "volume_mm3": 1.8880453494283407,
+      "bounds": [
+        61.79789314075202,
+        62.80210682595287,
+        25.680321565089027,
+        27.507276711622787,
+        44.17425187197367,
+        47.871715093873746
+      ]
+    },
+    {
+      "pair": [
+        "belt",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 59.55929281362776,
+      "bounds": [
+        61.7956043229966,
+        62.80441297393306,
+        -1.6994278687428053,
+        27.358117907067474,
+        2.05431241899213,
+        44.49240316542078
+      ]
+    },
+    {
+      "pair": [
+        "coupler",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 29.20763617510439,
+      "bounds": [
+        50.7,
+        54.5,
+        20.059103465619128,
+        24.970962036408622,
+        42.0,
+        48.76356003512317
+      ]
+    },
+    {
+      "pair": [
+        "extension",
+        "CapR"
+      ],
+      "volume_mm3": 2.707544085531132,
+      "bounds": [
+        54.5,
+        64.0,
+        22.15910346561913,
+        23.5,
+        45.21805729201308,
+        47.04301786392591
+      ]
+    },
+    {
+      "pair": [
+        "extension",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 40.99156226644549,
+      "bounds": [
+        53.0,
+        64.0,
+        20.79992582204142,
+        23.5,
+        43.5,
+        46.82841519999001
+      ]
+    },
+    {
+      "pair": [
+        "bearing1",
+        "CapR"
+      ],
+      "volume_mm3": 17.369440583460896,
+      "bounds": [
+        54.7,
+        57.70000000000002,
+        22.772436981388697,
+        25.5,
+        44.180995247292266,
+        48.78703324966738
+      ]
+    },
+    {
+      "pair": [
+        "bearing1",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 27.404244416042168,
+      "bounds": [
+        54.7,
+        57.7,
+        20.059103465619128,
+        25.43505751292104,
+        41.500049037728715,
+        45.92582181653721
+      ]
+    },
+    {
+      "pair": [
+        "bearing2",
+        "CapR"
+      ],
+      "volume_mm3": 14.884092723634986,
+      "bounds": [
+        58.0,
+        61.0,
+        22.7724369813887,
+        25.5,
+        45.102488120022244,
+        48.49216672360285
+      ]
+    },
+    {
+      "pair": [
+        "bearing2",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 32.39084895617585,
+      "bounds": [
+        58.0,
+        61.0,
+        20.059103465619128,
+        25.43505751292104,
+        41.500049037728715,
+        45.92582181653721
+      ]
+    },
+    {
+      "pair": [
+        "pulley",
+        "CapR"
+      ],
+      "volume_mm3": 19.226058358970427,
+      "bounds": [
+        61.1,
+        63.5,
+        22.7724369813887,
+        27.65,
+        43.962502249697515,
+        48.49216672360285
+      ]
+    },
+    {
+      "pair": [
+        "pulley",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 47.97907621309755,
+      "bounds": [
+        61.1,
+        63.5,
+        18.715623623649773,
+        27.369882972717313,
+        39.35,
+        45.925821816537145
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "CapR"
+      ],
+      "volume_mm3": 807.886425114504,
+      "bounds": [
+        54.5,
+        80.44425420905911,
+        0.49999999999999306,
+        30.940896534380872,
+        24.5,
+        49.79120482927947
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "GArmGearR"
+      ],
+      "volume_mm3": 2756.4771876275577,
+      "bounds": [
+        66.0,
+        76.55,
+        0.49999999999999756,
+        39.1687375339058,
+        24.49999999999999,
+        46.197294293064395
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "GBoard_stepdown"
+      ],
+      "volume_mm3": 2156.698512302176,
+      "bounds": [
+        15.0,
+        31.850000000000005,
+        28.072139213105988,
+        42.5,
+        49.70672426672581,
+        66.5
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "GCncShield1"
+      ],
+      "volume_mm3": 4217.46,
+      "bounds": [
+        15.0,
+        34.5,
+        0.5,
+        27.0,
+        58.0,
+        66.5
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "GSwitchA"
+      ],
+      "volume_mm3": 125.16364929996976,
+      "bounds": [
+        29.45,
+        36.55,
+        25.5,
+        31.5,
+        24.5,
+        31.25
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "GSwitchKeeperA"
+      ],
+      "volume_mm3": 256.6839999999987,
+      "bounds": [
+        26.0,
+        40.0,
+        16.5,
+        32.900000000000006,
+        24.5,
+        35.85
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 15996.39347725846,
+      "bounds": [
+        15.0,
+        76.70000000000002,
+        0.49999999999997047,
+        42.5,
+        24.499999999999996,
+        66.5
+      ]
+    },
+    {
+      "pair": [
+        "removal-envelope",
+        "ShellRightJ"
+      ],
+      "volume_mm3": 8954.633287460843,
+      "bounds": [
+        51.978360882197876,
+        94.37028133898936,
+        0.36782348697746886,
+        56.2506447204944,
+        24.499999999999982,
+        66.500000018738
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "GBoard_stepdown"
+      ],
+      "volume_mm3": 3511.4005986655243,
+      "bounds": [
+        14.0,
+        31.850000000000005,
+        28.072139213105984,
+        46.5,
+        45.70672426672581,
+        70.14499269370549
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "GCncShield1"
+      ],
+      "volume_mm3": 5908.919999999998,
+      "bounds": [
+        14.0,
+        34.5,
+        -3.5,
+        27.0,
+        58.0,
+        67.8
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "GSwitchA"
+      ],
+      "volume_mm3": 133.20345613940418,
+      "bounds": [
+        29.45,
+        36.55,
+        25.5,
+        31.5,
+        23.56,
+        31.25
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "GSwitchKeeperA"
+      ],
+      "volume_mm3": 259.90399999999863,
+      "bounds": [
+        26.0,
+        40.0,
+        16.5,
+        32.9,
+        24.299999999999997,
+        35.85
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "MainMotor"
+      ],
+      "volume_mm3": 39.74101964164151,
+      "bounds": [
+        14.0,
+        19.552068401096502,
+        -3.5000000000000018,
+        -0.8449798079224209,
+        25.154256562239027,
+        30.54621287849818
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "PendulumFrame"
+      ],
+      "volume_mm3": 13940.523718637332,
+      "bounds": [
+        14.0,
+        53.800000000000004,
+        -3.5000000000000084,
+        46.5,
+        20.5,
+        69.36717523440032
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "ShellRightJ"
+      ],
+      "volume_mm3": 163.70009000382325,
+      "bounds": [
+        42.39988207530771,
+        60.79499789115762,
+        32.64291653636359,
+        52.545862489569316,
+        62.23793055685576,
+        70.5
+      ]
+    },
+    {
+      "pair": [
+        "mount-edit-domain",
+        "GElbowR.0"
+      ],
+      "volume_mm3": 4380.6,
+      "bounds": [
+        24.0,
+        53.800000000000004,
+        1.0,
+        43.0,
+        20.5,
+        24.0
+      ]
+    }
+  ],
+  "motor_gaps_mm": {
+    "ShellRightJ": 1.6048978686174278,
+    "ShellLeftJ": 21.26924710990508,
+    "MainMotor": 1.3449798079224262,
+    "MainGear": 13.954542715208417,
+    "GElbowR.0": 0.5,
+    "GArmLidR": 13.931660386458452,
+    "GCncShield2": 63.49999999999998,
+    "BatteryCase": 21.47716484444645,
+    "GCoins": 47.925
+  },
+  "service": {
+    "direction": [
+      1,
+      0,
+      0
+    ],
+    "distance": 120,
+    "conservative_envelope": [
+      15.0,
+      172.8,
+      0.5,
+      42.5,
+      24.5,
+      66.5
+    ],
+    "passed": false,
+    "unknowns": [
+      "stock connector/lead geometry",
+      "clip release and tool/finger access",
+      "supported bracket and clip topology",
+      "belt tension/traction/load",
+      "continuous operating sweep"
+    ]
+  },
+  "passed": false
+}

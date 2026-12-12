@@ -1,0 +1,146 @@
+{
+  "scope": "A self-contained SolidCraft mesh review copy of the visible Operating pose. The editable r6 source contains the exact mechanical geometry and motion and service controls.",
+  "preview_path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-independent/work/staging/\u00d8220-Ball.x13-repacked-sculpted-Operating-review.cached.sc",
+  "preview_archive_sha256": "323718eb97bc8c22a779cf9479b7ef3ae1a523111b5699d75b5d13d8e83cf6a6",
+  "editable_source_path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-independent/work/staging/\u00d8220-Ball.x13-repacked-sculpted-r6.sc",
+  "editable_source_sha256": "8bbeb1ef55293478d544b4b2a0b1a224028c3586c6e79d13427fdbebc27a661b",
+  "native_clearance_receipt": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-independent/work/receipts/x13-repack-final-native-r6.json",
+  "native_pair_checks": 6026,
+  "maximum_motion_residual_mm": 5.859285502108464e-14,
+  "source_native_verified": true,
+  "snapshot_chord_mm": 0.12,
+  "native_projection_groups": 12,
+  "visible_mesh_occurrences": 611,
+  "source_names_absent_from_export": [],
+  "confirmed_primary_bodies": [
+    "AxialRightBayFrame",
+    "ConnectedTrialFrame",
+    "HandRPart",
+    "InstalledPiece115",
+    "InstalledPiece140",
+    "InstalledPiece291",
+    "PitchRBelt",
+    "PitchRPart",
+    "RightPitchTrimSlug1",
+    "RightPitchTrimSlug2",
+    "WSSun122"
+  ],
+  "cache": {
+    "geometry_payload_sha256": "fd0304194f4287395d743604d30b5eaa3f3c5403bf7ee43dbb93da14cc6afb35",
+    "geometry_payload_bytes": 14847133,
+    "build": "23e6bdd82ca01af9eef4c38c78473ea1e7b0b1d2/x86_64-linux",
+    "format": "solidcraft-model-cache/10",
+    "model_keys": [
+      "features",
+      "model_bodies",
+      "named_faces",
+      "names",
+      "rounds",
+      "sketch_key_sets",
+      "sketches",
+      "states",
+      "surface_sheets",
+      "threads",
+      "validation"
+    ],
+    "embedded_source_assets": 608
+  },
+  "reopen": {
+    "parse": {
+      "features": 12,
+      "ms": 240.748398,
+      "saved_model": true,
+      "step": "parse"
+    },
+    "evaluation": {
+      "adopted": true,
+      "ms": 24.263383,
+      "recomputed": 0,
+      "step": "evaluate"
+    }
+  },
+  "native_save": {
+    "bytes": 22164713,
+    "name": "\u00d8220-Ball.x13-repacked-sculpted-Operating-review.cached",
+    "path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-independent/work/staging/\u00d8220-Ball.x13-repacked-sculpted-Operating-review.cached.sc"
+  },
+  "balance": {
+    "basis": "Grouped checkpoint model with stock centroid motion, sector volume change and added trim. Small fastener and tolerance contributions are estimated.",
+    "mass_added_g": 43.59266210963652,
+    "neutral": {
+      "ws_deg": -2.51,
+      "lean_deg": 0.02534463841131689,
+      "perpendicular_lean_deg": -0.25050674969790093,
+      "moments_kg_mm": [
+        0.0009770217346294352,
+        -0.00965686467576976,
+        2.2086992239884786
+      ]
+    },
+    "examples": [
+      {
+        "ws_deg": -11.57,
+        "lean_deg": -55.0014967442613,
+        "perpendicular_lean_deg": -0.20645136701874892,
+        "moments_kg_mm": [
+          -3.8277125809972565,
+          -0.00965686467576976,
+          2.680026791137184
+        ]
+      },
+      {
+        "ws_deg": 5.15,
+        "lean_deg": 54.99216939849038,
+        "perpendicular_lean_deg": -0.24213084375052485,
+        "moments_kg_mm": [
+          3.2625475587986683,
+          -0.00965686467576976,
+          2.285104561286918
+        ]
+      }
+    ],
+    "clock_only": {
+      "neutral": {
+        "angle": -5.849160000000001,
+        "moment_kg_mm": [
+          -0.0006981483168733149,
+          0.4739307595840623,
+          -0.7348379424702038
+        ],
+        "lean_deg": -0.04574608086316969
+      },
+      "limits": [
+        {
+          "angle": -17.73,
+          "moment_kg_mm": [
+            -4.949322371668317,
+            0.4739307595840623,
+            0.296064998722084
+          ],
+          "lean_deg": -83.55826081732208
+        },
+        {
+          "angle": 15.09,
+          "moment_kg_mm": [
+            8.84542963761763,
+            0.4739307595840623,
+            -0.016509161039319764
+          ],
+          "lean_deg": 86.93121568202749
+        }
+      ],
+      "best_z_within_travel": 0.296064998722084
+    },
+    "battery_travel_for_1_kg_mm_mm": 21.685474280877546,
+    "coins_travel_for_1_kg_mm_mm": 20.652832648454805
+  },
+  "full_cache_blocker": {
+    "attempts": 2,
+    "process_exit_code": 137,
+    "cause": "Global memory exhaustion on pop-os during full parametric cache save.",
+    "kernel_oom_local_times": [
+      "2026-12-06T00:25:32+01:00",
+      "2026-12-06T00:43:29+01:00"
+    ]
+  }
+}

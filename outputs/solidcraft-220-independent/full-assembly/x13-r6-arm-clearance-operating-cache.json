@@ -1,0 +1,1062 @@
+{
+  "scope": "Static native SolidCraft mesh review of the complete closed R6 Operating assembly with the R4 cases and right forearm and right pole relief.",
+  "review_path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-independent/work/staging/Ø220-Ball.x13-R6-arm-clearance-Operating.cached.sc",
+  "review_sha256": "4dc165a1fa2bb9a8fa64f41c5babd4d585988b46d78f0a2c69412ae094e52b82",
+  "solidcraft_version": "0.51.2",
+  "baseline_review_sha256": "323718eb97bc8c22a779cf9479b7ef3ae1a523111b5699d75b5d13d8e83cf6a6",
+  "editable_source_sha256": "8bbeb1ef55293478d544b4b2a0b1a224028c3586c6e79d13427fdbebc27a661b",
+  "audited_arm_sample_sha256": "862db305eafccfe6b642436875e227e105e6196bf3b3fb37ac62afa9b9f04cfe",
+  "baseline_visible_bodies": 611,
+  "visible_bodies": 612,
+  "untouched_baseline_meshes": 608,
+  "changed_baseline_meshes": [
+    "InstalledPiece044",
+    "InstalledPiece115",
+    "InstalledPiece140"
+  ],
+  "added_visible_shell": "InstalledPiece292",
+  "native_tessellation_chord_mm": 0.12,
+  "maximum_reopened_arm_shell_mesh_bbox_error_mm": 7.12e-06,
+  "repairs": {
+    "InstalledPiece044": {
+      "source_feature_id": 756,
+      "source_step_sha256": "7d261fb96fad88845e2fc166e62d807fdc8369e64fbd91a1ef64a5f292314947",
+      "part": "RightForearm.step",
+      "part_sha256": "ff0ba550cec2a19c287eeb4e1b7a8daf833f00417111dd211e59bac63dacf17c",
+      "import_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "occurrence_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "operating_move_features": [
+        43316,
+        1512,
+        1519,
+        1521,
+        20026
+      ],
+      "mesh_before": "blobs/ef7a4f0a51385ef4af362e5b0d6312623bbf83a7bb83e0f7efc83c2ac55c4d24.mesh",
+      "mesh_after": "blobs/6b22a3f059b7567b9e9deb5ee390db90e3e2c9ef223a3dace2ee809970324d21.mesh",
+      "review_transform_chain": [
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.2204460492503136e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            2.2204460492503136e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "operating_bbox_mm": {
+        "max": [
+          117.031766044996,
+          88.0019230480311,
+          -59.78378054798
+        ],
+        "min": [
+          106.38176604499598,
+          29.876446027419,
+          -149.9102190926
+        ]
+      },
+      "reduced_volume_mm3": 576.92539,
+      "appearance": {
+        "name": "Graphite",
+        "color": [
+          56,
+          62,
+          67
+        ],
+        "opacity": 1,
+        "pbr": {
+          "roughness": 0.49,
+          "metallic": 0.06,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    "InstalledPiece115": {
+      "source_feature_id": 963,
+      "source_step_sha256": "c22467544f7af089d47e4436012ae026efe4acfdc77e9bcdf949f0d7d5f54b59",
+      "part": "GArmR.step",
+      "part_sha256": "f8c1def386c6eb7ef1758eb3aa4f8dad3b37c8355bfcbe94d9faa97f56ba1d72",
+      "import_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "occurrence_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "operating_move_features": [
+        43247,
+        1504,
+        20026
+      ],
+      "mesh_before": "blobs/7ca16bd4ed05315eea23515e369972651cbfb7de812e55a8ac1aa43d6075fd3c.mesh",
+      "mesh_after": "blobs/cc587fafb5dd5ea6e4f2490cbe63fa67909efab23758cc5d410b8e8fcef97d85.mesh",
+      "review_transform_chain": [
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.2204460492503136e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            2.2204460492503136e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "operating_bbox_mm": {
+        "max": [
+          136.98176604499602,
+          53.839572140447,
+          11.0
+        ],
+        "min": [
+          95.381766044996,
+          -11.000000036846512,
+          -57.62837655823275
+        ]
+      },
+      "reduced_volume_mm3": 491.105364,
+      "appearance": {
+        "name": "Satin petrol",
+        "color": [
+          32,
+          98,
+          108
+        ],
+        "opacity": 1,
+        "pbr": {
+          "roughness": 0.4,
+          "metallic": 0.12,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    "InstalledPiece140": {
+      "source_feature_id": 1035,
+      "source_step_sha256": "056738b27c9bed83811cc428e639c66fa4c7873a075dc71acdcd78c78cdac26d",
+      "part": "GArmL.step",
+      "part_sha256": "0454d3a5b4b4703863f7d040cf7ebc863a089acc3ae8ffbfd6664ffc23297c8b",
+      "import_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "occurrence_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "operating_move_features": [
+        43223,
+        1503,
+        20025
+      ],
+      "mesh_before": "blobs/b0ee0120ff97616ee839bac51b36709c70182da2787add9f4b9dee14b0215816.mesh",
+      "mesh_after": "blobs/7b6bcd361fd2e37d4e02a85faa16596e0b0ac5b9337508f22abea147e9dcde89.mesh",
+      "review_transform_chain": [
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.2204460492503136e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            2.2204460492503136e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "operating_bbox_mm": {
+        "max": [
+          -100.61823395500399,
+          53.839572140447,
+          11.0
+        ],
+        "min": [
+          -142.218233955004,
+          -11.000000036846512,
+          -57.62837655823275
+        ]
+      },
+      "reduced_volume_mm3": 491.105364,
+      "appearance": {
+        "name": "Satin petrol",
+        "color": [
+          32,
+          98,
+          108
+        ],
+        "opacity": 1,
+        "pbr": {
+          "roughness": 0.4,
+          "metallic": 0.12,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    "InstalledPiece292": {
+      "source_feature_id": 1251,
+      "source_step_sha256": "567470bb8f0913ff0c14e8432e80ff73feae637bb4fd1846e10a7b2ebb11db95",
+      "part": "RightPoleCutter.step",
+      "part_sha256": "c716a07482faf6ef78cb1d0594f96f6bc188276189a41ab00bf8528cd9c37d06",
+      "import_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "occurrence_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "operating_move_features": [
+        1502,
+        1515
+      ],
+      "mesh_before": "blobs/34a22f0e9c9a2dbe836116af95f5989899a979ccc85828d44a6024b0e72281b6.mesh",
+      "mesh_after": "blobs/9af3e9dcaa41ada595d80b9603bee52a726cafe404c30291e49a9cbc288b84c9.mesh",
+      "review_transform_chain": [
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.2204460492503136e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            2.2204460492503136e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "operating_bbox_mm": {
+        "max": [
+          94.65000000001105,
+          109.999897727,
+          109.99989772702192
+        ],
+        "min": [
+          -12.000000000000002,
+          -109.999897727,
+          -109.999897727
+        ]
+      },
+      "reduced_volume_mm3": 1858.932693,
+      "appearance": {
+        "color": [
+          193,
+          213,
+          228
+        ],
+        "name": "shell",
+        "opacity": 0.27
+      }
+    }
+  },
+  "left_and_right_arm_appearances": {
+    "HandLPart": {
+      "color": [
+        146,
+        122,
+        174
+      ],
+      "name": "Left Hand",
+      "opacity": 1.0
+    },
+    "HandRPart": {
+      "color": [
+        127,
+        108,
+        156
+      ],
+      "name": "Right Hand",
+      "opacity": 1.0
+    },
+    "InstalledPiece044": {
+      "name": "Graphite",
+      "color": [
+        56,
+        62,
+        67
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.49,
+        "metallic": 0.06,
+        "dielectric_ior": 1.5
+      }
+    },
+    "InstalledPiece055": {
+      "name": "Graphite",
+      "color": [
+        56,
+        62,
+        67
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.49,
+        "metallic": 0.06,
+        "dielectric_ior": 1.5
+      }
+    },
+    "InstalledPiece115": {
+      "name": "Satin petrol",
+      "color": [
+        32,
+        98,
+        108
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.4,
+        "metallic": 0.12,
+        "dielectric_ior": 1.5
+      }
+    },
+    "InstalledPiece119": {
+      "name": "Graphite",
+      "color": [
+        56,
+        62,
+        67
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.49,
+        "metallic": 0.06,
+        "dielectric_ior": 1.5
+      }
+    },
+    "InstalledPiece140": {
+      "name": "Satin petrol",
+      "color": [
+        32,
+        98,
+        108
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.4,
+        "metallic": 0.12,
+        "dielectric_ior": 1.5
+      }
+    },
+    "InstalledPiece145": {
+      "name": "Graphite",
+      "color": [
+        56,
+        62,
+        67
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.49,
+        "metallic": 0.06,
+        "dielectric_ior": 1.5
+      }
+    },
+    "PitchLBelt": {
+      "color": [
+        74,
+        154,
+        180
+      ],
+      "name": "Left Pitch",
+      "opacity": 1.0
+    },
+    "PitchLPart": {
+      "color": [
+        74,
+        154,
+        180
+      ],
+      "name": "Left Pitch",
+      "opacity": 1.0
+    },
+    "PitchRBelt": {
+      "color": [
+        98,
+        148,
+        181
+      ],
+      "name": "Right Pitch",
+      "opacity": 1.0
+    },
+    "PitchRPart": {
+      "color": [
+        98,
+        148,
+        181
+      ],
+      "name": "Right Pitch",
+      "opacity": 1.0
+    },
+    "ShoulderLCouplingKey": {
+      "name": "Dark gunmetal",
+      "color": [
+        85,
+        92,
+        96
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.45,
+        "metallic": 0.22,
+        "dielectric_ior": 1.5
+      }
+    },
+    "ShoulderRCouplingKey": {
+      "name": "Dark gunmetal",
+      "color": [
+        85,
+        92,
+        96
+      ],
+      "opacity": 1,
+      "pbr": {
+        "roughness": 0.45,
+        "metallic": 0.22,
+        "dielectric_ior": 1.5
+      }
+    },
+    "SideLRotor": {
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "name": "Arms",
+      "opacity": 1.0
+    },
+    "SideLStator": {
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "name": "Arms",
+      "opacity": 1.0
+    },
+    "SideRRotor": {
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "name": "Arms",
+      "opacity": 1.0
+    },
+    "SideRStator": {
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "name": "Arms",
+      "opacity": 1.0
+    }
+  },
+  "source_movement_group_appearances": {
+    "arm_angle_l": {
+      "source_move_features": [
+        1503,
+        1517,
+        1520
+      ],
+      "visible_bodies": 81,
+      "appearance_counts": {
+        "Arms": 2,
+        "Chassis": 72,
+        "Dark gunmetal": 2,
+        "Graphite": 2,
+        "Hardware": 1,
+        "Satin nickel": 1,
+        "Satin petrol": 1
+      }
+    },
+    "arm_angle_r": {
+      "source_move_features": [
+        1504,
+        1518,
+        1521
+      ],
+      "visible_bodies": 81,
+      "appearance_counts": {
+        "Arms": 1,
+        "Chassis": 72,
+        "Dark gunmetal": 2,
+        "Graphite": 2,
+        "Hardware": 1,
+        "Satin nickel": 2,
+        "Satin petrol": 1
+      }
+    },
+    "elbow_pitch_l": {
+      "source_move_features": [
+        1486,
+        1513
+      ],
+      "visible_bodies": 29,
+      "appearance_counts": {
+        "Chassis": 25,
+        "Dark gunmetal": 1,
+        "Graphite": 2,
+        "Satin nickel": 1
+      }
+    },
+    "elbow_pitch_r": {
+      "source_move_features": [
+        1511,
+        1519
+      ],
+      "visible_bodies": 29,
+      "appearance_counts": {
+        "Chassis": 25,
+        "Dark gunmetal": 1,
+        "Graphite": 2,
+        "Satin nickel": 1
+      }
+    },
+    "elbow_fold_l": {
+      "source_move_features": [
+        1487
+      ],
+      "visible_bodies": 6,
+      "appearance_counts": {
+        "Chassis": 5,
+        "Graphite": 1
+      }
+    },
+    "elbow_fold_r": {
+      "source_move_features": [
+        1512
+      ],
+      "visible_bodies": 6,
+      "appearance_counts": {
+        "Chassis": 5,
+        "Graphite": 1
+      }
+    }
+  },
+  "confirmed_assembly_bodies": {
+    "left arm": [
+      "InstalledPiece055",
+      "InstalledPiece140",
+      "InstalledPiece145"
+    ],
+    "right arm": [
+      "InstalledPiece044",
+      "InstalledPiece115",
+      "InstalledPiece119"
+    ],
+    "shell halves": [
+      "InstalledPiece291",
+      "InstalledPiece292"
+    ],
+    "chassis": [
+      "ConnectedTrialFrame",
+      "AxialRightBayFrame"
+    ],
+    "power and board": [
+      "BatteryStock",
+      "InstalledV79V78BatterySaddle",
+      "CNCShield1Stock",
+      "CNCShield2Stock"
+    ],
+    "drivetrain": [
+      "MainStator",
+      "WSSun122",
+      "SideLRotor",
+      "SideRRotor",
+      "PitchLBelt",
+      "PitchRBelt",
+      "HandLPart",
+      "HandRPart"
+    ]
+  },
+  "cache": {
+    "format": "solidcraft-model-cache/10",
+    "build": "23e6bdd82ca01af9eef4c38c78473ea1e7b0b1d2/x86_64-linux",
+    "app": "0.51.2",
+    "geometry_payload_sha256": "c98934411a3c795bafd7169ea513658a9f1b441fae4af93fc3df85bb0369492c",
+    "geometry_payload_bytes": 16008737,
+    "bodies": 612,
+    "embedded_mesh_assets": 609
+  },
+  "reopen": {
+    "parse": {
+      "features": 12,
+      "ms": 398.01532299999997,
+      "saved_model": true,
+      "step": "parse"
+    },
+    "evaluate": {
+      "adopted": true,
+      "ms": 97.37288400000001,
+      "recomputed": 0,
+      "step": "evaluate"
+    },
+    "mesh": {
+      "bodies": 612,
+      "ms": 332.17086,
+      "place_ms": 7.909855,
+      "step": "mesh",
+      "triangles": 663286
+    }
+  },
+  "source_import_warnings_for_replacement_cases": {
+    "InstalledPiece115": "solid #15: 1 edges lie off their faces' surfaces by more than 0.00005 mm: their tolerances are the gaps they have (up to 1.535e-4 mm); solid #15: 1 loops that touch another loop of their face at one vertex (a hole that touches its face's edge) made one loop with it",
+    "InstalledPiece140": "solid #15: 1 edges lie off their faces' surfaces by more than 0.00005 mm: their tolerances are the gaps they have (up to 1.535e-4 mm); solid #15: 1 loops that touch another loop of their face at one vertex (a hole that touches its face's edge) made one loop with it"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "timestamp": "2026-11-15T20:15:30.129617+00:00",
+  "host": "pop-os",
+  "cad_sha256": "43a5ffacc8e72ce67196d06012e34101991221c052ada8959bb5f038d1630dc5",
+  "attachments": {
+    "WSMotor": {
+      "label": "Stepper motor weight shift (on the axle, carries the arm)",
+      "placement_expressions": [
+        {
+          "path": ".Placement",
+          "expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing)) * placement(vector(0 mm; 0 mm; -Params.ws_depth); rotation(vector(0; 1; 0); 180)) * placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 0; 1); 180))"
+        }
+      ],
+      "export_link": "swing"
+    },
+    "Battery": {
+      "label": "Battery (fixed, flat in the bay)",
+      "placement_expressions": [
+        {
+          "path": ".Placement",
+          "expression": "placement(vector(Params.battery_x - Params.battery_width / 2; Params.battery_y0; Params.battery_z0); rotation(vector(0; 0; 1); 0))"
+        },
+        {
+          "path": "Height",
+          "expression": "Params.battery_length"
+        },
+        {
+          "path": "Length",
+          "expression": "Params.battery_width"
+        },
+        {
+          "path": "Width",
+          "expression": "Params.battery_height"
+        }
+      ],
+      "export_link": "chassis"
+    },
+    "BatteryCase": {
+      "label": "WS cradle with integral saddle and top-release motor tongues; no pinion thrust fork",
+      "placement_expressions": [
+        {
+          "path": ".Placement",
+          "expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing))"
+        }
+      ],
+      "export_link": "swing"
+    }
+  },
+  "export_command": "PYTHONHOME=\"$PWD/reports/v9-resume/deps/squashfs-root/usr\" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 reports/v9-resume/deps/squashfs-root/usr/bin/python newton_setup/export_cad.py .",
+  "export_exit_code": 0,
+  "run_checks_command": "bash newton_setup/run_checks.sh",
+  "run_checks_exit_code": 0,
+  "initial_run_interruption": "First run stopped after validation with exit 127 while parent replaced run_checks.sh to source require_remote.sh; Bash read a truncated log path. Stable script rerun completed with exit 0. No validation gate failed.",
+  "gates": {
+    "mjcf_import": true,
+    "mass": true,
+    "inertia": true,
+    "attachments": true,
+    "cad_pose": true,
+    "newton_settle": true,
+    "newton_actuation": true,
+    "bounded_actuation": true
+  },
+  "balance": {
+    "S_kg_mm": 13.744672785005536,
+    "fixed_moment_kg_mm": [
+      -0.6150835016040421,
+      -23.387564826109458,
+      1.179737426800977
+    ],
+    "swing_moment_kg_mm": [
+      4.200506856602254e-05,
+      17.62743902454644,
+      -13.659199783691191
+    ],
+    "lean_deg": [
+      -67.96351620639201,
+      66.10435527684663
+    ],
+    "legacy_practical_reference": {
+      "S": 23.32,
+      "lean_deg": [
+        -51.7,
+        51.72
+      ],
+      "fixed": [
+        0,
+        -22.4,
+        -9.37
+      ],
+      "moving": [
+        0,
+        17.45,
+        -13.42
+      ]
+    },
+    "status": "comparison only, revisions incompatible; not a matching acceptance target"
+  },
+  "estimated_mass_kg": 3.0407167061462648,
+  "isaac": {
+    "loaded": true,
+    "steps": 100,
+    "finite": true,
+    "device": "cpu",
+    "method": "native MJCF builder registered with Isaac Lab SimulationContext; no USD conversion"
+  },
+  "rl": {
+    "backend": "Newton 1.6.1 SolverMuJoCo CPU",
+    "num_envs": 4,
+    "control_hz": 50,
+    "physics_hz": 500,
+    "total_training_transitions": 768,
+    "updates": [
+      {
+        "iteration": 0,
+        "mean_reward": 0.0636927487219694,
+        "loss": -0.02122652716934681
+      },
+      {
+        "iteration": 1,
+        "mean_reward": 0.05583420173929099,
+        "loss": -0.05919269099831581
+      },
+      {
+        "iteration": 2,
+        "mean_reward": 0.057486185335591244,
+        "loss": -0.06182662397623062
+      }
+    ],
+    "reset_max_error": 0.0,
+    "reset_repeatable": true,
+    "finite": true,
+    "claim": "policy-gradient plumbing only, no demonstrated drive/turn skill or sim-to-real readiness",
+    "sensor_model": "finite-difference chassis-point specific force at 50Hz; configurable unknown mount pose defaults, COM-to-mount lever, one-pole 21Hz DLPF approximation, no noise; EMA wrapped alpha .2 and firmware angle formulas; NOT firmware-faithful calibration",
+    "effort_limit_Nm": 0.3,
+    "requested_speed_limit_rad_s": 0.5,
+    "actor_observation": "4 history frames of pitch roll 8 command counts 2 previous actions; no privileged velocity",
+    "privileged_reward": "world Y velocity tracking .10m/s"
+  },
+  "cpp": {
+    "passed": true,
+    "samples": 40,
+    "max_abs_error": 1.1917833861452287e-07,
+    "max_abs_error_vs_pytorch": 1.1921854248253538e-07,
+    "compiler": "g++ -O2 -std=c++11",
+    "comparison": "actual latest policy.h vs JSON deterministic actor and trained PyTorch checkpoint",
+    "policy_json_sha256": "ba56652c6ca7b9a91ad2c7e6dd300b061b5083a63bd12e1889c6efd5e3c233b0",
+    "policy_header_sha256": "7bdab216c3c99ccba63775cb048b7d87450fb0ef49f4bfa94610de9eaa186cce",
+    "checkpoint_sha256": "d7e47788832e8845bb88e98ec7cdab95c2483c6de65a936726d83e115f5bb78f",
+    "exporter_sha256": "831e61e6e8a1254d6c6a8672444849d5b4f55c2d6b8147951178e759b2cc6c6e"
+  },
+  "render": {
+    "display": ":105",
+    "renderer": "b'llvmpipe (LLVM 20.1.2, 256 bits)'",
+    "vendor": "b'Mesa'",
+    "version": "b'4.6 (Compatibility Profile) Mesa 26.1.6-1pop0~1787580452~24.04~a5619ea'",
+    "scope": "software appearance only, no GPU performance evidence"
+  },
+  "failed_checks": []
+}

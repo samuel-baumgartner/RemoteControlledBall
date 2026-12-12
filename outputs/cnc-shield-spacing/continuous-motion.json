@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "input_sha256": "98461adc73ad4b3c4d96def1e0e856d584cb8aa9faa17cb5aaab95cdc033624f",
+  "output_sha256": "13fb0965d904e1089c2e5e0ec5e759fbf060d782a2ef4188f370036c88dd0adc",
+  "new_mount_maximum_origin_radius_mm": {
+    "mount-domain-1.brep": 79.83946392605601,
+    "mount-domain-2.brep": 84.27538193327872,
+    "mount-domain-3.brep": 93.96430173209399
+  },
+  "new_mount_max_radius_mm": 93.96430173209399,
+  "audited_moving_elbow_minimum_radius_mm": 98.0,
+  "continuous_radial_separation_mm": 4.035698267906014,
+  "source_motion_evidence_sha256": "d09a3265b0e08fc3b5f15030d8d22ef3d0117ce74c4377b140ad55a33aecfe5a",
+  "scope": "Reuse unchanged connected-source full shoulder/root0..50/fold-35..35 transmission radial bound; all chassis rotations preserve norm. Internal unchanged motor solids additionally tested with exact CAD pairs. Shell sampled exact pairs are separate; spherical bounds alone do not exclude collar/gear material."
+}

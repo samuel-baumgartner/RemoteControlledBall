@@ -1,0 +1,4 @@
+import os,runpy,sys
+root=os.environ['CORD_OUTPUT_DIR']
+sys.path.insert(0,root)
+runpy.run_path(os.path.join(root,'render.py'),run_name='__main__')

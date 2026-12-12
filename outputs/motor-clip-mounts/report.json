@@ -1,0 +1,137 @@
+{
+  "accepted": false,
+  "canonical_install_allowed": false,
+  "status": "BLOCKED_PRESERVED_HARDWARE_OVERLAP",
+  "physical_motor_count": 8,
+  "per_motor": [
+    {
+      "motor": "MainMotor",
+      "seated_named_motor_check_passed": true,
+      "finite_12_signed_probes_blocked": true,
+      "full_assembly_retention_release_accepted": false,
+      "results": [
+        "validation.json",
+        "final-dof.json",
+        "service.json"
+      ]
+    },
+    {
+      "motor": "WSMotor",
+      "seated_named_motor_check_passed": true,
+      "finite_12_signed_probes_blocked": true,
+      "full_assembly_retention_release_accepted": false,
+      "results": [
+        "validation.json",
+        "final-dof.json",
+        "service.json"
+      ]
+    },
+    {
+      "motor": "SideMotorR",
+      "seated_named_motor_check_passed": true,
+      "finite_12_signed_probes_blocked": true,
+      "full_assembly_retention_release_accepted": false,
+      "results": [
+        "validation.json",
+        "final-dof.json",
+        "service.json"
+      ]
+    },
+    {
+      "motor": "SideMotorL",
+      "seated_named_motor_check_passed": true,
+      "finite_12_signed_probes_blocked": true,
+      "full_assembly_retention_release_accepted": false,
+      "results": [
+        "validation.json",
+        "final-dof.json",
+        "service.json"
+      ]
+    },
+    {
+      "motor": "GElbowR.Solids[0]",
+      "role": "pitch",
+      "full_assembly_retention_release_accepted": false,
+      "reason": "Preexisting seated hardware collisions; no qualified clip mount or service path implemented",
+      "results": [
+        "compound-motor-inventory.json",
+        "compound-motor-retention.json",
+        "all-motor-seated.json",
+        "attested-input-blockers.json",
+        "compact-input-blockers.json"
+      ]
+    },
+    {
+      "motor": "GElbowR.Solids[5]",
+      "role": "hand",
+      "full_assembly_retention_release_accepted": false,
+      "reason": "Preexisting seated hardware collisions; no qualified clip mount or service path implemented",
+      "results": [
+        "compound-motor-inventory.json",
+        "compound-motor-retention.json",
+        "all-motor-seated.json",
+        "attested-input-blockers.json",
+        "compact-input-blockers.json"
+      ]
+    },
+    {
+      "motor": "GElbowL.Solids[0]",
+      "role": "pitch",
+      "full_assembly_retention_release_accepted": false,
+      "reason": "Preexisting seated hardware collisions; no qualified clip mount or service path implemented",
+      "results": [
+        "compound-motor-inventory.json",
+        "compound-motor-retention.json",
+        "all-motor-seated.json",
+        "attested-input-blockers.json",
+        "compact-input-blockers.json"
+      ]
+    },
+    {
+      "motor": "GElbowL.Solids[5]",
+      "role": "hand",
+      "full_assembly_retention_release_accepted": false,
+      "reason": "Preexisting seated hardware collisions; no qualified clip mount or service path implemented",
+      "results": [
+        "compound-motor-inventory.json",
+        "compound-motor-retention.json",
+        "all-motor-seated.json",
+        "attested-input-blockers.json",
+        "compact-input-blockers.json"
+      ]
+    }
+  ],
+  "blocker": {
+    "pair": [
+      "GElbowR.Solids[5]",
+      "MainGear"
+    ],
+    "intersection_mm3": 6576.599206766931,
+    "verified_in": [
+      "attested shield input",
+      "exact accepted compact input"
+    ],
+    "conflicting_requirements": "Motor body/pose and gear/drive interfaces must both remain exact; mount-only edits cannot remove their physical intersection"
+  },
+  "partial_model_sha256": "dbff9bc99c24007f93fa88aac1ded5dcf9a829daf2a43ea79d37dc7bc4952b79",
+  "input_sha256": "54c6eec01c210cba824bfaed16b64d21c25bb55a2c025c98b276513f9278cdb7",
+  "compact_target_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b",
+  "compact_delta_applied": false,
+  "actual_existing_shapes_changed": [
+    "PendulumFrame",
+    "GArmLidR",
+    "GArmLidL"
+  ],
+  "GElbow_GArm_GArmLink_Cord_unchanged": true,
+  "shield_shapes_placements_clips_unchanged": true,
+  "pending_acceptance": [
+    "all eight motor locating seats, positive capture and all 6 rigid-body freedoms",
+    "measured backlash/coupled escape",
+    "continuous insertion and reverse removal with complete noncircular pre-removal order",
+    "connected WS release deformation and finger/tool reach",
+    "lead/connector/harness dimensions and envelopes",
+    "continuous operating motion",
+    "print orientation/support-access qualification",
+    "physical printed fit/load/release force/fatigue"
+  ]
+}

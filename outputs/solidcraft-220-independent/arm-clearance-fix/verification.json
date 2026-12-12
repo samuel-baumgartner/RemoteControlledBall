@@ -1,0 +1,38 @@
+{
+  "run_host": {
+    "account": "cybersaemi",
+    "hostname": "pop-os"
+  },
+  "clearance_verdict": "pass in reviewed CAD poses",
+  "checks": {
+    "sampled_poses": 151,
+    "pair_checks": 3322,
+    "overlaps": 0,
+    "open_pairs_in_scope": 0
+  },
+  "right_forearm_gap_at_50_deg_mm": 0.8785571420101844,
+  "right_housing_axial_gap_mm": 0.7317659449959848,
+  "native_cache": {
+    "sha256": "862db305eafccfe6b642436875e227e105e6196bf3b3fb37ac62afa9b9f04cfe",
+    "payload_sha256": "e8918068406ec81a7f785098f97726e833b4f25c9af981455d850f7b79dc4fb8",
+    "recomputed_features": 0,
+    "bodies": 21,
+    "limits_and_exact_neutral_return": "pass"
+  },
+  "native_checkpoint_overlaid_sha256": "5a2ae28da539c6493282d39c5c0e9820ab55da0e20a74c8fb22e45a50371e3db",
+  "receipt_sha256": {
+    "construction.json": "a1a2e35b6ca5ac660ed9c907b04d71cfe89e1249567f02963f2b665fa20a2b6b",
+    "motion-verification.json": "92c498ecb53edb7787acbe18f3fb3176b0f4fb2ee3ca691a6420eec90564c8b4",
+    "native-verification.json": "6d98447ddc96499fc4b2ff2aae3f5fa80ac34f361ba3fd337a18677dd1c97e15",
+    "full-integration-audit.json": "4c78734a24bd9a679e369fa895b3b2d9874a25181827180345d6420759c4beb0",
+    "preview-patch.json": "32c5743361311a2d7b4847187781d92dbe85e9d3cd31dd70617b6cea0b871741",
+    "full-patch.json": "2692ed73e9779cd78bb668993c9c1a776f524a3eaf5c9a3e49c603ffd6a7c1bc"
+  },
+  "open_outside_this_check": [
+    "continuous forearm clearance",
+    "powered hardware motion",
+    "loaded strength",
+    "as-built print fit",
+    "full ball clearance and balance"
+  ]
+}

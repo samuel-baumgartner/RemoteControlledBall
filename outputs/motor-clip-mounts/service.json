@@ -1,0 +1,40 @@
+{
+  "passed": false,
+  "main_continuous_sweep_collisions": [
+    {
+      "pair": [
+        "main-sweep",
+        "released-frame"
+      ],
+      "mm3": 1137.281421325381
+    },
+    {
+      "pair": [
+        "main-sweep",
+        "GArmLidR"
+      ],
+      "mm3": 0.2567320359217775
+    }
+  ],
+  "side_continuous_sweep_collisions": [
+    {
+      "pair": [
+        "SideMotorR-down-sweep",
+        "side-released-frame"
+      ],
+      "mm3": 149.2480000000002
+    },
+    {
+      "pair": [
+        "SideMotorL-down-sweep",
+        "side-released-frame"
+      ],
+      "mm3": 149.24799999999976
+    }
+  ],
+  "WS_released_topology": [
+    true,
+    3
+  ],
+  "exception": "Traceback (most recent call last):\n  File \"/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/motor-clip-mounts/service.py\", line 43, in <module>\n    assert released.isValid() and len(released.Solids)==1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

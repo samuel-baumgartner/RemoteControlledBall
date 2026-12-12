@@ -1,0 +1,31 @@
+arm 9573 link 7090 solids 8
+  solid 221 x 95.0..97.6 y -6.5..6.5 z -6.5..6.5
+  solid 48 x 95.8..96.9 y 4.2..29.8 z -41.1..2.9
+  solid 48 x 95.8..96.9 y -5.5..14.8 z -48.4..-1.9
+  solid 2811 x 99.2..114.7 y 5.5..38.5 z -120.5..-37.8
+  solid 3611 x 80.8..120.2 y 2.6..41.4 z -67.2..-30.9
+  solid 274 x 99.2..112.2 y 16.2..27.8 z -50.8..-39.2
+  solid 39 x 99.8..100.8 y 3.6..26.5 z -43.2..2.2
+  solid 39 x 99.8..100.8 y -4.5..18.4 z -47.2..-1.8
+yoke 3611 fore 2811 drive 274
+base arm-shell 17.2
+try cheek 8.2 ear 7.2
+  cheek wall 88 138
+  cheek wall 115 138
+  shoulder after inner cheek fitted
+  shoulder before outer cheek fitted
+  shoulder outboard fitted
+  volumes arm 9744 yoke 5239 fore 2978
+  rest yoke-arm 0 fore-arm 0 fore-yoke 1 yoke-shell 0 fore-shell 0 arm-shell 17
+  bevel gap 0.49
+  pitch +0 arm 0 shell 0 mesh 0.49
+  pitch +15 arm 0 shell 0 mesh 0.49
+  pitch +30 arm -1 shell 0 mesh 0.49
+  pitch +40 arm 1 shell 0 mesh 0.49
+  yaw -8 yoke 1 arm 0 shell 0
+  yaw +0 yoke 1 arm 0 shell 0
+  yaw +20 yoke 1 arm 0 shell 0
+  yaw +36 yoke 3 arm 0 shell 0
+kept cheek 8.2 ear 7.2
+exported cheek 8.2 ear 7.2 arm 9744 link 8886
+0 failures

@@ -1,0 +1,183 @@
+{
+ "motion": [
+  {
+   "name": "HandLInput",
+   "value": "0.0 deg",
+   "group": "Actuator commands"
+  },
+  {
+   "name": "HandRInput",
+   "value": "0.0 deg",
+   "group": "Actuator commands"
+  },
+  {
+   "name": "Label2",
+   "value": "",
+   "group": "Base"
+  },
+  {
+   "name": "MainInput",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "PitchLInput",
+   "value": "0.0 deg",
+   "group": "Trial indexing"
+  },
+  {
+   "name": "PitchRInput",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "RightShellDogleg",
+   "value": "0.0 mm",
+   "group": "Shell service"
+  },
+  {
+   "name": "RightShellWithdrawal",
+   "value": "0.0 mm",
+   "group": "Shell service"
+  },
+  {
+   "name": "SeamTwist",
+   "value": "0.0 deg",
+   "group": "Shell service"
+  },
+  {
+   "name": "SeamWithdrawal",
+   "value": "0.0 mm",
+   "group": "Shell service"
+  },
+  {
+   "name": "ShellRoll",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "SideLInput",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "SideRInput",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "WS",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "WSInput",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "arm_angle_l",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "arm_angle_r",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "elbow_fold_l",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "elbow_fold_r",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "elbow_pitch_l",
+   "value": "0.0 deg",
+   "group": "Commands"
+  },
+  {
+   "name": "elbow_pitch_r",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "fold_drive_l",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "fold_drive_r",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "root_drive_l",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  },
+  {
+   "name": "root_drive_r",
+   "value": "0.0 deg",
+   "group": "Kinematic laws"
+  }
+ ],
+ "drive_groups": [
+  {
+   "name": "DriveHardware",
+   "label": "Mounted drive trains and native outputs",
+   "count": 5
+  },
+  {
+   "name": "WSDrive",
+   "label": "Native WS | serviceable motor and planet",
+   "count": 9
+  },
+  {
+   "name": "MainDrive",
+   "label": "Unnamed",
+   "count": 0
+  },
+  {
+   "name": "SideRDrive",
+   "label": "SideR | direct original stock motor",
+   "count": 5
+  },
+  {
+   "name": "SideLDrive",
+   "label": "SideL | direct original stock motor",
+   "count": 5
+  },
+  {
+   "name": "DriveJoints",
+   "label": "Named physical drive joints",
+   "count": 8
+  }
+ ],
+ "bearing_hits": [
+  {
+   "name": "InstalledPiece031",
+   "label": "L 6802ZZ | 15 \u00d7 24 \u00d7 5 mm pole/shoulder bearing"
+  },
+  {
+   "name": "InstalledPiece067",
+   "label": "R 6802ZZ | 15 \u00d7 24 \u00d7 5 mm pole/shoulder bearing"
+  }
+ ],
+ "bearing_count": 2,
+ "shells": {
+  "InstalledPiece291": {
+   "label": "ShellLeftJ | four lugs, service rotation",
+   "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  "InstalledPiece292": {
+   "label": "ShellRightJ | L-slots, detents and Main ring",
+   "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  }
+ },
+ "object_count": 562
+}

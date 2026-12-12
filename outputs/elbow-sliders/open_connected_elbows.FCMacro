@@ -1,0 +1,31 @@
+from pathlib import Path
+import json
+import traceback
+import FreeCAD as App
+import FreeCADGui as Gui
+
+root = Path('/home/cybersaemi/projects/RemoteControlledBall')
+report = root / 'outputs/elbow-sliders/connected-launch.json'
+try:
+    model = root / 'Ball_v8_spatial_elbows_connected.FCStd'
+    doc = next((d for d in App.listDocuments().values() if d.FileName == str(model)), None)
+    if doc is None:
+        doc = App.openDocument(str(model))
+    doc.Label = 'Ball v8 - connected inward elbows'
+    App.setActiveDocument(doc.Name)
+    source = root / 'CAD/macros/compact_elbow_sliders.FCMacro'
+    namespace = {'__file__': str(source), '__name__': 'ball_connected_sliders'}
+    exec(compile(source.read_text(), str(source), 'exec'), namespace)
+    panel = namespace['show_panel'](doc)
+    view = Gui.getDocument(doc.Name).activeView()
+    view.viewAxonometric()
+    view.fitAll()
+    Gui.updateGui()
+    motion = doc.getObject('Motion')
+    report.write_text(json.dumps({'opened': True, 'document': doc.FileName,
+                                 'sliders': list(panel.sliders), 'visible': panel.isVisible(),
+                                 'drive_status': motion.DriveStatus,
+                                 'drive_parts': namespace['driven_names'](doc)}, indent=2))
+except Exception:
+    report.write_text(json.dumps({'opened': False, 'error': traceback.format_exc()}, indent=2))
+    raise

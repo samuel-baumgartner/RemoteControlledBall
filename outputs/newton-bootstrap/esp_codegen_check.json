@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "fixture": "synthetic; no trained robot policy",
+  "checks": [
+    "C++11 compilation with warnings as errors",
+    "normalization and observation clipping",
+    "tanh, ReLU and identity layers",
+    "action bounds",
+    "NaN input rejected with zero outputs",
+    "zero standard deviation and invalid action bounds rejected"
+  ],
+  "cases": 4,
+  "max_absolute_error": 6.301746990899915e-08,
+  "esp_hardware_tested": false
+}

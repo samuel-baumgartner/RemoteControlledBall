@@ -1,0 +1,1497 @@
+{
+  "source_archive_sha256": "e57f4a61471cd811c220e6d747abd44565ea58f25bba3189e4f20e5c0e2c911d",
+  "archive_sha256": "e8d5b93c77c876543c2d838efba0b03ba48c6d9e9e1a990c66bf3aba5c622137",
+  "archive_bytes": 29388183,
+  "solidcraft_app": "0.51.2",
+  "solidcraft_build": "23e6bdd82ca01af9eef4c38c78473ea1e7b0b1d2/x86_64-linux",
+  "cache_format": "solidcraft-model-cache/10",
+  "cache_save": "complete",
+  "cache_members": [
+    "cache/model.json",
+    "cache/bodies.bin"
+  ],
+  "geometry_payload_sha256": "c1bfd5a60748367c8c49cff08f8e0ca82b37f2bbbbbf535df0b46db6d9f92272",
+  "geometry_payload_bytes": 66935197,
+  "geometry_payload_matches_manifest": true,
+  "cache_reopen": {
+    "read": {
+      "bytes": 29388183,
+      "ms": 26.781651,
+      "step": "read"
+    },
+    "parse": {
+      "features": 57,
+      "ms": 740.277644,
+      "saved_model": true,
+      "step": "parse"
+    },
+    "evaluate": {
+      "adopted": true,
+      "ms": 69.202743,
+      "recomputed": 0,
+      "step": "evaluate"
+    },
+    "mesh": {
+      "bodies": 21,
+      "ms": 536.338164,
+      "place_ms": 3.6358089999999996,
+      "step": "mesh",
+      "triangles": 206378
+    },
+    "feature_errors": 0,
+    "cached_body_names": [
+      "InstalledPiece001",
+      "InstalledPiece039",
+      "InstalledPiece044",
+      "InstalledPiece048",
+      "InstalledPiece054",
+      "InstalledPiece055",
+      "InstalledPiece082",
+      "InstalledPiece091",
+      "InstalledPiece115",
+      "InstalledPiece116",
+      "InstalledPiece118",
+      "InstalledPiece119",
+      "InstalledPiece140",
+      "InstalledPiece145",
+      "InstalledPiece147",
+      "InstalledPiece169",
+      "InstalledPiece201",
+      "InstalledPiece291",
+      "InstalledPiece292",
+      "ShoulderLCouplingKey",
+      "ShoulderRCouplingKey"
+    ],
+    "cached_geometry_states": 57
+  },
+  "document": {
+    "exact_except": [
+      "document name",
+      "selected body appearances",
+      "two STEP blob references and their STEP entity IDs"
+    ],
+    "motion_features_exact": true,
+    "occurrence_and_import_transforms_exact": true,
+    "parameters_and_visibility_exact": true,
+    "joint_geometry_protected": true,
+    "unchanged_step_imports": [
+      "ShoulderLCouplingKey",
+      "ShoulderRCouplingKey",
+      "InstalledPiece001",
+      "InstalledPiece039",
+      "InstalledPiece044",
+      "InstalledPiece048",
+      "InstalledPiece054",
+      "InstalledPiece055",
+      "InstalledPiece082",
+      "InstalledPiece091",
+      "InstalledPiece116",
+      "InstalledPiece118",
+      "InstalledPiece119",
+      "InstalledPiece145",
+      "InstalledPiece147",
+      "InstalledPiece169",
+      "InstalledPiece201",
+      "InstalledPiece291",
+      "InstalledPiece292"
+    ],
+    "housing_appearance": {
+      "color": [
+        32,
+        98,
+        108
+      ],
+      "name": "Satin petrol",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.12,
+        "roughness": 0.4
+      }
+    }
+  },
+  "construction": {
+    "115": {
+      "construction": "OCCT Boolean subtraction of the four exterior cutters",
+      "cutters": {
+        "rail_0": {
+          "removed_mm3": 86.18498166458322,
+          "edited_faces": [
+            15,
+            39,
+            50,
+            51,
+            52
+          ],
+          "nearest": [
+            [
+              1.48866,
+              29,
+              "Plane"
+            ],
+            [
+              1.67769,
+              10,
+              "Plane"
+            ],
+            [
+              2.23391,
+              9,
+              "Plane"
+            ],
+            [
+              2.23391,
+              16,
+              "Plane"
+            ],
+            [
+              2.36343,
+              31,
+              "Plane"
+            ],
+            [
+              2.39106,
+              17,
+              "Plane"
+            ],
+            [
+              2.72137,
+              28,
+              "Sphere"
+            ],
+            [
+              2.72588,
+              46,
+              "Cylinder"
+            ],
+            [
+              2.77565,
+              47,
+              "Sphere"
+            ],
+            [
+              3.07016,
+              86,
+              "Plane"
+            ]
+          ]
+        },
+        "rail_1": {
+          "removed_mm3": 86.19070985707695,
+          "edited_faces": [
+            95,
+            98,
+            168,
+            169,
+            170
+          ],
+          "nearest": [
+            [
+              1.48866,
+              29,
+              "Plane"
+            ],
+            [
+              1.67718,
+              177,
+              "Sphere"
+            ],
+            [
+              1.67769,
+              96,
+              "Plane"
+            ],
+            [
+              2.31855,
+              136,
+              "Plane"
+            ],
+            [
+              2.31855,
+              212,
+              "Plane"
+            ],
+            [
+              2.36343,
+              65,
+              "Plane"
+            ],
+            [
+              2.39106,
+              135,
+              "Plane"
+            ],
+            [
+              2.49679,
+              178,
+              "Sphere"
+            ],
+            [
+              2.50824,
+              137,
+              "Cylinder"
+            ],
+            [
+              2.76426,
+              175,
+              "Cylinder"
+            ]
+          ]
+        },
+        "shoulder_-1": {
+          "removed_mm3": 256.4959403313327,
+          "edited_faces": [
+            29,
+            89,
+            90,
+            95,
+            96,
+            98,
+            151
+          ],
+          "nearest": [
+            [
+              3.5087,
+              88,
+              "Cylinder"
+            ],
+            [
+              3.64842,
+              159,
+              "Plane"
+            ],
+            [
+              4.86773,
+              170,
+              "BSplineSurface"
+            ],
+            [
+              5.51201,
+              80,
+              "Plane"
+            ],
+            [
+              5.53464,
+              152,
+              "Plane"
+            ],
+            [
+              7.73761,
+              97,
+              "Plane"
+            ]
+          ]
+        },
+        "shoulder_1": {
+          "removed_mm3": 256.495923781663,
+          "edited_faces": [
+            10,
+            15,
+            29,
+            39,
+            86,
+            87,
+            158
+          ],
+          "nearest": [
+            [
+              3.5087,
+              88,
+              "Cylinder"
+            ],
+            [
+              3.64842,
+              159,
+              "Plane"
+            ],
+            [
+              4.86773,
+              52,
+              "BSplineSurface"
+            ],
+            [
+              5.51201,
+              83,
+              "Plane"
+            ],
+            [
+              5.53464,
+              152,
+              "Plane"
+            ],
+            [
+              6.20874,
+              161,
+              "Plane"
+            ],
+            [
+              6.20874,
+              162,
+              "Plane"
+            ],
+            [
+              6.20874,
+              163,
+              "Plane"
+            ],
+            [
+              6.66785,
+              85,
+              "Cylinder"
+            ],
+            [
+              7.84213,
+              164,
+              "Plane"
+            ]
+          ]
+        }
+      },
+      "edited_original_faces": [
+        10,
+        15,
+        29,
+        39,
+        50,
+        51,
+        52,
+        86,
+        87,
+        89,
+        90,
+        95,
+        96,
+        98,
+        151,
+        158,
+        168,
+        169,
+        170
+      ],
+      "protected_input_faces": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        88,
+        91,
+        92,
+        93,
+        94,
+        97,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315
+      ],
+      "protected_faces_topologically_preserved": 296,
+      "protected_faces_matching_step": 296,
+      "unchanged_face_distance_mm": {
+        "minimum": 1.67718,
+        "nearest_ten": [
+          [
+            1.67718,
+            177,
+            "Sphere"
+          ],
+          [
+            2.23391,
+            9,
+            "Plane"
+          ],
+          [
+            2.23391,
+            16,
+            "Plane"
+          ],
+          [
+            2.31855,
+            136,
+            "Plane"
+          ],
+          [
+            2.31855,
+            212,
+            "Plane"
+          ],
+          [
+            2.36343,
+            31,
+            "Plane"
+          ],
+          [
+            2.36343,
+            65,
+            "Plane"
+          ],
+          [
+            2.39106,
+            17,
+            "Plane"
+          ],
+          [
+            2.39106,
+            135,
+            "Plane"
+          ],
+          [
+            2.49679,
+            178,
+            "Sphere"
+          ]
+        ]
+      },
+      "original_volume_mm3": 19030.18422985742,
+      "native_volume_mm3": 18345.008531521493,
+      "roundtrip_volume_mm3": 18345.011442964136,
+      "native_outward_volume_mm3": 0.0,
+      "step_outward_volume_mm3": 0.0,
+      "outside_boolean_fuzzy_tolerance_mm": 1e-05,
+      "step_sha256": "c22467544f7af089d47e4436012ae026efe4acfdc77e9bcdf949f0d7d5f54b59",
+      "valid_closed_step_solids": 1,
+      "step_faces": 323
+    },
+    "140": {
+      "construction": "OCCT Boolean subtraction of the four exterior cutters",
+      "cutters": {
+        "rail_0": {
+          "removed_mm3": 86.19070985693705,
+          "edited_faces": [
+            31,
+            32,
+            105,
+            106,
+            107
+          ],
+          "nearest": [
+            [
+              1.48866,
+              21,
+              "Plane"
+            ],
+            [
+              1.67769,
+              8,
+              "Plane"
+            ],
+            [
+              2.23391,
+              9,
+              "Plane"
+            ],
+            [
+              2.23391,
+              33,
+              "Plane"
+            ],
+            [
+              2.36343,
+              15,
+              "Plane"
+            ],
+            [
+              2.39106,
+              34,
+              "Plane"
+            ],
+            [
+              2.72137,
+              43,
+              "Sphere"
+            ],
+            [
+              2.72588,
+              108,
+              "Cylinder"
+            ],
+            [
+              2.77565,
+              110,
+              "Sphere"
+            ],
+            [
+              3.07016,
+              62,
+              "Plane"
+            ]
+          ]
+        },
+        "rail_1": {
+          "removed_mm3": 86.18498166334594,
+          "edited_faces": [
+            72,
+            73,
+            156,
+            157,
+            158
+          ],
+          "nearest": [
+            [
+              1.48866,
+              21,
+              "Plane"
+            ],
+            [
+              1.67718,
+              162,
+              "Sphere"
+            ],
+            [
+              1.67769,
+              75,
+              "Plane"
+            ],
+            [
+              2.31855,
+              136,
+              "Plane"
+            ],
+            [
+              2.31855,
+              204,
+              "Plane"
+            ],
+            [
+              2.36343,
+              54,
+              "Plane"
+            ],
+            [
+              2.39106,
+              135,
+              "Plane"
+            ],
+            [
+              2.49679,
+              161,
+              "Sphere"
+            ],
+            [
+              2.50824,
+              137,
+              "Cylinder"
+            ],
+            [
+              2.76426,
+              163,
+              "Cylinder"
+            ]
+          ]
+        },
+        "shoulder_-1": {
+          "removed_mm3": 256.4958892396143,
+          "edited_faces": [
+            21,
+            56,
+            57,
+            72,
+            73,
+            75,
+            138
+          ],
+          "nearest": [
+            [
+              3.5087,
+              59,
+              "Cylinder"
+            ],
+            [
+              3.64842,
+              140,
+              "Plane"
+            ],
+            [
+              4.86773,
+              156,
+              "BSplineSurface"
+            ],
+            [
+              5.51201,
+              58,
+              "Plane"
+            ],
+            [
+              5.53464,
+              139,
+              "Plane"
+            ],
+            [
+              7.73761,
+              74,
+              "Plane"
+            ]
+          ]
+        },
+        "shoulder_1": {
+          "removed_mm3": 256.49591772130947,
+          "edited_faces": [
+            8,
+            21,
+            31,
+            32,
+            61,
+            62,
+            146
+          ],
+          "nearest": [
+            [
+              3.5087,
+              59,
+              "Cylinder"
+            ],
+            [
+              3.64842,
+              140,
+              "Plane"
+            ],
+            [
+              4.86773,
+              107,
+              "BSplineSurface"
+            ],
+            [
+              5.51201,
+              60,
+              "Plane"
+            ],
+            [
+              5.53464,
+              139,
+              "Plane"
+            ],
+            [
+              6.20874,
+              142,
+              "Plane"
+            ],
+            [
+              6.20874,
+              143,
+              "Plane"
+            ],
+            [
+              6.20874,
+              145,
+              "Plane"
+            ],
+            [
+              6.66785,
+              63,
+              "Cylinder"
+            ],
+            [
+              7.84213,
+              144,
+              "Plane"
+            ]
+          ]
+        }
+      },
+      "edited_original_faces": [
+        8,
+        21,
+        31,
+        32,
+        56,
+        57,
+        61,
+        62,
+        72,
+        73,
+        75,
+        105,
+        106,
+        107,
+        138,
+        146,
+        156,
+        157,
+        158
+      ],
+      "protected_input_faces": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        58,
+        59,
+        60,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315
+      ],
+      "protected_faces_topologically_preserved": 296,
+      "protected_faces_matching_step": 296,
+      "unchanged_face_distance_mm": {
+        "minimum": 1.67718,
+        "nearest_ten": [
+          [
+            1.67718,
+            162,
+            "Sphere"
+          ],
+          [
+            2.23391,
+            9,
+            "Plane"
+          ],
+          [
+            2.23391,
+            33,
+            "Plane"
+          ],
+          [
+            2.31855,
+            136,
+            "Plane"
+          ],
+          [
+            2.31855,
+            204,
+            "Plane"
+          ],
+          [
+            2.36343,
+            15,
+            "Plane"
+          ],
+          [
+            2.36343,
+            54,
+            "Plane"
+          ],
+          [
+            2.39106,
+            34,
+            "Plane"
+          ],
+          [
+            2.39106,
+            135,
+            "Plane"
+          ],
+          [
+            2.49679,
+            161,
+            "Sphere"
+          ]
+        ]
+      },
+      "original_volume_mm3": 19030.69383291848,
+      "native_volume_mm3": 18345.51913292194,
+      "roundtrip_volume_mm3": 18345.522044343827,
+      "native_outward_volume_mm3": 0.0,
+      "step_outward_volume_mm3": 0.0,
+      "outside_boolean_fuzzy_tolerance_mm": 1e-05,
+      "step_sha256": "056738b27c9bed83811cc428e639c66fa4c7873a075dc71acdcd78c78cdac26d",
+      "valid_closed_step_solids": 1,
+      "step_faces": 323
+    }
+  },
+  "volume_removed_mm3": {
+    "right": 685.1756983359264,
+    "left": 685.1746999965399
+  },
+  "prior_trial_screen": {
+    "exterior_air_gap_mm": 0.56378,
+    "material_bridge_to_curved_face_mm": 0.8122,
+    "method": "OCCT extrema witnesses and membership samples along each witness segment"
+  },
+  "screen_limit": "Distance from the removed region to unchanged CAD faces. Global wall thickness, strength and printability remain unverified.",
+  "render": {
+    "hardware": "AMD Radeon RX 580 Series (RADV POLARIS10) via isolated Xvfb session",
+    "overview": "SolidCraft raster with original translucent half shell; GPU path rejected nonopaque preview appearances and its opaque diagnostic produced nonfinite radiance.",
+    "matched_views": {
+      "detail": {
+        "camera": {
+          "target": [
+            113,
+            17,
+            -38
+          ],
+          "yaw": -0.9,
+          "pitch": 0.66,
+          "distance": 173,
+          "fov": 0.61
+        },
+        "crop_xyxy": [
+          95,
+          12,
+          855,
+          672
+        ],
+        "frames": {
+          "before": {
+            "executor": "gpu-path",
+            "width": 950,
+            "height": 690,
+            "png_sha256": "e049de22a7b1b8052935add0ef29c4576223e1d308c9ff7a1205706bd17d9e36"
+          },
+          "after": {
+            "executor": "gpu-path",
+            "width": 950,
+            "height": 690,
+            "png_sha256": "583a01cacfae153c835633799665e17ef10400530b9a00600f043a98df233a6f"
+          }
+        }
+      },
+      "left": {
+        "camera": {
+          "target": [
+            -113,
+            17,
+            -38
+          ],
+          "yaw": 0.9,
+          "pitch": 0.66,
+          "distance": 173,
+          "fov": 0.61
+        },
+        "crop_xyxy": [
+          95,
+          12,
+          855,
+          672
+        ],
+        "frames": {
+          "before": {
+            "executor": "gpu-path",
+            "width": 950,
+            "height": 690,
+            "png_sha256": "4f6eb4e62db5e5ad535fdb0ca87da1e56e6c717b56190a0720dcf05850a5d41b"
+          },
+          "after": {
+            "executor": "gpu-path",
+            "width": 950,
+            "height": 690,
+            "png_sha256": "380beed636d985da2a5af7bc81ac0751ef9a58dbff9ed24bac9dd68178668431"
+          }
+        }
+      },
+      "context": {
+        "camera": {
+          "target": [
+            -2.618,
+            7,
+            -2
+          ],
+          "yaw": -0.3,
+          "pitch": 0.36,
+          "distance": 415,
+          "fov": 0.63
+        },
+        "crop_xyxy": [
+          119,
+          12,
+          879,
+          672
+        ],
+        "frames": {
+          "before": {
+            "executor": "cpu-product",
+            "width": 950,
+            "height": 690,
+            "png_sha256": "34a9638d889fcf7cc7df51a5d2381cf3e5c5397d1e21677c68d2aa7aafcbaa7e"
+          },
+          "after": {
+            "executor": "cpu-product",
+            "width": 950,
+            "height": 690,
+            "png_sha256": "212a6ece31849f5c1e25d6cb3066bccfb9a07bf5d52c0620bf324579658bdd7d"
+          }
+        }
+      }
+    },
+    "comparison_sha256": "aca16a028b4ddac00460d85d4126287bcc14aa124cabc44e38ea98a22eed59bd"
+  },
+  "downstream_compatibility": {
+    "candidate": "outputs/solidcraft-220-independent/work/staging/\u00d8220-Ball.x13-corrected-styled-r2.sc",
+    "archive_sha256": "40feba287bb66bfdb84383f1a55b4504cc8d6589bc82d2a51a787b6fbe040e7b",
+    "arms": {
+      "InstalledPiece115": {
+        "source_feature_id": 963,
+        "candidate_feature_id": 963,
+        "source_step_sha256": "c082f02d2bc8e67a8b6126ef8c9a5e022198295f7995c87472d698ef3c6d0ecc",
+        "candidate_step_sha256": "c082f02d2bc8e67a8b6126ef8c9a5e022198295f7995c87472d698ef3c6d0ecc",
+        "step_bytes_identical": true,
+        "import_feature_equal": true
+      },
+      "InstalledPiece140": {
+        "source_feature_id": 1035,
+        "candidate_feature_id": 1035,
+        "source_step_sha256": "bf1904a25d6b4c986a391f45a08e82d290f5984c2790d12c8cec2a8851d624e9",
+        "candidate_step_sha256": "bf1904a25d6b4c986a391f45a08e82d290f5984c2790d12c8cec2a8851d624e9",
+        "step_bytes_identical": true,
+        "import_feature_equal": true
+      }
+    }
+  }
+}

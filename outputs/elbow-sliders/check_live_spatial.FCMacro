@@ -1,0 +1,4 @@
+from pathlib import Path
+source = Path('/home/cybersaemi/projects/RemoteControlledBall/CAD/tools/check_live_elbow_sliders.FCMacro')
+namespace = {'__file__': str(source), '__name__': 'ball_live_spatial_check'}
+exec(compile(source.read_text(), str(source), 'exec'), namespace)

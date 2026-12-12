@@ -1,0 +1,4 @@
+import os,runpy,traceback
+try:runpy.run_path(os.environ['CORD_SLIDER_VERIFIER'],run_name='__main__')
+except Exception:open(os.path.join(os.environ['SPATIAL_SLIDER_OUTPUT'],'launcher-error.txt'),'w').write(traceback.format_exc())
+os._exit(0)

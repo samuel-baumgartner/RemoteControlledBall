@@ -1,0 +1,23 @@
+MainMotor candidates 24
+WSMotor candidates 600
+SideMotorR candidates 600
+SideMotorL candidates 600
+PitchR candidates 600
+HandR candidates 600
+PitchL candidates 600
+HandL candidates 600
+Collision batch: 10388 pairs, 0 bounding-box rejects, 1 worker processes
+Collision progress: 6/10388 complete (9.8s)
+Collision progress: 12/10388 complete (14.8s)
+Collision progress: 16/10388 complete (19.8s)
+Collision progress: 25/10388 complete (24.9s)
+Collision progress: 32/10388 complete (29.9s)
+Collision progress: 37/10388 complete (34.9s)
+Collision progress: 48/10388 complete (39.9s)
+Traceback (most recent call last):
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/motor-repack-implementation/packing.py", line 89, in <module>
+    R=check_pairs({k:CachedShape(v) for k,v in shapes.items()},pairs,workers=8,pair_timeout=120,log=lambda t:print(t,flush=True))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/CAD/tools/parallel_collision.py", line 287, in check_pairs
+    time.sleep(0.05)
+KeyboardInterrupt

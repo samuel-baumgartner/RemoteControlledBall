@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "minimum_nominal_bell_wall_mm": 1.0999999999999996,
+  "bell_bore_radius_mm": 7,
+  "bearing_cap_radius_mm": 6.8,
+  "cap_radial_clearance_mm": 0.2,
+  "cap_screw_circle_diameter_mm": 9.4,
+  "cap_screw_head_max_radius_mm": 6.6,
+  "bell_to_cap_head_radial_clearance_mm": 0.4,
+  "source_shaft_length_mm": 16,
+  "shaft_clamp_x_mm": 134.5,
+  "shaft_clamp_tool_to_outer_groove_axial_ligament_mm": 1.749999999999983,
+  "minimum_clamp_access_end_ligament_mm": 0.95,
+  "stationary_load_path": "683ZZ bearing atX125, housing shoulderX123..123.5, outer housing joins stationary annular backplateX121.5..124.4 R4.8..8, rear rib ligament behind rotating bellX124.6. No member passes through rotating bell wall. Cap/screws remain inside bell bore.",
+  "structural_assumptions": {
+    "units": "N, mm, MPa",
+    "E_assumed_N_per_mm2": 2000,
+    "shortened_primary_rib_length_mm": 38.44476557348217,
+    "conservatively_reduced_two_rib_weak_I_mm4": 208.33333333333334,
+    "weak_deflection_mm_per_N": 0.045457090814085326,
+    "baseline_nominal_deflection_mm_per_N": 0.052183827766847886,
+    "bell_ideal_ring_polar_J_mm4": 2990.281142101925,
+    "bell_shear_MPa_at_10N_cord_differential": 0.22753713368962156,
+    "qualification": "Analytic sizing assumptions only, no FEA/load rating. >=1.1mm actual groove wall requires qualified >=3 continuous perimeters; e.g.0.35mm extrusion, inspect sliced paths. Bearing retention local print ligaments and layer strength need physical qualification."
+  },
+  "assembly": "Fit rear coupler/shaft, bearing to shoulder, cap and M2x4 screws before bell. Slide bell over cap alongX, fit radial shaft clamp atX134.5 (outside cord grooves), set phases, route and clamp cords. For service release cords/shoes, remove shaft set screw, slide bell off, then access cap bolts axially. Original main root axle/washer/shim endplay stack, guide pins/inner-ring spacers/Eclips and distal metal keeper remain.",
+  "exact_neutral_component_gaps_mm": {
+    "Cord_shaft_cap_R": 0.20000000000000018,
+    "Cord_shaft_cap_bolt__1_R": 0.3999999999999986,
+    "Cord_shaft_cap_bolt_1_R": 0.39999999999999847,
+    "Cord_shaft_bearing_R": 3.5
+  },
+  "model_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b"
+}

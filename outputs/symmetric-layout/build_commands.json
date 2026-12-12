@@ -1,0 +1,1152 @@
+[
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "CarrierAngle",
+      "expression": "0 deg",
+      "unit": "deg",
+      "comment": "Neutral at 0. Motor and coins travel from -90 to +90 deg.",
+      "favorite": true
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Main motor",
+      "name": "Main motor",
+      "center": [
+        0,
+        48.5,
+        -18.9
+      ],
+      "length": 42,
+      "width": 42,
+      "height": 42,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Main shaft",
+      "name": "Main shaft",
+      "radius": 2.5,
+      "height": 21,
+      "base": [
+        21.0,
+        48.5,
+        -18.9
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Main rear plug reserve",
+      "name": "Main rear plug reserve",
+      "center": [
+        -13,
+        52.75,
+        -41.9
+      ],
+      "length": 12,
+      "width": 12,
+      "height": 4,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Shoulder L",
+      "name": "Shoulder L",
+      "center": [
+        -26.5,
+        44.75,
+        27
+      ],
+      "length": 42,
+      "width": 42.4,
+      "height": 42.4,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Shoulder L shaft",
+      "name": "Shoulder L shaft",
+      "radius": 2.5,
+      "height": 21,
+      "base": [
+        -68.5,
+        44.75,
+        27
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Shoulder L plug reserve",
+      "name": "Shoulder L plug reserve",
+      "center": [
+        -35,
+        62.75,
+        2.8
+      ],
+      "length": 12,
+      "width": 8,
+      "height": 6,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Pitch L",
+      "name": "Pitch L",
+      "center": [
+        -18,
+        -48.25,
+        -4.5
+      ],
+      "length": 34,
+      "width": 42.5,
+      "height": 42.5,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Pitch L shaft",
+      "name": "Pitch L shaft",
+      "radius": 2.55,
+      "height": 21,
+      "base": [
+        -56.0,
+        -48.25,
+        -4.5
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Pitch L plug reserve",
+      "name": "Pitch L plug reserve",
+      "center": [
+        -18,
+        -72.25,
+        12.5
+      ],
+      "length": 12,
+      "width": 5.5,
+      "height": 12,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Hand L",
+      "name": "Hand L",
+      "center": [
+        -18,
+        -46,
+        -48.5
+      ],
+      "length": 34,
+      "width": 42.5,
+      "height": 42.5,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Hand L shaft",
+      "name": "Hand L shaft",
+      "radius": 2.55,
+      "height": 21,
+      "base": [
+        -56.0,
+        -46,
+        -48.5
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Hand L plug reserve",
+      "name": "Hand L plug reserve",
+      "center": [
+        -18,
+        -70,
+        -60
+      ],
+      "length": 12,
+      "width": 5.5,
+      "height": 12,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Home switch L",
+      "name": "Home switch L",
+      "center": [
+        -13,
+        17.8,
+        33.3
+      ],
+      "length": 7.1,
+      "width": 6,
+      "height": 6.7,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Shoulder R",
+      "name": "Shoulder R",
+      "center": [
+        26.5,
+        44.75,
+        27
+      ],
+      "length": 42,
+      "width": 42.4,
+      "height": 42.4,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Shoulder R shaft",
+      "name": "Shoulder R shaft",
+      "radius": 2.5,
+      "height": 21,
+      "base": [
+        47.5,
+        44.75,
+        27
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Shoulder R plug reserve",
+      "name": "Shoulder R plug reserve",
+      "center": [
+        35,
+        62.75,
+        2.8
+      ],
+      "length": 12,
+      "width": 8,
+      "height": 6,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Pitch R",
+      "name": "Pitch R",
+      "center": [
+        18,
+        -48.25,
+        -4.5
+      ],
+      "length": 34,
+      "width": 42.5,
+      "height": 42.5,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Pitch R shaft",
+      "name": "Pitch R shaft",
+      "radius": 2.55,
+      "height": 21,
+      "base": [
+        35.0,
+        -48.25,
+        -4.5
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Pitch R plug reserve",
+      "name": "Pitch R plug reserve",
+      "center": [
+        18,
+        -72.25,
+        12.5
+      ],
+      "length": 12,
+      "width": 5.5,
+      "height": 12,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Hand R",
+      "name": "Hand R",
+      "center": [
+        18,
+        -46,
+        -48.5
+      ],
+      "length": 34,
+      "width": 42.5,
+      "height": 42.5,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Hand R shaft",
+      "name": "Hand R shaft",
+      "radius": 2.55,
+      "height": 21,
+      "base": [
+        35.0,
+        -46,
+        -48.5
+      ],
+      "axis": "X",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Hand R plug reserve",
+      "name": "Hand R plug reserve",
+      "center": [
+        18,
+        -70,
+        -60
+      ],
+      "length": 12,
+      "width": 5.5,
+      "height": 12,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Home switch R",
+      "name": "Home switch R",
+      "center": [
+        13,
+        17.8,
+        33.3
+      ],
+      "length": 7.1,
+      "width": 6,
+      "height": 6.7,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Battery",
+      "name": "Battery",
+      "center": [
+        0,
+        -79.5,
+        -15.6
+      ],
+      "length": 75,
+      "width": 17.5,
+      "height": 30,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "XT60 pair",
+      "name": "XT60 pair",
+      "center": [
+        0,
+        -77.25,
+        -39.5
+      ],
+      "length": 42,
+      "width": 17,
+      "height": 9,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Driver board 1",
+      "name": "Driver board 1",
+      "center": [
+        0,
+        -6.5,
+        57
+      ],
+      "length": 69,
+      "width": 10,
+      "height": 54,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Driver board 2",
+      "name": "Driver board 2",
+      "center": [
+        0,
+        6.5,
+        57
+      ],
+      "length": 69,
+      "width": 10,
+      "height": 54,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Steck controller",
+      "name": "Steck controller",
+      "center": [
+        0,
+        56,
+        -59.6
+      ],
+      "length": 63,
+      "width": 14.6,
+      "height": 25.4,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Step-down and plug reserve",
+      "name": "Step-down and plug reserve",
+      "center": [
+        0,
+        75,
+        -47
+      ],
+      "length": 33,
+      "width": 18,
+      "height": 8,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Upper frame rail L",
+      "name": "Upper frame rail L",
+      "center": [
+        -50,
+        -0.5,
+        56
+      ],
+      "length": 5,
+      "width": 51,
+      "height": 8,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Upper frame rail R",
+      "name": "Upper frame rail R",
+      "center": [
+        50,
+        -0.5,
+        56
+      ],
+      "length": 5,
+      "width": 51,
+      "height": 8,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Frame bridge rear",
+      "name": "Frame bridge rear",
+      "center": [
+        0,
+        -25.15,
+        56
+      ],
+      "length": 100,
+      "width": 1.6,
+      "height": 8,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Pivot drop mount rear",
+      "name": "Pivot drop mount rear",
+      "center": [
+        0,
+        -25.15,
+        27
+      ],
+      "length": 8,
+      "width": 1.2,
+      "height": 58,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 2.7,
+      "height": 3.2,
+      "base": [
+        0,
+        -26.75,
+        0
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Pivot drop mount rear"
+      ],
+      "name": "Pivot drop mount rear shaft clearance"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Pivot bearing seat rear",
+      "name": "Pivot bearing seat rear",
+      "radius": 8,
+      "height": 2.8,
+      "base": [
+        0,
+        -25.549999999999997,
+        0
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 2.7,
+      "height": 4.8,
+      "base": [
+        0,
+        -26.549999999999997,
+        0
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Pivot bearing seat rear"
+      ],
+      "name": "Pivot bearing seat rear shaft clearance"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Frame bridge front",
+      "name": "Frame bridge front",
+      "center": [
+        0,
+        24.1,
+        56
+      ],
+      "length": 100,
+      "width": 1.6,
+      "height": 8,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Pivot drop mount front",
+      "name": "Pivot drop mount front",
+      "center": [
+        0,
+        24.1,
+        27
+      ],
+      "length": 8,
+      "width": 1.2,
+      "height": 58,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 2.7,
+      "height": 3.2,
+      "base": [
+        0,
+        22.5,
+        0
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Pivot drop mount front"
+      ],
+      "name": "Pivot drop mount front shaft clearance"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Pivot bearing seat front",
+      "name": "Pivot bearing seat front",
+      "radius": 8,
+      "height": 1.6,
+      "base": [
+        0,
+        20.7,
+        0
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 2.7,
+      "height": 3.6,
+      "base": [
+        0,
+        19.7,
+        0
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Pivot bearing seat front"
+      ],
+      "name": "Pivot bearing seat front shaft clearance"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Pivot bearing neck front",
+      "name": "Pivot bearing neck front",
+      "radius": 5.5,
+      "height": 2.7,
+      "base": [
+        0,
+        21.7,
+        0
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 2.7,
+      "height": 4.7,
+      "base": [
+        0,
+        20.7,
+        0
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Pivot bearing neck front"
+      ],
+      "name": "Pivot bearing neck front shaft clearance"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Pivot shaft",
+      "name": "Pivot shaft",
+      "radius": 2.5,
+      "height": 51.6,
+      "base": [
+        0,
+        -25.8,
+        0
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Weight-shift motor",
+      "name": "Weight-shift motor",
+      "center": [
+        0,
+        -0.5,
+        -50.95
+      ],
+      "length": 44,
+      "width": 42,
+      "height": 44,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Weight-shift motor shaft",
+      "name": "Weight-shift motor shaft",
+      "radius": 2.5,
+      "height": 21,
+      "base": [
+        0,
+        20.5,
+        -50.95
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Weight-shift plug reserve",
+      "name": "Weight-shift plug reserve",
+      "center": [
+        0,
+        -16.5,
+        -24.45
+      ],
+      "length": 21,
+      "width": 10,
+      "height": 9,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Carrier saddle",
+      "name": "Carrier saddle",
+      "center": [
+        0,
+        0,
+        -7.8
+      ],
+      "length": 52,
+      "width": 18,
+      "height": 4,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Carrier cheek L",
+      "name": "Carrier cheek L",
+      "center": [
+        -24,
+        -0.5,
+        -33.5
+      ],
+      "length": 4,
+      "width": 42,
+      "height": 55,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Coin cage L",
+      "name": "Coin cage L",
+      "radius": 11.2,
+      "height": 23.4,
+      "base": [
+        -36.8,
+        -12.799999999999999,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 9.75,
+      "height": 23.2,
+      "base": [
+        -36.8,
+        -11.6,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Coin cage L"
+      ],
+      "name": "Coin cage L coin pocket"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Coin cap L",
+      "name": "Coin cap L",
+      "radius": 11.2,
+      "height": 1.2,
+      "base": [
+        -36.8,
+        10.6,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "15-coin stack L",
+      "name": "15-coin stack L",
+      "radius": 9.575,
+      "height": 21.75,
+      "base": [
+        -36.8,
+        -11.375,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "Carrier cheek R",
+      "name": "Carrier cheek R",
+      "center": [
+        24,
+        -0.5,
+        -33.5
+      ],
+      "length": 4,
+      "width": 42,
+      "height": 55,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Coin cage R",
+      "name": "Coin cage R",
+      "radius": 11.2,
+      "height": 23.4,
+      "base": [
+        36.8,
+        -12.799999999999999,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 9.75,
+      "height": 23.2,
+      "base": [
+        36.8,
+        -11.6,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Coin cage R"
+      ],
+      "name": "Coin cage R coin pocket"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Coin cap R",
+      "name": "Coin cap R",
+      "radius": 11.2,
+      "height": 1.2,
+      "base": [
+        36.8,
+        10.6,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "15-coin stack R",
+      "name": "15-coin stack R",
+      "radius": 9.575,
+      "height": 21.75,
+      "base": [
+        36.8,
+        -11.375,
+        -55.9
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "body_name": "Carrier hub",
+      "name": "Carrier hub",
+      "radius": 8,
+      "height": 10,
+      "base": [
+        0,
+        -5.0,
+        0
+      ],
+      "axis": "Y",
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "radius": 2.7,
+      "height": 12,
+      "base": [
+        0,
+        -6.0,
+        0
+      ],
+      "axis": "Y",
+      "operation": "cut",
+      "targets": [
+        "Carrier hub"
+      ],
+      "name": "Carrier hub shaft clearance"
+    }
+  },
+  {
+    "command": "solid.move",
+    "params": {
+      "bodies": [
+        "Weight-shift motor",
+        "Weight-shift motor shaft",
+        "Weight-shift plug reserve",
+        "Carrier saddle",
+        "Carrier cheek L",
+        "Coin cage L",
+        "Coin cap L",
+        "15-coin stack L",
+        "Carrier cheek R",
+        "Coin cage R",
+        "Coin cap R",
+        "15-coin stack R",
+        "Carrier hub"
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "angle": "min(max(CarrierAngle, -90 deg), 90 deg)",
+      "name": "Motor and coin carrier \u00b7 operating sweep"
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#c3a66f",
+      "bodies": [
+        "Main motor",
+        "Main shaft",
+        "Main rear plug reserve"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#5a8299",
+      "bodies": [
+        "Shoulder L",
+        "Shoulder L shaft",
+        "Shoulder L plug reserve",
+        "Shoulder R",
+        "Shoulder R shaft",
+        "Shoulder R plug reserve"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#81799b",
+      "bodies": [
+        "Hand L",
+        "Hand L shaft",
+        "Hand L plug reserve",
+        "Hand R",
+        "Hand R shaft",
+        "Hand R plug reserve"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#6a91a7",
+      "bodies": [
+        "Pitch L",
+        "Pitch L shaft",
+        "Pitch L plug reserve",
+        "Pitch R",
+        "Pitch R shaft",
+        "Pitch R plug reserve"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#84919b",
+      "bodies": [
+        "Upper frame rail L",
+        "Upper frame rail R",
+        "Frame bridge rear",
+        "Pivot drop mount rear",
+        "Frame bridge front",
+        "Pivot drop mount front"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#9eaab0",
+      "bodies": [
+        "Pivot bearing seat rear",
+        "Pivot bearing seat front",
+        "Pivot bearing neck front",
+        "Pivot shaft"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#44b2a1",
+      "bodies": [
+        "Weight-shift motor",
+        "Weight-shift motor shaft",
+        "Weight-shift plug reserve",
+        "Carrier saddle",
+        "Carrier cheek L",
+        "Coin cage L",
+        "Coin cap L",
+        "Carrier cheek R",
+        "Coin cage R",
+        "Coin cap R",
+        "Carrier hub"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#9ae0d1",
+      "bodies": [
+        "15-coin stack L",
+        "15-coin stack R"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#d5a960",
+      "bodies": [
+        "Battery",
+        "XT60 pair"
+      ]
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "color": "#73877a",
+      "bodies": [
+        "Home switch L",
+        "Home switch R",
+        "Driver board 1",
+        "Driver board 2",
+        "Steck controller",
+        "Step-down and plug reserve"
+      ]
+    }
+  }
+]

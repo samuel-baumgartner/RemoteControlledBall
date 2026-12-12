@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "junction_max_error_mm": 5.23347404973728e-14,
+  "circle_max_error_mm": 9.947598300641403e-14,
+  "strand_proof": [
+    {
+      "joint": "root",
+      "strand": "m",
+      "source_wrap_deg": [
+        180.0,
+        235.95238095238093
+      ],
+      "driven_wrap_deg": [
+        95.0,
+        145.0
+      ],
+      "minimum_loaded_wrap_after_shoe_mm": 14.785790220309364,
+      "total_route_length_mm": 106.9255399602298,
+      "route_length_variation_mm": 1.4210854715202004e-14
+    },
+    {
+      "joint": "fold",
+      "strand": "m",
+      "source_wrap_deg": [
+        14.704694012543506,
+        63.70469401254351
+      ],
+      "driven_wrap_deg": [
+        12.027190593595547,
+        82.02719059359558
+      ],
+      "minimum_loaded_wrap_after_shoe_mm": 0.9632782352343217,
+      "total_route_length_mm": 129.16746930202132,
+      "route_length_variation_mm": 0.0
+    },
+    {
+      "joint": "root",
+      "strand": "p",
+      "source_wrap_deg": [
+        124.04761904761905,
+        180.0
+      ],
+      "driven_wrap_deg": [
+        214.99999999999997,
+        265.0
+      ],
+      "minimum_loaded_wrap_after_shoe_mm": 17.386330805780915,
+      "total_route_length_mm": 142.00980643835274,
+      "route_length_variation_mm": 2.842170943040401e-14
+    },
+    {
+      "joint": "fold",
+      "strand": "p",
+      "source_wrap_deg": [
+        14.704694012543493,
+        63.70469401254351
+      ],
+      "driven_wrap_deg": [
+        12.027190593595536,
+        82.02719059359556
+      ],
+      "minimum_loaded_wrap_after_shoe_mm": 0.9632782352343199,
+      "total_route_length_mm": 129.1674693020213,
+      "route_length_variation_mm": 2.842170943040401e-14
+    }
+  ],
+  "commands": {
+    "root": "shoulder - 9.4/8.4 * root",
+    "fold": "shoulder + 8.4/12 * fold"
+  },
+  "tail_mm_after_shoe": {
+    "distal_fold": 1.5,
+    "source_fold": 2.5,
+    "root_each_end": 4
+  },
+  "contact_envelopes": "Whole circles conservatively cover the following exact oriented wrapped arcs; no full loop is an actual strand.",
+  "distal_tail_gap_mm": 0.7631132217265215,
+  "source_fold_tail_gap_mm": 1.2759556282808675,
+  "minimum_rigid_path_self_clearance_mm": 0.94932423897558,
+  "supported_arc_sweeps_deg": [
+    {
+      "path": "fold_m_moving",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 67.02719059359558
+    },
+    {
+      "path": "fold_m_incoming",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 120.79530598745659
+    },
+    {
+      "path": "root_m_incoming",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 16.66673205434005
+    },
+    {
+      "path": "root_m_incoming",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 90.00000000000003
+    },
+    {
+      "path": "fold_p_moving",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 67.02719059359558
+    },
+    {
+      "path": "fold_p_incoming",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 120.79530598745656
+    },
+    {
+      "path": "root_p_incoming",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 16.66673205434004
+    },
+    {
+      "path": "root_p_incoming",
+      "pitch_radius_mm": 5,
+      "sweep_deg": 89.99999999999993
+    }
+  ],
+  "takeup_mm": {
+    "root_0_to_50_per_strand": 8.203047484373348,
+    "fold_full_minus35_to35_per_strand": 10.262536001726657
+  },
+  "rigid_path_internal_junction_position_error_mm": 1.2809491335957507e-14,
+  "rigid_path_internal_junction_tangent_error": 5.637300847757068e-15
+}

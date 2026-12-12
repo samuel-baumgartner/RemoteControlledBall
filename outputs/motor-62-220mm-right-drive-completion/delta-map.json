@@ -1,0 +1,628 @@
+{
+  "application": "For a static lookup use each named world BREP directly. For integration, localize it to its existing parent and attach the indicated X-axis motion about its world pivot. Keep original source placement expressions for retained members, the external shoulder and the eight Motion laws. The belt BREP represents the installed index and is a flexible component.",
+  "bench_fixtures": [
+    {
+      "SHA256": "698e7e05ff832eb0e0e5fd0f2929ce37ab244e1906ff99a70fb9ba954529cffb",
+      "action": "optional",
+      "group": "BenchTools",
+      "object_id": "V96RightIndexedHandle",
+      "world_neutral_BREP": "geometry/V96RightIndexedHandle.brep"
+    },
+    {
+      "SHA256": "a4f5a831269a278d16108c4f78ac17aba7eb377cb32f177a230b32bcd23d24cd",
+      "action": "optional",
+      "group": "BenchTools",
+      "object_id": "V96WidenedPlatform",
+      "world_neutral_BREP": "geometry/V96WidenedPlatform.brep"
+    },
+    {
+      "SHA256": "7e617f587fb2e747cd75621b6945547ed80269f7f068bf8d73bda97836b9e8df",
+      "action": "optional",
+      "group": "BenchTools",
+      "object_id": "RightTerminalBenchForkTrial",
+      "world_neutral_BREP": "geometry/RightTerminalBenchForkTrial.brep"
+    }
+  ],
+  "coordinates": "World XYZ in millimetres at zero drive and service controls",
+  "external_siblings": [
+    "left Hand shorter-head remedy",
+    "XT60 and measured harness consolidation",
+    "loaded physical battery and Shield 1 service"
+  ],
+  "merge_scope": {
+    "checkpoint_superseded_ids": [
+      "HandRPart028",
+      "HandRPart029",
+      "HandRAnchorScrew",
+      "HandRAnchorScrew001"
+    ],
+    "substantiated_checkpoint_geometry": [
+      {
+        "SHA256": "482557af633eb0433fe3b0aa6f676533c5fc8fe30a3c99ea3339958a29901a84",
+        "action": "replace",
+        "group": "ChassisContext",
+        "object_id": "AxialRightBayFrame",
+        "world_neutral_BREP": "geometry/RightBackboneBatteryReceiver.brep"
+      },
+      {
+        "SHA256": "39910bbeff1d413400a34691aa3ef870997b751b4f8b24937a116b29c600ef33",
+        "action": "add",
+        "group": "MainDrive",
+        "object_id": "MainLocator1",
+        "world_neutral_BREP": "geometry/MainLocator1.brep"
+      },
+      {
+        "SHA256": "39b5869c8ea6829cd31152021b548ab067228343f882c8d3a3ae0fdcd1a614d0",
+        "action": "add",
+        "group": "MainDrive",
+        "object_id": "MainLocator2",
+        "world_neutral_BREP": "geometry/MainLocator2.brep"
+      },
+      {
+        "SHA256": "3d415b95f458a7d08ac1d3ab019ad8138cdb097b5a768ca308e0f072683530c9",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart031",
+        "world_neutral_BREP": "../motor-62-220mm-right-datum-support/OutputBed.brep"
+      },
+      {
+        "SHA256": "77c2c9f9515100f282fa5f0a1336a3556dd406301330175872d22dccf49dcd4c",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart030",
+        "world_neutral_BREP": "../motor-62-220mm-right-datum-support/OutputCap.brep"
+      },
+      {
+        "SHA256": "765b4deeb2de540b377a5395f82a3178cfb85442a3f87d2cbdd8c5ce833d8612",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputAnchor1",
+        "world_neutral_BREP": "geometry/RightOutputAnchor1.brep"
+      },
+      {
+        "SHA256": "391264a609dd5f764f9e08cb2f6e4de5e8f9934a99a9db25c402e13c5f8ac4cc",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputAnchor2",
+        "world_neutral_BREP": "geometry/RightOutputAnchor2.brep"
+      },
+      {
+        "SHA256": "b9c1783a569ceab8aead16f84baf23412716b93b77337b20eda19ffe5d8e6d75",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputCapM2_1",
+        "world_neutral_BREP": "geometry/RightOutputCapM2_1.brep"
+      },
+      {
+        "SHA256": "9905f5041dfaab74625cdb61ac8ace5ac3853089f5ff40af33d2a35661cea0fa",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputCapM2_2",
+        "world_neutral_BREP": "geometry/RightOutputCapM2_2.brep"
+      },
+      {
+        "SHA256": "844d6e8ad949e76dc8d9702f008fa5c1b09c2c85b6b95b8ccbd9ad3c40a6b5ed",
+        "action": "replace",
+        "group": "BatteryPackage",
+        "object_id": "BatteryMountScrew001",
+        "world_neutral_BREP": "geometry/RightBatteryM2p5Screw.brep"
+      },
+      {
+        "SHA256": "c7aa9cfab6eb0e3cc123e7b44bea88b481c2831f4575aa83818a8dbced990a7e",
+        "action": "add",
+        "group": "BatteryPackage",
+        "object_id": "RightBatteryOffsetNut",
+        "world_neutral_BREP": "geometry/RightBatteryOffsetNut.brep"
+      }
+    ],
+    "whole_right_drive_trial_geometry": [
+      {
+        "SHA256": "b35d95abec69a99940297455545924726b2763fac4e2bead2cb36c8312bf1555",
+        "action": "replace",
+        "group": "ChassisContext",
+        "object_id": "AxialRightBayFrame",
+        "world_neutral_BREP": "geometry/RightBackboneFullDriveTrial.brep"
+      },
+      {
+        "SHA256": "39910bbeff1d413400a34691aa3ef870997b751b4f8b24937a116b29c600ef33",
+        "action": "add",
+        "group": "MainDrive",
+        "object_id": "MainLocator1",
+        "world_neutral_BREP": "geometry/MainLocator1.brep"
+      },
+      {
+        "SHA256": "39b5869c8ea6829cd31152021b548ab067228343f882c8d3a3ae0fdcd1a614d0",
+        "action": "add",
+        "group": "MainDrive",
+        "object_id": "MainLocator2",
+        "world_neutral_BREP": "geometry/MainLocator2.brep"
+      },
+      {
+        "SHA256": "3d415b95f458a7d08ac1d3ab019ad8138cdb097b5a768ca308e0f072683530c9",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart031",
+        "world_neutral_BREP": "../motor-62-220mm-right-datum-support/OutputBed.brep"
+      },
+      {
+        "SHA256": "77c2c9f9515100f282fa5f0a1336a3556dd406301330175872d22dccf49dcd4c",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart030",
+        "world_neutral_BREP": "../motor-62-220mm-right-datum-support/OutputCap.brep"
+      },
+      {
+        "SHA256": "765b4deeb2de540b377a5395f82a3178cfb85442a3f87d2cbdd8c5ce833d8612",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputAnchor1",
+        "world_neutral_BREP": "geometry/RightOutputAnchor1.brep"
+      },
+      {
+        "SHA256": "391264a609dd5f764f9e08cb2f6e4de5e8f9934a99a9db25c402e13c5f8ac4cc",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputAnchor2",
+        "world_neutral_BREP": "geometry/RightOutputAnchor2.brep"
+      },
+      {
+        "SHA256": "b9c1783a569ceab8aead16f84baf23412716b93b77337b20eda19ffe5d8e6d75",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputCapM2_1",
+        "world_neutral_BREP": "geometry/RightOutputCapM2_1.brep"
+      },
+      {
+        "SHA256": "9905f5041dfaab74625cdb61ac8ace5ac3853089f5ff40af33d2a35661cea0fa",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "RightOutputCapM2_2",
+        "world_neutral_BREP": "geometry/RightOutputCapM2_2.brep"
+      },
+      {
+        "SHA256": "844d6e8ad949e76dc8d9702f008fa5c1b09c2c85b6b95b8ccbd9ad3c40a6b5ed",
+        "action": "replace",
+        "group": "BatteryPackage",
+        "object_id": "BatteryMountScrew001",
+        "world_neutral_BREP": "geometry/RightBatteryM2p5Screw.brep"
+      },
+      {
+        "SHA256": "c7aa9cfab6eb0e3cc123e7b44bea88b481c2831f4575aa83818a8dbced990a7e",
+        "action": "add",
+        "group": "BatteryPackage",
+        "object_id": "RightBatteryOffsetNut",
+        "world_neutral_BREP": "geometry/RightBatteryOffsetNut.brep"
+      },
+      {
+        "SHA256": "11cc13ccc74ce82f898b2c0517ae85cd952444441e7aa3b0a3b89dd12773694d",
+        "action": "replace",
+        "group": "MainDrive",
+        "object_id": "MainDrawer",
+        "world_neutral_BREP": "geometry/MainDrawerHandReliefTrial.brep"
+      },
+      {
+        "SHA256": "d9a5103d30ba0a32f6ff3b6580ac2aec0157061e3525d109375516cd8dff430b",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart",
+        "world_neutral_BREP": "geometry/HandRPartShort.brep"
+      },
+      {
+        "SHA256": "ef8dbe26a13d38a78424770c439ef27d04174b5b5d20e94756eb07008ad9a5cb",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart001",
+        "world_neutral_BREP": "geometry/HandRPart001Short.brep"
+      },
+      {
+        "SHA256": "1b2c62fca85926d4232f9040400d64a00d7b9c01a0fe290312aebc1180ff4d20",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart002",
+        "world_neutral_BREP": "geometry/HandRPart002Short.brep"
+      },
+      {
+        "SHA256": "0d7b7708a742ee0d632cc523d37109ffcdcac7b6295c84cf05795b9df36bd88b",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart003",
+        "world_neutral_BREP": "geometry/HandRPart003Short.brep"
+      },
+      {
+        "SHA256": "546613966de834b2443bd4f9040d807f3ba3117a6badea87a93d4a79cfdd8af1",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart004",
+        "world_neutral_BREP": "geometry/HandRPart004Short.brep"
+      },
+      {
+        "SHA256": "6728ba9e0e000a4197718f9b8acfa80b44e16c3adbb7c840bc13397d0710fd26",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart005",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart005Short.brep"
+      },
+      {
+        "SHA256": "b8e970dda24ecb87d029e43e298547f3801737892793c3b858082222862a1861",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart006",
+        "world_neutral_BREP": "geometry/HandRPart006Short.brep"
+      },
+      {
+        "SHA256": "df6c4435688fd874a647410103aa221e44299d3d382f9fe07c4797cf41960144",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart009",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart009Short.brep"
+      },
+      {
+        "SHA256": "06ceb55d944ef70f40d2b17f5e6d90e22077dbbc32f7312cf8841565c7355aeb",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart011",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart011Short.brep"
+      },
+      {
+        "SHA256": "c9b42425630e9a6c2af17a7caad074b3748d7071492cc352857cb1ca010ed1d0",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart012",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart012Short.brep"
+      },
+      {
+        "SHA256": "ab1512d703b35bf978939d46f6fbe0f5aadc9ae3e5943726065a3bf1c823f6c5",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart013",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart013Short.brep"
+      },
+      {
+        "SHA256": "fe7c7efb887962c35766acea4beaf02b99734c7a3e48f60be367839f8e98e0ed",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart014",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart014Short.brep"
+      },
+      {
+        "SHA256": "0ed70ba2a4875a5de975711e7a789024323b9f22dcbcc1e5e682eb428bae586a",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart015",
+        "rotation_axis_point_mm": [
+          0.0,
+          26.9716747259457,
+          66.7572375288087
+        ],
+        "world_X_rotation_deg": "HandRInput",
+        "world_neutral_BREP": "geometry/HandRPart015Short.brep"
+      },
+      {
+        "SHA256": "20b76046badde772dac448476a0d16bc0a58a6d51950f01701adf95274523138",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart010",
+        "world_neutral_BREP": "geometry/HandR184mmBelt.brep"
+      },
+      {
+        "SHA256": "2b583616eafeee543d3454ea20141556986e856d7dc5172bab2e493b73c1f775",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart018",
+        "rotation_axis_point_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "world_X_rotation_deg": "fold_drive_r",
+        "world_neutral_BREP": "geometry/HandROpenFlangeJournal018.brep"
+      },
+      {
+        "SHA256": "5b907c756f40bb790945bbd9a10b2a0765137fd3f70ff67376e42685c9fb5a3a",
+        "action": "replace",
+        "group": "HandRCassette",
+        "object_id": "HandRPart019",
+        "rotation_axis_point_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "world_X_rotation_deg": "fold_drive_r",
+        "world_neutral_BREP": "geometry/HandROpenFlangeJournal019.brep"
+      },
+      {
+        "SHA256": "e5bd63a5b5953097921a089b6a7540967199cc135262eb38f07a0197aabd5456",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "HandROutputRemovableInboardFlange",
+        "rotation_axis_point_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "world_X_rotation_deg": "fold_drive_r",
+        "world_neutral_BREP": "geometry/HandROutputRemovableInboardFlange.brep"
+      },
+      {
+        "SHA256": "3f62214354f109bab9a5070eea1f8d0955d56256072eaa24debb544ce2f3f983",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "HandRSlide",
+        "world_neutral_BREP": "geometry/HandMotorSlideTrial.brep"
+      },
+      {
+        "SHA256": "2e0f4c7ed2bf394156079a6ae2e120731dcf8042fc5f06e9e147441738ba0b72",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "HandRSliderShoulderScrew",
+        "world_neutral_BREP": "geometry/HandSlideScrewTrial.brep"
+      },
+      {
+        "SHA256": "ce698fac867a9952acdd66905614380e41d2e5766ac0577b2d9d57a2f74714d9",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "HandRSliderPilotClamp",
+        "world_neutral_BREP": "geometry/HandPilotClampTrial.brep"
+      },
+      {
+        "SHA256": "4bc485bbd8a5a19419efa9dc9c724f0be304dc9e7b99fe2b2431b004b3020387",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "HandRRearKeeper",
+        "world_neutral_BREP": "geometry/HandRearKeeperTrial.brep"
+      },
+      {
+        "SHA256": "9389dcdfaf281c3a8a083828b098e8a706d23ae78edfdb32e3f369a782825c57",
+        "action": "add",
+        "group": "HandRCassette",
+        "object_id": "HandRRearKeeperScrew",
+        "world_neutral_BREP": "geometry/HandRearKeeperScrewTrial.brep"
+      },
+      {
+        "SHA256": "a551b34dd654a9917557ef2430e744cd6ba2d8a95c8da87856afd4d7e019381f",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart009",
+        "rotation_axis_point_mm": [
+          0.0,
+          -62.2,
+          33.0
+        ],
+        "world_X_rotation_deg": "PitchRInput",
+        "world_neutral_BREP": "geometry/PitchRWorking18T.brep"
+      },
+      {
+        "SHA256": "c1afea78710b9d04c4c4ea248e8deedd0887229688790fdd5f13286d7330f764",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRInputFaceSpacer",
+        "rotation_axis_point_mm": [
+          0.0,
+          -62.2,
+          33.0
+        ],
+        "world_X_rotation_deg": "PitchRInput",
+        "world_neutral_BREP": "geometry/PitchRInputFaceSpacer.brep"
+      },
+      {
+        "SHA256": "bb22f56eaca70c5377c5043e4cb6b270109aeb9f81f219fb41ce5ba1abf69ab7",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRRelayFaceSpacer",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRRelayFaceSpacer.brep"
+      },
+      {
+        "SHA256": "2508800681fb82f4600880a32e508544fc7b5414b79d84138b2e9973c93782c6",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart010",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRWorking42T.brep"
+      },
+      {
+        "SHA256": "5fe40b8b552d2ab9b27f5b97cad8c73213acb2d7df64d0bd75f85b3be7f09ea8",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart011",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRIndexed83T.brep"
+      },
+      {
+        "SHA256": "f513eb67f1d73e6bc03724f4698ca380ea8beeb4b6895eb6a386ddfdd2519328",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart018",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRLeadRelievedRelayShaft.brep"
+      },
+      {
+        "SHA256": "3d36caa0eac5f6a3d84890a0e8cb57ffe79386c933b6592787e76356862a0fcb",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart020",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRPart020Relayed.brep"
+      },
+      {
+        "SHA256": "ec25a205b2b4c7d5ed2f7ead0ccaf2b7e4950f9d3c4ea4be17880c5fd4e033ae",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart016",
+        "world_neutral_BREP": "geometry/PitchRPart016Relayed.brep"
+      },
+      {
+        "SHA256": "5e696b675d4bb012931a78adb12830ce4d5590bdcf7b3d109dbd10444930eb52",
+        "action": "replace",
+        "group": "PitchRCassette",
+        "object_id": "PitchRPart017",
+        "world_neutral_BREP": "geometry/PitchRPart017Relayed.brep"
+      },
+      {
+        "SHA256": "bf6a410b7db4df04f7c04a5d5e2987e13ba8de5488360c071939735862aa4f37",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRRemovableJournal",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRRecessedIndexJournal.brep"
+      },
+      {
+        "SHA256": "508af3ff9f15ccd2e4933494bdd4dfd3f4ccc4ee23e96908cbec37fe7f4fecc3",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRJournalM1p6Screw",
+        "rotation_axis_point_mm": [
+          0.0,
+          -40.87,
+          0.0
+        ],
+        "world_X_rotation_deg": "-PitchRInput * 18 / 42",
+        "world_neutral_BREP": "geometry/PitchRRecessedM1p6Retainer.brep"
+      },
+      {
+        "SHA256": "e0dbd0f3c2ebac28ace44c1e75d563aa5be64e17fc2de942d799454619d270c4",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchSplitRelayCap1",
+        "world_neutral_BREP": "geometry/PitchSplitRelayCap1.brep"
+      },
+      {
+        "SHA256": "3b72a573c092bc7254c1e72b96b69c5b63bd9f0c375ad1485bc4a713cfd67d8a",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchSplitRelayCap2",
+        "world_neutral_BREP": "geometry/PitchSplitRelayCap2.brep"
+      },
+      {
+        "SHA256": "d997a6ed5df2a39d4d191cf0aaeced3ec0bc3edb0201b245a0ecd7d28f8f132c",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchStockMotorKeeper",
+        "world_neutral_BREP": "geometry/PitchStockMotorKeeper.brep"
+      },
+      {
+        "SHA256": "afd350ad621d9d60338c01b24492580e248ce8df22af38fa4fed9869e2cdb805",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchStockMotorKeeperM2",
+        "world_neutral_BREP": "geometry/PitchStockMotorKeeperM2.brep"
+      },
+      {
+        "SHA256": "fdb21e9cc3088cf64be08610a45f4a2918ddd8b5cafd23f074cc5055da789a63",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRelayCapM1p6_11",
+        "world_neutral_BREP": "geometry/PitchRelayCapM2_11.brep"
+      },
+      {
+        "SHA256": "a53975b35d1534b60118432bb30aad9a7a290c600e02d931e0ec184a8616168c",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRelayCapM1p6_12",
+        "world_neutral_BREP": "geometry/PitchRelayCapM2_12.brep"
+      },
+      {
+        "SHA256": "7393fd9da60e9559cdb4e9394f1ef2e349c5369ae3e7753ec897520195f9ca0f",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRelayCapM1p6_21",
+        "world_neutral_BREP": "geometry/PitchRelayCapM2_21.brep"
+      },
+      {
+        "SHA256": "75010b40bb20b5727185f2b7a47f07d6b19ef105d755078295a6a0cbfc446f16",
+        "action": "add",
+        "group": "PitchRCassette",
+        "object_id": "PitchRelayCapM1p6_22",
+        "world_neutral_BREP": "geometry/PitchRelayCapM2_22.brep"
+      }
+    ],
+    "whole_trial_status": "Checked assembled geometry. A datum-preserving Main and Hand release order remains open. See proof-ledger.json.",
+    "whole_trial_superseded_ids": [
+      "HandRPart028",
+      "HandRPart029",
+      "HandRAnchorScrew",
+      "HandRAnchorScrew001",
+      "HandRPart007",
+      "HandRPart008",
+      "PitchRPart007",
+      "PitchRPart008",
+      "PitchRPart019",
+      "PitchRPart024",
+      "PitchRAnchorScrew",
+      "PitchRAnchorScrew001",
+      "PitchRServiceInsert1",
+      "PitchRServiceInsert2"
+    ]
+  },
+  "schema": "freecad-world-neutral-right-delta-v1",
+  "sole_assembly_input": {
+    "path_relative_to_outputs": "motor-62-220mm-screwless-integrated-review/\u00d8220-V2-Left-Pitch-WS-REVIEW.FCStd",
+    "sha256": "aa1f9e92972990d624ec23228abcb5e47bbb32151328f145586df95d9406c985"
+  }
+}

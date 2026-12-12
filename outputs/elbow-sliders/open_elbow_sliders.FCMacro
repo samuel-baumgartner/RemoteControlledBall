@@ -1,0 +1,14 @@
+from pathlib import Path
+import json, traceback, os
+_report = Path('/home/cybersaemi/projects/RemoteControlledBall/outputs/elbow-sliders/launch.json')
+try:
+ _source = Path('/home/cybersaemi/projects/RemoteControlledBall/CAD/macros/compact_elbow_sliders.FCMacro')
+ _ns = {"__file__": str(_source), "__name__": "ball_compact_elbow_sliders"}
+ exec(compile(_source.read_text(), str(_source), "exec"), _ns)
+ _panel = _ns["show_panel"]()
+ import FreeCADGui as Gui
+ Gui.updateGui()
+ _report.write_text(json.dumps({"opened": True, "pid": os.getpid(), "document": _panel.doc.FileName, "sliders": list(_panel.sliders), "visible": _panel.isVisible()}, indent=2))
+except Exception:
+ _report.write_text(json.dumps({"opened": False, "error": traceback.format_exc()}, indent=2))
+ raise

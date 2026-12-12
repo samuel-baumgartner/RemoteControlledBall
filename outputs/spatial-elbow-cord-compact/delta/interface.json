@@ -1,0 +1,616 @@
+{
+  "types": {
+    "GArmLinkR": "Part::Feature",
+    "GArmR": "Part::FeaturePython",
+    "Cord_root_steel_shaft_R": "Part::Feature",
+    "Cord_root_extension_R": "Part::Feature",
+    "Cord_front_shaft_screw_R": "Part::Feature",
+    "Cord_shaft_bearing_R": "Part::Feature",
+    "Cord_shaft_cap_R": "Part::Feature",
+    "Cord_shaft_cap_bolt__1_R": "Part::Feature",
+    "Cord_shaft_cap_bolt_1_R": "Part::Feature",
+    "Cord_root_p_shoe_R": "Part::Feature",
+    "Cord_root_p_screw_R": "Part::Feature",
+    "Cord_root_p_incoming_R": "Part::Feature",
+    "Cord_motor_root_p_contact_R": "Part::Feature",
+    "Cord_motor_root_p_shoe_R": "Part::Feature",
+    "Cord_motor_root_p_screw_R": "Part::Feature",
+    "Cord_root_p_first_wheel_R": "Part::Feature",
+    "Cord_root_p_first_bearing_R": "Part::Feature",
+    "Cord_root_p_first_pin_R": "Part::Feature",
+    "Cord_root_p_first_inner_spacer_plus_R": "Part::Feature",
+    "Cord_root_p_first_inner_spacer_minus_R": "Part::Feature",
+    "Cord_root_p_first_retainer_R": "Part::Feature",
+    "Cord_root_p_turn_wheel_R": "Part::Feature",
+    "Cord_root_p_turn_bearing_R": "Part::Feature",
+    "Cord_root_p_turn_pin_R": "Part::Feature",
+    "Cord_root_p_turn_inner_spacer_plus_R": "Part::Feature",
+    "Cord_root_p_turn_inner_spacer_minus_R": "Part::Feature",
+    "Cord_root_p_turn_retainer_R": "Part::Feature",
+    "Cord_root_m_incoming_R": "Part::Feature",
+    "Cord_motor_root_m_contact_R": "Part::Feature",
+    "Cord_motor_root_m_shoe_R": "Part::Feature",
+    "Cord_motor_root_m_screw_R": "Part::Feature",
+    "Cord_root_m_first_wheel_R": "Part::Feature",
+    "Cord_root_m_first_bearing_R": "Part::Feature",
+    "Cord_root_m_first_pin_R": "Part::Feature",
+    "Cord_root_m_first_inner_spacer_plus_R": "Part::Feature",
+    "Cord_root_m_first_inner_spacer_minus_R": "Part::Feature",
+    "Cord_root_m_first_retainer_R": "Part::Feature",
+    "Cord_root_m_turn_wheel_R": "Part::Feature",
+    "Cord_root_m_turn_bearing_R": "Part::Feature",
+    "Cord_root_m_turn_pin_R": "Part::Feature",
+    "Cord_root_m_turn_inner_spacer_plus_R": "Part::Feature",
+    "Cord_root_m_turn_inner_spacer_minus_R": "Part::Feature",
+    "Cord_root_m_turn_retainer_R": "Part::Feature",
+    "GArmLinkL": "Part::Feature",
+    "GArmL": "Part::FeaturePython",
+    "Cord_root_steel_shaft_L": "Part::Feature",
+    "Cord_root_extension_L": "Part::Feature",
+    "Cord_front_shaft_screw_L": "Part::Feature",
+    "Cord_shaft_bearing_L": "Part::Feature",
+    "Cord_shaft_cap_L": "Part::Feature",
+    "Cord_shaft_cap_bolt__1_L": "Part::Feature",
+    "Cord_shaft_cap_bolt_1_L": "Part::Feature",
+    "Cord_root_p_shoe_L": "Part::Feature",
+    "Cord_root_p_screw_L": "Part::Feature",
+    "Cord_root_p_incoming_L": "Part::Feature",
+    "Cord_motor_root_p_contact_L": "Part::Feature",
+    "Cord_motor_root_p_shoe_L": "Part::Feature",
+    "Cord_motor_root_p_screw_L": "Part::Feature",
+    "Cord_root_p_first_wheel_L": "Part::Feature",
+    "Cord_root_p_first_bearing_L": "Part::Feature",
+    "Cord_root_p_first_pin_L": "Part::Feature",
+    "Cord_root_p_first_inner_spacer_plus_L": "Part::Feature",
+    "Cord_root_p_first_inner_spacer_minus_L": "Part::Feature",
+    "Cord_root_p_first_retainer_L": "Part::Feature",
+    "Cord_root_p_turn_wheel_L": "Part::Feature",
+    "Cord_root_p_turn_bearing_L": "Part::Feature",
+    "Cord_root_p_turn_pin_L": "Part::Feature",
+    "Cord_root_p_turn_inner_spacer_plus_L": "Part::Feature",
+    "Cord_root_p_turn_inner_spacer_minus_L": "Part::Feature",
+    "Cord_root_p_turn_retainer_L": "Part::Feature",
+    "Cord_root_m_incoming_L": "Part::Feature",
+    "Cord_motor_root_m_contact_L": "Part::Feature",
+    "Cord_motor_root_m_shoe_L": "Part::Feature",
+    "Cord_motor_root_m_screw_L": "Part::Feature",
+    "Cord_root_m_first_wheel_L": "Part::Feature",
+    "Cord_root_m_first_bearing_L": "Part::Feature",
+    "Cord_root_m_first_pin_L": "Part::Feature",
+    "Cord_root_m_first_inner_spacer_plus_L": "Part::Feature",
+    "Cord_root_m_first_inner_spacer_minus_L": "Part::Feature",
+    "Cord_root_m_first_retainer_L": "Part::Feature",
+    "Cord_root_m_turn_wheel_L": "Part::Feature",
+    "Cord_root_m_turn_bearing_L": "Part::Feature",
+    "Cord_root_m_turn_pin_L": "Part::Feature",
+    "Cord_root_m_turn_inner_spacer_plus_L": "Part::Feature",
+    "Cord_root_m_turn_inner_spacer_minus_L": "Part::Feature",
+    "Cord_root_m_turn_retainer_L": "Part::Feature"
+  },
+  "expressions": {
+    "GArmLinkR": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "GArmR": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_steel_shaft_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_extension_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_front_shaft_screw_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_bearing_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_cap_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_cap_bolt__1_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_cap_bolt_1_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_shoe_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_screw_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_incoming_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_p_contact_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_p_shoe_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_p_screw_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_wheel_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_bearing_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_pin_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_inner_spacer_plus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_inner_spacer_minus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_retainer_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_wheel_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_bearing_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_pin_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_inner_spacer_plus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_inner_spacer_minus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_retainer_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_incoming_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_m_contact_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_m_shoe_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_m_screw_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_wheel_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_bearing_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_pin_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_inner_spacer_plus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_inner_spacer_minus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_retainer_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_wheel_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_bearing_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_pin_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_inner_spacer_plus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_inner_spacer_minus_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_retainer_R": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "GArmLinkL": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "GArmL": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_steel_shaft_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_extension_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_front_shaft_screw_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_bearing_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_cap_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_cap_bolt__1_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_shaft_cap_bolt_1_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_shoe_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_screw_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_incoming_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_p_contact_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_p_shoe_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_p_screw_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_wheel_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_bearing_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_pin_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_inner_spacer_plus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_inner_spacer_minus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_first_retainer_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_wheel_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_bearing_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_pin_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_inner_spacer_plus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_inner_spacer_minus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_p_turn_retainer_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_incoming_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_m_contact_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_m_shoe_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_motor_root_m_screw_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.root_drive_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_wheel_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_bearing_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_pin_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_inner_spacer_plus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_inner_spacer_minus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_first_retainer_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_wheel_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_bearing_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_pin_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_inner_spacer_plus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_inner_spacer_minus_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ],
+    "Cord_root_m_turn_retainer_L": [
+      [
+        "Placement",
+        "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))"
+      ]
+    ]
+  },
+  "joint_geometry": {
+    "Joint1PivotR": "Vector (116.0, 24.0, -42.0)",
+    "Joint1PivotL": "Vector (-116.0, 24.0, -42.0)",
+    "Joint2PivotR": "Vector (116.0, 39.87644602741868, -69.7837805479827)",
+    "Joint2PivotL": "Vector (-116.0, 39.87644602741868, -69.7837805479827)",
+    "Joint1AxisR": "Vector (0.0, 0.8682431421244593, 0.4961389383568339)",
+    "Joint1AxisL": "Vector (-0.0, -0.8682431421244593, -0.4961389383568339)"
+  }
+}

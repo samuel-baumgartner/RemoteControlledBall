@@ -1,0 +1,29 @@
+Collision batch: 1205 pairs, 1161 bounding-box rejects, 1 worker processes
+Collision progress: 1190/1205 complete (5.7s)
+Collision progress: 1194/1205 complete (10.8s)
+Collision progress: 1198/1205 complete (15.8s)
+Collision batch finished: 1205 pairs in 19.13s
+{
+  "passed": true,
+  "preservation_errors": [],
+  "idempotent": true,
+  "seated_or_added_collisions": [],
+  "topology": {
+    "PendulumFrame": {
+      "valid": true,
+      "solids": 1
+    },
+    "BatteryCase": {
+      "valid": true,
+      "solids": 1
+    },
+    "GArmLidR": {
+      "valid": true,
+      "solids": 1
+    },
+    "GArmLidL": {
+      "valid": true,
+      "solids": 1
+    }
+  }
+}

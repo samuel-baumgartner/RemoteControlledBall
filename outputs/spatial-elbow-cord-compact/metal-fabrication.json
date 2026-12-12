@@ -1,0 +1,56 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "file": "metal/guide_axle_D3.step",
+      "source_object": "Cord_axis_m_pin_R",
+      "quantity": 16,
+      "fabrication": "Steel; D3 smooth bearing shoulder, D5x1 head, D1.9x0.54 DIN6799 groove; see README dimensions.",
+      "sha256": "cae5365d5105cd79f64db749a008b132e00a4dde99de8ab14cb3bc7e1fce680e"
+    },
+    {
+      "file": "metal/root_pin_D6.step",
+      "source_object": "Compact_pin1_R",
+      "quantity": 2,
+      "fabrication": "Custom steel; original geometry; M3 axial tap. HeadD9x1.4; overall33.",
+      "sha256": "62eefc2a1a14c7d32c7343325b349325711f2933e02970ae59fadeb51757cfd6"
+    },
+    {
+      "file": "metal/distal_pin_D6.step",
+      "source_object": "Compact_pin2_R",
+      "quantity": 2,
+      "fabrication": "Custom steel; overall22, headD9x1.3; D1.6 cross hole at19.5 from underhead.",
+      "sha256": "3ff71971d9a31df1d43e0528bbc9ad59baa54db4b53ea907c2c67738367ba08b"
+    },
+    {
+      "file": "metal/source_steel_shaft_D3.step",
+      "source_object": "Cord_root_steel_shaft_R",
+      "quantity": 2,
+      "fabrication": "Steel D3x16; two modeled clamp flats0.3deep at1.9 and14.9 from inner end.",
+      "sha256": "b1cd2c9010958da743ea0803ec796dc0e0528967d5c0743b3188c49f68c784c6"
+    },
+    {
+      "file": "metal/guide_inner_ring_spacer.step",
+      "source_object": "Cord_axis_m_inner_spacer_plus_R",
+      "quantity": 32,
+      "fabrication": "Brass/steel; D4/D3.1x1.05; only bearing inner ring contact; measure/shim.",
+      "sha256": "59b3f538d7cd18a940234271183fb7d0ee2ced15bfb75427f69a1ebd74203d9a"
+    },
+    {
+      "file": "metal/root_pin_spacer.step",
+      "source_object": "Cord_root_pin_spacer_R",
+      "quantity": 2,
+      "fabrication": "Metal; D8/D6.2x2.9; measure/shim root fork clearance.",
+      "sha256": "3579377a492b690527df3965e847fdd550c9a7c281de8f2e362ba257317ffe8e"
+    },
+    {
+      "file": "metal/cord_shoe.step",
+      "source_object": "Cord_fold_p_shoe_R",
+      "quantity": 16,
+      "fabrication": "Smooth metal button D1.6x0.5; deburr/polish edges. Drawing remains in neutral drum coordinates.",
+      "sha256": "ef8fcf7826335f28407124bd723cb28a6ffa14034d3082859ba0fec2dd485135"
+    }
+  ],
+  "standard_hardware": "DIN6799 clips, ISO4762 M2/M3 bolts, set screws, washers and683ZZ bearings per README. STEP parts are metal references, never polymer STL print jobs.",
+  "model_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b"
+}

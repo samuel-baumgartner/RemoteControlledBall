@@ -1,0 +1,39 @@
+All commands from /home/oliver/.t3/projects/remotecontrolledball-cad-validation on pop-os.
+Environment verified: 5ba7006e-b7f9-4496-aa9e-09376052e9df via T3 environment_read.
+No delegates/worktrees/desktop launches.
+FreeCAD runtime/dependency variables: run.sh (adapted from prior read-only output run.sh).
+
+./outputs/motor-42-40-implementation/run.sh inspect_originals.py
+./outputs/motor-42-40-implementation/run.sh hardware_test.py
+./outputs/motor-42-40-implementation/run.sh export_search.py
+./outputs/motor-42-40-implementation/run.sh refine_cloud.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 reports/v9-resume/gates/slicer-validation-20261105T214840Z/deps/analysis-venv/bin/python outputs/motor-42-40-implementation/solve.py
+./outputs/motor-42-40-implementation/run.sh check_pose.py
+OPENBLAS_NUM_THREADS=1 reports/v9-resume/gates/slicer-validation-20261105T214840Z/deps/analysis-venv/bin/python outputs/motor-42-40-implementation/diagnose.py
+
+check_pose.py uses CAD/tools/parallel_collision.py:check_pairs, workers=1,
+pair_timeout=120 seconds, fresh BREP child processes. Caller owns documents.
+Bounding boxes reject disjoint pairs only. Overlapping boxes are never reported as
+material collisions. Kernel errors/timeouts raise; no interrupted batch is accepted.
+
+Search scripts are approximate screens, not acceptance. solve_initial.py and
+solve_constructive.py preserve earlier search configurations. Their exports do
+not demonstrate transmission function, removability, or a feasible whole product.
+The current solve.py uses surface-refined sampling. CAD collision inventory embeds
+the exact pose snapshot used, so a later search result cannot change its meaning.
+
+Additional integrated hardware correction tests (not layout acceptance):
+./outputs/motor-42-40-implementation/run.sh correction_test.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 reports/v9-resume/gates/slicer-validation-20261105T214840Z/deps/analysis-venv/bin/python outputs/motor-42-40-implementation/solve_main_sat.py
+python3 outputs/motor-42-40-implementation/package.py
+
+Optimization runtime: Python 3.12, NumPy 2.5.4, SciPy 1.18.1 from existing
+reports/v9-resume/gates/slicer-validation-20261105T214840Z/deps/analysis-venv.
+FreeCAD runtime: Python 3.11.14, FreeCAD 1.1.4, OCCT 7.8.1 from existing
+reports/v9-resume/deps/squashfs-root/usr. See hardware-test.json.
+
+Development failures were corrected: inspect.py initially shadowed Python's
+stdlib inspect (renamed inspect_originals.py); optimizer main-axis rotation array
+needed an explicit leading batch dimension. Neither failed invocation is validation.
+The initial export samplers were restarted to avoid expensive per-point face-list
+materialization; no interrupted collision batch was used as a result.

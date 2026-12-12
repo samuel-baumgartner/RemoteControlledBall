@@ -1,0 +1,33 @@
+{
+  "backend": "Newton 1.6.1 SolverMuJoCo CPU",
+  "num_envs": 4,
+  "control_hz": 50,
+  "physics_hz": 500,
+  "total_training_transitions": 768,
+  "updates": [
+    {
+      "iteration": 0,
+      "mean_reward": 0.0636927487219694,
+      "loss": -0.02122652716934681
+    },
+    {
+      "iteration": 1,
+      "mean_reward": 0.05583420173929099,
+      "loss": -0.05919269099831581
+    },
+    {
+      "iteration": 2,
+      "mean_reward": 0.057486185335591244,
+      "loss": -0.06182662397623062
+    }
+  ],
+  "reset_max_error": 0.0,
+  "reset_repeatable": true,
+  "finite": true,
+  "claim": "policy-gradient plumbing only, no demonstrated drive/turn skill or sim-to-real readiness",
+  "sensor_model": "finite-difference chassis-point specific force at 50Hz; configurable unknown mount pose defaults, COM-to-mount lever, one-pole 21Hz DLPF approximation, no noise; EMA wrapped alpha .2 and firmware angle formulas; NOT firmware-faithful calibration",
+  "effort_limit_Nm": 0.3,
+  "requested_speed_limit_rad_s": 0.5,
+  "actor_observation": "4 history frames of pitch roll 8 command counts 2 previous actions; no privileged velocity",
+  "privileged_reward": "world Y velocity tracking .10m/s"
+}

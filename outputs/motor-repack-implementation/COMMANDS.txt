@@ -1,0 +1,34 @@
+Host: pop-os; current T3 environment identity verified as 5ba7006e-b7f9-4496-aa9e-09376052e9df.
+Working directory: /home/oliver/.t3/projects/remotecontrolledball-cad-validation
+Policy read: cat ~/.agents/remote-work/POLICY.md (also copied locally to execution-policy.txt)
+Disk before creating outputs: df -h / => 541G available.
+No project copies, worktrees, laptop runs or AWS operations.
+
+Runtime: reports/v9-resume/deps/squashfs-root/usr/bin/python
+Dependencies: supplied FreeCAD 1.1.4 / Part / OCCT runtime; Python stdlib.
+Launcher: run.sh sets PYTHONHOME/PYTHONPATH to supplied runtime, QT_QPA_PLATFORM=offscreen,
+OMP_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1, unsets DISPLAY/WAYLAND_DISPLAY.
+No rendering or visible desktop launch occurred.
+External read-only helper: outputs/motor-clip-mounts/release_geometry.py:bend
+(imports its apply_motors module, but never calls its apply).
+Collision batches: CAD/tools/parallel_collision.py:check_pairs with fresh BREP worker snapshots.
+
+Exact commands from project root:
+./outputs/motor-repack-implementation/run.sh packing.py
+  Initially this command ran the complete screen, which was interrupted; no complete result.
+  Earlier performance iterations also interrupted. Final script defaults to candidate generation.
+  Optional replay of the interrupted batch (not run after adding this flag):
+  ./outputs/motor-repack-implementation/run.sh packing.py --full-screen
+./outputs/motor-repack-implementation/run.sh carrier_test.py
+./outputs/motor-repack-implementation/run.sh main_screen.py
+./outputs/motor-repack-implementation/run.sh pitch_interface.py
+python3 outputs/motor-repack-implementation/pack_discrete.py
+./outputs/motor-repack-implementation/run.sh prototype_document.py
+./outputs/motor-repack-implementation/run.sh runtime_note.py
+python3 -m py_compile outputs/motor-repack-implementation/*.py
+python3 outputs/motor-repack-implementation/package.py
+
+Reproduce generation before main_screen.py or pack_discrete.py.
+main_screen.py must complete before pack_discrete.py.
+carrier_test.py must complete before prototype_document.py.
+All new artifacts stay in outputs/motor-repack-implementation/.

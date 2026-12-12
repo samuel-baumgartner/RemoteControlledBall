@@ -1,0 +1,119 @@
+{
+  "MainMotor": {
+    "target": "PendulumFrame",
+    "axes_placement": [
+      1.0,
+      0.0,
+      -0.0,
+      -0.19793159890346207,
+      -0.0,
+      0.6427876096865399,
+      -0.7660444431189776,
+      -30.641777724759127,
+      0.0,
+      0.7660444431189776,
+      0.6427876096865399,
+      25.71150438746158,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nominal_translation_play_mm": 0.5,
+    "lateral_hook_engagement_mm": 0.95,
+    "spring_mm": [
+      32.4,
+      1.2,
+      8
+    ],
+    "release_travel_mm": 1.5,
+    "nominal_strain": 0.0025720164609053494
+  },
+  "WSMotor": {
+    "target": "BatteryCase",
+    "status": "existing connected cradle and snap lid retained; validation required"
+  },
+  "SideMotorR": {
+    "target": "PendulumFrame",
+    "extraction": "global -Z",
+    "spring_mm": [
+      38.4,
+      1.2,
+      8
+    ],
+    "release_travel_mm": 5.7,
+    "hook_overlap_on_flat_bottom_mm": 0.65,
+    "estimated_strain": 0.0069580078125,
+    "axes_placement": [
+      1.0,
+      0.0,
+      0.0,
+      25.75,
+      0.0,
+      -1.0,
+      0.0,
+      -24.08870182891889,
+      0.0,
+      0.0,
+      -1.0,
+      -26.75321371718619,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "SideMotorL": {
+    "target": "PendulumFrame",
+    "extraction": "global -Z",
+    "spring_mm": [
+      38.4,
+      1.2,
+      8
+    ],
+    "release_travel_mm": 5.7,
+    "hook_overlap_on_flat_bottom_mm": 0.65,
+    "estimated_strain": 0.0069580078125,
+    "axes_placement": [
+      -1.0,
+      0.0,
+      0.0,
+      -25.75,
+      0.0,
+      1.0,
+      0.0,
+      -24.08870182891889,
+      0.0,
+      0.0,
+      -1.0,
+      -26.75321371718619,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "allowed_changes": [
+    [
+      "BatteryCase",
+      "Shape"
+    ],
+    [
+      "GArmLidL",
+      "Shape"
+    ],
+    [
+      "GArmLidR",
+      "Shape"
+    ],
+    [
+      "PendulumFrame",
+      "Shape"
+    ]
+  ],
+  "preserved_objects": 432,
+  "already_applied": false,
+  "input": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/cnc-shield-spacing/Ball_v8_spatial_elbows_connected.FCStd",
+  "input_sha256": "54c6eec01c210cba824bfaed16b64d21c25bb55a2c025c98b276513f9278cdb7",
+  "output_sha256": "dbff9bc99c24007f93fa88aac1ded5dcf9a829daf2a43ea79d37dc7bc4952b79"
+}

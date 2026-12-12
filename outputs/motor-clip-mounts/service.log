@@ -1,0 +1,45 @@
+Collision batch: 7 pairs, 4 bounding-box rejects, 1 worker processes
+Collision batch finished: 7 pairs in 3.72s
+Collision batch: 12 pairs, 8 bounding-box rejects, 1 worker processes
+Collision progress: 8/12 complete (5.4s)
+Collision batch finished: 12 pairs in 9.21s
+{
+  "passed": false,
+  "main_continuous_sweep_collisions": [
+    {
+      "pair": [
+        "main-sweep",
+        "released-frame"
+      ],
+      "mm3": 1137.281421325381
+    },
+    {
+      "pair": [
+        "main-sweep",
+        "GArmLidR"
+      ],
+      "mm3": 0.2567320359217775
+    }
+  ],
+  "side_continuous_sweep_collisions": [
+    {
+      "pair": [
+        "SideMotorR-down-sweep",
+        "side-released-frame"
+      ],
+      "mm3": 149.2480000000002
+    },
+    {
+      "pair": [
+        "SideMotorL-down-sweep",
+        "side-released-frame"
+      ],
+      "mm3": 149.24799999999976
+    }
+  ],
+  "WS_released_topology": [
+    true,
+    3
+  ],
+  "exception": "Traceback (most recent call last):\n  File \"/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/motor-clip-mounts/service.py\", line 43, in <module>\n    assert released.isValid() and len(released.Solids)==1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

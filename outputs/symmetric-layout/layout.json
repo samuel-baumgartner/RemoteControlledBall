@@ -1,0 +1,4364 @@
+{
+  "source": "outputs/solidcraft-220-independent/full-assembly/\u00d8220-Ball.x13-R6-arm-clearance-Operating.cached.sc",
+  "parts": [
+    {
+      "name": "Main motor",
+      "group": "main",
+      "center": [
+        0,
+        48.5,
+        -18.9
+      ],
+      "size": [
+        42,
+        42,
+        42
+      ],
+      "mass": 280,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Main shaft",
+      "group": "main",
+      "center": [
+        31.5,
+        48.5,
+        -18.9
+      ],
+      "size": [
+        21,
+        5,
+        5
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.5,
+      "moves": false
+    },
+    {
+      "name": "Main rear plug reserve",
+      "group": "main",
+      "center": [
+        -13,
+        52.75,
+        -41.9
+      ],
+      "size": [
+        12,
+        12,
+        4
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Shoulder L",
+      "group": "shoulder",
+      "center": [
+        -26.5,
+        44.75,
+        27
+      ],
+      "size": [
+        42,
+        42.4,
+        42.4
+      ],
+      "mass": 280,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Shoulder L shaft",
+      "group": "shoulder",
+      "center": [
+        -58,
+        44.75,
+        27
+      ],
+      "size": [
+        21,
+        5,
+        5
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.5,
+      "moves": false
+    },
+    {
+      "name": "Shoulder L plug reserve",
+      "group": "shoulder",
+      "center": [
+        -35,
+        62.75,
+        2.8
+      ],
+      "size": [
+        12,
+        8,
+        6
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pitch L",
+      "group": "pitch",
+      "center": [
+        -18,
+        -48.25,
+        -4.5
+      ],
+      "size": [
+        34,
+        42.5,
+        42.5
+      ],
+      "mass": 220,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pitch L shaft",
+      "group": "pitch",
+      "center": [
+        -45.5,
+        -48.25,
+        -4.5
+      ],
+      "size": [
+        21,
+        5.1,
+        5.1
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.55,
+      "moves": false
+    },
+    {
+      "name": "Pitch L plug reserve",
+      "group": "pitch",
+      "center": [
+        -18,
+        -72.25,
+        12.5
+      ],
+      "size": [
+        12,
+        5.5,
+        12
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Hand L",
+      "group": "hand",
+      "center": [
+        -18,
+        -46,
+        -48.5
+      ],
+      "size": [
+        34,
+        42.5,
+        42.5
+      ],
+      "mass": 220,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Hand L shaft",
+      "group": "hand",
+      "center": [
+        -45.5,
+        -46,
+        -48.5
+      ],
+      "size": [
+        21,
+        5.1,
+        5.1
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.55,
+      "moves": false
+    },
+    {
+      "name": "Hand L plug reserve",
+      "group": "hand",
+      "center": [
+        -18,
+        -70,
+        -60
+      ],
+      "size": [
+        12,
+        5.5,
+        12
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Home switch L",
+      "group": "electronics",
+      "center": [
+        -13,
+        17.8,
+        33.3
+      ],
+      "size": [
+        7.1,
+        6,
+        6.7
+      ],
+      "mass": 2,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Shoulder R",
+      "group": "shoulder",
+      "center": [
+        26.5,
+        44.75,
+        27
+      ],
+      "size": [
+        42,
+        42.4,
+        42.4
+      ],
+      "mass": 280,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Shoulder R shaft",
+      "group": "shoulder",
+      "center": [
+        58,
+        44.75,
+        27
+      ],
+      "size": [
+        21,
+        5,
+        5
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.5,
+      "moves": false
+    },
+    {
+      "name": "Shoulder R plug reserve",
+      "group": "shoulder",
+      "center": [
+        35,
+        62.75,
+        2.8
+      ],
+      "size": [
+        12,
+        8,
+        6
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pitch R",
+      "group": "pitch",
+      "center": [
+        18,
+        -48.25,
+        -4.5
+      ],
+      "size": [
+        34,
+        42.5,
+        42.5
+      ],
+      "mass": 220,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pitch R shaft",
+      "group": "pitch",
+      "center": [
+        45.5,
+        -48.25,
+        -4.5
+      ],
+      "size": [
+        21,
+        5.1,
+        5.1
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.55,
+      "moves": false
+    },
+    {
+      "name": "Pitch R plug reserve",
+      "group": "pitch",
+      "center": [
+        18,
+        -72.25,
+        12.5
+      ],
+      "size": [
+        12,
+        5.5,
+        12
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Hand R",
+      "group": "hand",
+      "center": [
+        18,
+        -46,
+        -48.5
+      ],
+      "size": [
+        34,
+        42.5,
+        42.5
+      ],
+      "mass": 220,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Hand R shaft",
+      "group": "hand",
+      "center": [
+        45.5,
+        -46,
+        -48.5
+      ],
+      "size": [
+        21,
+        5.1,
+        5.1
+      ],
+      "mass": 0,
+      "axis": 0,
+      "radius": 2.55,
+      "moves": false
+    },
+    {
+      "name": "Hand R plug reserve",
+      "group": "hand",
+      "center": [
+        18,
+        -70,
+        -60
+      ],
+      "size": [
+        12,
+        5.5,
+        12
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Home switch R",
+      "group": "electronics",
+      "center": [
+        13,
+        17.8,
+        33.3
+      ],
+      "size": [
+        7.1,
+        6,
+        6.7
+      ],
+      "mass": 2,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Battery",
+      "group": "battery",
+      "center": [
+        0,
+        -79.5,
+        -15.6
+      ],
+      "size": [
+        75,
+        17.5,
+        30
+      ],
+      "mass": 80,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "XT60 pair",
+      "group": "battery",
+      "center": [
+        0,
+        -77.25,
+        -39.5
+      ],
+      "size": [
+        42,
+        17,
+        9
+      ],
+      "mass": 15,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Driver board 1",
+      "group": "electronics",
+      "center": [
+        0,
+        -6.5,
+        57
+      ],
+      "size": [
+        69,
+        10,
+        54
+      ],
+      "mass": 32,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Driver board 2",
+      "group": "electronics",
+      "center": [
+        0,
+        6.5,
+        57
+      ],
+      "size": [
+        69,
+        10,
+        54
+      ],
+      "mass": 32,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Steck controller",
+      "group": "electronics",
+      "center": [
+        0,
+        56,
+        -59.6
+      ],
+      "size": [
+        63,
+        14.6,
+        25.4
+      ],
+      "mass": 13,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Step-down and plug reserve",
+      "group": "electronics",
+      "center": [
+        0,
+        75,
+        -47
+      ],
+      "size": [
+        33,
+        18,
+        8
+      ],
+      "mass": 15,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Upper frame rail L",
+      "group": "frame",
+      "center": [
+        -50,
+        -0.5,
+        56
+      ],
+      "size": [
+        5,
+        51,
+        8
+      ],
+      "mass": 4,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Upper frame rail R",
+      "group": "frame",
+      "center": [
+        50,
+        -0.5,
+        56
+      ],
+      "size": [
+        5,
+        51,
+        8
+      ],
+      "mass": 4,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Frame bridge rear",
+      "group": "frame",
+      "center": [
+        0,
+        -25.15,
+        56
+      ],
+      "size": [
+        100,
+        1.6,
+        8
+      ],
+      "mass": 8,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pivot drop mount rear",
+      "group": "frame",
+      "center": [
+        0,
+        -25.15,
+        27
+      ],
+      "size": [
+        8,
+        1.2,
+        58
+      ],
+      "mass": 6.8,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pivot bearing seat rear",
+      "group": "pivot",
+      "center": [
+        0,
+        -24.15,
+        0
+      ],
+      "size": [
+        16,
+        2.8,
+        16
+      ],
+      "mass": 3,
+      "axis": 1,
+      "radius": 8,
+      "moves": false
+    },
+    {
+      "name": "Frame bridge front",
+      "group": "frame",
+      "center": [
+        0,
+        24.1,
+        56
+      ],
+      "size": [
+        100,
+        1.6,
+        8
+      ],
+      "mass": 8,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pivot drop mount front",
+      "group": "frame",
+      "center": [
+        0,
+        24.1,
+        27
+      ],
+      "size": [
+        8,
+        1.2,
+        58
+      ],
+      "mass": 6.8,
+      "axis": null,
+      "radius": null,
+      "moves": false
+    },
+    {
+      "name": "Pivot bearing seat front",
+      "group": "pivot",
+      "center": [
+        0,
+        21.5,
+        0
+      ],
+      "size": [
+        16,
+        1.6,
+        16
+      ],
+      "mass": 3,
+      "axis": 1,
+      "radius": 8,
+      "moves": false
+    },
+    {
+      "name": "Pivot bearing neck front",
+      "group": "pivot",
+      "center": [
+        0,
+        23.05,
+        0
+      ],
+      "size": [
+        11,
+        2.7,
+        11
+      ],
+      "mass": 0.3,
+      "axis": 1,
+      "radius": 5.5,
+      "moves": false
+    },
+    {
+      "name": "Pivot shaft",
+      "group": "pivot",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        5,
+        51.6,
+        5
+      ],
+      "mass": 7,
+      "axis": 1,
+      "radius": 2.5,
+      "moves": false
+    },
+    {
+      "name": "Weight-shift motor",
+      "group": "carrier",
+      "center": [
+        0,
+        -0.5,
+        -50.95
+      ],
+      "size": [
+        44,
+        42,
+        44
+      ],
+      "mass": 280,
+      "axis": null,
+      "radius": null,
+      "moves": true
+    },
+    {
+      "name": "Weight-shift motor shaft",
+      "group": "carrier",
+      "center": [
+        0,
+        31.0,
+        -50.95
+      ],
+      "size": [
+        5,
+        21,
+        5
+      ],
+      "mass": 3,
+      "axis": 1,
+      "radius": 2.5,
+      "moves": true
+    },
+    {
+      "name": "Weight-shift plug reserve",
+      "group": "carrier",
+      "center": [
+        0,
+        -16.5,
+        -24.45
+      ],
+      "size": [
+        21,
+        10,
+        9
+      ],
+      "mass": 0,
+      "axis": null,
+      "radius": null,
+      "moves": true
+    },
+    {
+      "name": "Carrier saddle",
+      "group": "carrier",
+      "center": [
+        0,
+        0,
+        -7.8
+      ],
+      "size": [
+        52,
+        18,
+        4
+      ],
+      "mass": 8,
+      "axis": null,
+      "radius": null,
+      "moves": true
+    },
+    {
+      "name": "Carrier cheek L",
+      "group": "carrier",
+      "center": [
+        -24,
+        -0.5,
+        -33.5
+      ],
+      "size": [
+        4,
+        42,
+        55
+      ],
+      "mass": 7.4,
+      "axis": null,
+      "radius": null,
+      "moves": true
+    },
+    {
+      "name": "Coin cage L",
+      "group": "carrier",
+      "center": [
+        -36.8,
+        -1.1,
+        -55.9
+      ],
+      "size": [
+        22.4,
+        23.4,
+        22.4
+      ],
+      "mass": 3.2912386340243938,
+      "axis": 1,
+      "radius": 11.2,
+      "moves": true
+    },
+    {
+      "name": "Coin cap L",
+      "group": "carrier",
+      "center": [
+        -36.8,
+        11.2,
+        -55.9
+      ],
+      "size": [
+        22.4,
+        1.2,
+        22.4
+      ],
+      "mass": 0.6005800268786466,
+      "axis": 1,
+      "radius": 11.2,
+      "moves": true
+    },
+    {
+      "name": "15-coin stack L",
+      "group": "coins",
+      "center": [
+        -36.8,
+        -0.5,
+        -55.9
+      ],
+      "size": [
+        19.15,
+        21.75,
+        19.15
+      ],
+      "mass": 45,
+      "axis": 1,
+      "radius": 9.575,
+      "moves": true
+    },
+    {
+      "name": "Carrier cheek R",
+      "group": "carrier",
+      "center": [
+        24,
+        -0.5,
+        -33.5
+      ],
+      "size": [
+        4,
+        42,
+        55
+      ],
+      "mass": 7.4,
+      "axis": null,
+      "radius": null,
+      "moves": true
+    },
+    {
+      "name": "Coin cage R",
+      "group": "carrier",
+      "center": [
+        36.8,
+        -1.1,
+        -55.9
+      ],
+      "size": [
+        22.4,
+        23.4,
+        22.4
+      ],
+      "mass": 3.2912386340243938,
+      "axis": 1,
+      "radius": 11.2,
+      "moves": true
+    },
+    {
+      "name": "Coin cap R",
+      "group": "carrier",
+      "center": [
+        36.8,
+        11.2,
+        -55.9
+      ],
+      "size": [
+        22.4,
+        1.2,
+        22.4
+      ],
+      "mass": 0.6005800268786466,
+      "axis": 1,
+      "radius": 11.2,
+      "moves": true
+    },
+    {
+      "name": "15-coin stack R",
+      "group": "coins",
+      "center": [
+        36.8,
+        -0.5,
+        -55.9
+      ],
+      "size": [
+        19.15,
+        21.75,
+        19.15
+      ],
+      "mass": 45,
+      "axis": 1,
+      "radius": 9.575,
+      "moves": true
+    },
+    {
+      "name": "Carrier hub",
+      "group": "carrier",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        16,
+        10,
+        16
+      ],
+      "mass": 4,
+      "axis": 1,
+      "radius": 8,
+      "moves": true
+    }
+  ],
+  "swept_radius": 82.5009696912709,
+  "swept_half_y": 21.0,
+  "sweep_to_rolling_shell": 4.9449588971309355,
+  "moving_to_rolling_shell": [
+    [
+      4.9449588971309355,
+      "Coin cage R",
+      -15.75
+    ],
+    [
+      4.947916906462706,
+      "Coin cage L",
+      -82.75
+    ],
+    [
+      5.038964481378355,
+      "Weight-shift motor",
+      -67.75
+    ],
+    [
+      5.177639903676227,
+      "Coin cap R",
+      -15.75
+    ],
+    [
+      5.180610962619068,
+      "Coin cap L",
+      -82.75
+    ],
+    [
+      7.7525276974570305,
+      "15-coin stack R",
+      -17.25
+    ],
+    [
+      7.759968159592785,
+      "15-coin stack L",
+      -84.25
+    ],
+    [
+      20.943929734897143,
+      "Carrier cheek R",
+      -40.25
+    ],
+    [
+      21.25345047425753,
+      "Carrier cheek L",
+      -86.75
+    ],
+    [
+      34.71525202883152,
+      "Weight-shift motor shaft",
+      -0.25
+    ],
+    [
+      64.90075917449497,
+      "Weight-shift plug reserve",
+      -19.75
+    ],
+    [
+      73.24669714626287,
+      "Carrier saddle",
+      -69.25
+    ],
+    [
+      93.0929902533515,
+      "Carrier hub",
+      -89.75
+    ]
+  ],
+  "angle_limit": 90,
+  "angle_interval_deg": 0.5,
+  "sweep_to_boards": [
+    3.737095929925701,
+    "Driver board 1",
+    "Carrier cheek L",
+    89.75
+  ],
+  "sweep_to_fixed": [
+    [
+      3.0500000000000007,
+      "Shoulder L",
+      "Carrier cheek L",
+      25.25
+    ],
+    [
+      3.0500000000000007,
+      "Shoulder L",
+      "Weight-shift motor",
+      61.75
+    ],
+    [
+      3.0500000000000007,
+      "Shoulder R",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      3.0500000000000007,
+      "Shoulder R",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      3.12761760461334,
+      "Main motor",
+      "Weight-shift motor shaft",
+      -27.75
+    ],
+    [
+      3.25,
+      "Hand L",
+      "Carrier cheek L",
+      -75.25
+    ],
+    [
+      3.25,
+      "Hand L",
+      "Carrier cheek R",
+      20.75
+    ],
+    [
+      3.25,
+      "Hand L",
+      "Weight-shift motor",
+      -35.75
+    ],
+    [
+      3.25,
+      "Hand L",
+      "Weight-shift plug reserve",
+      -25.25
+    ],
+    [
+      3.25,
+      "Hand R",
+      "Carrier cheek L",
+      -88.75
+    ],
+    [
+      3.25,
+      "Hand R",
+      "Carrier cheek R",
+      -45.25
+    ],
+    [
+      3.25,
+      "Hand R",
+      "Weight-shift motor",
+      -85.75
+    ],
+    [
+      3.25,
+      "Hand R",
+      "Weight-shift plug reserve",
+      -47.75
+    ],
+    [
+      3.3,
+      "Pivot shaft",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      3.501973580401926,
+      "Pivot drop mount front",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      3.501973580401926,
+      "Pivot drop mount front",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      3.5449004157850568,
+      "Pivot drop mount rear",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      3.5449004157850568,
+      "Pivot drop mount rear",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      3.6870959299256967,
+      "Home switch L",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      3.6870959299256967,
+      "Home switch R",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      3.737095929925701,
+      "Driver board 1",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      3.737095929925701,
+      "Driver board 1",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      3.737095929925701,
+      "Driver board 2",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      3.737095929925701,
+      "Driver board 2",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      3.743071571336783,
+      "Pivot drop mount front",
+      "Weight-shift motor",
+      -46.75
+    ],
+    [
+      3.783263774593254,
+      "Pivot drop mount rear",
+      "Weight-shift motor",
+      -46.75
+    ],
+    [
+      3.904317109982003,
+      "Driver board 1",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      3.904317109982003,
+      "Driver board 2",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      4.2067976511826775,
+      "Shoulder L",
+      "Weight-shift motor shaft",
+      89.75
+    ],
+    [
+      4.2067976511826775,
+      "Shoulder R",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      4.28928069044219,
+      "Upper frame rail L",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      4.28928069044219,
+      "Upper frame rail L",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      4.28928069044219,
+      "Upper frame rail R",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      4.28928069044219,
+      "Upper frame rail R",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      4.6289183406844385,
+      "Main shaft",
+      "Weight-shift motor shaft",
+      -63.25
+    ],
+    [
+      5.2640303645948165,
+      "Main rear plug reserve",
+      "Weight-shift motor shaft",
+      23.25
+    ],
+    [
+      5.5,
+      "Pitch L",
+      "Carrier cheek L",
+      -75.25
+    ],
+    [
+      5.5,
+      "Pitch L",
+      "Carrier cheek R",
+      20.75
+    ],
+    [
+      5.5,
+      "Pitch L",
+      "Weight-shift motor",
+      -35.75
+    ],
+    [
+      5.5,
+      "Pitch L",
+      "Weight-shift plug reserve",
+      -25.25
+    ],
+    [
+      5.5,
+      "Pitch R",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      5.5,
+      "Pitch R",
+      "Carrier cheek R",
+      -85.25
+    ],
+    [
+      5.5,
+      "Pitch R",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      5.5,
+      "Pitch R",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      5.862526031299158,
+      "Pivot drop mount rear",
+      "Weight-shift plug reserve",
+      -47.75
+    ],
+    [
+      5.924168908174755,
+      "Upper frame rail L",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      5.924168908174755,
+      "Upper frame rail R",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      6.963889745271675,
+      "Home switch L",
+      "Carrier saddle",
+      89.75
+    ],
+    [
+      6.963889745271675,
+      "Home switch R",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      7.0,
+      "Main motor",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      7.0,
+      "Main motor",
+      "Carrier cheek R",
+      -72.25
+    ],
+    [
+      7.0,
+      "Main motor",
+      "Weight-shift motor",
+      -72.75
+    ],
+    [
+      7.200000000000003,
+      "Steck controller",
+      "Weight-shift motor shaft",
+      -29.75
+    ],
+    [
+      7.794063121265641,
+      "Driver board 1",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      7.794063121265641,
+      "Driver board 2",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      10.000059264667552,
+      "Driver board 1",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      10.000059264667552,
+      "Driver board 1",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      10.000059264667552,
+      "Driver board 2",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      10.000059264667552,
+      "Driver board 2",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      10.000059264667552,
+      "Driver board 2",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      10.000059264667552,
+      "Driver board 2",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      11.634947482400115,
+      "Driver board 1",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      11.634947482400115,
+      "Driver board 1",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      11.634947482400115,
+      "Driver board 2",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      11.634947482400115,
+      "Driver board 2",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      11.7,
+      "Pivot bearing seat front",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      11.710755736808402,
+      "Shoulder L",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      11.710755736808402,
+      "Shoulder R",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      11.750000000000002,
+      "Shoulder L",
+      "Coin cap L",
+      84.75
+    ],
+    [
+      11.750000000000002,
+      "Shoulder R",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      11.95,
+      "Hand L",
+      "Coin cage L",
+      -42.25
+    ],
+    [
+      11.95,
+      "Hand L",
+      "Coin cage R",
+      24.75
+    ],
+    [
+      11.95,
+      "Hand R",
+      "Coin cage L",
+      -77.25
+    ],
+    [
+      11.95,
+      "Hand R",
+      "Coin cage R",
+      -10.25
+    ],
+    [
+      12.015198708302746,
+      "Pivot bearing seat rear",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      12.552191666029659,
+      "Frame bridge front",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      12.552191666029659,
+      "Frame bridge front",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      12.598016336739065,
+      "Frame bridge rear",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      12.598016336739065,
+      "Frame bridge rear",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      12.703542812932147,
+      "Pivot bearing neck front",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      12.95,
+      "Shoulder L",
+      "Coin cage L",
+      84.75
+    ],
+    [
+      12.95,
+      "Shoulder R",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      13.175,
+      "Shoulder L",
+      "15-coin stack L",
+      87.75
+    ],
+    [
+      13.175,
+      "Shoulder R",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      13.375,
+      "Hand L",
+      "15-coin stack L",
+      -40.75
+    ],
+    [
+      13.375,
+      "Hand L",
+      "15-coin stack R",
+      25.75
+    ],
+    [
+      13.375,
+      "Hand R",
+      "15-coin stack L",
+      -75.25
+    ],
+    [
+      13.375,
+      "Hand R",
+      "15-coin stack R",
+      -8.75
+    ],
+    [
+      13.660070117709658,
+      "Frame bridge front",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      13.660070117709658,
+      "Frame bridge front",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      13.749999999999998,
+      "Pivot bearing seat rear",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      14.211178757862639,
+      "Home switch L",
+      "Weight-shift motor",
+      87.75
+    ],
+    [
+      14.211178757862639,
+      "Home switch R",
+      "Weight-shift motor",
+      -87.75
+    ],
+    [
+      14.5,
+      "Pivot drop mount front",
+      "Carrier saddle",
+      -86.25
+    ],
+    [
+      14.542528174069401,
+      "Frame bridge front",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      14.542528174069401,
+      "Frame bridge front",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      14.55,
+      "Shoulder L",
+      "Carrier saddle",
+      -65.75
+    ],
+    [
+      14.55,
+      "Shoulder R",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      14.586984804736113,
+      "Frame bridge rear",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      14.586984804736113,
+      "Frame bridge rear",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      14.804859471412614,
+      "Pivot bearing seat front",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      14.804859471412614,
+      "Pivot bearing seat front",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      14.856189416141536,
+      "Pivot bearing seat rear",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      14.856189416141536,
+      "Pivot bearing seat rear",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      15.549999999999997,
+      "Pivot drop mount rear",
+      "Carrier saddle",
+      -86.25
+    ],
+    [
+      15.695816321232614,
+      "Home switch L",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      15.695816321232614,
+      "Home switch R",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      15.69748977693132,
+      "Driver board 1",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      15.69748977693132,
+      "Driver board 1",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      15.7,
+      "Pivot bearing seat front",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      15.75,
+      "Hand L",
+      "Carrier saddle",
+      -75.25
+    ],
+    [
+      15.75,
+      "Hand R",
+      "Carrier saddle",
+      -81.75
+    ],
+    [
+      16.7,
+      "Pivot bearing neck front",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      17.345068650143464,
+      "Pivot bearing neck front",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      17.345068650143464,
+      "Pivot bearing neck front",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      17.45,
+      "Pivot shaft",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      17.75,
+      "Pivot bearing seat rear",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      18.0,
+      "Pitch L",
+      "Carrier saddle",
+      -75.25
+    ],
+    [
+      18.0,
+      "Pitch R",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      18.5,
+      "Main motor",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      18.5,
+      "Pivot drop mount front",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      18.535959326106678,
+      "Pitch L",
+      "Coin cage L",
+      20.25
+    ],
+    [
+      18.535959326106678,
+      "Pitch R",
+      "Coin cage R",
+      -20.25
+    ],
+    [
+      18.53659775036847,
+      "Pitch L",
+      "Coin cage R",
+      87.25
+    ],
+    [
+      18.53659775036847,
+      "Pitch R",
+      "Coin cage L",
+      -87.25
+    ],
+    [
+      18.55,
+      "Shoulder L",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      18.55,
+      "Shoulder R",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      18.69850529167126,
+      "Shoulder L plug reserve",
+      "Weight-shift motor shaft",
+      89.75
+    ],
+    [
+      18.69850529167126,
+      "Shoulder R plug reserve",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      18.764611984974024,
+      "Main motor",
+      "Coin cap L",
+      -61.25
+    ],
+    [
+      18.764611984974024,
+      "Main motor",
+      "Coin cap R",
+      61.25
+    ],
+    [
+      19.45277798633831,
+      "Driver board 1",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      19.549999999999997,
+      "Pivot drop mount rear",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      19.779551636643106,
+      "Main motor",
+      "Coin cage L",
+      -61.25
+    ],
+    [
+      19.779551636643106,
+      "Main motor",
+      "Coin cage R",
+      61.25
+    ],
+    [
+      20.30350850198276,
+      "Pivot shaft",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      20.30350850198276,
+      "Pivot shaft",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      20.681179087222315,
+      "Pitch L",
+      "15-coin stack L",
+      20.25
+    ],
+    [
+      20.681179087222315,
+      "Pitch R",
+      "15-coin stack R",
+      -20.25
+    ],
+    [
+      20.681829806957754,
+      "Pitch L",
+      "15-coin stack R",
+      87.25
+    ],
+    [
+      20.681829806957754,
+      "Pitch R",
+      "15-coin stack L",
+      -87.25
+    ],
+    [
+      20.8605672423742,
+      "Main motor",
+      "15-coin stack L",
+      -61.25
+    ],
+    [
+      20.8605672423742,
+      "Main motor",
+      "15-coin stack R",
+      61.25
+    ],
+    [
+      20.950954632188008,
+      "Pivot bearing seat front",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      20.98725803910554,
+      "Pivot bearing seat rear",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      21.75,
+      "Shoulder L shaft",
+      "Carrier cheek L",
+      78.25
+    ],
+    [
+      21.75,
+      "Shoulder R shaft",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      21.870647580818247,
+      "Shoulder L shaft",
+      "Weight-shift motor",
+      89.75
+    ],
+    [
+      21.870647580818247,
+      "Shoulder R shaft",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      21.950000000000003,
+      "Hand L shaft",
+      "Carrier cheek L",
+      8.75
+    ],
+    [
+      21.950000000000003,
+      "Hand L shaft",
+      "Carrier cheek R",
+      52.25
+    ],
+    [
+      21.950000000000003,
+      "Hand L shaft",
+      "Weight-shift motor",
+      10.75
+    ],
+    [
+      21.950000000000003,
+      "Hand R shaft",
+      "Carrier cheek L",
+      -69.25
+    ],
+    [
+      21.950000000000003,
+      "Hand R shaft",
+      "Carrier cheek R",
+      -25.25
+    ],
+    [
+      21.950000000000003,
+      "Hand R shaft",
+      "Weight-shift motor",
+      -69.75
+    ],
+    [
+      21.95063463402046,
+      "Driver board 1",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      21.95063463402046,
+      "Driver board 2",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      22.0,
+      "Pitch L",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      22.0,
+      "Pitch R",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      22.001622884360486,
+      "Shoulder L shaft",
+      "Weight-shift motor shaft",
+      89.75
+    ],
+    [
+      22.001622884360486,
+      "Shoulder R shaft",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      22.5,
+      "Main motor",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      23.396806863026598,
+      "Driver board 2",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      23.48068355052723,
+      "Pivot bearing neck front",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      24.200000000000003,
+      "Pitch L shaft",
+      "Carrier cheek L",
+      8.75
+    ],
+    [
+      24.200000000000003,
+      "Pitch L shaft",
+      "Weight-shift motor",
+      41.25
+    ],
+    [
+      24.200000000000003,
+      "Pitch R shaft",
+      "Carrier cheek R",
+      -68.25
+    ],
+    [
+      24.200000000000003,
+      "Pitch R shaft",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      24.5,
+      "Step-down and plug reserve",
+      "Weight-shift motor shaft",
+      -21.75
+    ],
+    [
+      24.5399395906121,
+      "Pitch L shaft",
+      "Weight-shift plug reserve",
+      70.25
+    ],
+    [
+      24.5399395906121,
+      "Pitch R shaft",
+      "Weight-shift plug reserve",
+      -70.25
+    ],
+    [
+      25.328811757905978,
+      "Home switch L",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      25.328811757905978,
+      "Home switch R",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      25.5,
+      "Main shaft",
+      "Carrier cheek L",
+      -56.75
+    ],
+    [
+      25.5,
+      "Main shaft",
+      "Carrier cheek R",
+      -55.75
+    ],
+    [
+      25.5,
+      "Main shaft",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      25.7370959299257,
+      "Upper frame rail L",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      25.7370959299257,
+      "Upper frame rail R",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      25.888957238679932,
+      "Frame bridge front",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      25.888957238679932,
+      "Frame bridge front",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      25.894412658065793,
+      "Frame bridge rear",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      25.894412658065793,
+      "Frame bridge rear",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      26.25,
+      "Main rear plug reserve",
+      "Carrier cheek L",
+      -62.25
+    ],
+    [
+      26.25,
+      "Main rear plug reserve",
+      "Carrier cheek R",
+      26.25
+    ],
+    [
+      26.25,
+      "Main rear plug reserve",
+      "Weight-shift motor",
+      -26.25
+    ],
+    [
+      26.450000000000003,
+      "Pivot shaft",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      27.557786198766316,
+      "Hand L",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      27.557786198766316,
+      "Hand R",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      27.72901135616858,
+      "Pitch L shaft",
+      "Carrier cheek R",
+      49.75
+    ],
+    [
+      27.72901135616858,
+      "Pitch R shaft",
+      "Carrier cheek L",
+      -49.75
+    ],
+    [
+      28.110599653839266,
+      "Home switch L",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      28.110599653839266,
+      "Home switch R",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      28.200000000000003,
+      "Steck controller",
+      "Carrier cheek L",
+      -68.25
+    ],
+    [
+      28.200000000000003,
+      "Steck controller",
+      "Carrier cheek R",
+      -23.75
+    ],
+    [
+      28.200000000000003,
+      "Steck controller",
+      "Weight-shift motor",
+      -68.75
+    ],
+    [
+      28.263860544844686,
+      "Home switch L",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      28.263860544844686,
+      "Home switch R",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      28.84439308068879,
+      "Hand L shaft",
+      "Weight-shift plug reserve",
+      37.25
+    ],
+    [
+      28.84439308068879,
+      "Hand R shaft",
+      "Weight-shift plug reserve",
+      -37.25
+    ],
+    [
+      29.5892488065261,
+      "Frame bridge front",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      29.79406312126564,
+      "Upper frame rail L",
+      "Weight-shift motor",
+      89.75
+    ],
+    [
+      29.79406312126564,
+      "Upper frame rail R",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      29.914039221348446,
+      "Home switch L",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      29.914039221348446,
+      "Home switch R",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      29.925343728584995,
+      "Frame bridge front",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      29.930063435849267,
+      "Frame bridge rear",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      30.11073139155717,
+      "Frame bridge rear",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      30.45,
+      "Shoulder L shaft",
+      "Coin cap L",
+      68.25
+    ],
+    [
+      30.45,
+      "Shoulder R shaft",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      30.650000000000002,
+      "Hand L shaft",
+      "Coin cage L",
+      -7.75
+    ],
+    [
+      30.650000000000002,
+      "Hand L shaft",
+      "Coin cage R",
+      58.75
+    ],
+    [
+      30.650000000000002,
+      "Hand R shaft",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      30.650000000000002,
+      "Hand R shaft",
+      "Coin cage R",
+      -25.25
+    ],
+    [
+      31.650000000000002,
+      "Shoulder L shaft",
+      "Coin cage L",
+      68.25
+    ],
+    [
+      31.650000000000002,
+      "Shoulder R shaft",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      31.875,
+      "Shoulder L shaft",
+      "15-coin stack L",
+      69.25
+    ],
+    [
+      31.875,
+      "Shoulder R shaft",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      32.075,
+      "Hand L shaft",
+      "15-coin stack L",
+      -6.25
+    ],
+    [
+      32.075,
+      "Hand L shaft",
+      "15-coin stack R",
+      60.25
+    ],
+    [
+      32.075,
+      "Hand R shaft",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      32.075,
+      "Hand R shaft",
+      "15-coin stack R",
+      -23.75
+    ],
+    [
+      32.84088581362819,
+      "Home switch L",
+      "Weight-shift plug reserve",
+      89.75
+    ],
+    [
+      32.84088581362819,
+      "Home switch R",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      32.900000000000006,
+      "Pitch L shaft",
+      "Coin cage L",
+      45.25
+    ],
+    [
+      32.900000000000006,
+      "Pitch R shaft",
+      "Coin cage R",
+      -58.25
+    ],
+    [
+      32.929236293264644,
+      "Driver board 2",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      34.15341097987308,
+      "Shoulder L",
+      "Coin cap R",
+      89.75
+    ],
+    [
+      34.15341097987308,
+      "Shoulder R",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      34.32958690644011,
+      "Pitch L shaft",
+      "15-coin stack L",
+      49.25
+    ],
+    [
+      34.32958690644011,
+      "Pitch R shaft",
+      "15-coin stack R",
+      -49.25
+    ],
+    [
+      34.345924066765186,
+      "Pivot bearing seat front",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      34.58461336432887,
+      "Shoulder L",
+      "Coin cage R",
+      89.75
+    ],
+    [
+      34.58461336432887,
+      "Shoulder R",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      35.05,
+      "Shoulder L",
+      "Weight-shift plug reserve",
+      77.25
+    ],
+    [
+      35.05,
+      "Shoulder R",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      35.175922576406315,
+      "Main shaft",
+      "Coin cap R",
+      -29.75
+    ],
+    [
+      35.310197048738544,
+      "Frame bridge rear",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      35.310197048738544,
+      "Frame bridge rear",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      35.35,
+      "Hand L",
+      "Coin cap L",
+      -42.25
+    ],
+    [
+      35.35,
+      "Hand L",
+      "Coin cap R",
+      24.75
+    ],
+    [
+      35.35,
+      "Hand R",
+      "Coin cap L",
+      -77.25
+    ],
+    [
+      35.35,
+      "Hand R",
+      "Coin cap R",
+      -10.25
+    ],
+    [
+      35.35628248936333,
+      "Pivot drop mount front",
+      "Weight-shift plug reserve",
+      -47.75
+    ],
+    [
+      35.43149166537542,
+      "Main shaft",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      35.75207410781908,
+      "Main rear plug reserve",
+      "Coin cap R",
+      56.75
+    ],
+    [
+      35.7522987030272,
+      "Main rear plug reserve",
+      "Coin cap L",
+      -9.75
+    ],
+    [
+      36.1870627481554,
+      "Shoulder L",
+      "15-coin stack R",
+      89.75
+    ],
+    [
+      36.1870627481554,
+      "Shoulder R",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      36.20832086689467,
+      "Pivot bearing neck front",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      36.34371374944135,
+      "Main shaft",
+      "Coin cage R",
+      -29.75
+    ],
+    [
+      36.59112736215664,
+      "Main shaft",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      36.9,
+      "Steck controller",
+      "Coin cap L",
+      -73.25
+    ],
+    [
+      36.9,
+      "Steck controller",
+      "Coin cap R",
+      -6.25
+    ],
+    [
+      36.926017968513584,
+      "Main rear plug reserve",
+      "Coin cage R",
+      56.75
+    ],
+    [
+      36.92623542348287,
+      "Main rear plug reserve",
+      "Coin cage L",
+      -9.75
+    ],
+    [
+      36.96517057820141,
+      "Main shaft",
+      "15-coin stack R",
+      -29.75
+    ],
+    [
+      37.0,
+      "Main shaft",
+      "Carrier saddle",
+      -61.75
+    ],
+    [
+      37.25376149941963,
+      "Main shaft",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      37.379184211780014,
+      "Pitch L shaft",
+      "Carrier saddle",
+      20.75
+    ],
+    [
+      37.379184211780014,
+      "Pitch R shaft",
+      "Carrier saddle",
+      -20.75
+    ],
+    [
+      37.51192892026284,
+      "Main rear plug reserve",
+      "15-coin stack R",
+      56.75
+    ],
+    [
+      37.512189447925,
+      "Main rear plug reserve",
+      "15-coin stack L",
+      -9.75
+    ],
+    [
+      37.712158282399216,
+      "Pitch L shaft",
+      "Coin cage R",
+      89.75
+    ],
+    [
+      37.712158282399216,
+      "Pitch R shaft",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      38.10000000000001,
+      "Steck controller",
+      "Coin cage L",
+      -73.25
+    ],
+    [
+      38.10000000000001,
+      "Steck controller",
+      "Coin cage R",
+      -6.25
+    ],
+    [
+      38.25,
+      "Shoulder L plug reserve",
+      "Carrier cheek L",
+      12.25
+    ],
+    [
+      38.25,
+      "Shoulder L plug reserve",
+      "Weight-shift motor",
+      52.25
+    ],
+    [
+      38.25,
+      "Shoulder R plug reserve",
+      "Carrier cheek R",
+      -75.25
+    ],
+    [
+      38.25,
+      "Shoulder R plug reserve",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      38.325,
+      "Steck controller",
+      "15-coin stack L",
+      -71.25
+    ],
+    [
+      38.325,
+      "Steck controller",
+      "15-coin stack R",
+      -4.75
+    ],
+    [
+      38.56597727087513,
+      "Driver board 1",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      39.0,
+      "Main motor",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      39.44238568011678,
+      "Pitch L",
+      "Coin cap L",
+      20.25
+    ],
+    [
+      39.44238568011678,
+      "Pitch R",
+      "Coin cap R",
+      -20.25
+    ],
+    [
+      39.44268571178902,
+      "Pitch L",
+      "Coin cap R",
+      87.25
+    ],
+    [
+      39.44268571178902,
+      "Pitch R",
+      "Coin cap L",
+      -87.25
+    ],
+    [
+      39.609332502411725,
+      "Main rear plug reserve",
+      "Carrier saddle",
+      69.25
+    ],
+    [
+      39.76115004945774,
+      "Pitch L shaft",
+      "15-coin stack R",
+      89.75
+    ],
+    [
+      39.76115004945774,
+      "Pitch R shaft",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      40.45,
+      "Pivot bearing seat front",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      41.03503160195164,
+      "Hand L shaft",
+      "Carrier saddle",
+      51.75
+    ],
+    [
+      41.03503160195164,
+      "Hand R shaft",
+      "Carrier saddle",
+      -51.75
+    ],
+    [
+      41.15610807884122,
+      "Shoulder L shaft",
+      "Carrier saddle",
+      43.75
+    ],
+    [
+      41.15610807884122,
+      "Shoulder R shaft",
+      "Carrier saddle",
+      -43.75
+    ],
+    [
+      41.26317985870699,
+      "Upper frame rail L",
+      "Carrier saddle",
+      63.75
+    ],
+    [
+      41.26317985870699,
+      "Upper frame rail R",
+      "Carrier saddle",
+      -63.75
+    ],
+    [
+      41.55063540771253,
+      "Frame bridge rear",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      42.1561952794792,
+      "Pivot drop mount front",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      42.1561952794792,
+      "Pivot drop mount front",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      42.17009960198795,
+      "Pivot drop mount rear",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      42.17009960198795,
+      "Pivot drop mount rear",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      42.504879725057265,
+      "Pivot drop mount front",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      42.504879725057265,
+      "Pivot drop mount front",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      42.78143167592672,
+      "Shoulder L plug reserve",
+      "Carrier cheek R",
+      42.25
+    ],
+    [
+      42.78143167592672,
+      "Shoulder R plug reserve",
+      "Carrier cheek L",
+      -42.25
+    ],
+    [
+      42.95,
+      "Pivot bearing neck front",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      43.023437012578384,
+      "Home switch L",
+      "Weight-shift motor shaft",
+      89.75
+    ],
+    [
+      43.023437012578384,
+      "Home switch R",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      43.744414998799115,
+      "Pivot drop mount front",
+      "Weight-shift motor shaft",
+      -63.25
+    ],
+    [
+      44.00944726255704,
+      "Steck controller",
+      "Carrier saddle",
+      -69.25
+    ],
+    [
+      44.13184138855545,
+      "Pivot drop mount front",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      44.13184138855545,
+      "Pivot drop mount front",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      44.14673741449775,
+      "Pivot drop mount rear",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      44.14673741449775,
+      "Pivot drop mount rear",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      44.41253891991658,
+      "Pivot bearing seat front",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      44.41253891991658,
+      "Pivot bearing seat front",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      44.63480831495868,
+      "Pivot bearing seat rear",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      44.63480831495868,
+      "Pivot bearing seat rear",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      44.66848568412752,
+      "Pivot bearing seat front",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      44.66848568412752,
+      "Pivot bearing seat front",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      45.020000017874935,
+      "Main shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      45.25,
+      "Hand L",
+      "Weight-shift motor shaft",
+      -1.75
+    ],
+    [
+      45.25,
+      "Hand R",
+      "Weight-shift motor shaft",
+      -47.75
+    ],
+    [
+      45.34085399060027,
+      "Upper frame rail L",
+      "Weight-shift plug reserve",
+      89.75
+    ],
+    [
+      45.34085399060027,
+      "Upper frame rail R",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      45.5,
+      "Step-down and plug reserve",
+      "Carrier cheek L",
+      -72.75
+    ],
+    [
+      45.5,
+      "Step-down and plug reserve",
+      "Carrier cheek R",
+      5.25
+    ],
+    [
+      45.5,
+      "Step-down and plug reserve",
+      "Weight-shift motor",
+      -64.75
+    ],
+    [
+      45.75,
+      "Hand L plug reserve",
+      "Carrier cheek L",
+      -50.75
+    ],
+    [
+      45.75,
+      "Hand L plug reserve",
+      "Carrier cheek R",
+      30.25
+    ],
+    [
+      45.75,
+      "Hand L plug reserve",
+      "Weight-shift motor",
+      -18.25
+    ],
+    [
+      45.75,
+      "Hand R plug reserve",
+      "Carrier cheek L",
+      -58.75
+    ],
+    [
+      45.75,
+      "Hand R plug reserve",
+      "Carrier cheek R",
+      -13.75
+    ],
+    [
+      45.75,
+      "Hand R plug reserve",
+      "Weight-shift motor",
+      -61.75
+    ],
+    [
+      45.95,
+      "Pivot shaft",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      46.883773295907076,
+      "Pivot bearing seat front",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      46.883773295907076,
+      "Pivot bearing seat front",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      47.064656156746324,
+      "Pivot bearing neck front",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      47.064656156746324,
+      "Pivot bearing neck front",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      47.126141349170624,
+      "Pivot bearing seat rear",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      47.126141349170624,
+      "Pivot bearing seat rear",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      47.25,
+      "XT60 pair",
+      "Carrier cheek L",
+      -81.25
+    ],
+    [
+      47.25,
+      "XT60 pair",
+      "Carrier cheek R",
+      -37.75
+    ],
+    [
+      47.25,
+      "XT60 pair",
+      "Weight-shift motor",
+      -72.75
+    ],
+    [
+      47.3316158519098,
+      "Pivot bearing neck front",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      47.3316158519098,
+      "Pivot bearing neck front",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      47.42500537807973,
+      "XT60 pair",
+      "Weight-shift plug reserve",
+      -19.75
+    ],
+    [
+      47.60827958174039,
+      "Frame bridge front",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      47.73841093581732,
+      "Pitch L",
+      "Weight-shift motor shaft",
+      53.75
+    ],
+    [
+      47.73841093581732,
+      "Pitch R",
+      "Weight-shift motor shaft",
+      -53.75
+    ],
+    [
+      48.0,
+      "Pitch L plug reserve",
+      "Carrier cheek L",
+      26.75
+    ],
+    [
+      48.0,
+      "Pitch L plug reserve",
+      "Weight-shift motor",
+      62.75
+    ],
+    [
+      48.0,
+      "Pitch L plug reserve",
+      "Weight-shift plug reserve",
+      78.75
+    ],
+    [
+      48.0,
+      "Pitch R plug reserve",
+      "Carrier cheek R",
+      -86.75
+    ],
+    [
+      48.0,
+      "Pitch R plug reserve",
+      "Weight-shift motor",
+      -78.75
+    ],
+    [
+      48.0,
+      "Pitch R plug reserve",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      48.021669949442185,
+      "Frame bridge rear",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      48.844194933566364,
+      "Pitch L shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      48.844194933566364,
+      "Pitch R shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      48.98077339048869,
+      "Shoulder L plug reserve",
+      "Coin cap L",
+      64.75
+    ],
+    [
+      48.98077339048869,
+      "Shoulder R plug reserve",
+      "Coin cap R",
+      -64.75
+    ],
+    [
+      49.01164916793093,
+      "Pivot shaft",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      49.01164916793093,
+      "Pivot shaft",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      49.01164916793093,
+      "Pivot shaft",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      49.01164916793093,
+      "Pivot shaft",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      49.25,
+      "Battery",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      49.25,
+      "Battery",
+      "Carrier cheek R",
+      -69.75
+    ],
+    [
+      49.25,
+      "Battery",
+      "Weight-shift motor",
+      -89.75
+    ],
+    [
+      49.25,
+      "Battery",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      49.48883602070867,
+      "Upper frame rail L",
+      "Weight-shift motor shaft",
+      89.75
+    ],
+    [
+      49.48883602070867,
+      "Upper frame rail R",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      49.49746742948481,
+      "Frame bridge front",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      49.54444315339644,
+      "Pivot bearing neck front",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      49.54444315339644,
+      "Pivot bearing neck front",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      49.762009353022684,
+      "Shoulder L plug reserve",
+      "Carrier saddle",
+      20.75
+    ],
+    [
+      49.762009353022684,
+      "Shoulder R plug reserve",
+      "Carrier saddle",
+      -20.75
+    ],
+    [
+      50.13218688557688,
+      "Shoulder L plug reserve",
+      "Coin cage L",
+      64.75
+    ],
+    [
+      50.13218688557688,
+      "Shoulder R plug reserve",
+      "Coin cage R",
+      -64.75
+    ],
+    [
+      50.825832687466786,
+      "Shoulder L plug reserve",
+      "15-coin stack L",
+      64.75
+    ],
+    [
+      50.825832687466786,
+      "Shoulder R plug reserve",
+      "15-coin stack R",
+      -64.75
+    ],
+    [
+      51.09686180612649,
+      "Shoulder L shaft",
+      "Carrier cheek R",
+      89.75
+    ],
+    [
+      51.09686180612649,
+      "Shoulder R shaft",
+      "Carrier cheek L",
+      -89.75
+    ],
+    [
+      51.232729783624436,
+      "Pivot shaft",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      51.232729783624436,
+      "Pivot shaft",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      51.23776508361477,
+      "Hand L plug reserve",
+      "Weight-shift plug reserve",
+      19.75
+    ],
+    [
+      51.23776508361477,
+      "Hand R plug reserve",
+      "Weight-shift plug reserve",
+      -19.75
+    ],
+    [
+      51.28103003855011,
+      "Pitch L plug reserve",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      51.28103003855011,
+      "Pitch R plug reserve",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      52.88397825262798,
+      "Main rear plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      53.62627434794985,
+      "Pivot drop mount rear",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      53.62627434794985,
+      "Pivot drop mount rear",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      54.03340535873286,
+      "Home switch L",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      54.03340535873286,
+      "Home switch R",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      54.050000000000004,
+      "Hand L shaft",
+      "Coin cap L",
+      -7.75
+    ],
+    [
+      54.050000000000004,
+      "Hand L shaft",
+      "Coin cap R",
+      58.75
+    ],
+    [
+      54.050000000000004,
+      "Hand R shaft",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      54.050000000000004,
+      "Hand R shaft",
+      "Coin cap R",
+      -25.25
+    ],
+    [
+      54.11329683784883,
+      "Home switch L",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      54.11329683784883,
+      "Home switch R",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      54.12368061010498,
+      "Frame bridge front",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      54.228667951977314,
+      "Step-down and plug reserve",
+      "Coin cap L",
+      -51.25
+    ],
+    [
+      54.228667951977314,
+      "Step-down and plug reserve",
+      "Coin cap R",
+      51.25
+    ],
+    [
+      54.45,
+      "Hand L plug reserve",
+      "Coin cage L",
+      -32.75
+    ],
+    [
+      54.45,
+      "Hand L plug reserve",
+      "Coin cage R",
+      34.25
+    ],
+    [
+      54.45,
+      "Hand R plug reserve",
+      "Coin cage L",
+      -65.25
+    ],
+    [
+      54.45,
+      "Hand R plug reserve",
+      "Coin cage R",
+      1.75
+    ],
+    [
+      54.72811028407864,
+      "Shoulder L plug reserve",
+      "Coin cap R",
+      89.75
+    ],
+    [
+      54.72811028407864,
+      "Shoulder R plug reserve",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      54.822314009106776,
+      "Pivot bearing seat rear",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      54.822314009106776,
+      "Pivot bearing seat rear",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      55.42804730320031,
+      "Step-down and plug reserve",
+      "Coin cage L",
+      -51.25
+    ],
+    [
+      55.42804730320031,
+      "Step-down and plug reserve",
+      "Coin cage R",
+      51.25
+    ],
+    [
+      55.72868891529123,
+      "Step-down and plug reserve",
+      "15-coin stack L",
+      -51.25
+    ],
+    [
+      55.72868891529123,
+      "Step-down and plug reserve",
+      "15-coin stack R",
+      51.25
+    ],
+    [
+      55.7608017483714,
+      "Home switch L",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      55.7608017483714,
+      "Home switch R",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      55.76097251004752,
+      "Shoulder L plug reserve",
+      "Coin cage R",
+      89.75
+    ],
+    [
+      55.76097251004752,
+      "Shoulder R plug reserve",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      55.875,
+      "Hand L plug reserve",
+      "15-coin stack L",
+      -31.25
+    ],
+    [
+      55.875,
+      "Hand L plug reserve",
+      "15-coin stack R",
+      35.25
+    ],
+    [
+      55.875,
+      "Hand R plug reserve",
+      "15-coin stack L",
+      -63.75
+    ],
+    [
+      55.875,
+      "Hand R plug reserve",
+      "15-coin stack R",
+      3.25
+    ],
+    [
+      56.300000000000004,
+      "Pitch L shaft",
+      "Coin cap L",
+      45.25
+    ],
+    [
+      56.300000000000004,
+      "Pitch R shaft",
+      "Coin cap R",
+      -58.25
+    ],
+    [
+      56.33927733588074,
+      "XT60 pair",
+      "Coin cage L",
+      -7.75
+    ],
+    [
+      56.33927733588074,
+      "XT60 pair",
+      "Coin cage R",
+      7.75
+    ],
+    [
+      56.794635854605126,
+      "Shoulder L plug reserve",
+      "15-coin stack R",
+      89.75
+    ],
+    [
+      56.794635854605126,
+      "Shoulder R plug reserve",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      57.5,
+      "Main shaft",
+      "Weight-shift plug reserve",
+      -77.75
+    ],
+    [
+      57.68874752989718,
+      "Shoulder L plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      57.68874752989718,
+      "Shoulder R plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      57.964585890421425,
+      "XT60 pair",
+      "15-coin stack L",
+      -7.75
+    ],
+    [
+      57.964585890421425,
+      "XT60 pair",
+      "15-coin stack R",
+      7.75
+    ],
+    [
+      58.367121602885696,
+      "Battery",
+      "Coin cage L",
+      -84.25
+    ],
+    [
+      58.367121602885696,
+      "Battery",
+      "Coin cage R",
+      84.25
+    ],
+    [
+      58.47274417595048,
+      "Steck controller",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      58.491048471952745,
+      "Shoulder L shaft",
+      "Weight-shift plug reserve",
+      89.75
+    ],
+    [
+      58.491048471952745,
+      "Shoulder R shaft",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      58.528290583536496,
+      "Shoulder L shaft",
+      "Coin cap R",
+      89.75
+    ],
+    [
+      58.528290583536496,
+      "Shoulder R shaft",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      58.72340455275013,
+      "Shoulder L shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      58.72340455275013,
+      "Shoulder R shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      58.936674759219166,
+      "Main rear plug reserve",
+      "Weight-shift plug reserve",
+      19.75
+    ],
+    [
+      58.964434441353504,
+      "Step-down and plug reserve",
+      "Carrier saddle",
+      -69.25
+    ],
+    [
+      59.16148070012182,
+      "Shoulder L shaft",
+      "Coin cage R",
+      89.75
+    ],
+    [
+      59.16148070012182,
+      "Shoulder R shaft",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      59.194528166066,
+      "Upper frame rail L",
+      "Carrier cheek R",
+      -89.75
+    ],
+    [
+      59.194528166066,
+      "Upper frame rail R",
+      "Carrier cheek L",
+      89.75
+    ],
+    [
+      59.217944915371724,
+      "Pivot bearing seat rear",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      59.2409223621369,
+      "Pitch L shaft",
+      "Coin cap R",
+      89.75
+    ],
+    [
+      59.2409223621369,
+      "Pitch R shaft",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      59.994645944247175,
+      "Battery",
+      "15-coin stack L",
+      -84.25
+    ],
+    [
+      59.994645944247175,
+      "Battery",
+      "15-coin stack R",
+      84.25
+    ],
+    [
+      60.16955968210325,
+      "XT60 pair",
+      "Carrier saddle",
+      -69.25
+    ],
+    [
+      60.5,
+      "Pitch L plug reserve",
+      "Carrier saddle",
+      -50.75
+    ],
+    [
+      60.5,
+      "Pitch R plug reserve",
+      "Carrier saddle",
+      -85.25
+    ],
+    [
+      60.66697549827725,
+      "Shoulder L shaft",
+      "15-coin stack R",
+      89.75
+    ],
+    [
+      60.66697549827725,
+      "Shoulder R shaft",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      61.75,
+      "Battery",
+      "Carrier saddle",
+      -89.75
+    ],
+    [
+      62.06194630370518,
+      "Pitch L plug reserve",
+      "Coin cage L",
+      89.75
+    ],
+    [
+      62.06194630370518,
+      "Pitch R plug reserve",
+      "Coin cage R",
+      -89.75
+    ],
+    [
+      62.2823855944483,
+      "Steck controller",
+      "Weight-shift plug reserve",
+      -19.75
+    ],
+    [
+      62.37967693902415,
+      "Upper frame rail L",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      62.37967693902415,
+      "Upper frame rail R",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      62.79391963866534,
+      "Pivot drop mount rear",
+      "Weight-shift motor shaft",
+      -63.25
+    ],
+    [
+      62.846708972137236,
+      "Hand L shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      62.846708972137236,
+      "Hand R shaft",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      63.82724586243009,
+      "Hand L plug reserve",
+      "Carrier saddle",
+      69.25
+    ],
+    [
+      63.82724586243009,
+      "Hand R plug reserve",
+      "Carrier saddle",
+      -69.25
+    ],
+    [
+      64.0351139687405,
+      "Pitch L plug reserve",
+      "15-coin stack L",
+      89.75
+    ],
+    [
+      64.0351139687405,
+      "Pitch R plug reserve",
+      "15-coin stack R",
+      -89.75
+    ],
+    [
+      64.07990924413663,
+      "Hand L shaft",
+      "Weight-shift motor shaft",
+      37.25
+    ],
+    [
+      64.07990924413663,
+      "Hand R shaft",
+      "Weight-shift motor shaft",
+      -37.25
+    ],
+    [
+      64.74246956598891,
+      "Pitch L plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      64.74246956598891,
+      "Pitch R plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      65.75,
+      "Battery",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      66.2,
+      "Pitch L shaft",
+      "Weight-shift motor shaft",
+      79.25
+    ],
+    [
+      66.2,
+      "Pitch R shaft",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      66.79462389992857,
+      "Frame bridge rear",
+      "Weight-shift motor shaft",
+      -89.75
+    ],
+    [
+      69.21270986731024,
+      "XT60 pair",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      70.25,
+      "Shoulder L plug reserve",
+      "Weight-shift plug reserve",
+      61.75
+    ],
+    [
+      70.25,
+      "Shoulder R plug reserve",
+      "Weight-shift plug reserve",
+      -89.75
+    ],
+    [
+      70.30324929418832,
+      "Step-down and plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      70.75411661931729,
+      "Pitch L plug reserve",
+      "Coin cage R",
+      89.75
+    ],
+    [
+      70.75411661931729,
+      "Pitch R plug reserve",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      72.8754483560647,
+      "Pitch L plug reserve",
+      "15-coin stack R",
+      89.75
+    ],
+    [
+      72.8754483560647,
+      "Pitch R plug reserve",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      77.54246716163914,
+      "Upper frame rail L",
+      "Coin cage R",
+      89.75
+    ],
+    [
+      77.54246716163914,
+      "Upper frame rail L",
+      "Coin cap R",
+      89.75
+    ],
+    [
+      77.54246716163914,
+      "Upper frame rail R",
+      "Coin cage L",
+      -89.75
+    ],
+    [
+      77.54246716163914,
+      "Upper frame rail R",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      77.85000000000001,
+      "Hand L plug reserve",
+      "Coin cap L",
+      -32.75
+    ],
+    [
+      77.85000000000001,
+      "Hand L plug reserve",
+      "Coin cap R",
+      34.25
+    ],
+    [
+      77.85000000000001,
+      "Hand R plug reserve",
+      "Coin cap L",
+      -65.25
+    ],
+    [
+      77.85000000000001,
+      "Hand R plug reserve",
+      "Coin cap R",
+      1.75
+    ],
+    [
+      78.16211998570232,
+      "Hand L plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      78.16211998570232,
+      "Hand R plug reserve",
+      "Carrier hub",
+      -89.75
+    ],
+    [
+      78.43434181809896,
+      "Step-down and plug reserve",
+      "Weight-shift plug reserve",
+      -19.75
+    ],
+    [
+      79.1773553793717,
+      "Upper frame rail L",
+      "15-coin stack R",
+      89.75
+    ],
+    [
+      79.1773553793717,
+      "Upper frame rail R",
+      "15-coin stack L",
+      -89.75
+    ],
+    [
+      79.62495947081723,
+      "XT60 pair",
+      "Coin cap L",
+      -7.75
+    ],
+    [
+      79.62495947081723,
+      "XT60 pair",
+      "Coin cap R",
+      7.75
+    ],
+    [
+      81.64766306641022,
+      "Battery",
+      "Coin cap L",
+      -84.25
+    ],
+    [
+      81.64766306641022,
+      "Battery",
+      "Coin cap R",
+      84.25
+    ],
+    [
+      83.98098105526027,
+      "Pitch L plug reserve",
+      "Coin cap L",
+      89.75
+    ],
+    [
+      83.98098105526027,
+      "Pitch R plug reserve",
+      "Coin cap R",
+      -89.75
+    ],
+    [
+      87.76529784173385,
+      "Hand L plug reserve",
+      "Weight-shift motor shaft",
+      12.75
+    ],
+    [
+      87.76529784173385,
+      "Hand R plug reserve",
+      "Weight-shift motor shaft",
+      -12.75
+    ],
+    [
+      89.25,
+      "XT60 pair",
+      "Weight-shift motor shaft",
+      -27.25
+    ],
+    [
+      90.59395685463767,
+      "Pitch L plug reserve",
+      "Coin cap R",
+      89.75
+    ],
+    [
+      90.59395685463767,
+      "Pitch R plug reserve",
+      "Coin cap L",
+      -89.75
+    ],
+    [
+      91.25,
+      "Battery",
+      "Weight-shift motor shaft",
+      -51.75
+    ],
+    [
+      93.41890436635903,
+      "Pitch L plug reserve",
+      "Weight-shift motor shaft",
+      89.75
+    ],
+    [
+      93.41890436635903,
+      "Pitch R plug reserve",
+      "Weight-shift motor shaft",
+      -89.75
+    ]
+  ],
+  "fixed_to_rolling_shell": [
+    [
+      3.159018784390068,
+      "Shoulder R shaft"
+    ],
+    [
+      3.9066000756549686,
+      "Hand L"
+    ],
+    [
+      3.968868934744468,
+      "Hand R"
+    ],
+    [
+      4.292127366965976,
+      "Step-down and plug reserve"
+    ],
+    [
+      4.335066924833332,
+      "Hand L plug reserve"
+    ],
+    [
+      5.809139873215448,
+      "Hand R plug reserve"
+    ],
+    [
+      5.85768123734464,
+      "Steck controller"
+    ],
+    [
+      6.182380860914994,
+      "XT60 pair"
+    ],
+    [
+      6.486796934296724,
+      "Battery"
+    ],
+    [
+      9.86007627447806,
+      "Shoulder L shaft"
+    ],
+    [
+      12.24816431578862,
+      "Shoulder L"
+    ],
+    [
+      12.24816431578862,
+      "Shoulder R"
+    ],
+    [
+      12.671420232087291,
+      "Hand R shaft"
+    ],
+    [
+      12.675408828098432,
+      "Hand L shaft"
+    ],
+    [
+      16.17794680327599,
+      "Driver board 1"
+    ],
+    [
+      16.17794680327599,
+      "Driver board 2"
+    ],
+    [
+      21.562092723318518,
+      "Upper frame rail L"
+    ],
+    [
+      21.562092723318518,
+      "Upper frame rail R"
+    ],
+    [
+      22.423159255532017,
+      "Main motor"
+    ],
+    [
+      25.072548967995306,
+      "Frame bridge rear"
+    ],
+    [
+      25.314186172123346,
+      "Pitch L plug reserve"
+    ],
+    [
+      25.482211547560457,
+      "Frame bridge front"
+    ],
+    [
+      26.6794729748536,
+      "Pitch L"
+    ],
+    [
+      26.7417418339431,
+      "Pitch R"
+    ],
+    [
+      26.78825912050546,
+      "Pitch R plug reserve"
+    ],
+    [
+      29.2220482752132,
+      "Main rear plug reserve"
+    ],
+    [
+      31.056999910216074,
+      "Pitch R shaft"
+    ],
+    [
+      31.060988506227215,
+      "Pitch L shaft"
+    ],
+    [
+      31.507408453229235,
+      "Shoulder L plug reserve"
+    ],
+    [
+      31.558391172186607,
+      "Shoulder R plug reserve"
+    ],
+    [
+      40.92562806040945,
+      "Pivot drop mount rear"
+    ],
+    [
+      41.35685326478484,
+      "Pivot drop mount front"
+    ],
+    [
+      43.570073148745045,
+      "Main shaft"
+    ],
+    [
+      60.4211798773922,
+      "Home switch L"
+    ],
+    [
+      63.357757051675556,
+      "Home switch R"
+    ],
+    [
+      75.7889959542539,
+      "Pivot bearing seat rear"
+    ],
+    [
+      76.64802821615662,
+      "Pivot shaft"
+    ],
+    [
+      77.54996646726937,
+      "Pivot bearing neck front"
+    ],
+    [
+      78.87060381341962,
+      "Pivot bearing seat front"
+    ]
+  ],
+  "static_pairs_checked": 703,
+  "static_minima": [
+    [
+      1.1999999999999993,
+      "Pitch L / Pivot shaft"
+    ],
+    [
+      1.1999999999999993,
+      "Pitch R / Pivot shaft"
+    ],
+    [
+      1.25,
+      "Pitch L / Battery"
+    ],
+    [
+      1.25,
+      "Pitch L / Pivot drop mount rear"
+    ],
+    [
+      1.25,
+      "Pitch R / Battery"
+    ],
+    [
+      1.25,
+      "Pitch R / Pivot drop mount rear"
+    ],
+    [
+      1.2500000000000007,
+      "Shoulder L / Pivot bearing seat front"
+    ],
+    [
+      1.2500000000000007,
+      "Shoulder R / Pivot bearing seat front"
+    ],
+    [
+      1.4500000000000015,
+      "Pitch L / Pivot bearing seat rear"
+    ],
+    [
+      1.4500000000000015,
+      "Pitch R / Pivot bearing seat rear"
+    ],
+    [
+      1.5,
+      "Hand L / XT60 pair"
+    ],
+    [
+      1.5,
+      "Hand R / XT60 pair"
+    ],
+    [
+      1.5,
+      "Pitch L / Hand L"
+    ],
+    [
+      1.5,
+      "Pitch R / Hand R"
+    ],
+    [
+      1.5,
+      "Shoulder L / Pivot drop mount front"
+    ]
+  ],
+  "mass_allowances": [
+    [
+      "Both symmetric shell halves (prior mass estimate)",
+      422,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "Stationary mounts and fasteners",
+      105,
+      [
+        0,
+        0,
+        -2
+      ]
+    ],
+    [
+      "Mirrored elbow output hardware",
+      200,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "Stationary harness",
+      25,
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "fixed_moment_kg_mm": [
+    0.0,
+    -8.445125000000004,
+    -11.529899999999998
+  ],
+  "moving_y_moment_kg_mm": -0.09318773239277199,
+  "moving_mass_g": 407.58363732180607,
+  "moving_moment_kg_mm": 20.443155326288956,
+  "mass_g": 3121.483637321806,
+  "neutral_com_mm": [
+    7.284154006916911e-17,
+    -2.7353379752836195,
+    -10.24290338863395
+  ],
+  "max_side_lean_deg": 54.938508768720396,
+  "endpoint_side_lean_deg": 54.938508768720396,
+  "max_lean_at_carrier_deg": 90,
+  "neutral_fore_aft_angle_deg": -14.951767077623277,
+  "steering_gravity_torque_nm": 0.20054735375089466,
+  "battery_rearward_pull_after_shell_removal": [
+    1.25,
+    "Pitch L"
+  ],
+  "verified_spatial_shell_clearance_mm": 3.0,
+  "shell_clearance_worst_witness": [
+    0.03901878439007078,
+    "Shoulder R shaft"
+  ],
+  "coins_per_side": 15,
+  "coin_mass_g": 3,
+  "coin_cage_to_motor_and_plug": [
+    3.599999999999998,
+    "Coin cage L",
+    "Weight-shift motor"
+  ],
+  "coin_to_cheek_mm": 1.2249999999999979,
+  "coin_bore_radial_gap_mm": 0.1750000000000007,
+  "coin_bore_axial_gap_mm": 0.4499999999999993,
+  "forward_performance": {
+    "peak_m_s2": 0.7929174023958866,
+    "pitch_limit_deg": 90,
+    "rolling_force_n": 0.25,
+    "gear_ratio": 3.0,
+    "gear_efficiency": 0.8,
+    "com_from_roll_axis_mm": 10.60184623864719,
+    "restoring_torque_nm": 0.32464713257711497,
+    "modeled_motor_limit_m_s2": 1.6447609601870667
+  }
+}

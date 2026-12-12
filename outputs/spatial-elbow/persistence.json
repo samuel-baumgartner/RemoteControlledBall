@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "saved_reopened_pose_deg": [
+    23,
+    40,
+    -25
+  ],
+  "members": {
+    "GArmR": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "GArmLinkR": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_fore_R": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 39.8764460274187 mm; -69.7837805479827 mm); rotation(vector(1; 0; 0); Motion.elbow_fold_r)) * placement(vector(-116 mm; -39.8764460274187 mm; 69.7837805479827 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_pin1_R": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_retainer1_R": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_pin2_R": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_clip2_R": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_clamp_R": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "GArmL": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "GArmLinkL": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_fore_L": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 39.8764460274187 mm; -69.7837805479827 mm); rotation(vector(1; 0; 0); Motion.elbow_fold_l)) * placement(vector(116 mm; -39.8764460274187 mm; 69.7837805479827 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_pin1_L": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_retainer1_L": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_pin2_L": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_clip2_L": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    },
+    "Compact_clamp_L": {
+      "persistent_expression": "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))",
+      "neutral_shape_placement_identity": true,
+      "proxy_none": true
+    }
+  }
+}

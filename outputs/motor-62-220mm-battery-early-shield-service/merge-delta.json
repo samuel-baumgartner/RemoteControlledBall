@@ -1,0 +1,377 @@
+{
+  "name": "V113-Home-XT60-Retention-Partial",
+  "base_archive": "outputs/motor-62-220mm-screwless-integrated-review/\u00d8220-V2-Left-Pitch-WS-REVIEW.FCStd",
+  "base_sha256": "aa1f9e92972990d624ec23228abcb5e47bbb32151328f145586df95d9406c985",
+  "complete_battery_service_operations": [],
+  "independent_nominal_operations": [
+    {
+      "op": "transform_world_placement",
+      "target": "V78XT60Male",
+      "operation_frame": "before moving native stock",
+      "world_translation_mm": [
+        -0.11936153726860965,
+        5.581932786537843,
+        -1.0
+      ],
+      "world_rotation_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.03489949670250114,
+        -0.9993908270190958
+      ]
+    },
+    {
+      "op": "transform_world_placement",
+      "target": "V78XT60Female",
+      "operation_frame": "before moving native stock",
+      "world_translation_mm": [
+        -0.11936153726860965,
+        5.581932786537843,
+        -1.0
+      ],
+      "world_rotation_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.03489949670250114,
+        -0.9993908270190958
+      ]
+    },
+    {
+      "op": "replace_shape_geometry",
+      "target": "V78XT60MountedDock",
+      "world_solid": "V78XT60MountedDock"
+    },
+    {
+      "op": "replace_shape_geometry",
+      "target": "V78XT60Keeper",
+      "world_solid": "V78XT60Keeper"
+    },
+    {
+      "op": "replace_shape_geometry",
+      "target": "HandLAnchorScrew001",
+      "world_solid": "HandLAnchorScrew001"
+    },
+    {
+      "op": "retire_legacy_retainer_pin",
+      "target": "V78XT60KeeperPin",
+      "replacement": [
+        "V78XT60Keeper",
+        "OutboardBridgeScrew1",
+        "OutboardBridgeScrew2"
+      ]
+    },
+    {
+      "op": "add_world_geometry",
+      "new_stable_name": "MaleBootClampCap",
+      "world_solid": "MaleBootClampCap",
+      "mount": "V78XT60MountedDock"
+    },
+    {
+      "op": "add_world_geometry",
+      "new_stable_name": "MaleBootClampScrew1",
+      "world_solid": "MaleBootClampScrew1",
+      "mount": "V78XT60MountedDock"
+    },
+    {
+      "op": "add_world_geometry",
+      "new_stable_name": "MaleBootClampScrew2",
+      "world_solid": "MaleBootClampScrew2",
+      "mount": "V78XT60MountedDock"
+    },
+    {
+      "op": "add_world_geometry",
+      "new_stable_name": "OutboardBridgeScrew1",
+      "world_solid": "OutboardBridgeScrew1",
+      "mount": "V78XT60MountedDock"
+    },
+    {
+      "op": "add_world_geometry",
+      "new_stable_name": "OutboardBridgeScrew2",
+      "world_solid": "OutboardBridgeScrew2",
+      "mount": "V78XT60MountedDock"
+    }
+  ],
+  "separate_removable_tool": {
+    "name": "Home-XT60-Opposed-Jaw-Fixture",
+    "location": "sibling motor-62-220mm-xt60-home-harness",
+    "geometry": "Home-XT60-Fixture.brep",
+    "solid_index_map": "fixture-map.json",
+    "stock_contact_mm2_per_jaw": 9.0,
+    "guide_travel_mm": 12.0
+  },
+  "nominal_hardware_geometry": "V113-Home-Retention-Partial.brep",
+  "nominal_hardware_geometry_sha256": "74dab6adff4f9e580e874e0ea010a652735783a27c5dd0f015d6a37dc9b293d1",
+  "stable_named_sources": {
+    "BatteryStock": {
+      "id": 896,
+      "payload": "BatteryStock.Shape.brp",
+      "payload_sha256": "0b87a875108c8eacdad7254300c888dfe25b032e916b63e6a489fd674de8bdf8",
+      "original_local_placement": {
+        "Px": "-37.5000000000000071",
+        "Py": "15.0000000000000036",
+        "Pz": "-54.2500000000000071",
+        "Q0": "0.5000000000000000",
+        "Q1": "-0.5000000000000000",
+        "Q2": "0.5000000000000000",
+        "Q3": "-0.5000000000000002",
+        "A": "4.1887902047863914",
+        "Ox": "0.5773502691896258",
+        "Oy": "-0.5773502691896258",
+        "Oz": "0.5773502691896258"
+      }
+    },
+    "CNCShield1OpenTray": {
+      "id": 870,
+      "payload": "CNCShield1OpenTray.Shape.brp",
+      "payload_sha256": "60e3d39ddc0d4c14b871108d6ee3a12185e85a7159daec511dd4091440b1e24a",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "CNCShield1Stock": {
+      "id": 869,
+      "payload": "CNCShield1Stock.Shape.brp",
+      "payload_sha256": "9d64a9bdb75675477e6e99b30f0d7d80f3a013535a746cd92262df6e29be5183",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "-10.8187337521541664",
+        "Pz": "-3.7476659402887051",
+        "Q0": "0.9238795325112867",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "0.3826834323650898",
+        "A": "2.3561944901923448",
+        "Ox": "1.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "0.0000000000000000"
+      }
+    },
+    "ConnectedTrialFrame": {
+      "id": 753,
+      "payload": "ConnectedTrialFrame.Shape.brp",
+      "payload_sha256": "367129aa9d2888ce932783b3fb219fead8ba00e2aacc527ad1ee04375f6596bd",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "HandLAnchorScrew001": {
+      "id": 1040,
+      "payload": "HandLAnchorScrew001.Shape.brp",
+      "payload_sha256": "f779df9a9942101083d67c169a03e2a6fda1739b9d3fc05c5d27fb20395b1d34",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "HandLPart010": {
+      "id": 956,
+      "payload": "HandLPart010.Shape.brp",
+      "payload_sha256": "e5e108ac9f3338581a290cb6a9e3b4d29db37afac1ba2ededa087ef86c170a75",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "InstalledV79V78BatterySaddle": {
+      "id": 1090,
+      "payload": "InstalledV79V78BatterySaddle.Shape.brp",
+      "payload_sha256": "1f467fcbccfca7defe750bec4a13f64521f870a0d3d8991e78b41d6a73b8cfce",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "StepdownStock": {
+      "id": 905,
+      "payload": "StepdownStock.Shape.brp",
+      "payload_sha256": "2cb0403504089fa46b4b27a732cc15899a6349d8c2d7b4cef0b792f7adf3582d",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "67.0000000000000000",
+        "Pz": "38.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "V78XT60DockScrew1": {
+      "id": 1102,
+      "payload": "V78XT60DockScrew1.Shape.brp",
+      "payload_sha256": "6ba49238aaa2b80250209bdc224ae0f04a40f59ba16eb7a5f632e87c9a2744a2",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "V78XT60DockScrew2": {
+      "id": 1103,
+      "payload": "V78XT60DockScrew2.Shape.brp",
+      "payload_sha256": "9d43f7905f053d0556a5ffcb80937ff6bfc0aeac1aaf72749fa70685a81beef6",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "V78XT60Female": {
+      "id": 1097,
+      "payload": "V78XT60Female.Shape.brp",
+      "payload_sha256": "f804aec8777786d91a7eac8b91e091dbfb454844520c4d29fde25989a9642c3a",
+      "original_local_placement": {
+        "Px": "-116.9999999999999289",
+        "Py": "15.0000000000000018",
+        "Pz": "-103.4999999999999432",
+        "Q0": "0.5000000000000000",
+        "Q1": "-0.5000000000000000",
+        "Q2": "-0.5000000000000000",
+        "Q3": "-0.5000000000000002",
+        "A": "4.1887902047863914",
+        "Ox": "0.5773502691896258",
+        "Oy": "-0.5773502691896258",
+        "Oz": "-0.5773502691896258"
+      }
+    },
+    "V78XT60Keeper": {
+      "id": 1099,
+      "payload": "V78XT60Keeper.Shape.brp",
+      "payload_sha256": "6078871e1bbfecdac4836fb7f4acb5234683c3848e766c4fe8142948f3c9cdce",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    },
+    "V78XT60KeeperPin": {
+      "id": 1100,
+      "payload": "V78XT60KeeperPin.Shape.brp",
+      "payload_sha256": "09ed6b097bc9a069599a9d04ee0fb270a884a1f19cefaca6726d7216c236fe13",
+      "original_local_placement": {
+        "Px": "-48.9999999999999858",
+        "Py": "0.0000000000000210",
+        "Pz": "-67.4999999999999716",
+        "Q0": "0.5000000000000000",
+        "Q1": "-0.5000000000000000",
+        "Q2": "-0.5000000000000000",
+        "Q3": "-0.5000000000000002",
+        "A": "4.1887902047863914",
+        "Ox": "0.5773502691896258",
+        "Oy": "-0.5773502691896258",
+        "Oz": "-0.5773502691896258"
+      }
+    },
+    "V78XT60Male": {
+      "id": 1098,
+      "payload": "V78XT60Male.Shape.brp",
+      "payload_sha256": "ca698519cd2d6ce186823807c2c2908147da6ec01cb5e12d637ba06d56ecf176",
+      "original_local_placement": {
+        "Px": "-116.9999999999999289",
+        "Py": "15.0000000000000018",
+        "Pz": "-103.4999999999999432",
+        "Q0": "0.5000000000000000",
+        "Q1": "-0.5000000000000000",
+        "Q2": "-0.5000000000000000",
+        "Q3": "-0.5000000000000002",
+        "A": "4.1887902047863914",
+        "Ox": "0.5773502691896258",
+        "Oy": "-0.5773502691896258",
+        "Oz": "-0.5773502691896258"
+      }
+    },
+    "V78XT60MountedDock": {
+      "id": 1101,
+      "payload": "V78XT60MountedDock.Shape.brp",
+      "payload_sha256": "0c32057eb60f16a7eeda75fc98b64343523ffb77a2a52d6fc2c75fd03c2bc03b",
+      "original_local_placement": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      }
+    }
+  },
+  "operation_limit": "Apply only as an isolated nominal retention package. Complete wiring, physical qualification and integration remain open."
+}

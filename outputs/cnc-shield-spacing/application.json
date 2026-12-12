@@ -1,0 +1,56 @@
+{
+  "already_applied": false,
+  "spec": "cnc-independent-clips-v1",
+  "unrelated_properties_and_brep_preserved": true,
+  "preexisting_objects_checked": 431,
+  "allowed_changes": [
+    [
+      "GCncShield1",
+      "Placement"
+    ],
+    [
+      "GCncShield2",
+      "Placement"
+    ],
+    [
+      "PendulumFrame",
+      "Shape"
+    ]
+  ],
+  "frame_added_mm3": 16232.467871420964,
+  "frame_removed_mm3": 7068.901283024705,
+  "frame_delta_outside_explicit_domains_mm3": [
+    0.0,
+    0.0
+  ],
+  "frame_solids": 1,
+  "frame_valid": true,
+  "shield_sizes_mm": [
+    [
+      69,
+      54,
+      9.8
+    ],
+    [
+      69,
+      54,
+      9.8
+    ]
+  ],
+  "component_clearance_reservation_mm": [
+    12,
+    10
+  ],
+  "release_travel_mm": 1.6,
+  "hook_overlap_mm": 0.6,
+  "hook_vertical_gap_mm": 1.1,
+  "cantilever_mm": [
+    20,
+    1.2,
+    2.2
+  ],
+  "input": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/spatial-elbow-cord/Ball_v8_spatial_elbows.FCStd",
+  "input_sha256": "98461adc73ad4b3c4d96def1e0e856d584cb8aa9faa17cb5aaab95cdc033624f",
+  "output": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/cnc-shield-spacing/Ball_v8_cnc_shields_candidate.FCStd",
+  "output_sha256": "13fb0965d904e1089c2e5e0ec5e759fbf060d782a2ef4188f370036c88dd0adc"
+}

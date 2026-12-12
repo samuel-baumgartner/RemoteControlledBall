@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "failures": [],
+  "pairs": 10,
+  "bounds": {
+    "mount-domain-1": {
+      "xmin": -37.7,
+      "xmax": 37.7,
+      "max_yz_radius_mm": 71.00767564144034
+    },
+    "mount-domain-2": {
+      "xmin": -28.800000000000008,
+      "xmax": 28.800000000000008,
+      "max_yz_radius_mm": 83.67998565965462
+    },
+    "mount-domain-3": {
+      "xmin": 15.5,
+      "xmax": 18.5,
+      "max_yz_radius_mm": 92.12513229298506
+    },
+    "shield1": {
+      "xmin": -34.5,
+      "xmax": 34.5,
+      "max_yz_radius_mm": 72.97835295483175
+    },
+    "shield2": {
+      "xmin": -27.000000000000007,
+      "xmax": 27.000000000000007,
+      "max_yz_radius_mm": 80.5610948287075
+    }
+  },
+  "scope": "Conservative complete 360-degree origin-X rotation cylinders enclosing unchanged shield cuboids and all added polyhedral mount material, tested against actual shell solids including internal collars and gear. Max YZ norm over a polyhedron is bounded by its vertices."
+}

@@ -1,0 +1,55 @@
+"""Reload an externally validated canonical CAD; keep previous live document as a backup."""
+from pathlib import Path
+from datetime import datetime, timezone
+import hashlib
+import json
+import traceback
+import FreeCAD as App
+import FreeCADGui as Gui
+
+ROOT = Path('/home/cybersaemi/projects/RemoteControlledBall')
+OUT = ROOT / 'outputs/spatial-elbow-compact-review'
+MODEL = ROOT / 'Ball_v8_spatial_elbows_connected.FCStd'
+report = {'passed': False}
+try:
+    request = json.loads((OUT / 'reload-request.json').read_text())
+    actual = hashlib.sha256(MODEL.read_bytes()).hexdigest()
+    assert actual == request['expected_sha256'], 'Canonical file changed since validation'
+    old_docs = [d for d in App.listDocuments().values() if Path(d.FileName or '/').resolve() == MODEL]
+    previous, camera = [], None
+    for doc in old_docs:
+        try:
+            camera = Gui.getDocument(doc.Name).activeView().getCamera()
+        except Exception:
+            pass
+        folder = OUT / 'view-backups'
+        folder.mkdir(exist_ok=True)
+        stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+        backup = folder / ('previous-live-' + stamp + '.FCStd')
+        original_label = doc.Label
+        # Save to a new path and keep the document open, preserving its undo history.
+        doc.saveAs(str(backup))
+        doc.Label = original_label + ' (previous view backup)'
+        previous.append({'backup': str(backup), 'document': doc.Name})
+    doc = App.openDocument(str(MODEL))
+    App.setActiveDocument(doc.Name)
+    source = ROOT / 'CAD/macros/compact_elbow_sliders.FCMacro'
+    namespace = {'__file__': str(source), '__name__': 'compact_canonical_reload'}
+    exec(compile(source.read_text(), str(source), 'exec'), namespace)
+    panel = namespace['show_panel'](doc)
+    view = Gui.getDocument(doc.Name).activeView()
+    if camera is not None:
+        view.setCamera(camera)
+    else:
+        view.viewAxonometric()
+        view.fitAll()
+    view.redraw()
+    Gui.updateGui()
+    report.update(passed=True, document=doc.FileName, sha256=actual,
+                  previous_live_documents=previous, camera_preserved=camera is not None,
+                  sliders=list(panel.sliders), panel_visible=panel.isVisible(),
+                  shield_delta_present=doc.getObject('CncShieldDelta') is not None)
+except Exception:
+    report['error'] = traceback.format_exc()
+finally:
+    (OUT / 'canonical-reload.json').write_text(json.dumps(report, indent=2) + '\n')

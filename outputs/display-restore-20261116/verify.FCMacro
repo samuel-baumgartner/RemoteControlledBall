@@ -1,0 +1,80 @@
+import FreeCAD as App, FreeCADGui as Gui
+import json,hashlib,zipfile,traceback,xml.etree.ElementTree as ET
+from pathlib import Path
+from PySide import QtCore,QtWidgets
+OUT=Path('/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/display-restore-20261116')
+INPUT=OUT/'Ball_v8_spatial_elbows_connected.FCStd'
+EXPECTED='0ce5d22c8489f3e093b994b035df2f04b8089286adf97d133623cc6206b36e9c'
+report={'passed':False,'input':str(INPUT),'sha256_before':hashlib.sha256(INPUT.read_bytes()).hexdigest(),'renderer':json.loads((OUT/'renderer.json').read_text()),'checks':{},'camera_modified':False,'fitAll_called':False,'explicit_recompute_called':False,'save_called':False}
+doc=None
+try:
+    assert report['sha256_before']==EXPECTED
+    with zipfile.ZipFile(INPUT) as z: root=ET.fromstring(z.read('GuiDocument.xml'))
+    saved={v.get('name'):v for v in root.findall('./ViewProviderData/ViewProvider')}
+    doc=App.openDocument(str(INPUT))
+    Gui.getMainWindow().resize(1400,1000)
+    for i in range(20): Gui.updateGui(); QtWidgets.QApplication.processEvents()
+    view=Gui.activeDocument().activeView()
+    report['camera_saved']=root.find('Camera').get('settings')
+    report['camera_loaded']=view.getCamera()
+    report['freecad_version']=App.Version()
+    def colors(vo):
+        if 'ShapeAppearance' in vo.PropertiesList:
+            return [list(map(float,m.DiffuseColor[:3])) for m in vo.ShapeAppearance]
+        if 'ShapeMaterial' in vo.PropertiesList: return [list(map(float,vo.ShapeMaterial.DiffuseColor[:3]))]
+        return []
+    objects={}
+    for obj in doc.Objects:
+        vo=obj.ViewObject
+        if vo is None: continue
+        objects[obj.Name]={'label':obj.Label,'visibility':bool(vo.Visibility),'material_diffuse_colors':colors(vo),'transparency':int(vo.Transparency) if 'Transparency' in vo.PropertiesList else None}
+    report['objects']=objects
+    report['view_object_count']=len(objects)
+    report['saved_view_object_count']=len(saved)
+    report['saved_declared_view_object_count']=int(root.find('ViewProviderData').get('Count'))
+    checks=report['checks']
+    checks['all_view_objects_restored']=set(objects)==set(saved) and len(objects)==report['saved_declared_view_object_count']
+    distinct=sorted({tuple(round(x,4) for x in c) for o in objects.values() if o['visibility'] for c in o['material_diffuse_colors']})
+    report['distinct_visible_material_colors']=distinct
+    report['distinct_visible_material_color_count']=len(distinct)
+    checks['at_least_six_visible_material_colors']=len(distinct)>=6
+    report['shells']={n:objects[n] for n in ['ShellRightJ','ShellLeftJ']}
+    checks['shells_visible_transparency_85']=all(o['visibility'] and o['transparency']==85 for o in report['shells'].values())
+    checks['arm_colors_distinct']=bool(objects['GArmR']['material_diffuse_colors']) and objects['GArmR']['material_diffuse_colors']!=objects['GArmLinkL']['material_diffuse_colors']
+    wheel=objects['Cord_axis_m_wheel_R']; fold=objects['Cord_fold_m_moving_R']
+    checks['axis_wheel_visible_colored']=wheel['visibility'] and any(max(c)-min(c)>0.1 for c in wheel['material_diffuse_colors'])
+    checks['fold_moving_visible_red']=fold['visibility'] and bool(fold['material_diffuse_colors']) and all(c[0]>0.5 and c[0]>c[1]*1.5 and c[0]>c[2]*1.5 for c in fold['material_diffuse_colors'])
+    hidden=[]; mismatches=[]
+    for name,v in saved.items():
+        e=v.find("./Properties/Property[@name='Visibility']/Bool")
+        if e is not None:
+            expected=e.get('value')=='true'
+            if not expected: hidden.append(name)
+            if name not in objects or objects[name]['visibility']!=expected: mismatches.append(name)
+    report['saved_hidden_objects']=hidden
+    report['visibility_mismatches']=mismatches
+    checks['all_saved_visibility_restored']=not mismatches
+    checks['hidden_helpers_stay_hidden']=all(n in objects and not objects[n]['visibility'] for n in hidden)
+    cnc=doc.getObject('CncShieldDelta'); vp=saved['CncShieldDelta']; props={}
+    for prop in vp.findall('./Properties/Property'):
+        name=prop.get('name'); val=getattr(cnc.ViewObject,name); child=prop[0]; wanted=child.get('value')
+        if child.tag=='Bool': ok=bool(val)==(wanted=='true')
+        elif prop.get('type')=='App::PropertyEnumeration': ok=cnc.ViewObject.getEnumerationsOfProperty(name).index(str(val))==int(wanted)
+        else: ok=str(val)==wanted
+        props[name]={'saved':wanted,'restored':str(val),'matches':ok}
+    report['CncShieldDelta_metadata']=props
+    checks['CncShieldDelta_metadata_restored']=all(v['matches'] for v in props.values())
+    view.saveImage(str(OUT/'overview.png'),1400,1000,'Current')
+    report['screenshot']=str(OUT/'overview.png')
+    report['camera_after_capture']=view.getCamera()
+    checks['camera_unchanged_during_capture']=report['camera_loaded']==report['camera_after_capture']
+    report['sha256_after']=hashlib.sha256(INPUT.read_bytes()).hexdigest()
+    checks['input_sha256_unchanged']=report['sha256_after']==EXPECTED
+    report['passed']=all(checks.values())
+    assert report['passed'],str(checks)
+except Exception:
+    report['error']=traceback.format_exc()
+finally:
+    (OUT/'verification.json').write_text(json.dumps(report,indent=2))
+    if doc is not None: App.closeDocument(doc.Name)
+    QtCore.QTimer.singleShot(0,QtWidgets.QApplication.instance().quit)

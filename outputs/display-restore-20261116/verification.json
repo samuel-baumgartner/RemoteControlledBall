@@ -1,0 +1,7709 @@
+{
+  "passed": false,
+  "input": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/display-restore-20261116/Ball_v8_spatial_elbows_connected.FCStd",
+  "sha256_before": "0ce5d22c8489f3e093b994b035df2f04b8089286adf97d133623cc6206b36e9c",
+  "renderer": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+    "version": "4.6 (Compatibility Profile) Mesa 26.1.6-1pop0~1787580452~24.04~a5619ea",
+    "display": ":106",
+    "software": true,
+    "hardware": "AMD Radeon RX 580; amdgpu; /dev/dri/renderD128",
+    "scope": "Appearance verification only; no GPU performance claim"
+  },
+  "checks": {
+    "all_view_objects_restored": true,
+    "at_least_six_visible_material_colors": true,
+    "shells_visible_transparency_85": true,
+    "arm_colors_distinct": true,
+    "axis_wheel_visible_colored": true,
+    "fold_moving_visible_red": true,
+    "all_saved_visibility_restored": false,
+    "hidden_helpers_stay_hidden": false,
+    "CncShieldDelta_metadata_restored": false,
+    "camera_unchanged_during_capture": true,
+    "input_sha256_unchanged": true
+  },
+  "camera_modified": false,
+  "fitAll_called": false,
+  "explicit_recompute_called": false,
+  "save_called": false,
+  "camera_saved": "OrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 126.57737 -126.5773 100.37221\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 3.4761348\n  farDistance 435.43216\n  aspectRatio 1\n  focalDistance 219.23834\n  height 438.47668\n\n}\n",
+  "camera_loaded": "#Inventor V2.1 ascii\n\n\nOrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 126.57737 -126.5773 100.37221\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 3.47615\n  farDistance 435.43216\n  aspectRatio 1\n  focalDistance 219.23834\n  height 438.47668\n\n}\n",
+  "freecad_version": [
+    "1",
+    "1",
+    "4",
+    "20260928 (Git shallow)",
+    "Unknown",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 4fd3bf320)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "objects": {
+    "Params": {
+      "label": "Params",
+      "visibility": false,
+      "material_diffuse_colors": [],
+      "transparency": null
+    },
+    "ShellAssembly": {
+      "label": "Shell + internal gear (rotates with Params.shell_angle)",
+      "visibility": true,
+      "material_diffuse_colors": [],
+      "transparency": null
+    },
+    "Origin": {
+      "label": "Origin",
+      "visibility": false,
+      "material_diffuse_colors": [],
+      "transparency": null
+    },
+    "X_Axis": {
+      "label": "X-axis",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Y_Axis": {
+      "label": "Y-axis",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.800000011920929,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Z_Axis": {
+      "label": "Z-axis",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.20000000298023224,
+          0.800000011920929
+        ]
+      ],
+      "transparency": 0
+    },
+    "XY_Plane": {
+      "label": "XY-plane",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.20000000298023224,
+          0.800000011920929
+        ]
+      ],
+      "transparency": 0
+    },
+    "XZ_Plane": {
+      "label": "XZ-plane",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.800000011920929,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "YZ_Plane": {
+      "label": "YZ-plane",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Origin001": {
+      "label": "Origin001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.19607843458652496,
+          0.5882353186607361,
+          0.9803921580314636
+        ]
+      ],
+      "transparency": 0
+    },
+    "ShellOuter": {
+      "label": "Shell outer",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "ShellInner": {
+      "label": "Shell inner",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "RingBlank": {
+      "label": "Internal gear blank",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingTrim": {
+      "label": "Internal gear trim sphere",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingRim": {
+      "label": "Internal gear rim",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingProfile": {
+      "label": "Internal gear profile",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingHole": {
+      "label": "Internal gear tooth space",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingGear": {
+      "label": "Internal gear (printed with shell)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingBlankR": {
+      "label": "Bearing housing blank right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingTrimR": {
+      "label": "Housing trim right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingR": {
+      "label": "Bearing housing right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SeatR": {
+      "label": "Bearing seat right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PoleHoleR": {
+      "label": "Pole hole right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "BearingOuterR": {
+      "label": "Pole bearing right outer",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "BearingInnerR": {
+      "label": "Pole bearing right bore",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PoleBearingR": {
+      "label": "Right 6802, 15 x 24 x 5, in the printed V2 seat",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.7019608020782471,
+          0.7019608020782471,
+          0.7019608020782471
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingBlankL": {
+      "label": "Bearing housing blank left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingTrimL": {
+      "label": "Housing trim left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingL": {
+      "label": "Bearing housing left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SeatL": {
+      "label": "Bearing seat left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PoleHoleL": {
+      "label": "Pole hole left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "BearingOuterL": {
+      "label": "Pole bearing left outer",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "BearingInnerL": {
+      "label": "Pole bearing left bore",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PoleBearingL": {
+      "label": "Left 6802, 15 x 24 x 5, in the printed V2 seat",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.7019608020782471,
+          0.7019608020782471,
+          0.7019608020782471
+        ]
+      ],
+      "transparency": 0
+    },
+    "ShellBody": {
+      "label": "Shell body",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "ShellAll0": {
+      "label": "Shell with housings and gear",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "ShellHoles": {
+      "label": "Shell holes and seats",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "Shell": {
+      "label": "Shell complete",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "HalfBoxR": {
+      "label": "Half box right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HalfBoxL": {
+      "label": "Half box left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "ShellRight": {
+      "label": "Shell right half (with internal gear)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "ShellLeft": {
+      "label": "Shell left half",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "Pendulum": {
+      "label": "Pendulum (hangs; carries ALL motors, battery, electronics)",
+      "visibility": true,
+      "material_diffuse_colors": [],
+      "transparency": null
+    },
+    "Origin002": {
+      "label": "Origin004",
+      "visibility": false,
+      "material_diffuse_colors": [],
+      "transparency": null
+    },
+    "X_Axis001": {
+      "label": "X-axis001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Y_Axis001": {
+      "label": "Y-axis001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.800000011920929,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Z_Axis001": {
+      "label": "Z-axis001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.20000000298023224,
+          0.800000011920929
+        ]
+      ],
+      "transparency": 0
+    },
+    "XY_Plane001": {
+      "label": "XY-plane001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.20000000298023224,
+          0.800000011920929
+        ]
+      ],
+      "transparency": 0
+    },
+    "XZ_Plane001": {
+      "label": "XZ-plane001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.800000011920929,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "YZ_Plane001": {
+      "label": "YZ-plane001",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Origin003": {
+      "label": "Origin003",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.19607843458652496,
+          0.5882353186607361,
+          0.9803921580314636
+        ]
+      ],
+      "transparency": 0
+    },
+    "Spine": {
+      "label": "Spine",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SpineFlareR": {
+      "label": "Spine flare right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SpineFlareL": {
+      "label": "Spine flare left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HolderCylR": {
+      "label": "Side holder right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PocketR": {
+      "label": "Side motor pocket right (open front)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "ConnSlitR": {
+      "label": "Side connector slit right (full length, on top)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingSweepR": {
+      "label": "Keep-out bearing housing right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapDiscR": {
+      "label": "Cap disc right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapTrimR": {
+      "label": "Cap trim right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapKeepR": {
+      "label": "Cap keep-out right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapDiscTrimR": {
+      "label": "Cap disc trimmed right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapDiscCutR": {
+      "label": "Cap disc keep-out right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapFlareR": {
+      "label": "Cap flare right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "AxleR": {
+      "label": "Axle tube right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapRecessR": {
+      "label": "Cap boss recess right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapBoreR": {
+      "label": "Cap shaft bore right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapBodyR": {
+      "label": "Cap body right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapHolesR": {
+      "label": "Cap holes right",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapR": {
+      "label": "Right cap: two broad long integral outside-release catches",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "HolderCylL": {
+      "label": "Side holder left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PocketL": {
+      "label": "Side motor pocket left (open front)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "ConnSlitL": {
+      "label": "Side connector slit left (full length, on top)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "HousingSweepL": {
+      "label": "Keep-out bearing housing left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapDiscL": {
+      "label": "Cap disc left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapTrimL": {
+      "label": "Cap trim left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapKeepL": {
+      "label": "Cap keep-out left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapDiscTrimL": {
+      "label": "Cap disc trimmed left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapDiscCutL": {
+      "label": "Cap disc keep-out left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapFlareL": {
+      "label": "Cap flare left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "AxleL": {
+      "label": "Axle tube left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapRecessL": {
+      "label": "Cap boss recess left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapBoreL": {
+      "label": "Cap shaft bore left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapBodyL": {
+      "label": "Cap body left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapHolesL": {
+      "label": "Cap holes left",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.24705882370471954,
+          0.4000000059604645,
+          0.4000000059604645
+        ]
+      ],
+      "transparency": 0
+    },
+    "CapL": {
+      "label": "Left cap: two broad long integral outside-release catches",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainHolderBox": {
+      "label": "Main motor holder",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainSlot": {
+      "label": "Main motor slot (open to -Y)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainUSlot": {
+      "label": "Main motor shaft U-slot (open to -Y)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainBossHole": {
+      "label": "Main motor boss hole",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainGearPass": {
+      "label": "Main gear sleeve clearance",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingSweepOuter": {
+      "label": "Ring sweep outer",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingSweepInner": {
+      "label": "Ring sweep inner",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingSweep": {
+      "label": "Keep-out internal gear",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PendulumBallSpace": {
+      "label": "Inner ball space (pendulum)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PendulumSolids": {
+      "label": "Pendulum solids",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRBody": {
+      "label": "Stepper motor right (arm) body",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRBoss": {
+      "label": "Stepper motor right (arm) boss",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRShaft": {
+      "label": "Stepper motor right (arm) shaft",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRConn": {
+      "label": "Stepper motor right (arm) connector",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorR": {
+      "label": "Stepper motor right (arm, connector up)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLBody": {
+      "label": "Stepper motor left (arm) body",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLBoss": {
+      "label": "Stepper motor left (arm) boss",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLShaft": {
+      "label": "Stepper motor left (arm) shaft",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLConn": {
+      "label": "Stepper motor left (arm) connector",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorL": {
+      "label": "Stepper motor left (arm, connector up)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotorBody": {
+      "label": "Stepper motor main body",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotorBoss": {
+      "label": "Stepper motor main boss",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotorShaft": {
+      "label": "Stepper motor main shaft",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotorConn": {
+      "label": "Stepper motor main connector",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotor": {
+      "label": "Stepper motor main",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PinionProfile": {
+      "label": "Main gear profile",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PinionTeeth": {
+      "label": "Main gear teeth",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GearSleeve": {
+      "label": "Main gear sleeve",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainGearBody": {
+      "label": "Main gear body",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainGear": {
+      "label": "Main pinion: unchanged user-tested stock stepper press fit",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.10196078568696976,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotorBody": {
+      "label": "Stepper motor weight shift body",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotorBoss": {
+      "label": "Stepper motor weight shift boss",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotorShaft": {
+      "label": "Stepper motor weight shift shaft",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotorConn": {
+      "label": "Stepper motor weight shift connector",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotor": {
+      "label": "Stepper motor weight shift (on the axle, carries the arm)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CaseCut": {
+      "label": "ArmCut",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "Travel0": {
+      "label": "ArmTrimSphere",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "Travel1": {
+      "label": "ArmBallSphere",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "Battery": {
+      "label": "Battery (fixed, flat in the bay)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.7019608020782471,
+          0.3019607961177826
+        ]
+      ],
+      "transparency": 0
+    },
+    "GBayonetSlotsR": {
+      "label": "Cap clip groove right (holder end)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GBayonetSlotsL": {
+      "label": "Cap clip groove left (holder end)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapLugsR": {
+      "label": "Cap clip skirt right (snap arms + key tab)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapLugsL": {
+      "label": "Cap clip skirt left (snap arms + key tab)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GMainLatchCuts": {
+      "label": "Main motor latch slits + connector slit",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GMainLatchHooks": {
+      "label": "Main latch hooks + battery snap",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GWebMain": {
+      "label": "Web spine to main holder",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GWebSled": {
+      "label": "BatteryBayWeb",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSledBlock": {
+      "label": "WSMotorPocket",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSledChannel": {
+      "label": "FrameKeepOuts",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GElectronicsTrays": {
+      "label": "Electronics stands (groove + snap) and ESP8266 mount",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCaseOuter": {
+      "label": "ArmOuter",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GRack": {
+      "label": "BatteryBay + BackTube",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCaseCavity": {
+      "label": "ArmCavity",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GMainBore": {
+      "label": "Main gear bore (5 mm shaft)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GBoard_steck": {
+      "label": "NodeMCU ESP8266 \u2014 seated in printed corner rests and snap fingers",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9490196108818054,
+          0.9490196108818054,
+          0.9490196108818054
+        ]
+      ],
+      "transparency": 0
+    },
+    "GBoard_stepdown": {
+      "label": "Step Down",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.05098039284348488,
+          0.20000000298023224,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "GFree_cnc": {
+      "label": "CNC Shield free space (cnc_free)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "GFree_steck": {
+      "label": "ESP8266 free space (pins + Dupont housings)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "GFree_stepdown": {
+      "label": "Step Down free space (stepdown_free)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "PinionProfileFace": {
+      "label": "PinionProfileFace",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "PinionProfileBL": {
+      "label": "PinionProfileBL",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingProfileFace": {
+      "label": "RingProfileFace",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "RingProfileBL": {
+      "label": "RingProfileBL",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSGearProfile": {
+      "label": "ArmCouplerProfile",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSGearProfileFace": {
+      "label": "WSGearProfileFace",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSGearProfileBL": {
+      "label": "WSGearProfileBL",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSGearTeeth": {
+      "label": "ArmCouplerTeeth",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GWSHub": {
+      "label": "ArmCouplerFlange",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSGearBody": {
+      "label": "ArmCouplerBody",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GWSBore": {
+      "label": "ArmCouplerBore",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSGearPrint": {
+      "label": "WS pinion: unchanged stock stepper D press fit",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.8509804010391235,
+          0.6000000238418579,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GPinionPass": {
+      "label": "Main pinion clearance",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GJointSweep": {
+      "label": "Keep-out shell joint collar",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSideExtR": {
+      "label": "Right shoulder stub, 14.9 mm OD, 6.2 mm bore. The arm clamps on this.",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9490196108818054,
+          0.5490196347236633,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GExtPocketR": {
+      "label": "Cap cutter R (flange pocket + arm keep-out)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSideExtL": {
+      "label": "Left shoulder stub, 14.9 mm OD, 6.2 mm bore. The arm clamps on this.",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9490196108818054,
+          0.5490196347236633,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GExtPocketL": {
+      "label": "Cap cutter L (flange pocket + arm keep-out)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GJointCollar": {
+      "label": "Shell joint collar (right half)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GJointLugs": {
+      "label": "Shell joint lugs (left half)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GJointBore": {
+      "label": "Shell joint bore (left half)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "ShellRightJ": {
+      "label": "Shell right half (internal gear + twist collar)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 85
+    },
+    "ShellLeftBored": {
+      "label": "Shell left bored",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 80
+    },
+    "ShellLeftJ": {
+      "label": "Shell left half (twist lugs)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 85
+    },
+    "GArmR": {
+      "label": "R spatial arm",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmL": {
+      "label": "L spatial arm",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.6509804129600525,
+          0.7607843279838562
+        ]
+      ],
+      "transparency": 0
+    },
+    "GEndstopCuts": {
+      "label": "WSConnectorSlot",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GStriker": {
+      "label": "BackTubePlug",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.4470588266849518,
+          0.4745098054409027,
+          0.501960813999176
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchA": {
+      "label": "End-stop switch +x (6x6 tact)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.13725490868091583,
+          0.13725490868091583,
+          0.14901961386203766
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchB": {
+      "label": "End-stop switch -x (6x6 tact)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.13725490868091583,
+          0.13725490868091583,
+          0.14901961386203766
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCableRibs": {
+      "label": "Three enclosed U housings. The thick leg holds 1 m of stepper cable",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchHolderA": {
+      "label": "unused_SwitchHolderA",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchHolderB": {
+      "label": "unused_SwitchHolderB",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotorShaftFlat": {
+      "label": "Main motor shaft D-flat cutter",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "MainMotorShaftD": {
+      "label": "Main motor shaft (D-cut)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRShaftFlat": {
+      "label": "Side motor R shaft D-flat cutter",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRShaftD": {
+      "label": "Side motor R shaft (D-cut)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLShaftFlat": {
+      "label": "Side motor L shaft D-flat cutter",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLShaftD": {
+      "label": "Side motor L shaft (D-cut)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotorShaftFlat": {
+      "label": "Weight-shift motor shaft D-flat cutter",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "WSMotorShaftD": {
+      "label": "Weight-shift motor shaft (D-cut)",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCoins": {
+      "label": "32lower moving10Rp coins",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.7843137383460999,
+          0.7843137383460999,
+          0.8039215803146362
+        ]
+      ],
+      "transparency": 0
+    },
+    "GXT60": {
+      "label": "XT60 battery plug pair (beside the bay)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7843137383460999,
+          0.0
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmPlateR": {
+      "label": "Fixed sun with integral2mm axial release fingers",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmPlateL": {
+      "label": "unused_ArmPlateL",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmGearR": {
+      "label": "ArmGearR",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.10196078568696976,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmGearL": {
+      "label": "ArmGearL",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.10196078568696976,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmPinionR": {
+      "label": "Right side pinion: unchanged stock stepper D press fit",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.10196078568696976,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmPinionL": {
+      "label": "Left side pinion: unchanged stock stepper D press fit",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.10196078568696976,
+          0.10196078568696976
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmSaddle": {
+      "label": "ArmSaddle",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmDriveCut": {
+      "label": "ArmDriveCut",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmLidR": {
+      "label": "Right motor lid; pinion retained by unchanged D press fit",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmLidL": {
+      "label": "Left motor lid; pinion retained by unchanged D press fit",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorRBodyChamfer": {
+      "label": "SideMotorRBodyChamfer",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "SideMotorLBodyChamfer": {
+      "label": "SideMotorLBodyChamfer",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "CncEdgeRelief": {
+      "label": "CncEdgeRelief",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GPoleAdapterR": {
+      "label": "Right adapter removed; the 6802 sits in the shell seat",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.45098039507865906,
+          0.7019608020782471,
+          0.9490196108818054
+        ]
+      ],
+      "transparency": 0
+    },
+    "GPoleAdapterL": {
+      "label": "Left adapter removed; the 6802 sits in the shell seat",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.45098039507865906,
+          0.7019608020782471,
+          0.9490196108818054
+        ]
+      ],
+      "transparency": 0
+    },
+    "GAxleClampR": {
+      "label": "Thick clamp on the right arm neck",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GAxleClampL": {
+      "label": "Thick clamp on the left arm neck",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "Motion": {
+      "label": "Motion",
+      "visibility": false,
+      "material_diffuse_colors": [],
+      "transparency": null
+    },
+    "GArmSweep": {
+      "label": "GArmSweep",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapMounts": {
+      "label": "GCapMounts",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GBoardMountReliefs": {
+      "label": "GBoardMountReliefs",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GXT60TailClearance": {
+      "label": "GXT60TailClearance",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCoinRetainerR": {
+      "label": "Removable coin snap cover R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCoinRetainerL": {
+      "label": "Removable coin snap cover L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "GOutputSpacerR": {
+      "label": "Right 608 spacer removed; the shaft shoulders take the thrust",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapTabsR": {
+      "label": "GCapTabsR",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapClearanceR": {
+      "label": "GCapClearanceR",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GOutputSpacerL": {
+      "label": "Left 608 spacer removed; the shaft shoulders take the thrust",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.7803921699523926,
+          0.45098039507865906
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapTabsL": {
+      "label": "GCapTabsL",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCapClearanceL": {
+      "label": "GCapClearanceL",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchKeeperA": {
+      "label": "GSwitchKeeperA",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.6313725709915161,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchKeeperB": {
+      "label": "GSwitchKeeperB",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.6313725709915161,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "GMainForkSlots": {
+      "label": "GMainForkSlots",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GLidSlots": {
+      "label": "GLidSlots",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GLidCounterfaces": {
+      "label": "GLidCounterfaces",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GPCBBridges": {
+      "label": "GPCBBridges",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GSwitchPocketClearance": {
+      "label": "GSwitchPocketClearance",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "PendulumFrame": {
+      "label": "Connected frame with explicit complete WS clearance",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 0
+    },
+    "GIntegralCaseBody": {
+      "label": "Cradle with integral saddle and top-access motor latches",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.6784313917160034,
+          0.7098039388656616,
+          0.7411764860153198
+        ]
+      ],
+      "transparency": 0
+    },
+    "GPracticalFrameSource": {
+      "label": "Frame source with all original keep-outs applied sequentially",
+      "visibility": false,
+      "material_diffuse_colors": [
+        [
+          0.4470588266849518,
+          0.4745098054409027,
+          0.501960813999176
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCncShield1": {
+      "label": "CNC shield 1, 69 x 54 x 9.8 mm, the v2 measurement.",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.10196078568696976,
+          0.3490196168422699,
+          0.800000011920929
+        ]
+      ],
+      "transparency": 0
+    },
+    "GElbowR": {
+      "label": "Elbow drive. Shafts stop at pulleys outside the bearing.",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.24705882370471954,
+          0.4000000059604645,
+          0.4000000059604645
+        ]
+      ],
+      "transparency": 0
+    },
+    "GElbowL": {
+      "label": "Elbow drive. Shafts stop at pulleys outside the bearing.001",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.24705882370471954,
+          0.4000000059604645,
+          0.4000000059604645
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmLinkR": {
+      "label": "R spatial link",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "GArmLinkL": {
+      "label": "L spatial link",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.6509804129600525,
+          0.7607843279838562
+        ]
+      ],
+      "transparency": 0
+    },
+    "GCncShield2": {
+      "label": "CNC shield 2, 69 x 54 x 9.8 mm, the v2 measurement.",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.10196078568696976,
+          0.3490196168422699,
+          0.800000011920929
+        ]
+      ],
+      "transparency": 0
+    },
+    "BatteryCase": {
+      "label": "WS cradle with integral saddle and top-release motor tongues; no pinion thrust fork",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          1.0,
+          0.8509804010391235,
+          0.20000000298023224
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_fore_R": {
+      "label": "R spatial fore",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_pin1_R": {
+      "label": "R spatial pin1",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_pin2_R": {
+      "label": "R spatial pin2",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_clip2_R": {
+      "label": "R spatial clip2",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_fore_L": {
+      "label": "L spatial fore",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.20000000298023224,
+          0.6509804129600525,
+          0.7607843279838562
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_pin1_L": {
+      "label": "L spatial pin1",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_pin2_L": {
+      "label": "L spatial pin2",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_clip2_L": {
+      "label": "L spatial clip2",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_clamp_R": {
+      "label": "R spatial clamp",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_clamp_L": {
+      "label": "L spatial clamp",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_retainer1_R": {
+      "label": "R spatial retainer1",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Compact_retainer1_L": {
+      "label": "L spatial retainer1",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_pin_washer_R": {
+      "label": "Cord_root_pin_washer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_pin_spacer_R": {
+      "label": "Cord_root_pin_spacer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_wheel_R": {
+      "label": "Cord_axis_m_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_bearing_R": {
+      "label": "Cord_axis_m_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_pin_R": {
+      "label": "Cord_axis_m_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_inner_spacer_minus_R": {
+      "label": "Cord_axis_m_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_inner_spacer_plus_R": {
+      "label": "Cord_axis_m_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_retainer_R": {
+      "label": "Cord_axis_m_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_moving_R": {
+      "label": "Cord_fold_m_moving_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_incoming_R": {
+      "label": "Cord_fold_m_incoming_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_wheel_R": {
+      "label": "Cord_fold_m_fixed_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_bearing_R": {
+      "label": "Cord_fold_m_fixed_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_pin_R": {
+      "label": "Cord_fold_m_fixed_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_inner_spacer_minus_R": {
+      "label": "Cord_fold_m_fixed_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_inner_spacer_plus_R": {
+      "label": "Cord_fold_m_fixed_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_retainer_R": {
+      "label": "Cord_fold_m_fixed_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_incoming_R": {
+      "label": "Cord_root_m_incoming_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_wheel_R": {
+      "label": "Cord_root_m_first_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_bearing_R": {
+      "label": "Cord_root_m_first_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_pin_R": {
+      "label": "Cord_root_m_first_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_inner_spacer_minus_R": {
+      "label": "Cord_root_m_first_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_inner_spacer_plus_R": {
+      "label": "Cord_root_m_first_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_retainer_R": {
+      "label": "Cord_root_m_first_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_wheel_R": {
+      "label": "Cord_root_m_turn_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_bearing_R": {
+      "label": "Cord_root_m_turn_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_pin_R": {
+      "label": "Cord_root_m_turn_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_inner_spacer_minus_R": {
+      "label": "Cord_root_m_turn_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_inner_spacer_plus_R": {
+      "label": "Cord_root_m_turn_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_retainer_R": {
+      "label": "Cord_root_m_turn_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_contact_R": {
+      "label": "Cord_root_m_contact_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_motor_root_m_contact_R": {
+      "label": "Cord_motor_root_m_contact_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_axis_p_wheel_R": {
+      "label": "Cord_axis_p_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_bearing_R": {
+      "label": "Cord_axis_p_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_pin_R": {
+      "label": "Cord_axis_p_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_inner_spacer_minus_R": {
+      "label": "Cord_axis_p_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_inner_spacer_plus_R": {
+      "label": "Cord_axis_p_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_retainer_R": {
+      "label": "Cord_axis_p_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_moving_R": {
+      "label": "Cord_fold_p_moving_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_contact_R": {
+      "label": "Cord_fold_contact_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_fold_p_incoming_R": {
+      "label": "Cord_fold_p_incoming_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_wheel_R": {
+      "label": "Cord_fold_p_fixed_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_bearing_R": {
+      "label": "Cord_fold_p_fixed_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_pin_R": {
+      "label": "Cord_fold_p_fixed_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_inner_spacer_minus_R": {
+      "label": "Cord_fold_p_fixed_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_inner_spacer_plus_R": {
+      "label": "Cord_fold_p_fixed_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_retainer_R": {
+      "label": "Cord_fold_p_fixed_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_incoming_R": {
+      "label": "Cord_root_p_incoming_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_wheel_R": {
+      "label": "Cord_root_p_first_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_bearing_R": {
+      "label": "Cord_root_p_first_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_pin_R": {
+      "label": "Cord_root_p_first_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_inner_spacer_minus_R": {
+      "label": "Cord_root_p_first_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_inner_spacer_plus_R": {
+      "label": "Cord_root_p_first_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_retainer_R": {
+      "label": "Cord_root_p_first_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_wheel_R": {
+      "label": "Cord_root_p_turn_wheel_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_bearing_R": {
+      "label": "Cord_root_p_turn_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_pin_R": {
+      "label": "Cord_root_p_turn_pin_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_inner_spacer_minus_R": {
+      "label": "Cord_root_p_turn_inner_spacer_minus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_inner_spacer_plus_R": {
+      "label": "Cord_root_p_turn_inner_spacer_plus_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_retainer_R": {
+      "label": "Cord_root_p_turn_retainer_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_contact_R": {
+      "label": "Cord_root_p_contact_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_motor_root_p_contact_R": {
+      "label": "Cord_motor_root_p_contact_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_motor_fold_contact_R": {
+      "label": "Cord_motor_fold_contact_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_shaft_bearing_R": {
+      "label": "Cord_shaft_bearing_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_shaft_cap_bolt__1_R": {
+      "label": "Cord_shaft_cap_bolt__1_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_shaft_cap_bolt_1_R": {
+      "label": "Cord_shaft_cap_bolt_1_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_shaft_cap_R": {
+      "label": "Cord_shaft_cap_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_shoe_R": {
+      "label": "Cord_fold_m_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_screw_R": {
+      "label": "Cord_fold_m_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_shoe_R": {
+      "label": "Cord_root_m_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_screw_R": {
+      "label": "Cord_root_m_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_shoe_R": {
+      "label": "Cord_fold_p_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_screw_R": {
+      "label": "Cord_fold_p_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_shoe_R": {
+      "label": "Cord_root_p_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_screw_R": {
+      "label": "Cord_root_p_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_coupler_screw_R": {
+      "label": "Cord_root_coupler_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_coupler_screw_R": {
+      "label": "Cord_fold_coupler_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_m_screw_R": {
+      "label": "Cord_motor_root_m_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_m_shoe_R": {
+      "label": "Cord_motor_fold_m_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_m_screw_R": {
+      "label": "Cord_motor_fold_m_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_m_shoe_R": {
+      "label": "Cord_motor_root_m_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_p_shoe_R": {
+      "label": "Cord_motor_root_p_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_p_screw_R": {
+      "label": "Cord_motor_root_p_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_p_screw_R": {
+      "label": "Cord_motor_fold_p_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_p_shoe_R": {
+      "label": "Cord_motor_fold_p_shoe_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_rear_shaft_screw_R": {
+      "label": "Cord_rear_shaft_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_front_shaft_screw_R": {
+      "label": "Cord_front_shaft_screw_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_steel_shaft_R": {
+      "label": "Cord_root_steel_shaft_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_rear_coupler_R": {
+      "label": "Cord_root_rear_coupler_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_extension_R": {
+      "label": "Cord_root_extension_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_extension_R": {
+      "label": "Cord_fold_extension_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_output_R": {
+      "label": "Cord_root_output_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_output_R": {
+      "label": "Cord_fold_output_R",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_pin_washer_L": {
+      "label": "Cord_root_pin_washer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_pin_spacer_L": {
+      "label": "Cord_root_pin_spacer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_wheel_L": {
+      "label": "Cord_axis_m_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_bearing_L": {
+      "label": "Cord_axis_m_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_pin_L": {
+      "label": "Cord_axis_m_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_inner_spacer_minus_L": {
+      "label": "Cord_axis_m_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_inner_spacer_plus_L": {
+      "label": "Cord_axis_m_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_m_retainer_L": {
+      "label": "Cord_axis_m_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_moving_L": {
+      "label": "Cord_fold_m_moving_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_incoming_L": {
+      "label": "Cord_fold_m_incoming_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_wheel_L": {
+      "label": "Cord_fold_m_fixed_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_bearing_L": {
+      "label": "Cord_fold_m_fixed_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_pin_L": {
+      "label": "Cord_fold_m_fixed_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_inner_spacer_minus_L": {
+      "label": "Cord_fold_m_fixed_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_inner_spacer_plus_L": {
+      "label": "Cord_fold_m_fixed_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_fixed_retainer_L": {
+      "label": "Cord_fold_m_fixed_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_incoming_L": {
+      "label": "Cord_root_m_incoming_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_wheel_L": {
+      "label": "Cord_root_m_first_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_bearing_L": {
+      "label": "Cord_root_m_first_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_pin_L": {
+      "label": "Cord_root_m_first_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_inner_spacer_minus_L": {
+      "label": "Cord_root_m_first_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_inner_spacer_plus_L": {
+      "label": "Cord_root_m_first_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_first_retainer_L": {
+      "label": "Cord_root_m_first_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_wheel_L": {
+      "label": "Cord_root_m_turn_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_bearing_L": {
+      "label": "Cord_root_m_turn_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_pin_L": {
+      "label": "Cord_root_m_turn_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_inner_spacer_minus_L": {
+      "label": "Cord_root_m_turn_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_inner_spacer_plus_L": {
+      "label": "Cord_root_m_turn_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_turn_retainer_L": {
+      "label": "Cord_root_m_turn_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_contact_L": {
+      "label": "Cord_root_m_contact_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_motor_root_m_contact_L": {
+      "label": "Cord_motor_root_m_contact_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_axis_p_wheel_L": {
+      "label": "Cord_axis_p_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_bearing_L": {
+      "label": "Cord_axis_p_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_pin_L": {
+      "label": "Cord_axis_p_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_inner_spacer_minus_L": {
+      "label": "Cord_axis_p_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_inner_spacer_plus_L": {
+      "label": "Cord_axis_p_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_axis_p_retainer_L": {
+      "label": "Cord_axis_p_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_moving_L": {
+      "label": "Cord_fold_p_moving_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_contact_L": {
+      "label": "Cord_fold_contact_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_fold_p_incoming_L": {
+      "label": "Cord_fold_p_incoming_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_wheel_L": {
+      "label": "Cord_fold_p_fixed_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_bearing_L": {
+      "label": "Cord_fold_p_fixed_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_pin_L": {
+      "label": "Cord_fold_p_fixed_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_inner_spacer_minus_L": {
+      "label": "Cord_fold_p_fixed_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_inner_spacer_plus_L": {
+      "label": "Cord_fold_p_fixed_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_fixed_retainer_L": {
+      "label": "Cord_fold_p_fixed_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_incoming_L": {
+      "label": "Cord_root_p_incoming_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_wheel_L": {
+      "label": "Cord_root_p_first_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_bearing_L": {
+      "label": "Cord_root_p_first_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_pin_L": {
+      "label": "Cord_root_p_first_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_inner_spacer_minus_L": {
+      "label": "Cord_root_p_first_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_inner_spacer_plus_L": {
+      "label": "Cord_root_p_first_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_first_retainer_L": {
+      "label": "Cord_root_p_first_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_wheel_L": {
+      "label": "Cord_root_p_turn_wheel_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_bearing_L": {
+      "label": "Cord_root_p_turn_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_pin_L": {
+      "label": "Cord_root_p_turn_pin_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_inner_spacer_minus_L": {
+      "label": "Cord_root_p_turn_inner_spacer_minus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_inner_spacer_plus_L": {
+      "label": "Cord_root_p_turn_inner_spacer_plus_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_turn_retainer_L": {
+      "label": "Cord_root_p_turn_retainer_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_contact_L": {
+      "label": "Cord_root_p_contact_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_motor_root_p_contact_L": {
+      "label": "Cord_motor_root_p_contact_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_motor_fold_contact_L": {
+      "label": "Cord_motor_fold_contact_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.18039216101169586,
+          0.12156862765550613
+        ]
+      ],
+      "transparency": 45
+    },
+    "Cord_shaft_bearing_L": {
+      "label": "Cord_shaft_bearing_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_shaft_cap_bolt__1_L": {
+      "label": "Cord_shaft_cap_bolt__1_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_shaft_cap_bolt_1_L": {
+      "label": "Cord_shaft_cap_bolt_1_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_shaft_cap_L": {
+      "label": "Cord_shaft_cap_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_shoe_L": {
+      "label": "Cord_fold_m_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_m_screw_L": {
+      "label": "Cord_fold_m_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_shoe_L": {
+      "label": "Cord_root_m_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_m_screw_L": {
+      "label": "Cord_root_m_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_shoe_L": {
+      "label": "Cord_fold_p_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_p_screw_L": {
+      "label": "Cord_fold_p_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_shoe_L": {
+      "label": "Cord_root_p_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_p_screw_L": {
+      "label": "Cord_root_p_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_coupler_screw_L": {
+      "label": "Cord_root_coupler_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_coupler_screw_L": {
+      "label": "Cord_fold_coupler_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_m_screw_L": {
+      "label": "Cord_motor_root_m_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_m_shoe_L": {
+      "label": "Cord_motor_fold_m_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_m_screw_L": {
+      "label": "Cord_motor_fold_m_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_m_shoe_L": {
+      "label": "Cord_motor_root_m_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_p_shoe_L": {
+      "label": "Cord_motor_root_p_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_root_p_screw_L": {
+      "label": "Cord_motor_root_p_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_p_screw_L": {
+      "label": "Cord_motor_fold_p_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_motor_fold_p_shoe_L": {
+      "label": "Cord_motor_fold_p_shoe_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_rear_shaft_screw_L": {
+      "label": "Cord_rear_shaft_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_front_shaft_screw_L": {
+      "label": "Cord_front_shaft_screw_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_steel_shaft_L": {
+      "label": "Cord_root_steel_shaft_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_rear_coupler_L": {
+      "label": "Cord_root_rear_coupler_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_extension_L": {
+      "label": "Cord_root_extension_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_extension_L": {
+      "label": "Cord_fold_extension_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.9019607901573181,
+          0.6392157077789307,
+          0.250980406999588
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_root_output_L": {
+      "label": "Cord_root_output_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "Cord_fold_output_L": {
+      "label": "Cord_fold_output_L",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.6705882549285889,
+          0.6901960968971252,
+          0.729411780834198
+        ]
+      ],
+      "transparency": 0
+    },
+    "CncShieldDelta": {
+      "label": "cnc-independent-clips-v1",
+      "visibility": true,
+      "material_diffuse_colors": [],
+      "transparency": null
+    }
+  },
+  "view_object_count": 432,
+  "saved_view_object_count": 432,
+  "saved_declared_view_object_count": 432,
+  "distinct_visible_material_colors": [
+    [
+      0.051,
+      0.2,
+      0.451
+    ],
+    [
+      0.102,
+      0.349,
+      0.8
+    ],
+    [
+      0.1373,
+      0.1373,
+      0.149
+    ],
+    [
+      0.2,
+      0.651,
+      0.7608
+    ],
+    [
+      0.2,
+      0.702,
+      0.302
+    ],
+    [
+      0.2471,
+      0.4,
+      0.4
+    ],
+    [
+      0.451,
+      0.702,
+      0.949
+    ],
+    [
+      0.6706,
+      0.6902,
+      0.7294
+    ],
+    [
+      0.6784,
+      0.7098,
+      0.7412
+    ],
+    [
+      0.702,
+      0.702,
+      0.702
+    ],
+    [
+      0.7843,
+      0.7843,
+      0.8039
+    ],
+    [
+      0.8,
+      0.1804,
+      0.1216
+    ],
+    [
+      0.8,
+      0.8,
+      0.902
+    ],
+    [
+      0.851,
+      0.6,
+      0.102
+    ],
+    [
+      0.902,
+      0.102,
+      0.102
+    ],
+    [
+      0.902,
+      0.6392,
+      0.251
+    ],
+    [
+      0.949,
+      0.549,
+      0.102
+    ],
+    [
+      0.949,
+      0.949,
+      0.949
+    ],
+    [
+      1.0,
+      0.6314,
+      0.1216
+    ],
+    [
+      1.0,
+      0.7804,
+      0.451
+    ],
+    [
+      1.0,
+      0.7843,
+      0.0
+    ],
+    [
+      1.0,
+      0.851,
+      0.2
+    ]
+  ],
+  "distinct_visible_material_color_count": 22,
+  "shells": {
+    "ShellRightJ": {
+      "label": "Shell right half (internal gear + twist collar)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 85
+    },
+    "ShellLeftJ": {
+      "label": "Shell left half (twist lugs)",
+      "visibility": true,
+      "material_diffuse_colors": [
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.9019607901573181
+        ]
+      ],
+      "transparency": 85
+    }
+  },
+  "saved_hidden_objects": [
+    "MainMotorConn",
+    "CapDiscCutL",
+    "WSGearBody",
+    "MainGearBody",
+    "GCaseCavity",
+    "BearingOuterL",
+    "SideMotorLBody",
+    "GMainBore",
+    "PinionProfile",
+    "AxleL",
+    "WSMotorBoss",
+    "CapDiscL",
+    "CapKeepR",
+    "CncEdgeRelief",
+    "CapRecessL",
+    "CaseCut",
+    "HousingBlankR",
+    "CapFlareR",
+    "SideMotorLBodyChamfer",
+    "GearSleeve",
+    "WSGearProfileFace",
+    "SideMotorRBodyChamfer",
+    "GJointLugs",
+    "GExtPocketL",
+    "PinionProfileBL",
+    "GPinionPass",
+    "GArmSweep",
+    "Motion",
+    "GWSBore",
+    "HousingR",
+    "GArmDriveCut",
+    "CapDiscTrimL",
+    "SideMotorLConn",
+    "GArmSaddle",
+    "ShellInner",
+    "GCapMounts",
+    "WSGearProfile",
+    "Params",
+    "RingBlank",
+    "GSledBlock",
+    "CapHolesL",
+    "Z_Axis",
+    "XY_Plane",
+    "GIntegralCaseBody",
+    "GAxleClampL",
+    "GWebMain",
+    "CapBodyL",
+    "SideMotorRShaftD",
+    "GAxleClampR",
+    "GBoardMountReliefs",
+    "X_Axis",
+    "PendulumBallSpace",
+    "GBayonetSlotsR",
+    "BearingOuterR",
+    "GBayonetSlotsL",
+    "PendulumSolids",
+    "X_Axis001",
+    "GCapTabsR",
+    "GWSHub",
+    "MainHolderBox",
+    "GSwitchHolderB",
+    "GStriker",
+    "XZ_Plane",
+    "GLidCounterfaces",
+    "GJointBore",
+    "GPCBBridges",
+    "GCaseOuter",
+    "GSwitchHolderA",
+    "MainMotorBody",
+    "GJointCollar",
+    "CapTrimR",
+    "XZ_Plane001",
+    "WSMotorShaftD",
+    "ShellLeft",
+    "CapDiscCutR",
+    "YZ_Plane",
+    "HousingSweepL",
+    "GRack",
+    "GSledChannel",
+    "PinionTeeth",
+    "GCapClearanceR",
+    "MainMotorShaftD",
+    "WSGearTeeth",
+    "WSMotorShaft",
+    "GLidSlots",
+    "GCapLugsR",
+    "GWebSled",
+    "RingRim",
+    "RingSweepInner",
+    "MainSlot",
+    "ShellRight",
+    "MainGearPass",
+    "WSMotorBody",
+    "HousingTrimR",
+    "GCapLugsL",
+    "GMainLatchHooks",
+    "RingTrim",
+    "HousingL",
+    "GCableRibs",
+    "ShellHoles",
+    "WSMotorShaftFlat",
+    "SideMotorRBoss",
+    "SeatL",
+    "SeatR",
+    "RingHole",
+    "Origin001",
+    "GElectronicsTrays",
+    "MainUSlot",
+    "RingGear",
+    "WSGearProfileBL",
+    "Z_Axis001",
+    "MainMotorShaft",
+    "SideMotorLShaft",
+    "AxleR",
+    "ConnSlitL",
+    "PoleHoleR",
+    "SideMotorRConn",
+    "GArmPlateL",
+    "ShellAll0",
+    "ShellLeftBored",
+    "MainMotorBoss",
+    "RingSweep",
+    "XY_Plane001",
+    "SideMotorLShaftFlat",
+    "Y_Axis001",
+    "ShellBody",
+    "GMainForkSlots",
+    "Origin002",
+    "RingProfileFace",
+    "ShellOuter",
+    "CapRecessR",
+    "GFree_steck",
+    "GPracticalFrameSource",
+    "BearingInnerR",
+    "RingSweepOuter",
+    "CapBoreL",
+    "Origin",
+    "HousingBlankL",
+    "HolderCylL",
+    "PinionProfileFace",
+    "SideMotorLShaftD",
+    "CapBodyR",
+    "Origin003",
+    "HousingTrimL",
+    "GFree_cnc",
+    "GCapTabsL",
+    "HalfBoxL",
+    "GJointSweep",
+    "SpineFlareR",
+    "Travel1",
+    "RingProfile",
+    "Shell",
+    "HalfBoxR",
+    "SideMotorRShaft",
+    "CapHolesR",
+    "CapTrimL",
+    "PoleHoleL",
+    "GFree_stepdown",
+    "YZ_Plane001",
+    "CapKeepL",
+    "GEndstopCuts",
+    "GCapClearanceL",
+    "MainMotorShaftFlat",
+    "HolderCylR",
+    "WSMotorConn",
+    "Y_Axis",
+    "PocketR",
+    "GMainLatchCuts",
+    "GExtPocketR",
+    "CapFlareL",
+    "SideMotorLBoss",
+    "CapDiscTrimR",
+    "ConnSlitR",
+    "BearingInnerL",
+    "SpineFlareL",
+    "PocketL",
+    "HousingSweepR",
+    "Spine",
+    "CapDiscR",
+    "Travel0",
+    "GSwitchPocketClearance",
+    "RingProfileBL",
+    "SideMotorRBody",
+    "CapBoreR",
+    "SideMotorRShaftFlat",
+    "GXT60TailClearance",
+    "MainBossHole",
+    "CncShieldDelta"
+  ],
+  "visibility_mismatches": [
+    "CncShieldDelta"
+  ],
+  "CncShieldDelta_metadata": {
+    "DisplayMode": {
+      "saved": "0",
+      "restored": "",
+      "matches": true
+    },
+    "OnTopWhenSelected": {
+      "saved": "0",
+      "restored": "Disabled",
+      "matches": true
+    },
+    "SelectionStyle": {
+      "saved": "0",
+      "restored": "Shape",
+      "matches": true
+    },
+    "ShowInTree": {
+      "saved": "true",
+      "restored": "True",
+      "matches": true
+    },
+    "Visibility": {
+      "saved": "false",
+      "restored": "True",
+      "matches": false
+    }
+  },
+  "screenshot": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/display-restore-20261116/overview.png",
+  "camera_after_capture": "#Inventor V2.1 ascii\n\n\nOrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 126.57737 -126.5773 100.37221\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 3.47615\n  farDistance 435.43216\n  aspectRatio 1\n  focalDistance 219.23834\n  height 438.47668\n\n}\n",
+  "sha256_after": "0ce5d22c8489f3e093b994b035df2f04b8089286adf97d133623cc6206b36e9c",
+  "error": "Traceback (most recent call last):\n  File \"/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/display-restore-20261116/verify.FCMacro\", line 74, in <module>\n    assert report['passed'],str(checks)\n           ~~~~~~^^^^^^^^^^\nAssertionError: {'all_view_objects_restored': True, 'at_least_six_visible_material_colors': True, 'shells_visible_transparency_85': True, 'arm_colors_distinct': True, 'axis_wheel_visible_colored': True, 'fold_moving_visible_red': True, 'all_saved_visibility_restored': False, 'hidden_helpers_stay_hidden': False, 'CncShieldDelta_metadata_restored': False, 'camera_unchanged_during_capture': True, 'input_sha256_unchanged': True}\n",
+  "process_exit_code": 0,
+  "clean_exit": true,
+  "screenshot_inspection": {
+    "inspected": true,
+    "saved_camera_visibly_broken": false,
+    "observation": "Complete centered assembly, colored arms/components and transparent shells visible; no fitAll or camera change required."
+  },
+  "hidden_object_restoration": {
+    "saved_hidden_count": 188,
+    "restored_hidden_count": 187,
+    "exceptions": [
+      "CncShieldDelta"
+    ]
+  },
+  "sha256_final": "0ce5d22c8489f3e093b994b035df2f04b8089286adf97d133623cc6206b36e9c",
+  "outcome": "FAIL: CncShieldDelta Visibility restored as true, saved false. All other requested material, shell, view object count and saved visibility checks passed."
+}

@@ -1,0 +1,112 @@
+{
+  "source_sha256": "54c6eec01c210cba824bfaed16b64d21c25bb55a2c025c98b276513f9278cdb7",
+  "collisions": [
+    {
+      "pair": [
+        "GElbowR.Solids[0]",
+        "BatteryCase"
+      ],
+      "mm3": 294.38400000000007,
+      "bounds": [
+        24.0,
+        27.8,
+        18.799999999999997,
+        43.0,
+        -16.40000000000002,
+        -12.499999999999998
+      ]
+    },
+    {
+      "pair": [
+        "GElbowR.Solids[0]",
+        "GSwitchA"
+      ],
+      "mm3": 3.763313839735225,
+      "bounds": [
+        31.35,
+        34.65,
+        26.85,
+        30.15,
+        23.56,
+        24.0
+      ]
+    },
+    {
+      "pair": [
+        "GElbowR.Solids[5]",
+        "MainGear"
+      ],
+      "mm3": 6576.5992067669295,
+      "bounds": [
+        26.0,
+        65.86794982379433,
+        -48.11630347524829,
+        -8.691260108960996,
+        3.760986771663468,
+        42.00017864752742
+      ]
+    },
+    {
+      "pair": [
+        "GElbowR.Solids[5]",
+        "GArmLidR"
+      ],
+      "mm3": 4131.8678471663625,
+      "bounds": [
+        26.0,
+        48.0,
+        -48.0,
+        -6.0,
+        0.0,
+        10.6
+      ]
+    },
+    {
+      "pair": [
+        "GElbowL.Solids[0]",
+        "BatteryCase"
+      ],
+      "mm3": 355.3420548572491,
+      "bounds": [
+        -28.200000000000024,
+        -24.0,
+        15.0,
+        43.0,
+        -16.400000000000006,
+        -12.499999999999996
+      ]
+    },
+    {
+      "pair": [
+        "GElbowL.Solids[0]",
+        "GSwitchB"
+      ],
+      "mm3": 3.7633138397352246,
+      "bounds": [
+        -34.65,
+        -31.35,
+        26.85,
+        30.15,
+        23.56,
+        24.0
+      ]
+    },
+    {
+      "pair": [
+        "GElbowL.Solids[5]",
+        "GArmLidL"
+      ],
+      "mm3": 4089.3878228360086,
+      "bounds": [
+        -48.0,
+        -26.0,
+        -47.738701828918884,
+        -6.0,
+        0.0,
+        10.6
+      ]
+    }
+  ],
+  "accepted": false,
+  "blocking_constraint": "Right hand motor solid and MainGear are both required to remain exact and overlap in the attested input; motor-local mount additions or relief cannot resolve physical-body overlap."
+}

@@ -1,0 +1,29 @@
+Execution host pop-os; T3 current environment verified 5ba7006e-b7f9-4496-aa9e-09376052e9df.
+Working directory /home/oliver/.t3/projects/remotecontrolledball-cad-validation
+sha256sum outputs/cnc-shield-spacing/Ball_v8_spatial_elbows_connected.FCStd
+cat ~/.agents/remote-work/POLICY.md
+df -h /
+outputs/motor-clip-mounts/run.sh inventory_model.py
+outputs/motor-clip-mounts/run.sh probe.py
+outputs/motor-clip-mounts/run.sh baseline.py
+outputs/motor-clip-mounts/run.sh leaf_probe.py
+outputs/motor-clip-mounts/run.sh apply_motors.py outputs/cnc-shield-spacing/Ball_v8_spatial_elbows_connected.FCStd
+outputs/motor-clip-mounts/run.sh validate.py
+outputs/motor-clip-mounts/run.sh paths.py
+outputs/motor-clip-mounts/run.sh service.py
+outputs/motor-clip-mounts/run.sh dof_motion.py
+
+run.sh uses the provided reports/v9-resume/deps/squashfs-root/usr Python,
+PYTHONHOME pointing to usr, PYTHONPATH usr/lib and reports/v9-resume/deps
+on PATH. QT_QPA_PLATFORM=offscreen; DISPLAY and WAYLAND_DISPLAY unset.
+All independent exact collision pairs use CAD/tools/parallel_collision.py:check_pairs
+with fresh BREP snapshots and worker processes; worker timeout/errors raise.
+No GUI, rendering, subagents, worktrees, AWS, input writes, elbow writes or laptop install.
+outputs/motor-clip-mounts/run.sh recompute_guard.py
+outputs/motor-clip-mounts/run.sh motion_baseline.py
+outputs/motor-clip-mounts/run.sh compound_motors.py
+outputs/motor-clip-mounts/run.sh compound_retention.py
+outputs/motor-clip-mounts/run.sh all_motor_seated.py
+outputs/motor-clip-mounts/run.sh source_blockers.py
+outputs/motor-clip-mounts/run.sh compact_blockers.py
+sha256sum outputs/spatial-elbow-cord-compact/Ball_v8_spatial_elbows_compact.FCStd

@@ -1,0 +1,5 @@
+import sys
+from pathlib import Path
+p=Path.cwd()/'outputs/spatial-elbow'
+sys.path.insert(0,str(p))
+exec(compile((p/'render_spatial.py').read_text(),str(p/'render_spatial.py'),'exec'))

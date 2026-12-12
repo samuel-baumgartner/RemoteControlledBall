@@ -1,0 +1,38 @@
+parts SideMotorRBody SideMotorRBoss SideMotorRShaft SideMotorRConn SideMotorR SideMotorLBody SideMotorLBoss SideMotorLShaft SideMotorLConn SideMotorL MainMotorBody MainMotorBoss MainMotorShaft MainMotorConn MainMotor WSMotorBody WSMotorBoss WSMotorShaft WSMotorConn WSMotor CaseCut BatteryCase Battery GWebSled GSledBlock GSledChannel GCaseOuter GRack GCaseCavity MainMotorShaftFlat MainMotorShaftD SideMotorRShaftFlat SideMotorRShaftD SideMotorLShaftFlat SideMotorLShaftD WSMotorShaftFlat WSMotorShaftD GArmLidR GArmLidL SideMotorRBodyChamfer SideMotorLBodyChamfer GSwitchKeeperA GSwitchKeeperB GLidSlots GLidCounterfaces PendulumFrame GIntegralCaseBody GPracticalFrameSource
+frame vol 215429 solids 1
+MainMotor vol 73239 x -19.9..43.1 y -60.4..-0.8 z -4.1..55.5
+  nearby frame 58026
+  seated 0.0
+  pull +1+0+0 2:142 4:354 12:354
+  pull -1+0+0 2:186 4:561 12:847
+  pull +0+1+0 2:371 4:1444 12:3463
+  pull +0-1+0 2:613 4:2281 12:5114
+  pull +0+0+1 2:216 4:702 12:1383
+  pull +0+0-1 2:881 4:2789 12:4768
+WSMotor vol 73239 x -21.1..21.1 y 19.5..82.5 z -62.1..-11.9
+  nearby frame 57788
+  seated 0.0
+  pull +1+0+0 2:1869 4:4048 12:5215
+  pull -1+0+0 2:1869 4:4048 12:5215
+  pull +0+1+0 2:1529 4:4076 12:5096
+  pull +0-1+0 2:1004 4:1758 12:2685
+  pull +0+0+1 2:2280 4:5593 12:14110
+  pull +0+0-1 2:406 4:1032 12:1032
+SideMotorR vol 71640 x 6.0..69.0 y -45.2..-2.9 z -55.9..-5.6
+  nearby frame 71606
+  seated 0.0
+  pull +1+0+0 2:14 4:26 12:26
+  pull -1+0+0 2:2242 4:2543 12:4095
+  pull +0+1+0 2:1532 4:2661 12:5173
+  pull +0-1+0 2:1720 4:2731 12:3539
+  pull +0+0+1 2:47 4:137 12:490
+  pull +0+0-1 2:999 4:3071 12:9453
+SideMotorL vol 71640 x -69.0..-6.0 y -45.2..-2.9 z -55.9..-5.6
+  nearby frame 85100
+  seated 0.0
+  pull +1+0+0 2:1383 4:1605 12:4134
+  pull -1+0+0 2:14 4:26 12:26
+  pull +0+1+0 2:1474 4:2734 12:5387
+  pull +0-1+0 2:1720 4:4038 12:6904
+  pull +0+0+1 2:47 4:137 12:490
+  pull +0+0-1 2:971 4:3053 12:10095

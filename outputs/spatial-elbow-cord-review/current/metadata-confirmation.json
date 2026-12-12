@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "tested_model_sha256": "07690251a2043115ab717ee56528d4818f9d6e70b57dce674dcb6541c5e40c8a",
+  "post_acceptance_sha256": "0f0a1ebece96aa196a6ea058b0f9e64616a828e75d36af519decc25e3c1e46c4",
+  "brep_payloads_byte_identical": false,
+  "brep_geometry_equivalent": true,
+  "max_roundoff": 2.220446049250313e-16,
+  "brep_payload_count": 411,
+  "neutral_global_placements_unchanged": true,
+  "changes": [
+    "DriveStatus/DriveGeometryValidated, fabrication labels",
+    "CNC shields share Pendulum chassis parent; neutral globals and local BREP unchanged; chassis23 verified separately"
+  ]
+}

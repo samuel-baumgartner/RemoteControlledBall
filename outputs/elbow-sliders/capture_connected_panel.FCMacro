@@ -1,0 +1,4 @@
+from pathlib import Path
+import FreeCADGui as Gui
+output = Path('/home/cybersaemi/projects/RemoteControlledBall/outputs/elbow-sliders/live-connected-panel.png')
+Gui.getMainWindow().grab().save(str(output))

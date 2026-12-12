@@ -1,0 +1,20 @@
+obj PendulumFrame null False solids 1
+obj ShellRightJ null False solids 1
+obj RingGear null False solids 1
+obj MainMotor null False solids 1
+obj CapR null False solids 1
+obj PoleBearingR null False solids 1
+obj GSideExtR null False solids 1
+obj GArmR null False solids 1
+  annulus vol 10066 valid True
+teeth r40-49 x68.5-72.5
+  PendulumFrame 60
+  annulus vol 26431 valid True
+web r8-49 x74.8-78.4
+  CapR 10772
+  annulus vol 14838 valid True
+web r33-49 x74.8-78.4
+  annulus vol 29368 valid True
+web r8-49 x79.0-83.0
+  ShellRightJ 1236
+  CapR 565

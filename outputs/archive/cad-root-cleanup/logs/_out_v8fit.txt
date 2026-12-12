@@ -1,0 +1,15 @@
+inward cd    MainMotor      Battery      WSMotor       GCoins  ShellRightJ    GArmGearR         CapR PoleBearingR    GSideExtR       axle15       axle20
+   0.0  36.0          0.0          0.0          0.0          0.0          4.9          0.0          0.0          0.0          0.0         39.7        486.5
+   6.0  30.0         35.6          0.0          0.0          0.0          0.0         34.8          0.0          0.0          0.0       1634.9       2993.0
+  12.0  24.0        325.7          0.0          0.0          0.0          0.0         74.5          0.0          0.0          0.0       4698.6       6945.8
+  16.0  20.0        524.6          0.0          0.0          0.0          0.0         74.5          0.0          0.0          0.0       6591.0      10044.0
+
+# cd 24 (inward 12), slide the motor outboard (+x) toward the gear
+dx 8 motor x 28.5..80.8 y -39.4..2.9 z -44.7..5.6
+   main 51 batt 0 ws 0 shell 0 cap 74 axle 4699 brg 0
+dx 20 motor x 40.5..92.8 y -39.4..2.9 z -44.7..5.6
+   main 0 batt 0 ws 0 shell 37 cap 4024 axle 4699 brg 0
+dx 36 motor x 56.5..108.8 y -39.4..2.9 z -44.7..5.6
+   main 0 batt 0 ws 0 shell 5686 cap 4523 axle 2795 brg 1164
+dx 48 motor x 68.5..120.8 y -39.4..2.9 z -44.7..5.6
+   main 0 batt 0 ws 0 shell 5820 cap 4523 axle 1368 brg 1164

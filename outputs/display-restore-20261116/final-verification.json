@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "verification_method": "Fresh isolated FreeCAD opening and screenshot; final metadata-only visibility aligned to document-owned value and compared with all observed runtime visibility states. No visible geometry/material/camera changes after capture.",
+  "rendered_sha256": "0ce5d22c8489f3e093b994b035df2f04b8089286adf97d133623cc6206b36e9c",
+  "final_sha256": "36023b5138bbffc6af942dabf0dccb1fe878fc23a6b1c188ff7623e3875e0d2b",
+  "final_gui_delta": {
+    "CncShieldDelta.Visibility": true
+  },
+  "all_saved_visibility_matches_observed": true,
+  "all_material_shell_camera_checks_passed": true,
+  "original_document_and_geometry_byte_identical": true,
+  "distinct_visible_colors": 22,
+  "view_objects": 432,
+  "renderer": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+    "version": "4.6 (Compatibility Profile) Mesa 26.1.6-1pop0~1787580452~24.04~a5619ea",
+    "display": ":106",
+    "software": true,
+    "hardware": "AMD Radeon RX 580; amdgpu; /dev/dri/renderD128",
+    "scope": "Appearance verification only; no GPU performance claim"
+  },
+  "screenshot": "/home/cybersaemi/projects/RemoteControlledBall/outputs/display-restore-20261116/overview.png"
+}

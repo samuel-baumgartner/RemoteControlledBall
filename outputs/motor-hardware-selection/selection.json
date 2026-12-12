@@ -1,0 +1,138 @@
+{
+  "revision": "2026-11-17-original-four-retained-added-four-0.28Nm-planning",
+  "authority": "Explicit user correction: i didnt change the 4 main motors. The 17HS3401S purchase applies ONLY to the four added pitch/hand motors; supersedes the earlier added-motor42-40 selection, not any original motor.",
+  "brand_visible": "Usongshine",
+  "model_visible": "17HS3401S",
+  "listing_title_current_A": 1.3,
+  "lead_count": 4,
+  "selected_cable": "Dupont Cable",
+  "seller_visible": "singasong Official Store",
+  "application_scope": {
+    "status": "explicit user instruction",
+    "selected_new_motor_names": [
+      "PitchR",
+      "PitchL",
+      "HandR",
+      "HandL"
+    ],
+    "retained_original_motor_names": [
+      "MainMotor",
+      "WSMotor",
+      "SideMotorR",
+      "SideMotorL"
+    ],
+    "retained_original_specification_contract": "Preserve each original motor actual hardware geometry and existing specifications from accepted source. Do not overwrite original dimensions, shaft/boss/connector, mass, electrical or torque metadata with the added-motor scenario. Repositioning intact original motors remains authorized.",
+    "prior_all_eight_selection_assumption": "Incorrect and withdrawn."
+  },
+  "verified_mechanical_dimensions": null,
+  "pending": "For FOUR ADDED motors only: exact-listing dimensional drawing, shaft datum/projection/diameter, boss, connector/body tolerances, actual mass/COM and holding torque. The purchasing-thread dimensional drawing has no visible part number and is not yet linked to the exact listing.",
+  "rejected_as_authority": [
+    "Earlier42-40 photo is superseded for the four added motors only; original four motors are retained.",
+    "Unnumbered purchasing-thread drawing has not been verified for exact listing.",
+    "Generic or different-brand17HS3401 drawings do not verify exact selected variant.",
+    "AI-generated torque summary or unitless raw2800 does not establish2.8N*m."
+  ],
+  "screenshot_sha256": "515af870374e2619457eb768206a24a7e661743cd0e4073a1d40b6eb37e21158",
+  "revalidation_required": [
+    "Mixed inventory: actual original Main/WS/SideR/SideL plus four added17HS3401S scenarios; all eight packing and clip fits",
+    "Rebase Main/WS coupling checks to ORIGINAL shaft/boss geometry; added-motor shaft assumptions do not apply",
+    "Full motion, insertion/removal, plug/wire routes and service paths affected by changed role geometry",
+    "Role-specific deduplicated mass/COM including ORIGINAL movingWS hardware and complete new structure/drives",
+    "Recalculate both-direction lean, bias, drive loads and torque checks; preserve original performance target",
+    "Supersede earlier all-eight34mm/uniform0.22kg results and associated first-moment shift estimates"
+  ],
+  "confirmed_product": {
+    "url": "https://de.aliexpress.com/item/1005003498530075.html",
+    "item_id": "1005003498530075",
+    "selected_sku_from_user_url": "12000051241194033",
+    "authority": "User supplied exact link and repeated model17HS3401S",
+    "primary_fetch_status": "Public HTML and all five seller gallery images retrieved; full description/dimensional drawing unavailable (description endpoints returned 404 content)."
+  },
+  "seller_image_observations": {
+    "actually_viewed_images": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "label": "Usongshine17HS3401S",
+    "connector": "Rear-side recessed connector visible; mated plug and wire exit require explicit clearance.",
+    "shaft": "D-shaped shaft visible. Caliper photo reads4.57mm across flat/opposite round surface; this is NOT nominal shaft diameter.",
+    "dimensioned_drawing_retrieved": false
+  },
+  "evidence_sha256": {
+    "listing-image-0.jpg": "d641cfd5be3fe49281588c5b95fa572437071a57ff5b0cc8d9c4b3416e5b01ae",
+    "listing-image-1.jpg": "f7ae26dacaf5c27b51a4e8d2979679303ce4703a94ccedc68eb5b5d5c8778dd7",
+    "listing-image-2.jpg": "d7981b313c4a6f0eb33b194e8bcee7915e263adfb5f9c4d806c34d092d001672",
+    "listing-image-3.jpg": "9e5e991780f063c81ec645bb55ddd89c6693e9cb099d4d9cdffb915b34206a68",
+    "listing-image-4.jpg": "e04dcc8f290fdf6cab3f9e9714fa81cc05ff02f6535980308b7ed2a060f0e8c3"
+  },
+  "holding_torque_evidence": {
+    "exact_selected_rating_verified_Nm": null,
+    "raw_listing_field_user_reported": "2800, without units",
+    "AI_summary_user_reported": "2800 mN*m, not qualified engineering authority",
+    "other_same_designation_listings_user_reported_Nm": [
+      0.28,
+      0.29
+    ],
+    "cross_listing_status": "Context only; not a verified selected-motor rating.",
+    "prohibited_assumption": "Do not infer2.8N*m from the unitless raw field or AI summary.",
+    "user_approved_planning_nominal_holding_torque_Nm": 0.28,
+    "applies_only_to": [
+      "PitchR",
+      "PitchL",
+      "HandR",
+      "HandL"
+    ],
+    "planning_status": "User-approved nominal HOLDING torque assumption, not measured guarantee or torque-speed operating curve.",
+    "raw_field_possible_interpretation": "User notes2800g*cm would be approximately0.275N*m; units not verified."
+  },
+  "fallback_scope": {
+    "authorized": "Identify concrete conditional smaller-added-motor and changed-reduction alternatives and tradeoffs.",
+    "not_authorized": "Do not change actual motor selection or gear ratios yet.",
+    "keep_original_motors": true,
+    "candidate_primary_sources": [
+      {
+        "model": "STEPPERONLINE14HS13-0804S",
+        "url": "https://www.omc-stepperonline.com/nema-14-bipolar-1-8deg-18ncm-25-5oz-in-0-8a-5-4v-35x35x34mm-4-wires-14hs13-0804s",
+        "status": "Candidate for evaluation only; no selection/ratio change or ball-fit acceptance."
+      },
+      {
+        "model": "STEPPERONLINE17HS08-1004S",
+        "url": "https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-16ncm-22-6oz-in-1a-3-7v-42x42x20mm-4-wires-17hs08-1004s",
+        "status": "Candidate for evaluation only; current revision must be pinned; no selection/ratio change or ball-fit acceptance."
+      }
+    ],
+    "priority": "If the current four added motors fail, assess smaller hand motors first and/or motors moved toward center with supported routed drives; retain elbow capacity. No hardware or ratio changes authorized.",
+    "additional_candidate": {
+      "model": "STEPPERONLINE14HS11-1004S",
+      "url": "https://www.omc-stepperonline.com/nema-14-bipolar-1-8deg-12-5ncm-17-7oz-in-1a-3-5v-35x35x28mm-4-wires-14hs11-1004s",
+      "status": "Non-applied candidate; complete fit, drive, mass, balance and torque-speed acceptance required."
+    },
+    "hand_examples": {
+      "efficiency_assumed": 0.85,
+      "examples": [
+        {
+          "motor_holding_Nm": 0.16,
+          "illustrative_ratio": 2.5,
+          "near_zero_output_Nm": 0.34,
+          "output_speed_fraction_of_motor_speed": 0.4
+        },
+        {
+          "motor_holding_Nm": 0.125,
+          "illustrative_ratio": 3,
+          "near_zero_output_Nm": 0.31875,
+          "output_speed_fraction_of_motor_speed": 0.3333333333333333
+        }
+      ],
+      "status": "Illustrative hand-only static estimates. No selected ratio, dynamic performance or fit proof. Elbow existing reduction requires total-ratio calculation."
+    },
+    "separate_approval_required_options": [
+      "Hand lock/brake",
+      "Reduced payload",
+      "Relaxed shell constraints",
+      "Relaxed original lean requirement"
+    ]
+  }
+}

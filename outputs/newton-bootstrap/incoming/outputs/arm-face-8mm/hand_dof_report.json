@@ -1,0 +1,151 @@
+{
+  "clips": [
+    {
+      "joint": "shoulder",
+      "how": "slide on at -40 deg, twist back, four lugs sit behind a lip",
+      "lug_bearing_MPa": 17.8,
+      "percent_of_50_MPa": 35.5,
+      "finger_thickness_mm": 2.2,
+      "finger_length_mm": 14.0,
+      "finger_install_MPa": 12.1,
+      "finger_percent_of_50_MPa": 24.2
+    }
+  ],
+  "assembly": [
+    {
+      "pair": "arm seated on stub",
+      "overlap_mm3": 0.4,
+      "limit": 8
+    },
+    {
+      "pair": "arm seated vs shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "arm seated vs link",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "twist 0",
+      "overlap_mm3": 0.4,
+      "limit": 12
+    },
+    {
+      "pair": "twist 0 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "twist -8",
+      "overlap_mm3": 0.6,
+      "limit": 12
+    },
+    {
+      "pair": "twist -8 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "twist -16",
+      "overlap_mm3": 0.6,
+      "limit": 12
+    },
+    {
+      "pair": "twist -16 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "twist -24",
+      "overlap_mm3": 0.4,
+      "limit": 12
+    },
+    {
+      "pair": "twist -24 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "twist -32",
+      "overlap_mm3": 0.4,
+      "limit": 12
+    },
+    {
+      "pair": "twist -32 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "twist -40",
+      "overlap_mm3": 0.4,
+      "limit": 12
+    },
+    {
+      "pair": "twist -40 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "slide 6",
+      "overlap_mm3": 0.0,
+      "limit": 12
+    },
+    {
+      "pair": "slide 6 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "slide 16",
+      "overlap_mm3": 0.0,
+      "limit": 12
+    },
+    {
+      "pair": "slide 16 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "slide 28",
+      "overlap_mm3": 0.0,
+      "limit": 12
+    },
+    {
+      "pair": "slide 28 shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "arm pull vs lip",
+      "overlap_mm3": 21.2,
+      "limit": 800
+    },
+    {
+      "pair": "finger clear of bump",
+      "overlap_mm3": 0.4,
+      "limit": 0.5
+    },
+    {
+      "pair": "finger on the bump",
+      "overlap_mm3": 0.6,
+      "limit": 800
+    },
+    {
+      "pair": "left arm seated vs its shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    },
+    {
+      "pair": "left arm entry vs its shell",
+      "overlap_mm3": 0.0,
+      "limit": 8
+    }
+  ],
+  "hardware": [],
+  "problems": [
+    "could not find the hand pin, forearm or clevis"
+  ],
+  "saved": false
+}

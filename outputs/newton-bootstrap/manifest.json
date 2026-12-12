@@ -1,0 +1,4380 @@
+{
+  "cad_sha256": "43a5ffacc8e72ce67196d06012e34101991221c052ada8959bb5f038d1630dc5",
+  "units": "metres kilograms radians",
+  "hierarchy": "intended independent reconstruction; CAD group attachment defect bypassed",
+  "parts": [
+    {
+      "name": "Battery_0",
+      "cad_object": "Battery",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 3.9375e-05,
+      "mass_kg": 0.08,
+      "com_world_m": [
+        -0.00333535300890561,
+        0.00845,
+        -0.046
+      ],
+      "com_link_m": [
+        -0.00333535300890561,
+        0.00845,
+        -0.046
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.954166666666666e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.35e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.041666666666666e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/Battery_0.obj"
+    },
+    {
+      "name": "BatteryCase_0",
+      "cad_object": "BatteryCase",
+      "solid": 0,
+      "link": "swing",
+      "volume_m3": 4.878920535116986e-05,
+      "mass_kg": 0.04488606892307627,
+      "com_world_m": [
+        9.35815294078697e-07,
+        0.04468660891480315,
+        -0.023812839810137324
+      ],
+      "com_link_m": [
+        9.35815294078697e-07,
+        0.04468660891480315,
+        -0.023812839810137324
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.4181169597122944e-05,
+          1.1233153897067638e-08,
+          6.890869415235716e-10
+        ],
+        [
+          1.1233153897067638e-08,
+          3.497477846534134e-05,
+          -1.2763872028569935e-07
+        ],
+        [
+          6.890869415235716e-10,
+          -1.2763872028569935e-07,
+          2.5464218754131453e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.92 g/cm3; estimate",
+      "mesh": "meshes/BatteryCase_0.obj"
+    },
+    {
+      "name": "CapL_0",
+      "cad_object": "CapL",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 7.994665536963366e-06,
+      "mass_kg": 0.00586808450413111,
+      "com_world_m": [
+        -0.07718205284703701,
+        0.0018899493459135395,
+        -0.0005064103999000208
+      ],
+      "com_link_m": [
+        -0.07718205284703701,
+        0.0018899493459135395,
+        -0.0005064103999000208
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.382482560454658e-06,
+          -9.215775439834944e-08,
+          2.4693595860998846e-08
+        ],
+        [
+          -9.215775439834944e-08,
+          3.168832492873006e-06,
+          -4.820471685616873e-07
+        ],
+        [
+          2.4693595860998846e-08,
+          -4.820471685616873e-07,
+          1.4989721179357706e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.734 g/cm3; estimate",
+      "mesh": "meshes/CapL_0.obj"
+    },
+    {
+      "name": "CapR_0",
+      "cad_object": "CapR",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 7.99466553723283e-06,
+      "mass_kg": 0.005868084504328896,
+      "com_world_m": [
+        0.07718205284698601,
+        0.0018899493459410574,
+        -0.0005064104011998633
+      ],
+      "com_link_m": [
+        0.07718205284698601,
+        0.0018899493459410574,
+        -0.0005064104011998633
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.3824825607671216e-06,
+          9.215775439960539e-08,
+          -2.469359586839893e-08
+        ],
+        [
+          9.215775439960539e-08,
+          3.1688324931832302e-06,
+          -4.820471685589956e-07
+        ],
+        [
+          -2.469359586839893e-08,
+          -4.820471685589956e-07,
+          1.4989721179410482e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.734 g/cm3; estimate",
+      "mesh": "meshes/CapR_0.obj"
+    },
+    {
+      "name": "Compact_clamp_L_0",
+      "cad_object": "Compact_clamp_L",
+      "solid": 0,
+      "link": "shoulderL",
+      "volume_m3": 6.514877765381835e-08,
+      "mass_kg": 0.0005114179045824739,
+      "com_world_m": [
+        -0.1005,
+        -0.011455560578661842,
+        -3.4082697008516685e-19
+      ],
+      "com_link_m": [
+        -0.1005,
+        -0.011455560578661842,
+        -3.4082697008516685e-19
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5164654635775935e-09,
+          0.0,
+          5.612621478690015e-25
+        ],
+        [
+          0.0,
+          1.0377483113555236e-09,
+          3.234335142486937e-25
+        ],
+        [
+          5.612621478690015e-25,
+          3.234335142486937e-25,
+          2.5164654635773793e-09
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_clamp_L_0.obj"
+    },
+    {
+      "name": "Compact_clamp_R_0",
+      "cad_object": "Compact_clamp_R",
+      "solid": 0,
+      "link": "shoulderR",
+      "volume_m3": 6.514877765381835e-08,
+      "mass_kg": 0.0005114179045824739,
+      "com_world_m": [
+        0.1005,
+        -0.011455560578661842,
+        -3.4082697008516685e-19
+      ],
+      "com_link_m": [
+        0.1005,
+        -0.011455560578661842,
+        -3.4082697008516685e-19
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5164654635775935e-09,
+          0.0,
+          -5.612621478690015e-25
+        ],
+        [
+          0.0,
+          1.0377483113555236e-09,
+          3.234335142486937e-25
+        ],
+        [
+          -5.612621478690015e-25,
+          3.234335142486937e-25,
+          2.5164654635773793e-09
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_clamp_R_0.obj"
+    },
+    {
+      "name": "Compact_clip2_L_0",
+      "cad_object": "Compact_clip2_L",
+      "solid": 0,
+      "link": "elbowL",
+      "volume_m3": 2.2565283586994783e-08,
+      "mass_kg": 0.000177137476157909,
+      "com_world_m": [
+        -0.12297857568153227,
+        0.03818574318544294,
+        -0.06978378054754239
+      ],
+      "com_link_m": [
+        -0.006978575681532262,
+        0.01418574318544294,
+        -0.027783780547542387
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.8596609732455054e-09,
+          2.3350912318229747e-10,
+          3.9547303458675737e-19
+        ],
+        [
+          2.3350912318229747e-10,
+          1.29734526140074e-10,
+          3.556058800313621e-19
+        ],
+        [
+          3.9547303458675737e-19,
+          3.556058800313621e-19,
+          3.855063887991657e-09
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_clip2_L_0.obj"
+    },
+    {
+      "name": "Compact_clip2_R_0",
+      "cad_object": "Compact_clip2_R",
+      "solid": 0,
+      "link": "elbowR",
+      "volume_m3": 2.256528358699481e-08,
+      "mass_kg": 0.00017713747615790923,
+      "com_world_m": [
+        0.1229785756815323,
+        0.038185743185442954,
+        -0.06978378054754239
+      ],
+      "com_link_m": [
+        0.00697857568153229,
+        0.014185743185442953,
+        -0.027783780547542387
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.859660973245963e-09,
+          -2.3350912318206896e-10,
+          -3.9524456951767203e-19
+        ],
+        [
+          -2.3350912318206896e-10,
+          1.2973452613916013e-10,
+          3.554916474968194e-19
+        ],
+        [
+          -3.9524456951767203e-19,
+          3.554916474968194e-19,
+          3.855063887989828e-09
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_clip2_R_0.obj"
+    },
+    {
+      "name": "Compact_fore_L_0",
+      "cad_object": "Compact_fore_L",
+      "solid": 0,
+      "link": "forearmL",
+      "volume_m3": 5.086455553723804e-06,
+      "mass_kg": 0.0043234872206652335,
+      "com_world_m": [
+        -0.11491861305147909,
+        0.059402706777445705,
+        -0.1039547368605271
+      ],
+      "com_link_m": [
+        0.0010813869485209182,
+        0.019526260750027023,
+        -0.034170956312544395
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.704811214172408e-06,
+          6.174481166712493e-08,
+          -1.0805342041745595e-07
+        ],
+        [
+          6.174481166712493e-08,
+          2.8033706662424884e-06,
+          1.5694147583457494e-06
+        ],
+        [
+          -1.0805342041745595e-07,
+          1.5694147583457494e-06,
+          9.537032724775255e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/Compact_fore_L_0.obj"
+    },
+    {
+      "name": "Compact_fore_R_0",
+      "cad_object": "Compact_fore_R",
+      "solid": 0,
+      "link": "forearmR",
+      "volume_m3": 5.086455553723799e-06,
+      "mass_kg": 0.004323487220665229,
+      "com_world_m": [
+        0.1149186130514791,
+        0.059402706777445705,
+        -0.1039547368605271
+      ],
+      "com_link_m": [
+        -0.0010813869485209043,
+        0.019526260750027023,
+        -0.034170956312544395
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.7048112141723825e-06,
+          -6.174481166711859e-08,
+          1.0805342041744328e-07
+        ],
+        [
+          -6.174481166711859e-08,
+          2.803370666242463e-06,
+          1.56941475834574e-06
+        ],
+        [
+          1.0805342041744328e-07,
+          1.56941475834574e-06,
+          9.537032724775128e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/Compact_fore_R_0.obj"
+    },
+    {
+      "name": "Compact_pin1_L_0",
+      "cad_object": "Compact_pin1_L",
+      "solid": 0,
+      "link": "shoulderL",
+      "volume_m3": 9.453680613182403e-07,
+      "mass_kg": 0.007421139281348185,
+      "com_world_m": [
+        -0.11600000000000002,
+        0.023272386163827784,
+        -0.04241577933495556
+      ],
+      "com_link_m": [
+        -0.11600000000000002,
+        0.023272386163827784,
+        -0.04241577933495556
+      ],
+      "inertia_com_kg_m2": [
+        [
+          7.171381384069428e-07,
+          0.0,
+          -7.310882210731505e-21
+        ],
+        [
+          0.0,
+          2.0546962781394093e-07,
+          -2.9238200605312686e-07
+        ],
+        [
+          -7.310882210731505e-21,
+          -2.9238200605312686e-07,
+          5.500627063765726e-07
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_pin1_L_0.obj"
+    },
+    {
+      "name": "Compact_pin1_R_0",
+      "cad_object": "Compact_pin1_R",
+      "solid": 0,
+      "link": "shoulderR",
+      "volume_m3": 9.453680613182407e-07,
+      "mass_kg": 0.007421139281348188,
+      "com_world_m": [
+        0.11600000000000002,
+        0.023272386163827773,
+        -0.042415779334955564
+      ],
+      "com_link_m": [
+        0.11600000000000002,
+        0.023272386163827773,
+        -0.042415779334955564
+      ],
+      "inertia_com_kg_m2": [
+        [
+          7.171381384069428e-07,
+          -7.310882210731505e-21,
+          -7.310882210731505e-21
+        ],
+        [
+          -7.310882210731505e-21,
+          2.0546962781394093e-07,
+          -2.9238200605312495e-07
+        ],
+        [
+          -7.310882210731505e-21,
+          -2.9238200605312495e-07,
+          5.500627063765726e-07
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_pin1_R_0.obj"
+    },
+    {
+      "name": "Compact_pin2_L_0",
+      "cad_object": "Compact_pin2_L",
+      "solid": 0,
+      "link": "elbowL",
+      "volume_m3": 6.277522059586561e-07,
+      "mass_kg": 0.00492785481677545,
+      "com_world_m": [
+        -0.11260196055059797,
+        0.039876446027418674,
+        -0.06978378207536276
+      ],
+      "com_link_m": [
+        0.003398039449402035,
+        0.015876446027418674,
+        -0.027783782075362758
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5958030287321956e-08,
+          7.310882210731505e-21,
+          -6.961270705796778e-14
+        ],
+        [
+          7.310882210731505e-21,
+          2.0734076925131734e-07,
+          1.8277205526828764e-21
+        ],
+        [
+          -6.961270705796778e-14,
+          1.8277205526828764e-21,
+          2.0707905522757283e-07
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_pin2_L_0.obj"
+    },
+    {
+      "name": "Compact_pin2_R_0",
+      "cad_object": "Compact_pin2_R",
+      "solid": 0,
+      "link": "elbowR",
+      "volume_m3": 6.277522059586561e-07,
+      "mass_kg": 0.00492785481677545,
+      "com_world_m": [
+        0.11260196055059797,
+        0.039876446027418674,
+        -0.06978378207536276
+      ],
+      "com_link_m": [
+        -0.003398039449402035,
+        0.015876446027418674,
+        -0.027783782075362758
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5958030287321956e-08,
+          -7.310882210731505e-21,
+          6.961270705796778e-14
+        ],
+        [
+          -7.310882210731505e-21,
+          2.0734076925131734e-07,
+          1.8277205526828764e-21
+        ],
+        [
+          6.961270705796778e-14,
+          1.8277205526828764e-21,
+          2.0707905522757283e-07
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_pin2_R_0.obj"
+    },
+    {
+      "name": "Compact_retainer1_L_0",
+      "cad_object": "Compact_retainer1_L",
+      "solid": 0,
+      "link": "shoulderL",
+      "volume_m3": 1.4137166941154093e-07,
+      "mass_kg": 0.0011097676048805961,
+      "com_world_m": [
+        -0.11599999999999999,
+        0.03871672125900959,
+        -0.03359044499485166
+      ],
+      "com_link_m": [
+        -0.11599999999999999,
+        0.03871672125900959,
+        -0.03359044499485166
+      ],
+      "inertia_com_kg_m2": [
+        [
+          9.300777335236467e-09,
+          0.0,
+          9.138602763414382e-22
+        ],
+        [
+          0.0,
+          8.31289920562871e-09,
+          -5.645017883497028e-10
+        ],
+        [
+          9.138602763414382e-22,
+          -5.645017883497028e-10,
+          8.978204884755096e-09
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_retainer1_L_0.obj"
+    },
+    {
+      "name": "Compact_retainer1_R_0",
+      "cad_object": "Compact_retainer1_R",
+      "solid": 0,
+      "link": "shoulderR",
+      "volume_m3": 1.4137166941154085e-07,
+      "mass_kg": 0.0011097676048805955,
+      "com_world_m": [
+        0.11600000000000002,
+        0.03871672125900959,
+        -0.03359044499485166
+      ],
+      "com_link_m": [
+        0.11600000000000002,
+        0.03871672125900959,
+        -0.03359044499485166
+      ],
+      "inertia_com_kg_m2": [
+        [
+          9.300777335236465e-09,
+          9.138602763414382e-22,
+          -9.138602763414382e-22
+        ],
+        [
+          9.138602763414382e-22,
+          8.312899205619573e-09,
+          -5.645017883497027e-10
+        ],
+        [
+          -9.138602763414382e-22,
+          -5.645017883497027e-10,
+          8.978204884751443e-09
+        ]
+      ],
+      "mass_source": "provisional steel 7850 kg/m3",
+      "mesh": "meshes/Compact_retainer1_R_0.obj"
+    },
+    {
+      "name": "GArmGearL_0",
+      "cad_object": "GArmGearL",
+      "solid": 0,
+      "link": "shoulderL",
+      "volume_m3": 2.462009340930995e-05,
+      "mass_kg": 0.020927079397913457,
+      "com_world_m": [
+        -0.07313408950536308,
+        1.3767074027338622e-17,
+        -3.636972210943269e-18
+      ],
+      "com_link_m": [
+        -0.07313408950536308,
+        1.3767074027338622e-17,
+        -3.636972210943269e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.8929492332671576e-05,
+          -2.3412916540160786e-20,
+          -1.8703064863568405e-20
+        ],
+        [
+          -2.3412916540160786e-20,
+          1.4670542489332376e-05,
+          1.6087771143036265e-21
+        ],
+        [
+          -1.8703064863568405e-20,
+          1.6087771143036265e-21,
+          1.4670542489332983e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmGearL_0.obj"
+    },
+    {
+      "name": "GArmGearR_0",
+      "cad_object": "GArmGearR",
+      "solid": 0,
+      "link": "shoulderR",
+      "volume_m3": 2.462009340930995e-05,
+      "mass_kg": 0.020927079397913457,
+      "com_world_m": [
+        0.07313408950536308,
+        1.3176087688268705e-17,
+        -3.636972210943269e-18
+      ],
+      "com_link_m": [
+        0.07313408950536308,
+        1.3176087688268705e-17,
+        -3.636972210943269e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.8929492332671576e-05,
+          2.3565982494618454e-20,
+          1.84927896885185e-20
+        ],
+        [
+          2.3565982494618454e-20,
+          1.4670542489332376e-05,
+          1.6465439955926075e-21
+        ],
+        [
+          1.84927896885185e-20,
+          1.6465439955926075e-21,
+          1.4670542489332983e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmGearR_0.obj"
+    },
+    {
+      "name": "GArmL_0",
+      "cad_object": "GArmL",
+      "solid": 0,
+      "link": "shoulderL",
+      "volume_m3": 5.705672949069052e-06,
+      "mass_kg": 0.004849822006708693,
+      "com_world_m": [
+        -0.11039039649126747,
+        0.016126401278043954,
+        -0.028117028567930673
+      ],
+      "com_link_m": [
+        -0.11039039649126747,
+        0.016126401278043954,
+        -0.028117028567930673
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.880263597175142e-06,
+          2.477823969921406e-07,
+          -4.351399039465609e-07
+        ],
+        [
+          2.477823969921406e-07,
+          1.5157820121775639e-06,
+          4.5126316440638594e-07
+        ],
+        [
+          -4.351399039465609e-07,
+          4.5126316440638594e-07,
+          9.74880433768085e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmL_0.obj"
+    },
+    {
+      "name": "GArmLidL_0",
+      "cad_object": "GArmLidL",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.5413630423347148e-05,
+      "mass_kg": 0.013101585859845074,
+      "com_world_m": [
+        -0.027368673253369658,
+        -0.022903481339470465,
+        0.0018243824961210876
+      ],
+      "com_link_m": [
+        -0.027368673253369658,
+        -0.022903481339470465,
+        0.0018243824961210876
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5763403567433185e-06,
+          -1.5561609690254795e-07,
+          1.0921841734654287e-07
+        ],
+        [
+          -1.5561609690254795e-07,
+          1.9493161791295965e-06,
+          -4.9938888567725215e-08
+        ],
+        [
+          1.0921841734654287e-07,
+          -4.9938888567725215e-08,
+          3.835264365173541e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmLidL_0.obj"
+    },
+    {
+      "name": "GArmLidR_0",
+      "cad_object": "GArmLidR",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.544203708435725e-05,
+      "mass_kg": 0.013125731521703661,
+      "com_world_m": [
+        0.027356129847432412,
+        -0.02321259162072791,
+        0.0018383574320941425
+      ],
+      "com_link_m": [
+        0.027356129847432412,
+        -0.02321259162072791,
+        0.0018383574320941425
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5889002726836403e-06,
+          1.3533782017182063e-07,
+          -1.0796996038913474e-07
+        ],
+        [
+          1.3533782017182063e-07,
+          1.9518399207438174e-06,
+          -3.5795567625791226e-08
+        ],
+        [
+          -1.0796996038913474e-07,
+          -3.5795567625791226e-08,
+          3.84754231133812e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmLidR_0.obj"
+    },
+    {
+      "name": "GArmLinkL_0",
+      "cad_object": "GArmLinkL",
+      "solid": 0,
+      "link": "elbowL",
+      "volume_m3": 7.284138296246619e-06,
+      "mass_kg": 0.0061915175518096255,
+      "com_world_m": [
+        -0.11491005615671616,
+        0.03355457796167352,
+        -0.05356926772276405
+      ],
+      "com_link_m": [
+        0.0010899438432838415,
+        0.00955457796167352,
+        -0.011569267722764044
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.7329753873924777e-06,
+          -6.275582446111254e-08,
+          9.789961384709662e-08
+        ],
+        [
+          -6.275582446111254e-08,
+          1.2041020880649816e-06,
+          6.332797223868926e-07
+        ],
+        [
+          9.789961384709662e-08,
+          6.332797223868926e-07,
+          9.002923570085859e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmLinkL_0.obj"
+    },
+    {
+      "name": "GArmLinkR_0",
+      "cad_object": "GArmLinkR",
+      "solid": 0,
+      "link": "elbowR",
+      "volume_m3": 7.284138296246618e-06,
+      "mass_kg": 0.006191517551809625,
+      "com_world_m": [
+        0.11491005615671618,
+        0.03355457796167354,
+        -0.053569267722764054
+      ],
+      "com_link_m": [
+        -0.0010899438432838277,
+        0.009554577961673541,
+        -0.011569267722764051
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.7329753873924682e-06,
+          6.27558244611252e-08,
+          -9.789961384710297e-08
+        ],
+        [
+          6.27558244611252e-08,
+          1.2041020880649943e-06,
+          6.332797223868864e-07
+        ],
+        [
+          -9.789961384710297e-08,
+          6.332797223868864e-07,
+          9.00292357008548e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmLinkR_0.obj"
+    },
+    {
+      "name": "GArmPinionL_0",
+      "cad_object": "GArmPinionL",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.087137581693489e-06,
+      "mass_kg": 0.0009784238235241401,
+      "com_world_m": [
+        -0.0676844231554469,
+        -0.024088701828918868,
+        -0.026725853323617082
+      ],
+      "com_link_m": [
+        -0.0676844231554469,
+        -0.024088701828918868,
+        -0.026725853323617082
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.19714272072393e-08,
+          -2.0954757928848267e-22,
+          8.448011343483815e-12
+        ],
+        [
+          -2.0954757928848267e-22,
+          2.3310316599358154e-08,
+          -1.1525116860866548e-21
+        ],
+        [
+          8.448011343483815e-12,
+          -1.1525116860866548e-21,
+          2.3253493407848387e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.9 g/cm3; estimate",
+      "mesh": "meshes/GArmPinionL_0.obj"
+    },
+    {
+      "name": "GArmPinionR_0",
+      "cad_object": "GArmPinionR",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.087137581693489e-06,
+      "mass_kg": 0.0009784238235241401,
+      "com_world_m": [
+        0.06768442315544673,
+        -0.02408870182891888,
+        -0.026725853323617068
+      ],
+      "com_link_m": [
+        0.06768442315544673,
+        -0.02408870182891888,
+        -0.026725853323617068
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.1971427207238458e-08,
+          3.562308847904205e-21,
+          -8.448011339502409e-12
+        ],
+        [
+          3.562308847904205e-21,
+          2.3310316599374916e-08,
+          -1.2572854757308959e-21
+        ],
+        [
+          -8.448011339502409e-12,
+          -1.2572854757308959e-21,
+          2.3253493407862635e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.9 g/cm3; estimate",
+      "mesh": "meshes/GArmPinionR_0.obj"
+    },
+    {
+      "name": "GArmPlateR_0",
+      "cad_object": "GArmPlateR",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.2054650376627557e-05,
+      "mass_kg": 0.010246452820133423,
+      "com_world_m": [
+        -6.420012649563656e-06,
+        0.0677132536977239,
+        3.590444347265409e-18
+      ],
+      "com_link_m": [
+        -6.420012649563656e-06,
+        0.0677132536977239,
+        3.590444347265409e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.701335172483209e-06,
+          -1.4028330821496637e-11,
+          -6.750110210235278e-23
+        ],
+        [
+          -1.4028330821496637e-11,
+          3.309190903884397e-06,
+          7.326900036992962e-22
+        ],
+        [
+          -6.750110210235278e-23,
+          7.326900036992962e-22,
+          1.7007006824504147e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmPlateR_0.obj"
+    },
+    {
+      "name": "GArmR_0",
+      "cad_object": "GArmR",
+      "solid": 0,
+      "link": "shoulderR",
+      "volume_m3": 5.70567294906905e-06,
+      "mass_kg": 0.004849822006708692,
+      "com_world_m": [
+        0.11039039649126746,
+        0.016126401278043954,
+        -0.028117028567930677
+      ],
+      "com_link_m": [
+        0.11039039649126746,
+        0.016126401278043954,
+        -0.028117028567930677
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.8802635971751414e-06,
+          -2.4778239699214215e-07,
+          4.351399039465546e-07
+        ],
+        [
+          -2.4778239699214215e-07,
+          1.5157820121775766e-06,
+          4.512631644063856e-07
+        ],
+        [
+          4.351399039465546e-07,
+          4.512631644063856e-07,
+          9.748804337680599e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GArmR_0.obj"
+    },
+    {
+      "name": "GBoard_steck_0",
+      "cad_object": "GBoard_steck",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 8.773464800000008e-06,
+      "mass_kg": 0.013,
+      "com_world_m": [
+        -0.043,
+        -0.05426674695725685,
+        0.006679999999999995
+      ],
+      "com_link_m": [
+        -0.043,
+        -0.05426674695725685,
+        0.006679999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.5177878405603398e-06,
+          1.103982861594312e-20,
+          -6.89989288496445e-22
+        ],
+        [
+          1.103982861594312e-20,
+          4.130376398093485e-06,
+          0.0
+        ],
+        [
+          -6.89989288496445e-22,
+          0.0,
+          7.965849892465524e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GBoard_steck_0.obj"
+    },
+    {
+      "name": "GBoard_stepdown_0",
+      "cad_object": "GBoard_stepdown",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.5496935999999996e-05,
+      "mass_kg": 0.015,
+      "com_world_m": [
+        4.695094316827165e-19,
+        0.041033329779194626,
+        0.058003892527671685
+      ],
+      "com_link_m": [
+        4.695094316827165e-19,
+        0.041033329779194626,
+        0.058003892527671685
+      ],
+      "inertia_com_kg_m2": [
+        [
+          8.961534504974995e-07,
+          5.14347557377891e-22,
+          4.0850061924078744e-22
+        ],
+        [
+          5.14347557377891e-22,
+          5.520189225248751e-06,
+          3.257868722520752e-07
+        ],
+        [
+          4.0850061924078744e-22,
+          3.257868722520752e-07,
+          5.52018922524874e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GBoard_stepdown_0.obj"
+    },
+    {
+      "name": "GCncShield1_0",
+      "cad_object": "GCncShield1",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 3.5043719999999986e-05,
+      "mass_kg": 0.04,
+      "com_world_m": [
+        0.0,
+        -0.005,
+        0.06556641726392062
+      ],
+      "com_link_m": [
+        0.0,
+        -0.005,
+        0.06556641726392062
+      ],
+      "inertia_com_kg_m2": [
+        [
+          9.284974803459096e-06,
+          0.0,
+          1.0630407669225515e-21
+        ],
+        [
+          0.0,
+          1.619304350210179e-05,
+          -2.126081533845103e-21
+        ],
+        [
+          1.0630407669225515e-21,
+          -2.126081533845103e-21,
+          2.4831931301357274e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GCncShield1_0.obj"
+    },
+    {
+      "name": "GCncShield2_0",
+      "cad_object": "GCncShield2",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 3.5043719999999986e-05,
+      "mass_kg": 0.04,
+      "com_world_m": [
+        0.0,
+        -0.005,
+        0.07736641726392063
+      ],
+      "com_link_m": [
+        0.0,
+        -0.005,
+        0.07736641726392063
+      ],
+      "inertia_com_kg_m2": [
+        [
+          9.284974803459064e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.6193043502101758e-05,
+          2.126081533845103e-21
+        ],
+        [
+          0.0,
+          2.126081533845103e-21,
+          2.4831931301357274e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GCncShield2_0.obj"
+    },
+    {
+      "name": "GCoinRetainerL_0",
+      "cad_object": "GCoinRetainerL",
+      "solid": 0,
+      "link": "swing",
+      "volume_m3": 5.787802772846936e-07,
+      "mass_kg": 0.0004919632356919895,
+      "com_world_m": [
+        -0.03451500323676682,
+        0.03463127573430318,
+        -0.03299999999999999
+      ],
+      "com_link_m": [
+        -0.03451500323676682,
+        0.03463127573430318,
+        -0.03299999999999999
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5022876380898112e-08,
+          1.1081055764675316e-09,
+          3.9581209421157838e-22
+        ],
+        [
+          1.1081055764675316e-09,
+          3.808339445147519e-08,
+          0.0
+        ],
+        [
+          3.9581209421157838e-22,
+          0.0,
+          1.7334628599941836e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GCoinRetainerL_0.obj"
+    },
+    {
+      "name": "GCoinRetainerR_0",
+      "cad_object": "GCoinRetainerR",
+      "solid": 0,
+      "link": "swing",
+      "volume_m3": 5.787802772846961e-07,
+      "mass_kg": 0.0004919632356919917,
+      "com_world_m": [
+        0.034515003236766796,
+        0.034631275734303114,
+        -0.032999999999999974
+      ],
+      "com_link_m": [
+        0.034515003236766796,
+        0.034631275734303114,
+        -0.032999999999999974
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5022876380900097e-08,
+          -1.108105576468719e-09,
+          0.0
+        ],
+        [
+          -1.108105576468719e-09,
+          3.808339445147658e-08,
+          5.937181413173675e-22
+        ],
+        [
+          0.0,
+          5.937181413173675e-22,
+          1.7334628599942825e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GCoinRetainerR_0.obj"
+    },
+    {
+      "name": "GCoins_0",
+      "cad_object": "GCoins",
+      "solid": 0,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.035725,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.035725,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999936e-08,
+          -8.362496665394068e-22,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_0.obj"
+    },
+    {
+      "name": "GCoins_1",
+      "cad_object": "GCoins",
+      "solid": 1,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.03717500000000001,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.03717500000000001,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -4.181248332697034e-22,
+          8.362496665394068e-22
+        ],
+        [
+          -4.181248332697034e-22,
+          1.3752093750000258e-07,
+          -4.181248332697034e-22
+        ],
+        [
+          8.362496665394068e-22,
+          -4.181248332697034e-22,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_1.obj"
+    },
+    {
+      "name": "GCoins_2",
+      "cad_object": "GCoins",
+      "solid": 2,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.038625,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.038625,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          0.0,
+          8.362496665394068e-22
+        ],
+        [
+          0.0,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_2.obj"
+    },
+    {
+      "name": "GCoins_3",
+      "cad_object": "GCoins",
+      "solid": 3,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.040075,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        0.033225,
+        0.040075,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          0.0,
+          1.2543744998091103e-21
+        ],
+        [
+          0.0,
+          1.3752093750000258e-07,
+          -8.362496665394068e-22
+        ],
+        [
+          1.2543744998091103e-21,
+          -8.362496665394068e-22,
+          6.928609375000021e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_3.obj"
+    },
+    {
+      "name": "GCoins_4",
+      "cad_object": "GCoins",
+      "solid": 4,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.04152499999999999,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        0.033225,
+        0.04152499999999999,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000186e-08,
+          -1.6724993330788135e-21,
+          1.2543744998091103e-21
+        ],
+        [
+          -1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          1.6724993330788135e-21
+        ],
+        [
+          1.2543744998091103e-21,
+          1.6724993330788135e-21,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_4.obj"
+    },
+    {
+      "name": "GCoins_5",
+      "cad_object": "GCoins",
+      "solid": 5,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.042975,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.042975,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999853e-08,
+          -8.362496665394068e-22,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_5.obj"
+    },
+    {
+      "name": "GCoins_6",
+      "cad_object": "GCoins",
+      "solid": 6,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.044425000000000006,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.044425000000000006,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999853e-08,
+          -8.362496665394068e-22,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          1.3752093750000258e-07,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          -8.362496665394068e-22,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_6.obj"
+    },
+    {
+      "name": "GCoins_7",
+      "cad_object": "GCoins",
+      "solid": 7,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.04587499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.04587499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -1.6724993330788135e-21,
+          8.362496665394068e-22
+        ],
+        [
+          -1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          8.362496665394068e-22,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_7.obj"
+    },
+    {
+      "name": "GCoins_8",
+      "cad_object": "GCoins",
+      "solid": 8,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.047325000000000006,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        0.033225,
+        0.047325000000000006,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -8.362496665394068e-22,
+          1.2543744998091103e-21
+        ],
+        [
+          -8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          1.2543744998091103e-21,
+          0.0,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_8.obj"
+    },
+    {
+      "name": "GCoins_9",
+      "cad_object": "GCoins",
+      "solid": 9,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.048775,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.048775,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -8.362496665394068e-22,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          1.3752093750000258e-07,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          -8.362496665394068e-22,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_9.obj"
+    },
+    {
+      "name": "GCoins_10",
+      "cad_object": "GCoins",
+      "solid": 10,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.050225000000000006,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.050225000000000006,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999686e-08,
+          0.0,
+          8.362496665394068e-22
+        ],
+        [
+          0.0,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000021e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_10.obj"
+    },
+    {
+      "name": "GCoins_11",
+      "cad_object": "GCoins",
+      "solid": 11,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.051675,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        0.033225,
+        0.051675,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000186e-08,
+          -1.6724993330788135e-21,
+          1.2543744998091103e-21
+        ],
+        [
+          -1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          8.362496665394068e-22
+        ],
+        [
+          1.2543744998091103e-21,
+          8.362496665394068e-22,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_11.obj"
+    },
+    {
+      "name": "GCoins_12",
+      "cad_object": "GCoins",
+      "solid": 12,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.05312499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.05312499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -8.362496665394068e-22,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000523e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_12.obj"
+    },
+    {
+      "name": "GCoins_13",
+      "cad_object": "GCoins",
+      "solid": 13,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.05457499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.05457499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -2.5087489996182206e-21,
+          8.362496665394068e-22
+        ],
+        [
+          -2.5087489996182206e-21,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_13.obj"
+    },
+    {
+      "name": "GCoins_14",
+      "cad_object": "GCoins",
+      "solid": 14,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.05602499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.05602499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          -1.6724993330788135e-21,
+          8.362496665394068e-22
+        ],
+        [
+          -1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          8.362496665394068e-22,
+          0.0,
+          6.928609375000523e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_14.obj"
+    },
+    {
+      "name": "GCoins_15",
+      "cad_object": "GCoins",
+      "solid": 15,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        0.033225,
+        0.05747499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        0.033225,
+        0.05747499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000186e-08,
+          -1.6724993330788135e-21,
+          8.362496665394068e-22
+        ],
+        [
+          -1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          8.362496665394068e-22,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_15.obj"
+    },
+    {
+      "name": "GCoins_16",
+      "cad_object": "GCoins",
+      "solid": 16,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.035725,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.035725,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999936e-08,
+          8.362496665394068e-22,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000271e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_16.obj"
+    },
+    {
+      "name": "GCoins_17",
+      "cad_object": "GCoins",
+      "solid": 17,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.03717500000000001,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.03717500000000001,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          4.181248332697034e-22,
+          -8.362496665394068e-22
+        ],
+        [
+          4.181248332697034e-22,
+          1.3752093750000258e-07,
+          -4.181248332697034e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          -4.181248332697034e-22,
+          6.928609375000103e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_17.obj"
+    },
+    {
+      "name": "GCoins_18",
+      "cad_object": "GCoins",
+      "solid": 18,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.038625,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.038625,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          0.0,
+          -8.362496665394068e-22
+        ],
+        [
+          0.0,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_18.obj"
+    },
+    {
+      "name": "GCoins_19",
+      "cad_object": "GCoins",
+      "solid": 19,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.040075,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.040075,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          0.0,
+          -1.2543744998091103e-21
+        ],
+        [
+          0.0,
+          1.3752093750000258e-07,
+          -8.362496665394068e-22
+        ],
+        [
+          -1.2543744998091103e-21,
+          -8.362496665394068e-22,
+          6.928609375000021e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_19.obj"
+    },
+    {
+      "name": "GCoins_20",
+      "cad_object": "GCoins",
+      "solid": 20,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.04152499999999999,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.04152499999999999,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000186e-08,
+          1.6724993330788135e-21,
+          -1.2543744998091103e-21
+        ],
+        [
+          1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          1.6724993330788135e-21
+        ],
+        [
+          -1.2543744998091103e-21,
+          1.6724993330788135e-21,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_20.obj"
+    },
+    {
+      "name": "GCoins_21",
+      "cad_object": "GCoins",
+      "solid": 21,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.042975,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.042975,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999853e-08,
+          8.362496665394068e-22,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_21.obj"
+    },
+    {
+      "name": "GCoins_22",
+      "cad_object": "GCoins",
+      "solid": 22,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.044425000000000006,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.044425000000000006,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999853e-08,
+          8.362496665394068e-22,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          1.3752093750000258e-07,
+          -8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          -8.362496665394068e-22,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_22.obj"
+    },
+    {
+      "name": "GCoins_23",
+      "cad_object": "GCoins",
+      "solid": 23,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.04587499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.04587499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          1.6724993330788135e-21,
+          -8.362496665394068e-22
+        ],
+        [
+          1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          8.362496665394068e-22,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_23.obj"
+    },
+    {
+      "name": "GCoins_24",
+      "cad_object": "GCoins",
+      "solid": 24,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.047325000000000006,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.047325000000000006,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          8.362496665394068e-22,
+          -1.2543744998091103e-21
+        ],
+        [
+          8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -1.2543744998091103e-21,
+          0.0,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_24.obj"
+    },
+    {
+      "name": "GCoins_25",
+      "cad_object": "GCoins",
+      "solid": 25,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.048775,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.048775,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          8.362496665394068e-22,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          1.3752093750000258e-07,
+          -8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          -8.362496665394068e-22,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_25.obj"
+    },
+    {
+      "name": "GCoins_26",
+      "cad_object": "GCoins",
+      "solid": 26,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.050225000000000006,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.050225000000000006,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609374999686e-08,
+          0.0,
+          -8.362496665394068e-22
+        ],
+        [
+          0.0,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000021e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_26.obj"
+    },
+    {
+      "name": "GCoins_27",
+      "cad_object": "GCoins",
+      "solid": 27,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.051675,
+        -0.032999999999999995
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.051675,
+        -0.032999999999999995
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000186e-08,
+          1.6724993330788135e-21,
+          -1.2543744998091103e-21
+        ],
+        [
+          1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          8.362496665394068e-22
+        ],
+        [
+          -1.2543744998091103e-21,
+          8.362496665394068e-22,
+          6.928609375000186e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_27.obj"
+    },
+    {
+      "name": "GCoins_28",
+      "cad_object": "GCoins",
+      "solid": 28,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.05312499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.05312499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          8.362496665394068e-22,
+          -8.362496665394068e-22
+        ],
+        [
+          8.362496665394068e-22,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000523e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_28.obj"
+    },
+    {
+      "name": "GCoins_29",
+      "cad_object": "GCoins",
+      "solid": 29,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.05457499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.05457499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          2.5087489996182206e-21,
+          -8.362496665394068e-22
+        ],
+        [
+          2.5087489996182206e-21,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_29.obj"
+    },
+    {
+      "name": "GCoins_30",
+      "cad_object": "GCoins",
+      "solid": 30,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.05602499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.05602499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000021e-08,
+          1.6724993330788135e-21,
+          -8.362496665394068e-22
+        ],
+        [
+          1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          0.0
+        ],
+        [
+          -8.362496665394068e-22,
+          0.0,
+          6.928609375000523e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_30.obj"
+    },
+    {
+      "name": "GCoins_31",
+      "cad_object": "GCoins",
+      "solid": 31,
+      "link": "swing",
+      "volume_m3": 4.176336080659553e-07,
+      "mass_kg": 0.003,
+      "com_world_m": [
+        -0.033225,
+        0.05747499999999999,
+        -0.033
+      ],
+      "com_link_m": [
+        -0.033225,
+        0.05747499999999999,
+        -0.033
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.928609375000186e-08,
+          1.6724993330788135e-21,
+          -8.362496665394068e-22
+        ],
+        [
+          1.6724993330788135e-21,
+          1.3752093750000258e-07,
+          8.362496665394068e-22
+        ],
+        [
+          -8.362496665394068e-22,
+          8.362496665394068e-22,
+          6.928609375000355e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/audit_mass.py: 3g per actual CAD coin solid, estimate",
+      "mesh": "meshes/GCoins_31.obj"
+    },
+    {
+      "name": "GElbowL_0",
+      "cad_object": "GElbowL",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 6.0057580878028415e-05,
+      "mass_kg": 0.22,
+      "com_world_m": [
+        -0.04102380199104944,
+        0.022,
+        0.002999999999999999
+      ],
+      "com_link_m": [
+        -0.04102380199104944,
+        0.022,
+        0.002999999999999999
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.45957633797309e-05,
+          8.187780996301687e-20,
+          1.0234726245377109e-20
+        ],
+        [
+          8.187780996301687e-20,
+          5.3554084491271045e-05,
+          -6.823150830251407e-21
+        ],
+        [
+          1.0234726245377109e-20,
+          -6.823150830251407e-21,
+          5.3554084491271045e-05
+        ]
+      ],
+      "mass_source": "parent supplied legacy MOTOR_KG=.22; each complete motor representation once",
+      "mesh": "meshes/GElbowL_0.obj"
+    },
+    {
+      "name": "GElbowL_1",
+      "cad_object": "GElbowL",
+      "solid": 1,
+      "link": "chassis",
+      "volume_m3": 1.9935290342619412e-07,
+      "mass_kg": 0.00016944996791226497,
+      "com_world_m": [
+        -0.05949999999999999,
+        0.022000000000000002,
+        0.0030000000000000014
+      ],
+      "com_link_m": [
+        -0.05949999999999999,
+        0.022000000000000002,
+        0.0030000000000000014
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.701565704759402e-09,
+          -2.4738255888223646e-23,
+          6.1845639720559114e-24
+        ],
+        [
+          -2.4738255888223646e-23,
+          1.4598050647151945e-09,
+          3.0922819860279557e-24
+        ],
+        [
+          6.1845639720559114e-24,
+          3.0922819860279557e-24,
+          1.4598050647151945e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_1.obj"
+    },
+    {
+      "name": "GElbowL_2",
+      "cad_object": "GElbowL",
+      "solid": 2,
+      "link": "chassis",
+      "volume_m3": 1.2302728158869928e-08,
+      "mass_kg": 1.0457318935039437e-05,
+      "com_world_m": [
+        -0.05949999999999998,
+        0.011665294117647055,
+        -0.002798823529411765
+      ],
+      "com_link_m": [
+        -0.05949999999999998,
+        0.011665294117647055,
+        -0.002798823529411765
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.2994325642710575e-10,
+          1.5461409930139778e-24,
+          -3.8653524825349446e-25
+        ],
+        [
+          1.5461409930139778e-24,
+          1.0957565375284682e-11,
+          -6.48430236151642e-11
+        ],
+        [
+          -3.8653524825349446e-25,
+          -6.48430236151642e-11,
+          4.199080265819207e-10
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_2.obj"
+    },
+    {
+      "name": "GElbowL_3",
+      "cad_object": "GElbowL",
+      "solid": 3,
+      "link": "chassis",
+      "volume_m3": 1.2302728158869922e-08,
+      "mass_kg": 1.0457318935039433e-05,
+      "com_world_m": [
+        -0.05949999999999999,
+        0.010489999999999998,
+        0.005819999999999999
+      ],
+      "com_link_m": [
+        -0.05949999999999999,
+        0.010489999999999998,
+        0.005819999999999999
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.299432564271048e-10,
+          7.73070496506989e-25,
+          0.0
+        ],
+        [
+          7.73070496506989e-25,
+          6.819460197812804e-12,
+          -4.9952114832624984e-11
+        ],
+        [
+          0.0,
+          -4.9952114832624984e-11,
+          4.2404613175936175e-10
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_3.obj"
+    },
+    {
+      "name": "GElbowL_4",
+      "cad_object": "GElbowL",
+      "solid": 4,
+      "link": "chassis",
+      "volume_m3": 1.9422582421553553e-07,
+      "mass_kg": 0.00016509195058320516,
+      "com_world_m": [
+        -0.0595,
+        -9.510158130062035e-20,
+        1.80172898622128e-18
+      ],
+      "com_link_m": [
+        -0.0595,
+        -9.510158130062035e-20,
+        1.80172898622128e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.4636496315525054e-09,
+          -2.603366846095918e-27,
+          2.1115997839160597e-24
+        ],
+        [
+          -2.603366846095918e-27,
+          1.8409700780127135e-09,
+          -1.5783258928832614e-25
+        ],
+        [
+          2.1115997839160597e-24,
+          -1.5783258928832614e-25,
+          1.8409700780128126e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_4.obj"
+    },
+    {
+      "name": "GElbowL_5",
+      "cad_object": "GElbowL",
+      "solid": 5,
+      "link": "chassis",
+      "volume_m3": 5.980895347988697e-05,
+      "mass_kg": 0.22,
+      "com_world_m": [
+        -0.04309093069011716,
+        -0.026978418167183094,
+        0.020972705809933715
+      ],
+      "com_link_m": [
+        -0.04309093069011716,
+        -0.026978418167183094,
+        0.020972705809933715
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.480066918117116e-05,
+          -2.5421029429440413e-08,
+          3.6426019207827356e-08
+        ],
+        [
+          -2.5421029429440413e-08,
+          5.371911801086308e-05,
+          -3.0285701824607576e-08
+        ],
+        [
+          3.6426019207827356e-08,
+          -3.0285701824607576e-08,
+          5.3729328328678095e-05
+        ]
+      ],
+      "mass_source": "parent supplied legacy MOTOR_KG=.22; each complete motor representation once",
+      "mesh": "meshes/GElbowL_5.obj"
+    },
+    {
+      "name": "GElbowL_6",
+      "cad_object": "GElbowL",
+      "solid": 6,
+      "link": "chassis",
+      "volume_m3": 1.6461945504810518e-07,
+      "mass_kg": 0.0001399265367908894,
+      "com_world_m": [
+        -0.0623,
+        -0.027000000000000003,
+        0.021000000000000008
+      ],
+      "com_link_m": [
+        -0.0623,
+        -0.027000000000000003,
+        0.021000000000000008
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.595717902154431e-09,
+          4.947651177644729e-23,
+          -2.4738255888223646e-23
+        ],
+        [
+          4.947651177644729e-23,
+          1.3852913176942326e-09,
+          -3.710738383233547e-23
+        ],
+        [
+          -2.4738255888223646e-23,
+          -3.710738383233547e-23,
+          1.3852913176942326e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_6.obj"
+    },
+    {
+      "name": "GElbowL_7",
+      "cad_object": "GElbowL",
+      "solid": 7,
+      "link": "chassis",
+      "volume_m3": 2.176044794121755e-08,
+      "mass_kg": 1.8496380750034915e-05,
+      "com_world_m": [
+        -0.0623,
+        -0.016600400098250343,
+        0.006513771302249551
+      ],
+      "com_link_m": [
+        -0.0623,
+        -0.016600400098250343,
+        0.006513771302249551
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.804333502403877e-09,
+          0.0,
+          -1.5461409930139778e-24
+        ],
+        [
+          0.0,
+          6.812618081570376e-10,
+          8.735002066364224e-10
+        ],
+        [
+          -1.5461409930139778e-24,
+          8.735002066364224e-10,
+          1.1249444527977523e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_7.obj"
+    },
+    {
+      "name": "GElbowL_8",
+      "cad_object": "GElbowL",
+      "solid": 8,
+      "link": "chassis",
+      "volume_m3": 2.1760447941217553e-08,
+      "mass_kg": 1.849638075003492e-05,
+      "com_world_m": [
+        -0.062299999999999994,
+        -0.01039959990174965,
+        0.014486228697750445
+      ],
+      "com_link_m": [
+        -0.062299999999999994,
+        -0.01039959990174965,
+        0.014486228697750445
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.8043335024038756e-09,
+          1.5461409930139778e-24,
+          3.0922819860279557e-24
+        ],
+        [
+          1.5461409930139778e-24,
+          6.8126180815705e-10,
+          8.735002066364217e-10
+        ],
+        [
+          3.0922819860279557e-24,
+          8.735002066364217e-10,
+          1.1249444527977645e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_8.obj"
+    },
+    {
+      "name": "GElbowL_9",
+      "cad_object": "GElbowL",
+      "solid": 9,
+      "link": "chassis",
+      "volume_m3": 1.5925361479577392e-06,
+      "mass_kg": 0.001353655725764078,
+      "com_world_m": [
+        -0.10349502880138878,
+        -9.103301887398148e-19,
+        -2.1416186602873817e-18
+      ],
+      "com_link_m": [
+        -0.10349502880138878,
+        -9.103301887398148e-19,
+        -2.1416186602873817e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.9345565800638147e-08,
+          -1.1654096053863858e-24,
+          2.791276011014519e-23
+        ],
+        [
+          -1.1654096053863858e-24,
+          4.881188419963642e-07,
+          8.085671310378512e-24
+        ],
+        [
+          2.791276011014519e-23,
+          8.085671310378512e-24,
+          4.881188419963642e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_9.obj"
+    },
+    {
+      "name": "GElbowL_10",
+      "cad_object": "GElbowL",
+      "solid": 10,
+      "link": "chassis",
+      "volume_m3": 1.4027556773470347e-06,
+      "mass_kg": 0.0011923423257449795,
+      "com_world_m": [
+        -0.09437400489573605,
+        7.085329725634208e-19,
+        4.2143586777025784e-18
+      ],
+      "com_link_m": [
+        -0.09437400489573605,
+        7.085329725634208e-19,
+        4.2143586777025784e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.308054030045963e-08,
+          -3.4926489331278214e-23,
+          -9.078246607618139e-23
+        ],
+        [
+          -3.4926489331278214e-23,
+          3.4478340256762367e-07,
+          -1.577773806557754e-23
+        ],
+        [
+          -9.078246607618139e-23,
+          -1.577773806557754e-23,
+          3.4478340256762367e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowL_10.obj"
+    },
+    {
+      "name": "GElbowR_0",
+      "cad_object": "GElbowR",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 6.0057580878028415e-05,
+      "mass_kg": 0.22,
+      "com_world_m": [
+        0.04102380199104944,
+        0.022,
+        0.002999999999999999
+      ],
+      "com_link_m": [
+        0.04102380199104944,
+        0.022,
+        0.002999999999999999
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.45957633797309e-05,
+          -8.187780996301687e-20,
+          -1.0234726245377109e-20
+        ],
+        [
+          -8.187780996301687e-20,
+          5.3554084491271045e-05,
+          -6.823150830251407e-21
+        ],
+        [
+          -1.0234726245377109e-20,
+          -6.823150830251407e-21,
+          5.3554084491271045e-05
+        ]
+      ],
+      "mass_source": "parent supplied legacy MOTOR_KG=.22; each complete motor representation once",
+      "mesh": "meshes/GElbowR_0.obj"
+    },
+    {
+      "name": "GElbowR_1",
+      "cad_object": "GElbowR",
+      "solid": 1,
+      "link": "chassis",
+      "volume_m3": 1.9935290342619415e-07,
+      "mass_kg": 0.000169449967912265,
+      "com_world_m": [
+        0.05949999999999998,
+        0.022,
+        0.003000000000000001
+      ],
+      "com_link_m": [
+        0.05949999999999998,
+        0.022,
+        0.003000000000000001
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.701565704759439e-09,
+          -2.4738255888223646e-23,
+          -6.1845639720559114e-24
+        ],
+        [
+          -2.4738255888223646e-23,
+          1.4598050647152935e-09,
+          -1.5461409930139778e-24
+        ],
+        [
+          -6.1845639720559114e-24,
+          -1.5461409930139778e-24,
+          1.4598050647153926e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_1.obj"
+    },
+    {
+      "name": "GElbowR_2",
+      "cad_object": "GElbowR",
+      "solid": 2,
+      "link": "chassis",
+      "volume_m3": 1.2302728158869922e-08,
+      "mass_kg": 1.0457318935039433e-05,
+      "com_world_m": [
+        0.05950000000000001,
+        0.01166529411764706,
+        -0.0027988235294117655
+      ],
+      "com_link_m": [
+        0.05950000000000001,
+        0.01166529411764706,
+        -0.0027988235294117655
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.2994325642710497e-10,
+          3.092281986027956e-24,
+          -3.865352482534945e-25
+        ],
+        [
+          3.092281986027956e-24,
+          1.095756537525376e-11,
+          -6.484302361516435e-11
+        ],
+        [
+          -3.865352482534945e-25,
+          -6.484302361516435e-11,
+          4.1990802658188365e-10
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_2.obj"
+    },
+    {
+      "name": "GElbowR_3",
+      "cad_object": "GElbowR",
+      "solid": 3,
+      "link": "chassis",
+      "volume_m3": 1.2302728158869927e-08,
+      "mass_kg": 1.0457318935039437e-05,
+      "com_world_m": [
+        0.0595,
+        0.010490000000000001,
+        0.0058200000000000005
+      ],
+      "com_link_m": [
+        0.0595,
+        0.010490000000000001,
+        0.0058200000000000005
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.299432564271048e-10,
+          0.0,
+          1.546140993013978e-24
+        ],
+        [
+          0.0,
+          6.819460197812804e-12,
+          -4.99521148326248e-11
+        ],
+        [
+          1.546140993013978e-24,
+          -4.99521148326248e-11,
+          4.2404613175935555e-10
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_3.obj"
+    },
+    {
+      "name": "GElbowR_4",
+      "cad_object": "GElbowR",
+      "solid": 4,
+      "link": "chassis",
+      "volume_m3": 1.9422582421553553e-07,
+      "mass_kg": 0.00016509195058320516,
+      "com_world_m": [
+        0.0595,
+        -9.510158130062035e-20,
+        1.80172898622128e-18
+      ],
+      "com_link_m": [
+        0.0595,
+        -9.510158130062035e-20,
+        1.80172898622128e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.4636496315525054e-09,
+          2.603366846095918e-27,
+          -2.1115997839160597e-24
+        ],
+        [
+          2.603366846095918e-27,
+          1.8409700780127135e-09,
+          -1.5783258928832614e-25
+        ],
+        [
+          -2.1115997839160597e-24,
+          -1.5783258928832614e-25,
+          1.8409700780128126e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_4.obj"
+    },
+    {
+      "name": "GElbowR_5",
+      "cad_object": "GElbowR",
+      "solid": 5,
+      "link": "chassis",
+      "volume_m3": 5.9608283403367704e-05,
+      "mass_kg": 0.22,
+      "com_world_m": [
+        0.0430414849661772,
+        -0.02691709221820159,
+        0.02091315759772761
+      ],
+      "com_link_m": [
+        0.0430414849661772,
+        -0.02691709221820159,
+        0.02091315759772761
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.453068951132725e-05,
+          -1.7231282535933567e-07,
+          1.552721292553972e-07
+        ],
+        [
+          -1.7231282535933567e-07,
+          5.3499750230009746e-05,
+          -2.682648791128268e-07
+        ],
+        [
+          1.552721292553972e-07,
+          -2.682648791128268e-07,
+          5.349744166373394e-05
+        ]
+      ],
+      "mass_source": "parent supplied legacy MOTOR_KG=.22; each complete motor representation once",
+      "mesh": "meshes/GElbowR_5.obj"
+    },
+    {
+      "name": "GElbowR_6",
+      "cad_object": "GElbowR",
+      "solid": 6,
+      "link": "chassis",
+      "volume_m3": 1.6461945504810518e-07,
+      "mass_kg": 0.0001399265367908894,
+      "com_world_m": [
+        0.0623,
+        -0.027000000000000003,
+        0.021
+      ],
+      "com_link_m": [
+        0.0623,
+        -0.027000000000000003,
+        0.021
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.5957179021544564e-09,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.3852913176942326e-09,
+          -1.2369127944111823e-23
+        ],
+        [
+          0.0,
+          -1.2369127944111823e-23,
+          1.3852913176941333e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_6.obj"
+    },
+    {
+      "name": "GElbowR_7",
+      "cad_object": "GElbowR",
+      "solid": 7,
+      "link": "chassis",
+      "volume_m3": 2.1760447941217546e-08,
+      "mass_kg": 1.849638075003491e-05,
+      "com_world_m": [
+        0.062299999999999994,
+        -0.01660040009825034,
+        0.006513771302249546
+      ],
+      "com_link_m": [
+        0.062299999999999994,
+        -0.01660040009825034,
+        0.006513771302249546
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.8043335024038764e-09,
+          0.0,
+          -1.5461409930139778e-24
+        ],
+        [
+          0.0,
+          6.812618081570624e-10,
+          8.735002066364221e-10
+        ],
+        [
+          -1.5461409930139778e-24,
+          8.735002066364221e-10,
+          1.124944452797777e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_7.obj"
+    },
+    {
+      "name": "GElbowR_8",
+      "cad_object": "GElbowR",
+      "solid": 8,
+      "link": "chassis",
+      "volume_m3": 2.176044794121755e-08,
+      "mass_kg": 1.8496380750034915e-05,
+      "com_world_m": [
+        0.062299999999999994,
+        -0.010399599901749644,
+        0.014486228697750441
+      ],
+      "com_link_m": [
+        0.062299999999999994,
+        -0.010399599901749644,
+        0.014486228697750441
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.8043335024038756e-09,
+          0.0,
+          -3.0922819860279557e-24
+        ],
+        [
+          0.0,
+          6.8126180815705e-10,
+          8.735002066364224e-10
+        ],
+        [
+          -3.0922819860279557e-24,
+          8.735002066364224e-10,
+          1.1249444527977645e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_8.obj"
+    },
+    {
+      "name": "GElbowR_9",
+      "cad_object": "GElbowR",
+      "solid": 9,
+      "link": "chassis",
+      "volume_m3": 1.5925361479577392e-06,
+      "mass_kg": 0.001353655725764078,
+      "com_world_m": [
+        0.10349502880138878,
+        -9.103301887398148e-19,
+        -2.1416186602873817e-18
+      ],
+      "com_link_m": [
+        0.10349502880138878,
+        -9.103301887398148e-19,
+        -2.1416186602873817e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.9345565800638147e-08,
+          1.1654096053863858e-24,
+          -2.791276011014519e-23
+        ],
+        [
+          1.1654096053863858e-24,
+          4.881188419963642e-07,
+          8.085671310378512e-24
+        ],
+        [
+          -2.791276011014519e-23,
+          8.085671310378512e-24,
+          4.881188419963642e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_9.obj"
+    },
+    {
+      "name": "GElbowR_10",
+      "cad_object": "GElbowR",
+      "solid": 10,
+      "link": "chassis",
+      "volume_m3": 1.4027556773470347e-06,
+      "mass_kg": 0.0011923423257449795,
+      "com_world_m": [
+        0.09437400489573605,
+        7.085329725634208e-19,
+        4.2143586777025784e-18
+      ],
+      "com_link_m": [
+        0.09437400489573605,
+        7.085329725634208e-19,
+        4.2143586777025784e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.308054030045963e-08,
+          3.4926489331278214e-23,
+          9.078246607618139e-23
+        ],
+        [
+          3.4926489331278214e-23,
+          3.4478340256762367e-07,
+          -1.577773806557754e-23
+        ],
+        [
+          9.078246607618139e-23,
+          -1.577773806557754e-23,
+          3.4478340256762367e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GElbowR_10.obj"
+    },
+    {
+      "name": "GSideExtL_0",
+      "cad_object": "GSideExtL",
+      "solid": 0,
+      "link": "shoulderL",
+      "volume_m3": 2.569422479963504e-06,
+      "mass_kg": 0.002184009107968978,
+      "com_world_m": [
+        -0.09189620228963367,
+        2.642814031993714e-06,
+        6.854418098537911e-07
+      ],
+      "com_link_m": [
+        -0.09189620228963367,
+        2.642814031993714e-06,
+        6.854418098537911e-07
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.574822183106407e-08,
+          6.218879285148602e-11,
+          1.4312122713041812e-11
+        ],
+        [
+          6.218879285148602e-11,
+          1.2084181835173852e-07,
+          -1.1041207484891752e-11
+        ],
+        [
+          1.4312122713041812e-11,
+          -1.1041207484891752e-11,
+          1.2088736849649678e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GSideExtL_0.obj"
+    },
+    {
+      "name": "GSideExtR_0",
+      "cad_object": "GSideExtR",
+      "solid": 0,
+      "link": "shoulderR",
+      "volume_m3": 2.569422479963504e-06,
+      "mass_kg": 0.002184009107968978,
+      "com_world_m": [
+        0.09189620228963367,
+        2.642814031993714e-06,
+        6.854418098537933e-07
+      ],
+      "com_link_m": [
+        0.09189620228963367,
+        2.642814031993714e-06,
+        6.854418098537933e-07
+      ],
+      "inertia_com_kg_m2": [
+        [
+          6.574822183106407e-08,
+          -6.218879285148834e-11,
+          -1.4312122713047538e-11
+        ],
+        [
+          -6.218879285148834e-11,
+          1.2084181835173852e-07,
+          -1.104120748489185e-11
+        ],
+        [
+          -1.4312122713047538e-11,
+          -1.104120748489185e-11,
+          1.2088736849649678e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/GSideExtR_0.obj"
+    },
+    {
+      "name": "GSwitchA_0",
+      "cad_object": "GSwitchA",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.3320345613940422e-07,
+      "mass_kg": 0.001,
+      "com_world_m": [
+        0.033,
+        0.0285,
+        0.02620274247074036
+      ],
+      "com_link_m": [
+        0.033,
+        0.0285,
+        0.02620274247074036
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.659149759898793e-09,
+          5.820287708124845e-26,
+          3.396165869512504e-24
+        ],
+        [
+          5.820287708124845e-26,
+          5.05457013056002e-09,
+          2.90549869581973e-24
+        ],
+        [
+          3.396165869512504e-24,
+          2.90549869581973e-24,
+          6.403488938833717e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GSwitchA_0.obj"
+    },
+    {
+      "name": "GSwitchB_0",
+      "cad_object": "GSwitchB",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.332034561394042e-07,
+      "mass_kg": 0.001,
+      "com_world_m": [
+        -0.033,
+        0.0285,
+        0.02620274247074036
+      ],
+      "com_link_m": [
+        -0.033,
+        0.0285,
+        0.02620274247074036
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.659149759898794e-09,
+          1.1334675078085447e-25,
+          6.502132532284126e-24
+        ],
+        [
+          1.1334675078085447e-25,
+          5.05457013056002e-09,
+          2.823231942292805e-24
+        ],
+        [
+          6.502132532284126e-24,
+          2.823231942292805e-24,
+          6.4034889388337175e-09
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GSwitchB_0.obj"
+    },
+    {
+      "name": "GSwitchKeeperA_0",
+      "cad_object": "GSwitchKeeperA",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 2.599039999999988e-07,
+      "mass_kg": 0.0004678271999999977,
+      "com_world_m": [
+        0.033,
+        0.03027033500831078,
+        0.031108022481377715
+      ],
+      "com_link_m": [
+        0.033,
+        0.03027033500831078,
+        0.031108022481377715
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.4644584715119632e-08,
+          -1.1810261311303e-24,
+          1.547370766016995e-24
+        ],
+        [
+          -1.1810261311303e-24,
+          1.3623086193044189e-08,
+          3.5957741884063474e-09
+        ],
+        [
+          1.547370766016995e-24,
+          3.5957741884063474e-09,
+          1.4486774089075411e-08
+        ]
+      ],
+      "mass_source": "provisional composite 1800 kg/m3",
+      "mesh": "meshes/GSwitchKeeperA_0.obj"
+    },
+    {
+      "name": "GSwitchKeeperB_0",
+      "cad_object": "GSwitchKeeperB",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 2.599039999999989e-07,
+      "mass_kg": 0.00046782719999999793,
+      "com_world_m": [
+        -0.033,
+        0.030270335008310778,
+        0.0311080224813777
+      ],
+      "com_link_m": [
+        -0.033,
+        0.030270335008310778,
+        0.0311080224813777
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.46445847151197e-08,
+          7.030204023735895e-25,
+          2.0314884678504396e-24
+        ],
+        [
+          7.030204023735895e-25,
+          1.3623086193044263e-08,
+          3.5957741884063358e-09
+        ],
+        [
+          2.0314884678504396e-24,
+          3.5957741884063358e-09,
+          1.4486774089075416e-08
+        ]
+      ],
+      "mass_source": "provisional composite 1800 kg/m3",
+      "mesh": "meshes/GSwitchKeeperB_0.obj"
+    },
+    {
+      "name": "GXT60_0",
+      "cad_object": "GXT60",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 3.956475e-06,
+      "mass_kg": 0.015,
+      "com_world_m": [
+        -0.0003230375523666904,
+        -0.011149999999999997,
+        -0.06644395105491631
+      ],
+      "com_link_m": [
+        -0.0003230375523666904,
+        -0.011149999999999997,
+        -0.06644395105491631
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.8512433552921148e-06,
+          0.0,
+          -8.011225758606373e-10
+        ],
+        [
+          0.0,
+          1.6660343451304005e-06,
+          -1.7654400216394868e-21
+        ],
+        [
+          -8.011225758606373e-10,
+          -1.7654400216394868e-21,
+          3.2039201015940515e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/GXT60_0.obj"
+    },
+    {
+      "name": "MainGear_0",
+      "cad_object": "MainGear",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 1.3805417967273133e-05,
+      "mass_kg": 0.011734605272182161,
+      "com_world_m": [
+        0.05242690422030826,
+        -0.030646419425067115,
+        0.02571539923808551
+      ],
+      "com_link_m": [
+        0.05242690422030826,
+        -0.030646419425067115,
+        0.02571539923808551
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.4404764137088572e-06,
+          -5.556264940043911e-10,
+          4.662257873114197e-10
+        ],
+        [
+          -5.556264940043911e-10,
+          2.7231579175765937e-06,
+          7.50629825410433e-11
+        ],
+        [
+          4.662257873114197e-10,
+          7.50629825410433e-11,
+          2.723184389040572e-06
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/MainGear_0.obj"
+    },
+    {
+      "name": "MainMotor_0",
+      "cad_object": "MainMotor",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 7.323946693875532e-05,
+      "mass_kg": 0.28,
+      "com_world_m": [
+        -1.1921371771208163e-18,
+        -0.030961818402781036,
+        0.025980050402351497
+      ],
+      "com_link_m": [
+        -1.1921371771208163e-18,
+        -0.030961818402781036,
+        0.025980050402351497
+      ],
+      "inertia_com_kg_m2": [
+        [
+          8.382679424258513e-05,
+          -1.3722358231340578e-06,
+          1.1514425730800423e-06
+        ],
+        [
+          -1.3722358231340578e-06,
+          8.114732287744254e-05,
+          1.3884435531101141e-06
+        ],
+        [
+          1.1514425730800423e-06,
+          1.3884435531101141e-06,
+          8.163696299665082e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/MainMotor_0.obj"
+    },
+    {
+      "name": "PendulumFrame_0",
+      "cad_object": "PendulumFrame",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 0.00022934997445776573,
+      "mass_kg": 0.12683053587514445,
+      "com_world_m": [
+        -0.0030684335860543094,
+        -0.006081251863068109,
+        -0.004216172973328754
+      ],
+      "com_link_m": [
+        -0.0030684335860543094,
+        -0.006081251863068109,
+        -0.004216172973328754
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.0002477832906772504,
+          -1.3225166941837349e-05,
+          -2.5655126440135427e-06
+        ],
+        [
+          -1.3225166941837349e-05,
+          0.00041516870720201786,
+          -4.006895534185935e-05
+        ],
+        [
+          -2.5655126440135427e-06,
+          -4.006895534185935e-05,
+          0.00035732407385213975
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.553 g/cm3; estimate",
+      "mesh": "meshes/PendulumFrame_0.obj"
+    },
+    {
+      "name": "PoleBearingL_0",
+      "cad_object": "PoleBearingL",
+      "solid": 0,
+      "link": "shell",
+      "volume_m3": 1.3489067937779429e-06,
+      "mass_kg": 0.012,
+      "com_world_m": [
+        -0.0915,
+        3.802326748365589e-19,
+        2.359860200043794e-18
+      ],
+      "com_link_m": [
+        -0.0915,
+        3.802326748365589e-19,
+        2.359860200043794e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.1986224000000072e-06,
+          0.0,
+          2.5688763891905297e-22
+        ],
+        [
+          0.0,
+          6.235176000000189e-07,
+          1.3252041007619673e-22
+        ],
+        [
+          2.5688763891905297e-22,
+          1.3252041007619673e-22,
+          6.235176000000189e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/PoleBearingL_0.obj"
+    },
+    {
+      "name": "PoleBearingR_0",
+      "cad_object": "PoleBearingR",
+      "solid": 0,
+      "link": "shell",
+      "volume_m3": 1.3489067937779429e-06,
+      "mass_kg": 0.012,
+      "com_world_m": [
+        0.0915,
+        3.802326748365589e-19,
+        2.359860200043794e-18
+      ],
+      "com_link_m": [
+        0.0915,
+        3.802326748365589e-19,
+        2.359860200043794e-18
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.1986224000000072e-06,
+          0.0,
+          -2.5688763891905297e-22
+        ],
+        [
+          0.0,
+          6.235176000000189e-07,
+          1.3252041007619673e-22
+        ],
+        [
+          -2.5688763891905297e-22,
+          1.3252041007619673e-22,
+          6.235176000000189e-07
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/PoleBearingR_0.obj"
+    },
+    {
+      "name": "ShellLeftJ_0",
+      "cad_object": "ShellLeftJ",
+      "solid": 0,
+      "link": "shell",
+      "volume_m3": 0.0001761537010291419,
+      "mass_kg": 0.16566,
+      "com_world_m": [
+        -0.047578026006649614,
+        2.6208986708259375e-11,
+        -1.6269488827365392e-05
+      ],
+      "com_link_m": [
+        -0.047578026006649614,
+        2.6208986708259375e-11,
+        -1.6269488827365392e-05
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.001020983544013029,
+          -1.508577135868229e-13,
+          1.1781240209712977e-07
+        ],
+        [
+          -1.508577135868229e-13,
+          0.0006404024100850916,
+          -3.203146349678006e-14
+        ],
+        [
+          1.1781240209712977e-07,
+          -3.203146349678006e-14,
+          0.0006401980865309617
+        ]
+      ],
+      "mass_source": "incoming/sim/sliced_masses.json legacy v2 sliced PETG absolute shell mass; geometry revision mismatch possible",
+      "mesh": "meshes/ShellLeftJ_0.obj"
+    },
+    {
+      "name": "ShellRightJ_0",
+      "cad_object": "ShellRightJ",
+      "solid": 0,
+      "link": "shell",
+      "volume_m3": 0.00022973755741951307,
+      "mass_kg": 0.20212,
+      "com_world_m": [
+        0.04308925078001695,
+        -1.0679867327780025e-11,
+        3.1459467478682257e-11
+      ],
+      "com_link_m": [
+        0.04308925078001695,
+        -1.0679867327780025e-11,
+        3.1459467478682257e-11
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.0012578835440269828,
+          -6.26365507342149e-14,
+          -1.5246632058070822e-13
+        ],
+        [
+          -6.26365507342149e-14,
+          0.0008168180927531256,
+          2.4309932623024714e-13
+        ],
+        [
+          -1.5246632058070822e-13,
+          2.4309932623024714e-13,
+          0.0008168180928177388
+        ]
+      ],
+      "mass_source": "incoming/sim/sliced_masses.json legacy v2 sliced PETG absolute shell mass; geometry revision mismatch possible",
+      "mesh": "meshes/ShellRightJ_0.obj"
+    },
+    {
+      "name": "SideMotorL_0",
+      "cad_object": "SideMotorL",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 7.163971693875532e-05,
+      "mass_kg": 0.28,
+      "com_world_m": [
+        -0.025952351508541246,
+        -0.024088701828918892,
+        -0.02718145711778795
+      ],
+      "com_link_m": [
+        -0.025952351508541246,
+        -0.024088701828918892,
+        -0.02718145711778795
+      ],
+      "inertia_com_kg_m2": [
+        [
+          8.085474230342865e-05,
+          0.0,
+          1.8210774859351726e-06
+        ],
+        [
+          0.0,
+          8.141513838958035e-05,
+          0.0
+        ],
+        [
+          1.8210774859351726e-06,
+          0.0,
+          7.853383397954534e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/SideMotorL_0.obj"
+    },
+    {
+      "name": "SideMotorR_0",
+      "cad_object": "SideMotorR",
+      "solid": 0,
+      "link": "chassis",
+      "volume_m3": 7.163971693875533e-05,
+      "mass_kg": 0.28,
+      "com_world_m": [
+        0.025952351508541246,
+        -0.02408870182891889,
+        -0.027181457117787942
+      ],
+      "com_link_m": [
+        0.025952351508541246,
+        -0.02408870182891889,
+        -0.027181457117787942
+      ],
+      "inertia_com_kg_m2": [
+        [
+          8.085474230342875e-05,
+          5.824039112053245e-20,
+          -1.821077485935143e-06
+        ],
+        [
+          5.824039112053245e-20,
+          8.141513838958033e-05,
+          -5.824039112053245e-20
+        ],
+        [
+          -1.821077485935143e-06,
+          -5.824039112053245e-20,
+          7.853383397954531e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/SideMotorR_0.obj"
+    },
+    {
+      "name": "WSGearPrint_0",
+      "cad_object": "WSGearPrint",
+      "solid": 0,
+      "link": "swing",
+      "volume_m3": 1.1716656439236195e-06,
+      "mass_kg": 0.0009959157973350764,
+      "com_world_m": [
+        -1.2263779478382908e-12,
+        0.06881840855992369,
+        -0.033020943878158716
+      ],
+      "com_link_m": [
+        -1.2263779478382908e-12,
+        0.06881840855992369,
+        -0.033020943878158716
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.197688455810812e-08,
+          -1.7065143574547592e-18,
+          -3.294431437771644e-18
+        ],
+        [
+          -1.7065143574547592e-18,
+          2.8428539339953968e-08,
+          1.9431450159358792e-11
+        ],
+        [
+          -3.294431437771644e-18,
+          1.9431450159358792e-11,
+          2.1932475983506482e-08
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: inherited effective printed density 0.85 g/cm3; estimate",
+      "mesh": "meshes/WSGearPrint_0.obj"
+    },
+    {
+      "name": "WSMotor_0",
+      "cad_object": "WSMotor",
+      "solid": 0,
+      "link": "swing",
+      "volume_m3": 7.323946693875532e-05,
+      "mass_kg": 0.28,
+      "com_world_m": [
+        -6.7057716213045915e-18,
+        0.03944793159890345,
+        -0.033417783433972656
+      ],
+      "com_link_m": [
+        -6.7057716213045915e-18,
+        0.03944793159890345,
+        -0.033417783433972656
+      ],
+      "inertia_com_kg_m2": [
+        [
+          8.280200546997594e-05,
+          6.822411592412181e-21,
+          1.8136486456221187e-21
+        ],
+        [
+          6.822411592412181e-21,
+          8.382679424258508e-05,
+          -1.7913266462020798e-06
+        ],
+        [
+          1.8136486456221187e-21,
+          -1.7913266462020798e-06,
+          7.998228040411763e-05
+        ]
+      ],
+      "mass_source": "incoming/CAD/tools/verify_simple_balance.py: legacy hardware BOM estimate (CNC shields .040 each inherited from GBoard_cnc)",
+      "mesh": "meshes/WSMotor_0.obj"
+    }
+  ],
+  "links": {
+    "shell": {
+      "parent": null,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "axis": null,
+      "limits": null,
+      "parts": [
+        "PoleBearingL_0",
+        "PoleBearingR_0",
+        "ShellLeftJ_0",
+        "ShellRightJ_0"
+      ],
+      "mass_kg": 0.39178,
+      "com_link_m": [
+        0.00211195972075004,
+        5.57242830906359e-12,
+        -6.879363828050761e-06
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.0022812643581483533,
+          9.070294490616304e-14,
+          -1.6112635325455178e-08
+        ],
+        [
+          9.070294490616304e-14,
+          0.002407926287153506,
+          2.1112348282667002e-13
+        ],
+        [
+          -1.6112635325455178e-08,
+          2.1112348282667002e-13,
+          0.0024077219383556473
+        ]
+      ]
+    },
+    "chassis": {
+      "parent": "shell",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "limits": null,
+      "parts": [
+        "Battery_0",
+        "CapL_0",
+        "CapR_0",
+        "GArmLidL_0",
+        "GArmLidR_0",
+        "GArmPinionL_0",
+        "GArmPinionR_0",
+        "GArmPlateR_0",
+        "GBoard_steck_0",
+        "GBoard_stepdown_0",
+        "GCncShield1_0",
+        "GCncShield2_0",
+        "GElbowL_0",
+        "GElbowL_1",
+        "GElbowL_2",
+        "GElbowL_3",
+        "GElbowL_4",
+        "GElbowL_5",
+        "GElbowL_6",
+        "GElbowL_7",
+        "GElbowL_8",
+        "GElbowL_9",
+        "GElbowL_10",
+        "GElbowR_0",
+        "GElbowR_1",
+        "GElbowR_2",
+        "GElbowR_3",
+        "GElbowR_4",
+        "GElbowR_5",
+        "GElbowR_6",
+        "GElbowR_7",
+        "GElbowR_8",
+        "GElbowR_9",
+        "GElbowR_10",
+        "GSwitchA_0",
+        "GSwitchB_0",
+        "GSwitchKeeperA_0",
+        "GSwitchKeeperB_0",
+        "GXT60_0",
+        "MainGear_0",
+        "MainMotor_0",
+        "PendulumFrame_0",
+        "SideMotorL_0",
+        "SideMotorR_0"
+      ],
+      "mass_kg": 2.1208243302168484,
+      "com_link_m": [
+        -0.0002900209568706474,
+        -0.011929006894867861,
+        0.002089421994718687
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.003313648199367234,
+          -1.9873148764572212e-05,
+          -2.804363442272532e-05
+        ],
+        [
+          -1.9873148764572212e-05,
+          0.004628757877484402,
+          6.494166967262684e-06
+        ],
+        [
+          -2.804363442272532e-05,
+          6.494166967262684e-06,
+          0.004017209143485603
+        ]
+      ]
+    },
+    "swing": {
+      "parent": "chassis",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "limits": [
+        -90,
+        90
+      ],
+      "parts": [
+        "BatteryCase_0",
+        "GCoinRetainerL_0",
+        "GCoinRetainerR_0",
+        "GCoins_0",
+        "GCoins_1",
+        "GCoins_2",
+        "GCoins_3",
+        "GCoins_4",
+        "GCoins_5",
+        "GCoins_6",
+        "GCoins_7",
+        "GCoins_8",
+        "GCoins_9",
+        "GCoins_10",
+        "GCoins_11",
+        "GCoins_12",
+        "GCoins_13",
+        "GCoins_14",
+        "GCoins_15",
+        "GCoins_16",
+        "GCoins_17",
+        "GCoins_18",
+        "GCoins_19",
+        "GCoins_20",
+        "GCoins_21",
+        "GCoins_22",
+        "GCoins_23",
+        "GCoins_24",
+        "GCoins_25",
+        "GCoins_26",
+        "GCoins_27",
+        "GCoins_28",
+        "GCoins_29",
+        "GCoins_30",
+        "GCoins_31",
+        "WSGearPrint_0",
+        "WSMotor_0"
+      ],
+      "mass_kg": 0.4228659111917954,
+      "com_link_m": [
+        9.933425101036332e-08,
+        0.04168564681618738,
+        -0.03230149184925883
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.00012209948770685214,
+          1.110709830611605e-08,
+          3.325205160300101e-10
+        ],
+        [
+          1.110709830611605e-08,
+          0.00023408454561796792,
+          -3.4176697504279122e-06
+        ],
+        [
+          3.325205160300101e-10,
+          -3.4176697504279122e-06,
+          0.00022406287795771792
+        ]
+      ]
+    },
+    "shoulderR": {
+      "parent": "chassis",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "limits": [
+        -90,
+        90
+      ],
+      "parts": [
+        "Compact_clamp_R_0",
+        "Compact_pin1_R_0",
+        "Compact_retainer1_R_0",
+        "GArmGearR_0",
+        "GArmR_0",
+        "GSideExtR_0"
+      ],
+      "mass_kg": 0.03700323530340238,
+      "com_link_m": [
+        0.08938519796680493,
+        0.007783955882238108,
+        -0.013199172363082216
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.83646450205233e-05,
+          -7.565688066812077e-06,
+          1.2669212486388097e-05
+        ],
+        [
+          -7.565688066812077e-06,
+          4.229943210364038e-05,
+          7.3243595041646736e-06
+        ],
+        [
+          1.2669212486388097e-05,
+          7.3243595041646736e-06,
+          3.4883487612835896e-05
+        ]
+      ]
+    },
+    "elbowR": {
+      "parent": "shoulderR",
+      "origin": [
+        116.0,
+        24.0,
+        -42.0
+      ],
+      "axis": [
+        0.0,
+        0.8682431421244593,
+        0.49613893835683387
+      ],
+      "limits": [
+        0,
+        50
+      ],
+      "parts": [
+        "Compact_clip2_R_0",
+        "Compact_pin2_R_0",
+        "GArmLinkR_0"
+      ],
+      "mass_kg": 0.011296509844742984,
+      "com_link_m": [
+        -0.0019702797170987885,
+        0.012384974372392315,
+        -0.018896749544201157
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.6086648784606855e-06,
+          9.966044870944653e-08,
+          -1.8627862203510444e-07
+        ],
+        [
+          9.966044870944653e-08,
+          2.1762257624023217e-06,
+          9.174301526324012e-07
+        ],
+        [
+          -1.8627862203510444e-07,
+          9.174301526324012e-07,
+          1.2505037434819061e-06
+        ]
+      ]
+    },
+    "forearmR": {
+      "parent": "elbowR",
+      "origin": [
+        116.0,
+        39.87644602741868,
+        -69.7837805479827
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "limits": [
+        -35,
+        35
+      ],
+      "parts": [
+        "Compact_fore_R_0"
+      ],
+      "mass_kg": 0.004323487220665229,
+      "com_link_m": [
+        -0.0010813869485209043,
+        0.019526260750027023,
+        -0.034170956312544395
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.7048112141723825e-06,
+          -6.174481166711859e-08,
+          1.0805342041744328e-07
+        ],
+        [
+          -6.174481166711859e-08,
+          2.803370666242463e-06,
+          1.56941475834574e-06
+        ],
+        [
+          1.0805342041744328e-07,
+          1.56941475834574e-06,
+          9.537032724775128e-07
+        ]
+      ]
+    },
+    "shoulderL": {
+      "parent": "chassis",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "limits": [
+        -90,
+        90
+      ],
+      "parts": [
+        "Compact_clamp_L_0",
+        "Compact_pin1_L_0",
+        "Compact_retainer1_L_0",
+        "GArmGearL_0",
+        "GArmL_0",
+        "GSideExtL_0"
+      ],
+      "mass_kg": 0.03700323530340238,
+      "com_link_m": [
+        -0.08938519796680491,
+        0.00778395588223811,
+        -0.013199172363082216
+      ],
+      "inertia_com_kg_m2": [
+        [
+          4.83646450205233e-05,
+          7.56568806681207e-06,
+          -1.2669212486388116e-05
+        ],
+        [
+          7.56568806681207e-06,
+          4.2299432103640374e-05,
+          7.324359504164673e-06
+        ],
+        [
+          -1.2669212486388116e-05,
+          7.324359504164673e-06,
+          3.488348761283593e-05
+        ]
+      ]
+    },
+    "elbowL": {
+      "parent": "shoulderL",
+      "origin": [
+        -116.0,
+        24.0,
+        -42.0
+      ],
+      "axis": [
+        -0.0,
+        -0.8682431421244593,
+        -0.49613893835683387
+      ],
+      "limits": [
+        0,
+        50
+      ],
+      "parts": [
+        "Compact_clip2_L_0",
+        "Compact_pin2_L_0",
+        "GArmLinkL_0"
+      ],
+      "mass_kg": 0.011296509844742984,
+      "com_link_m": [
+        0.0019702797170987967,
+        0.012384974372392306,
+        -0.018896749544201154
+      ],
+      "inertia_com_kg_m2": [
+        [
+          2.608664878460696e-06,
+          -9.966044870943355e-08,
+          1.8627862203509776e-07
+        ],
+        [
+          -9.966044870943355e-08,
+          2.1762257624023107e-06,
+          9.174301526324086e-07
+        ],
+        [
+          1.8627862203509776e-07,
+          9.174301526324086e-07,
+          1.2505037434819463e-06
+        ]
+      ]
+    },
+    "forearmL": {
+      "parent": "elbowL",
+      "origin": [
+        -116.0,
+        39.87644602741868,
+        -69.7837805479827
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "limits": [
+        -35,
+        35
+      ],
+      "parts": [
+        "Compact_fore_L_0"
+      ],
+      "mass_kg": 0.0043234872206652335,
+      "com_link_m": [
+        0.0010813869485209182,
+        0.019526260750027023,
+        -0.034170956312544395
+      ],
+      "inertia_com_kg_m2": [
+        [
+          3.704811214172408e-06,
+          6.174481166712493e-08,
+          -1.0805342041745595e-07
+        ],
+        [
+          6.174481166712493e-08,
+          2.8033706662424884e-06,
+          1.5694147583457494e-06
+        ],
+        [
+          -1.0805342041745595e-07,
+          1.5694147583457494e-06,
+          9.537032724775255e-07
+        ]
+      ]
+    }
+  },
+  "excluded_tiny_or_missing": [
+    "GOutputSpacerL",
+    "GOutputSpacerR",
+    "GPoleAdapterL",
+    "GPoleAdapterR"
+  ],
+  "limitations": [
+    "All masses estimates with per-part source attribution; no current bench audit",
+    "GElbow motor solids each counted once, small internal transmission solids lumped to chassis; rotor and gearing dynamics omitted",
+    "Battery fixed to chassis per saved label and Placement; BatteryCase is the separately swinging weight cradle",
+    "No internal contacts; shell analytic external sphere only; arm capsules approximate contact",
+    "Ideal elbow actuation UNVALIDATED; limits geometry only; torque/speed placeholders"
+  ]
+}

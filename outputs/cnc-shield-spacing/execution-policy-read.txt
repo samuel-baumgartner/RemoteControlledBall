@@ -1,0 +1,87 @@
+---
+description: Single shared execution policy for Codex, Cursor, T3 and Claude on this machine
+alwaysApply: true
+---
+# Shared execution policy
+
+This is the single source of truth for execution location and remote work on this
+machine. All agent entry points resolve to this file. Edit the source
+`tools/remote/POLICY.md` in Provincia and run `python3 tools/remote/install_local.py`;
+do not maintain separate policies in app settings, project rules or chat memory.
+The active policy is `~/.agents/remote-work/POLICY.md`; `remote-work policy` prints it.
+
+- Keep small, quick work local: editing, searching, Git, linters, syntax/type checks,
+  tiny scripts and lightweight tests/CAD checks that do not affect desktop responsiveness.
+- Run experiments on the remote host connected through T3 Code: `pop-os`, environment
+  ID `5ba7006e-b7f9-4496-aa9e-09376052e9df`. Reach it over Tailscale from any network:
+  `ssh remote-host` on this laptop, which is `oliver@pop-os.tail3dc510.ts.net`
+  (`100.85.51.107`). The same-LAN address `10.1.2.127` works only on that network.
+  This laptop joins that tailnet as `cybersaemi`. Also offload work likely to cause lag:
+  large suites/imports, expensive CAD recomputes/collision checks, substantial builds,
+  simulations and renders. If local work starts causing lag, stop it and offload it.
+- This applies immediately to all current and future agents and subagents. Before
+  the next experiment or heavy run, re-read this policy; it supersedes older AWS
+  instructions, remembered commands and historical operations guides.
+- When the tool list includes T3, use `t3_environment_links` to verify the linked
+  host, then pass its `environmentId` to T3 tools. For execution, call
+  `orchestrator_capabilities` before the first `delegate_task`, then set
+  `target.environmentId` to the linked host above. Include the exact inputs,
+  command, dependencies, output paths and acceptance criteria. Discover/register
+  the project there; local paths and project IDs are not remote IDs. Sessions
+  with no T3 tools skip this and use `ssh remote-host`.
+- Never start new experiments or workloads on AWS, provision a replacement AWS host,
+  or use the legacy AWS `remote-work` / `tools/remote_test.sh` execution commands.
+  `remote-work policy/doctor/setup/jobs` remain local administration; existing AWS
+  job logs and artifacts may be recovered with `--job JOB logs/fetch/results`.
+  Preserve existing artifacts and unrelated jobs; never terminate the shared AWS host.
+- Agents whose tool list includes T3 run that heavy work through T3 on the linked
+  host above. Agents with no T3 tools, including the Codex twin and any other
+  session on this machine, run the same work on that same host with
+  `ssh remote-host`. Missing T3 tools is the normal route for that agent. Do not
+  report it, do not skip the run, and do not say the work was left unbuilt
+  because T3 was absent.
+- If `ssh remote-host` itself fails, or a T3 session's link is expired, waiting
+  on approval, or a T3 call fails, report that specific failure and continue
+  independent lightweight local work. Never use AWS and never run heavy work on
+  this laptop.
+- Sub-agents share the parent project's checkout. `delegate_task` stays on
+  `isolation: shared`, which is the default. `t3_thread_launch` stays on the project
+  root, which is the default. Do not pass `isolation: worktree` or a `worktree`
+  workspace strategy unless the user asks for a separate branch or pull request, or
+  two tasks would edit the same files at the same time.
+- When several sub-agents share that checkout, assign each a disjoint set of files
+  and its own temporary output directory. Same-project jobs may run concurrently
+  within host capacity. Do not add a fixed cap or project-wide lock, and do not kill
+  another agent's job.
+- Keep the linked host's disk small. Before copying a project or creating a worktree,
+  check `df` on `/`. If less than 30 GB is free, stop and remove leftover worktrees
+  and run snapshots instead of making another checkout.
+- A worktree is an exception. When one was requested, remove it with
+  `git worktree remove` as soon as its result is committed on a branch. Do not leave
+  one full checkout per review round or delegated task.
+- Delete Godot import caches (`.godot`), `.import` sidecars, capture folders, and
+  `assets/debug` screenshots at the end of the run. Do not copy a `.godot` directory
+  into every new worktree.
+- Run snapshots under `~/t3-runs` are inputs for that run. Delete the snapshot after
+  its artifacts have been retrieved. Do not keep a second full project copy there.
+- Keep credentials outside projects; never print or transfer secret keys, `.aws`,
+  `.ssh` or `.env`. `ssh remote-host` is the existing route to the linked host
+  for agents without T3 tools. Agents that have T3 tools keep using T3. Do not
+  add another host, another sync tool, or an AWS path.
+- Inspect the linked host's actual GPU/display capabilities before rendered work.
+  Software rendering does not measure GPU performance. USB/serial/live acquisition
+  stays on the machine physically connected to the device.
+
+## Godot launches must not steal desktop focus
+
+- Applies to every agent and subagent. Keep the user's current window and workspace focused when launching Godot.
+- Use `godot --headless --path . ...` for logic tests, imports, and other checks that do not require rendering.
+- Headless checks do not replace rendered visual verification. Use the isolated display for materials, lighting, screenshots, and UI appearance. Check the reported renderer: software rendering is not evidence of real GPU performance, and desktop focus/input behavior requires a user-requested interactive session.
+- For screenshots and visual tests, run on an isolated virtual display. In Provincia use `./tools/run_without_focus.sh <command> [args...]`, including around existing iterate/capture scripts. Do not launch those scripts directly on the user's display.
+- If an isolated display is unavailable, report the missing dependency and continue nonvisual work; never silently fall back to opening a desktop window.
+- Do not use window activation, workspace switching, always-on-top, or focus-restoration tricks. Backgrounding with `&` alone does not prevent focus stealing.
+- Open a visible game/editor window only when the user explicitly requests an interactive window.
+
+# Global Instructions
+
+- When providing LaTeX snippets in chat, write display math directly with `$$ ... $$` so Codex Desktop renders it. Do not wrap those snippets in fenced code blocks unless the user explicitly asks for copyable source code.

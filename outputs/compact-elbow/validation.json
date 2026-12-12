@@ -1,0 +1,366 @@
+{
+  "passed": true,
+  "failures": [],
+  "metrics": {
+    "old_axial_span_mm": 58.4,
+    "new_axial_span_mm": 32,
+    "old_link_mm": 46,
+    "new_link_mm": 32,
+    "old_arm_and_link_compound_volume_mm3": 58182.05933308533,
+    "new_structural_plastic_mm3": 17712.86423848693,
+    "new_physical_parts_per_side": 12,
+    "old_physical_parts_per_side": 7,
+    "names": {
+      "R": {
+        "arm": "GArmR",
+        "link": "GArmLinkR",
+        "fore": "Compact_fore_R",
+        "idler": "Compact_idler_R",
+        "pitch": "Compact_pitch_R",
+        "incoming": "Compact_incoming_R",
+        "outgoing": "Compact_outgoing_R",
+        "pin1": "Compact_pin1_R",
+        "pin2": "Compact_pin2_R",
+        "clip1": "Compact_clip1_R",
+        "clip2": "Compact_clip2_R",
+        "clamp": "Compact_clamp_R"
+      },
+      "L": {
+        "arm": "GArmL",
+        "link": "GArmLinkL",
+        "fore": "Compact_fore_L",
+        "idler": "Compact_idler_L",
+        "pitch": "Compact_pitch_L",
+        "incoming": "Compact_incoming_L",
+        "outgoing": "Compact_outgoing_L",
+        "pin1": "Compact_pin1_L",
+        "pin2": "Compact_pin2_L",
+        "clip1": "Compact_clip1_L",
+        "clip2": "Compact_clip2_L",
+        "clamp": "Compact_clamp_L"
+      }
+    },
+    "old_plastic_mm3": 57285.16945628039,
+    "new_plastic_mm3": 17712.86423848693,
+    "plastic_reduction_percent": 69.07949403552824,
+    "part_count_note": "Old:4 printed bodies with integral pins+3 loops=7. New:6 printed bodies including separate pins+2 wire keepers+3 loops+1 M3 collar screw=12 per side. Material reduction, not fewer parts. Drive endpoints excluded consistently.",
+    "cheek_web_overlap_mm3": {
+      "root_outer_fixed_ear": 148.15901446919963,
+      "distal_inner_ear": 172.85218354739962,
+      "distal_outer_ear": 172.8521835473994
+    },
+    "ear_width_mm": 6,
+    "rail_axial_thickness_mm": 2.8,
+    "rail_planar_width_mm": 5
+  },
+  "moving_grid": {
+    "pitch_deg": [
+      0,
+      40,
+      5
+    ],
+    "relative_fold_deg": [
+      -35,
+      35,
+      5
+    ],
+    "sides": [
+      "R",
+      "L"
+    ],
+    "baseline_complete_moving_pair_checks": 13770,
+    "final_changed_feature_pair_checks": 10800,
+    "coverage": "Baseline full pairs for all original compact pieces, plus full final grid pairs involving every changed arm, screw, formed-wire keeper. Thus all final component pairs covered. Intentional cord/seat, keeper/pin and collar screw/thread contact excluded."
+  },
+  "final_environment": {
+    "failures": [],
+    "keeper_pair_count": 10800,
+    "environment_pair_count": 302,
+    "cached_bound_box_rejects": 73336,
+    "environment_objects": [
+      "ShellRightJ",
+      "SideMotorL",
+      "CapL",
+      "GArmPinionL",
+      "GOutputSpacerR",
+      "MainGear",
+      "GOutputSpacerL",
+      "GAxleClampR",
+      "GBoard_steck",
+      "GSwitchKeeperB",
+      "GSwitchA",
+      "BatteryCase",
+      "GCoins",
+      "SideMotorR",
+      "GBoard_stepdown",
+      "WSMotor",
+      "ShellLeftJ",
+      "GPoleAdapterL",
+      "WSGearPrint",
+      "GCoinRetainerR",
+      "Battery",
+      "MainMotor",
+      "GArmGearR",
+      "GArmLidR",
+      "GCncShield2",
+      "GAxleClampL",
+      "GArmLidL",
+      "GCncShield1",
+      "GSwitchB",
+      "GSideExtR",
+      "GArmGearL",
+      "GCoinRetainerL",
+      "PendulumFrame",
+      "HousingL",
+      "PoleBearingL",
+      "GSideExtL",
+      "PoleBearingR",
+      "CapR",
+      "GArmPinionR",
+      "HousingR",
+      "GPoleAdapterR",
+      "GArmPlateR",
+      "GXT60",
+      "GSwitchKeeperA"
+    ],
+    "environment_minimum_gaps_mm": {
+      "R:clamp/HousingR": 1.2939775492413264,
+      "R:clamp/PoleBearingR": 4.073327877792315,
+      "R:arm/HousingR": 0.7981307045052662,
+      "R:arm/PoleBearingR": 4.040000000000006,
+      "R:link/HousingR": 29.90896984707244,
+      "R:link/PoleBearingR": 33.75353161239242,
+      "R:fore/HousingR": 56.80250333162786,
+      "R:fore/PoleBearingR": 60.299318998272426,
+      "R:idler/HousingR": 24.596948038178127,
+      "R:idler/PoleBearingR": 28.238641899156104,
+      "R:pitch/HousingR": 18.77553482998907,
+      "R:pitch/PoleBearingR": 22.040000000000006,
+      "R:incoming/HousingR": 7.804320899002067,
+      "R:incoming/PoleBearingR": 11.040000000000006,
+      "R:outgoing/HousingR": 27.0728447103915,
+      "R:outgoing/PoleBearingR": 30.885286081057668,
+      "R:pin1/HousingR": 28.88110602003285,
+      "R:pin1/PoleBearingR": 32.038100875309055,
+      "R:pin2/HousingR": 61.236870659817036,
+      "R:pin2/PoleBearingR": 64.52989139184352,
+      "R:clip1/HousingR": 42.3915008658566,
+      "R:clip1/PoleBearingR": 46.194529594814824,
+      "R:clip2/HousingR": 66.03392263901948,
+      "R:clip2/PoleBearingR": 69.75729509972733,
+      "L:clamp/HousingL": 1.2939775492413308,
+      "L:clamp/PoleBearingL": 4.073327877792315,
+      "L:arm/HousingL": 0.7981307045052711,
+      "L:arm/PoleBearingL": 4.040000000000006,
+      "L:link/HousingL": 29.908969847072406,
+      "L:link/PoleBearingL": 33.75353161239242,
+      "L:fore/HousingL": 56.802503331627825,
+      "L:fore/PoleBearingL": 60.299318998272426,
+      "L:idler/HousingL": 24.596948038178088,
+      "L:idler/PoleBearingL": 28.238641899156104,
+      "L:pitch/HousingL": 18.775534829989077,
+      "L:pitch/PoleBearingL": 22.040000000000006,
+      "L:incoming/HousingL": 7.804320899002068,
+      "L:incoming/PoleBearingL": 11.040000000000006,
+      "L:outgoing/HousingL": 27.07284471039147,
+      "L:outgoing/PoleBearingL": 30.885286081057668,
+      "L:pin1/HousingL": 28.881106020032814,
+      "L:pin1/PoleBearingL": 32.038100875309055,
+      "L:pin2/HousingL": 61.236870659817,
+      "L:pin2/PoleBearingL": 64.52989139184352,
+      "L:clip1/HousingL": 42.39150086585657,
+      "L:clip1/PoleBearingL": 46.194529594814824,
+      "L:clip2/HousingL": 66.03392263901944,
+      "L:clip2/PoleBearingL": 69.75729509972733
+    },
+    "reopened_multiple_controls_and_preservation": "passed; shoulder/pitch/fold: (0,0,0), (20,30,-25), (-45,40,35); idler and derived motor coupling verified",
+    "valid_new_shapes": {
+      "clamp": true,
+      "arm": true,
+      "link": true,
+      "fore": true,
+      "idler": true,
+      "pitch": true,
+      "incoming": true,
+      "outgoing": true,
+      "pin1": true,
+      "pin2": true,
+      "clip1": true,
+      "clip2": true
+    },
+    "passed": true
+  },
+  "drive_vs_all_final_moving_features": {
+    "pairs": 3240,
+    "failures": [],
+    "passed": true
+  },
+  "minimum_gaps": {
+    "arm/link": {
+      "gap_mm": 0.9999999999999432,
+      "pose": [
+        0,
+        0
+      ]
+    },
+    "arm/fore": {
+      "gap_mm": 12.77693233918061,
+      "pose": [
+        25,
+        35
+      ]
+    },
+    "link/fore": {
+      "gap_mm": 0.6999999999999744,
+      "pose": [
+        0,
+        -35
+      ]
+    },
+    "pitch/incoming": {
+      "gap_mm": 9.000000000000014,
+      "pose": [
+        0,
+        0
+      ]
+    },
+    "pitch/outgoing": {
+      "gap_mm": 3.999999999999986,
+      "pose": [
+        0,
+        0
+      ]
+    },
+    "incoming/outgoing": {
+      "gap_mm": 3.0,
+      "pose": [
+        0,
+        0
+      ]
+    },
+    "outgoing/arm": {
+      "gap_mm": 1.4999999999999962,
+      "pose": [
+        30,
+        0
+      ]
+    },
+    "outgoing/link": {
+      "gap_mm": 1.5000000000000007,
+      "pose": [
+        5,
+        0
+      ]
+    },
+    "outgoing/fore": {
+      "gap_mm": 2.000024999843751,
+      "pose": [
+        10,
+        -30
+      ]
+    },
+    "incoming/link": {
+      "gap_mm": 8.0,
+      "pose": [
+        0,
+        0
+      ]
+    },
+    "incoming/fore": {
+      "gap_mm": 12.165525060596412,
+      "pose": [
+        25,
+        35
+      ]
+    },
+    "pitch/fore": {
+      "gap_mm": 12.369316876852956,
+      "pose": [
+        10,
+        35
+      ]
+    }
+  },
+  "shoulder_fit": {
+    "shoulder_fit_min_gap_mm": 0.16240020991156084,
+    "shoulder_intersection_mm3": 0.0,
+    "collar_od_mm": 22,
+    "collar_bore_mm": 15.3,
+    "key_pocket_mm": [
+      2.3,
+      1.5,
+      1.5
+    ],
+    "key_pocket_origin_mm": [
+      100.5,
+      7.1,
+      1.3
+    ],
+    "source_shoulder_unmodified": true
+  },
+  "bores": {
+    "arm(0.0, 24.0, -42.0)": 0.0,
+    "link(0.0, 24.0, -42.0)": 0.0,
+    "idler(0.0, 24.0, -42.0)": 0.0,
+    "link(0.0, 39.87644602741868, -69.7837805479827)": 0.0,
+    "fore(0.0, 39.87644602741868, -69.7837805479827)": 0.0,
+    "pin1 crossdrill": 0.0,
+    "pin2 crossdrill": 0.0,
+    "radial_fit_mm": 0.2,
+    "cotter_radial_fit_mm": 0.2
+  },
+  "persistence": {
+    "cleared": [
+      "GArmR",
+      "GArmL"
+    ],
+    "saved_XML_Proxy_properties": {
+      "GArmR": "<Property name=\"Proxy\" type=\"App::PropertyPythonObject\">\n                    <Python value=\"bnVsbA==\" encoded=\"yes\" json=\"yes\" />\n                </Property>\n                ",
+      "GArmL": "<Property name=\"Proxy\" type=\"App::PropertyPythonObject\">\n                    <Python value=\"bnVsbA==\" encoded=\"yes\" json=\"yes\" />\n                </Property>\n                "
+    },
+    "reopen_controls_tested": [
+      [
+        15,
+        20,
+        -30
+      ],
+      [
+        -40,
+        40,
+        35
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "arm_volume_stable": {
+      "GArmR": 5022.774504506331,
+      "GArmL": 5022.774504506331
+    },
+    "passed": true
+  },
+  "unchanged_source_shape_count": 223,
+  "renderer": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+    "version": "4.6 (Compatibility Profile) Mesa 26.1.6-1pop0~1787580452~24.04~a5619ea",
+    "display": "isolated Xvfb"
+  },
+  "limits": [
+    "5 degree discrete pitch/fold grid, not a continuous collision proof.",
+    "Shoulder sweep sampled separately at neutral elbow; simultaneous arbitrary chassis/shell/swing motion untested.",
+    "Cord envelopes are conservative 2x2mm swept sections for 2mm round friction cord, not toothed belts. No torque, stretch, preload, fatigue or slip validation.",
+    "Shoulder output features co-rotate with the arms; their neutral interface check is invariant under shoulder rotation.",
+    "M3 radial collar screw and mating tapped thread are smooth envelopes; threads and clamping torque/slip unverified.",
+    "BatteryCase saved shape frozen as Part::Feature, retaining name, group and swing expression; original input retains editable Boolean history.",
+    "Other legacy source Python proxies remain unchanged. Modified arms explicitly have Proxy=None, with XML and reopen proof."
+  ],
+  "development_findings_resolved": [
+    "BatteryCase Boolean recomputed to different geometry; frozen original saved solid.",
+    "Inherited socket overlap106.5367mm3 fixed by collar; raised key interference0.51646mm3 fixed by small clearance pocket.",
+    "All-face offset failed (null), translated spline-cut attempts split or invalid; none were used in candidate. Simple cylindrical socket and rectangular key pocket used instead.",
+    "Earlier broad environment/distance loops interrupted after full moving batches; final optimized cached-bounding-box environment batch completed with strict exact checks for all intersecting boxes."
+  ]
+}

@@ -1,0 +1,11 @@
+PASS: all final required sampled collision batches, valid single-solid pieces, through bores and persistence.
+Axial span58.4 ->32.0mm; hinge centers46 ->32mm; cheeks28 ->22mm.
+Printed material57285.17 ->17712.86mm3 (69.08% less).
+Parts7 ->12 per side, including cords, retainers and collar screw; no fewer-parts claim.
+Full moving pairs:13770 baseline +10800 final changed feature checks.
+Drive/new components:3240 checks. Environment:302 exact-candidate pairs plus73336 cached bounding-box rejects.
+Pitch0..40, fold-35..35, 5deg grid both sides. Shoulder-180..180 at5deg separately at neutral elbows.
+Root body gap1.0mm; distal body0.7mm; noncontact cord/structure>=1.5mm; loops>=3mm apart.
+Pin radial fits0.2mm; shoulder socket minimum0.1624mm. No continuous-envelope, strength, slip or print-support validation.
+Renderer:isolated Xvfb Mesa llvmpipe, software rendering. Source SHA2566777a8b78168a46b8607df7c7a93536fdc1adfafe1f917a34458e1eb4b2d2bd3.
+Read validation.json and README.txt for scope, exclusions, print orientation/supports and Boolean preservation detail.

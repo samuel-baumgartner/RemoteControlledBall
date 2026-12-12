@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <script type="text/javascript">
+		let ishumanc = "ishumanc";
+		let COOKIE_DURATION = 30; // days
+		let DOMAIN = "pricearchive.org";
+
+		let expires = new Date();
+		expires.setTime(expires.getTime() + (COOKIE_DURATION * 24 * 60 * 60 * 1000));
+
+		document.cookie = "ishumanc=" + encodeURIComponent(ishumanc)
+		  + "; expires=" + expires.toUTCString()
+		  + "; path=/"
+		  + "; domain=." + DOMAIN
+		  + "; secure";
+
+        function redirectToUrl() {
+            window.location.href = "https://www.pricearchive.org/aliexpress.com/item/1005003498530075";
+        }
+        document.addEventListener("mousemove", redirectToUrl, { once: true });
+        document.addEventListener("touchstart", redirectToUrl, { once: true });
+    </script>
+</head>
+<body>
+    <p>If you are not redirected automatically, <a href="https://www.pricearchive.org/aliexpress.com/item/1005003498530075">click here</a>.</p>
+</body>
+</html>

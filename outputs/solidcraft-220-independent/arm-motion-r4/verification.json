@@ -1,0 +1,88 @@
+{
+  "host": {
+    "hostname": "pop-os",
+    "user": "cybersaemi"
+  },
+  "result": "CAD motion passes; full arm clearance fails within documented travel.",
+  "full_base_sha256": "007b2cc4285d3c40ad3285cc1f8765b468482d9c884ff3dc4610a00e063170e4",
+  "r4_overlay_archive_sha256": "c5eccbce5af84f9896d11d34a5e65c26e008c98af346475d88c0d3a0f3c1724c",
+  "r4_preview_sha256": "87cb9ebcbaa3578e2210e9b773673413b1fc6b509305188d97d632347dc865cd",
+  "native": {
+    "operating_bodies": 70,
+    "timeline_errors": 0,
+    "signed_controls_passed": 12,
+    "coupled_poses_passed": 4,
+    "exact_metric_returns": 16,
+    "service_configurations_passed": 6,
+    "exact_service_and_operating_returns": true,
+    "coupled_pose_max_centroid_residual_mm": 2.5012437540143868e-11
+  },
+  "pose_screen": {
+    "total": 126,
+    "chassis_pair_count": 232,
+    "right_shell_pose_count": 114,
+    "shell_screen_positives_rechecked": 38,
+    "shell_screen_positives_confirmed_in_both_caps": 38
+  },
+  "right_forearm_shell": {
+    "pitch_at_test_deg": 50,
+    "common_volume_mm3": 61.72388316961315,
+    "0.01_mm3_pitch_bracket_deg": [
+      48.59375,
+      48.671875
+    ]
+  },
+  "right_case_shell": {
+    "case shoulder +10": {
+      "r4_mm3": 287.1128037853141,
+      "r2_mm3": 287.11278325142104
+    },
+    "case shoulder -10": {
+      "r4_mm3": 287.11251972572376,
+      "r2_mm3": 287.1125091479772
+    }
+  },
+  "negative_pitch_thresholds_mm3": 0.01,
+  "negative_pitch_thresholds": {
+    "left pitch motor": {
+      "at_or_above_threshold_physical_deg": [
+        0.0,
+        -4.584697217675941,
+        0.0
+      ],
+      "same_overlap_with_r2": true
+    },
+    "right pitch motor": {
+      "at_or_above_threshold_physical_deg": [
+        0.0,
+        -14.059738134206219,
+        0.0
+      ],
+      "same_overlap_with_r2": true
+    },
+    "left shoulder motor": {
+      "at_or_above_threshold_physical_deg": [
+        -5.0625,
+        -4.523936170212766,
+        7.232142857142857
+      ],
+      "same_overlap_with_r2": true
+    }
+  },
+  "open": [
+    "neutral right case-shell result disagreed between representations",
+    "full gearbox and every continuous path",
+    "firmware or mechanical travel stops",
+    "loaded and powered physical motion",
+    "strength and print fit"
+  ],
+  "receipt_sha256": {
+    "archive.json": "46cf17e4189411b798cf2a148f33a21030638d8b195f8e4d36ce62ae43f0af88",
+    "native.json": "1eca415f548c56e7ac8284bce1a021320640554470264fc6c9dd3d9af4b8266b",
+    "clearance.json": "4f0ab8714e1bd948e03dd4f81a045541c2ae2a199c361fe9254da804839052cc",
+    "frame-superset-clearance.json": "6ea5eaf182855babea91e3325f0a307eab3a2195bf77fdada23d56ccd4a4fe70",
+    "shell-source-clearance.json": "ebdd2c3dd25d916ccbd2d249ca5c3590797a0520ca3cd4a8a5e7bbba957cf783",
+    "shell-witness.json": "33a4765c3ef9e20491c88427d27f0f3723702fb0afb69d5066a3780c9c39cb8c",
+    "witness-edges.json": "eafb41b3024fe6c358149f8bd330050dbde010ea01b9982cedce258cfbc8c3f4"
+  }
+}

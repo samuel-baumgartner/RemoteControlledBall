@@ -1,0 +1,836 @@
+{
+  "Main_drawer_indexed_negative_X_route": {
+    "exact_faces": 2,
+    "fallback_cover_faces": 113,
+    "reverse_same_swept_set": true,
+    "unresolved": []
+  },
+  "continuous_padded_Hand_side_feed_with_Main_locators_removed": {},
+  "converter_tray_and_slim_tool_after_mounts": {
+    "board_and_two_root_screws_removed_first": {
+      "(0.0, 0.0, 6.0)": {
+        "face_covers": 15,
+        "max_swept_common_mm3": {
+          "HandRPart002": 0.0,
+          "InstalledPiece181": 0.0
+        },
+        "offset_mm": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "reverse_same_swept_set": true,
+        "start_common": {
+          "HandRPart002": {
+            "bounds_mm": null,
+            "common_mm3": 0.0
+          },
+          "InstalledPiece181": {
+            "bounds_mm": null,
+            "common_mm3": 0.0
+          }
+        }
+      },
+      "(0.0, 0.0, 74.0)": {
+        "covered_bounds_mm": [
+          -31.15,
+          18.05,
+          55.9,
+          80.9,
+          37.27831,
+          122.15
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "(0.0, 2.2, 0.0)": {
+        "covered_bounds_mm": [
+          -31.15,
+          18.05,
+          53.7,
+          80.9,
+          37.27831,
+          48.15
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      }
+    },
+    "original_screw_12mm_lift_cover": {},
+    "sealed_driver_coverage_reference": {
+      "HandRPart002": {
+        "bounds_mm": [
+          9.75504,
+          11.54496,
+          54.25,
+          54.59971,
+          59.898,
+          62.05413
+        ],
+        "volume_mm3": 0.332547
+      }
+    },
+    "slim_1p8_tool": {}
+  },
+  "installed_clearances_against_measured_stock_peers": {},
+  "merge_from_pinned_world_datums": {
+    "Hand_added_mm3": 116.665656,
+    "Hand_removed_mm3": 0.0
+  },
+  "native_Hand_and_Pitch_shaft_axial_index_transports": {
+    "Hand_indexed_tang": {},
+    "Hand_outward_and_reverse_mm": 165.0,
+    "Hand_three_exact_step_covers": [
+      {},
+      {},
+      {}
+    ],
+    "Pitch_indexed_stepped_shaft": {
+      "face_covers": 2,
+      "max_swept_common_mm3": {
+        "HandRPart018": 0.0,
+        "HandRPart019": 0.0,
+        "InstalledPiece001": 0.0,
+        "InstalledPiece067": 0.0,
+        "InstalledPiece224": 0.0,
+        "InstalledPiece226": 0.0,
+        "native captive hub": 0.0,
+        "new coaxial support": 0.0,
+        "output bed": 0.0,
+        "output cap": 0.0
+      },
+      "offset_mm": [
+        170.0,
+        0.0,
+        0.0
+      ],
+      "reverse_same_swept_set": true,
+      "start_common": {
+        "HandRPart018": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "HandRPart019": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "InstalledPiece001": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "InstalledPiece067": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "InstalledPiece224": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "InstalledPiece226": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "native captive hub": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "native seated captive screw": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "new coaxial support": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "output bed": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        },
+        "output cap": {
+          "bounds_mm": null,
+          "common_mm3": 0.0
+        }
+      }
+    },
+    "Pitch_outward_and_reverse_mm": 170.0
+  },
+  "new_backbone_against_all_new_moving_or_detachable_parts": {},
+  "post_merge_Main_bore_and_thrust_mm2": {
+    "28.8": {
+      "0_001_mm_thrust_slice_common_mm2": 16.47,
+      "bore_face_common_mm2": 78.314878
+    },
+    "54.15": {
+      "0_001_mm_thrust_slice_common_mm2": 16.47,
+      "bore_face_common_mm2": 78.314878
+    }
+  },
+  "post_merge_Main_pinion_thrust": {
+    "new backbone": {
+      "bounds_mm": [
+        59.39964,
+        59.45,
+        -2.15,
+        8.23604,
+        33.89984,
+        40.92001
+      ],
+      "volume_mm3": 2.609022
+    }
+  },
+  "refreshed_V2_operating_keepouts": {},
+  "replaced_source_pose_readback": {
+    "AxialRightBayFrame": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "BatteryMountScrew001": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        -63.0
+      ]
+    },
+    "HandRPart": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5000000000000002
+      ],
+      "stock_neutral_xyz": [
+        36.999999999999986,
+        32.999999999999986,
+        63.9921870231046
+      ]
+    },
+    "HandRPart001": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5000000000000002
+      ],
+      "stock_neutral_xyz": [
+        36.999999999999986,
+        32.999999999999986,
+        63.9921870231046
+      ]
+    },
+    "HandRPart002": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5000000000000002
+      ],
+      "stock_neutral_xyz": [
+        36.999999999999986,
+        32.999999999999986,
+        63.9921870231046
+      ]
+    },
+    "HandRPart003": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5000000000000002
+      ],
+      "stock_neutral_xyz": [
+        36.999999999999986,
+        32.999999999999986,
+        63.9921870231046
+      ]
+    },
+    "HandRPart004": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5000000000000002
+      ],
+      "stock_neutral_xyz": [
+        36.999999999999986,
+        32.999999999999986,
+        63.9921870231046
+      ]
+    },
+    "HandRPart005": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart006": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5000000000000002
+      ],
+      "stock_neutral_xyz": [
+        36.999999999999986,
+        32.999999999999986,
+        63.9921870231046
+      ]
+    },
+    "HandRPart009": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart010": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "HandRPart011": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart012": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart013": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart014": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart015": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 33 mm; 63.9921870231046 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -33 mm; -63.9921870231046 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 33 mm; 63.992187023105 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        33.0,
+        63.992187023105
+      ]
+    },
+    "HandRPart018": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "HandRPart019": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.HandRInput * 1)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "HandRPart030": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "HandRPart031": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "MainDrawer": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "PitchRPart009": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; -62.2 mm; 33 mm); rotation(vector(1; 0; 0); Motion.PitchRInput * 1)) * placement(vector(-0 mm; 62.2 mm; -33 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; -62.2 mm; 33 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        -62.2,
+        33.0
+      ]
+    },
+    "PitchRPart010": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; -37.3366028538531 mm; 16.623326602508 mm); rotation(vector(1; 0; 0); Motion.PitchRInput * -18 / 42)) * placement(vector(-0 mm; 37.3366028538531 mm; -16.623326602508 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; -37.336602853853 mm; 16.623326602508 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        -37.336602853853,
+        16.623326602508
+      ]
+    },
+    "PitchRPart011": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; -37.3366028538531 mm; 16.623326602508 mm); rotation(vector(1; 0; 0); Motion.PitchRInput * -18 / 42)) * placement(vector(-0 mm; 37.3366028538531 mm; -16.623326602508 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; -37.336602853853 mm; 16.623326602508 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        -37.336602853853,
+        16.623326602508
+      ]
+    },
+    "PitchRPart016": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "PitchRPart017": {
+      "stock_expression_engine": [],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "PitchRPart018": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; -37.3366028538531 mm; 16.623326602508 mm); rotation(vector(1; 0; 0); Motion.PitchRInput * -18 / 42)) * placement(vector(-0 mm; 37.3366028538531 mm; -16.623326602508 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; -37.336602853853 mm; 16.623326602508 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        -37.336602853853,
+        16.623326602508
+      ]
+    },
+    "PitchRPart020": {
+      "stock_expression_engine": [
+        [
+          "Placement",
+          "placement(vector(0 mm; -37.3366028538531 mm; 16.623326602508 mm); rotation(vector(1; 0; 0); Motion.PitchRInput * -18 / 42)) * placement(vector(-0 mm; 37.3366028538531 mm; -16.623326602508 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(0 mm; -37.336602853853 mm; 16.623326602508 mm); rotation(vector(0; 0; 1); 0 deg))"
+        ]
+      ],
+      "stock_neutral_rotation_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stock_neutral_xyz": [
+        0.0,
+        -37.336602853853,
+        16.623326602508
+      ]
+    }
+  },
+  "v97_packets_after_new_mounts_against_named_peers": {
+    "cap": {
+      "MainBenchBearingCap": {
+        "covered_bounds_mm": [
+          54.12,
+          59.42,
+          -29.66,
+          -2.15,
+          36.2377,
+          114.5877
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      }
+    },
+    "cap screws": {
+      "MainBenchBearingCapScrew1": {
+        "covered_bounds_mm": [
+          54.2,
+          57.56,
+          -26.38,
+          -23.02,
+          33.0577,
+          65.1377
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "MainBenchBearingCapScrew2": {
+        "covered_bounds_mm": [
+          56.0,
+          59.36,
+          -29.58,
+          -26.22,
+          33.0577,
+          65.1377
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      }
+    },
+    "keeper": {
+      "MainRearKeeper": {
+        "covered_bounds_mm": [
+          -26.8,
+          3.35,
+          -39.82291,
+          12.4613,
+          23.99672,
+          51.17869
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      }
+    },
+    "keeper screws": {
+      "MainRearKeeperScrew": {
+        "covered_bounds_mm": [
+          -24.53,
+          9.0,
+          -38.58152,
+          -33.32152,
+          26.85183,
+          32.11183
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "MainRearKeeperScrew001": {
+        "covered_bounds_mm": [
+          -24.53,
+          9.0,
+          5.95991,
+          11.21991,
+          43.06358,
+          48.32358
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      }
+    },
+    "motor": {
+      "MainRotor": {
+        "covered_bounds_mm": [
+          -23.299999999999997,
+          65.7,
+          -16.18081,
+          -11.18081,
+          35.0877,
+          40.0877
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "MainStator": {
+        "face_covers": 2,
+        "max_swept_common_mm3": {
+          "HandRSlide": 0.0,
+          "InstalledPiece218": 0.0,
+          "right backbone": 0.0
+        },
+        "offset_mm": [
+          -68.0,
+          -0.0,
+          -0.0
+        ],
+        "reverse_same_swept_set": true,
+        "start_common": {
+          "HandRSlide": {
+            "bounds_mm": null,
+            "common_mm3": 0.0
+          },
+          "InstalledPiece218": {
+            "bounds_mm": null,
+            "common_mm3": 0.0
+          },
+          "right backbone": {
+            "bounds_mm": null,
+            "common_mm3": 0.0
+          }
+        }
+      }
+    },
+    "pinion stack": {
+      "MainFrontCirclip": {
+        "covered_bounds_mm": [
+          58.75,
+          59.24,
+          -23.03081,
+          -4.41474,
+          28.2377,
+          111.9377
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "MainHubBush": {
+        "covered_bounds_mm": [
+          55.7,
+          58.7,
+          -22.68081,
+          -4.68081,
+          28.5877,
+          111.5877
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "MainPinion": {
+        "face_covers": 0,
+        "max_swept_common_mm3": {},
+        "offset_mm": [
+          0.0,
+          0.0,
+          65.0
+        ],
+        "reverse_same_swept_set": true,
+        "start_common": {
+          "right backbone": {
+            "bounds_mm": null,
+            "common_mm3": 0.0
+          }
+        }
+      },
+      "MainThrustRing": {
+        "covered_bounds_mm": [
+          54.98,
+          55.62,
+          -21.91081,
+          -5.45081,
+          29.3577,
+          110.8177
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      },
+      "MainThrustRing001": {
+        "covered_bounds_mm": [
+          58.76,
+          59.48,
+          -21.91081,
+          -5.45081,
+          29.3577,
+          110.8177
+        ],
+        "exact_cover_common": {},
+        "reverse_same_swept_set": true
+      }
+    }
+  }
+}

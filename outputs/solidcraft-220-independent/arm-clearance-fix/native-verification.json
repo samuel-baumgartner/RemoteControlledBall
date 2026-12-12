@@ -1,0 +1,63 @@
+{
+  "cached_archive_sha256": "862db305eafccfe6b642436875e227e105e6196bf3b3fb37ac62afa9b9f04cfe",
+  "cache_payload_sha256": "e8918068406ec81a7f785098f97726e833b4f25c9af981455d850f7b79dc4fb8",
+  "adoption": {
+    "adopted": true,
+    "ms": 72.540285,
+    "recomputed": 0,
+    "step": "evaluate"
+  },
+  "body_count": 21,
+  "native_shell_max_x_mm": 94.65000000001105,
+  "native_material_removed_mm3": {
+    "InstalledPiece292": 1858.9326925351343,
+    "InstalledPiece044": 576.9253896758919
+  },
+  "guard_trials": {
+    "negative both elbows": {
+      "physical_angles_deg": {
+        "arm_angle_l": 0.0,
+        "arm_angle_r": 0.0,
+        "elbow_pitch_l": 0.0,
+        "elbow_pitch_r": 0.0,
+        "elbow_fold_l": 0.0,
+        "elbow_fold_r": 0.0
+      },
+      "forearm_centroid_travel_mm": 0.0
+    },
+    "right pitch 50": {
+      "physical_angles_deg": {
+        "arm_angle_l": 0.0,
+        "arm_angle_r": 0.0,
+        "elbow_pitch_l": 0.0,
+        "elbow_pitch_r": 49.99999999999998,
+        "elbow_fold_l": 0.0,
+        "elbow_fold_r": 0.0
+      },
+      "forearm_centroid_travel_mm": 55.925752036031795
+    },
+    "right shoulder +30 with pitch and fold fixed": {
+      "physical_angles_deg": {
+        "arm_angle_l": 0.0,
+        "arm_angle_r": 30.000000000000004,
+        "elbow_pitch_l": 0.0,
+        "elbow_pitch_r": 3.4106373605481115e-14,
+        "elbow_fold_l": 0.0,
+        "elbow_fold_r": -9.087299089895762e-15
+      },
+      "forearm_centroid_travel_mm": 59.24282397980754
+    },
+    "limits under excessive input": {
+      "physical_angles_deg": {
+        "arm_angle_l": -30.000000000000004,
+        "arm_angle_r": 30.000000000000004,
+        "elbow_pitch_l": 0.0,
+        "elbow_pitch_r": 50.0,
+        "elbow_fold_l": 35.0,
+        "elbow_fold_r": -35.0
+      },
+      "forearm_centroid_travel_mm": 60.29600472394902
+    }
+  },
+  "exact_neutral_return": true
+}

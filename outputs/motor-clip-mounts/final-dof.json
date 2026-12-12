@@ -1,0 +1,590 @@
+{
+  "all_12_signed_probes_blocked": true,
+  "limits": "Finite +/-0.8mm translations and +/-2deg rotations only; not a complete contact-Jacobian or backlash proof.",
+  "probes": [
+    {
+      "probe": "MainMotor/translation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 954.4450218491037
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/translation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 568.0494999999592
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/translation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 428.9794506363712
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/translation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 1019.8601993097495
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/translation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 1021.5223209070901
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/translation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 563.0355638876031
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/rotation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 361.1265517884842
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/rotation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 374.96893316485586
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/rotation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 700.4852452512325
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/rotation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 462.21464127574393
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/rotation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 705.3935932402956
+        }
+      ]
+    },
+    {
+      "probe": "MainMotor/rotation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 401.10566482832144
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/translation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 747.3975079514834
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/translation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 747.397507951455
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/translation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 119.75891686724852
+        },
+        {
+          "target": "BatteryCase",
+          "mm3": 126.09752454435692
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/translation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 815.2960136252381
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/translation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 203.80000000000317
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/translation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 1071.1266511631918
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/rotation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 5.836762288765272
+        },
+        {
+          "target": "BatteryCase",
+          "mm3": 918.7751140370963
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/rotation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 0.45501654673664027
+        },
+        {
+          "target": "BatteryCase",
+          "mm3": 202.47073017400155
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/rotation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 385.7379295387758
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/rotation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 385.73792953876455
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/rotation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "BatteryCase",
+          "mm3": 563.2596077785898
+        }
+      ]
+    },
+    {
+      "probe": "WSMotor/rotation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 0.19611015496941436
+        },
+        {
+          "target": "BatteryCase",
+          "mm3": 560.6765119895209
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/translation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 927.320235662624
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 5.999999999999997
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/translation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 73.75547538047071
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 6.00000000000001
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/translation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 631.1075000000122
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 1.7500000000000309
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/translation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 631.1074999999795
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 1.7499999999999831
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/translation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 8.120000000000354
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/translation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 25.62433441738815
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 21.59999999999985
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/rotation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 101.09525670970874
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 3.582384695188308
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/rotation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 101.09525670972293
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 6.394935971384688
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/rotation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 176.58791786733045
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 3.9856470479981128
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/rotation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 128.86942488686407
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 29.08880468605119
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/rotation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 402.36767935486824
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 1.487107059498641
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorR/rotation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 400.2690461497243
+        },
+        {
+          "target": "GArmLidR",
+          "mm3": 1.6589985517662502
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/translation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 73.75547538047151
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 5.999999999999997
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/translation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 572.4283509973106
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 5.999999999999976
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/translation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 631.1074999999954
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 1.7500000000000309
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/translation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 574.7400341494854
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 1.7499999999999831
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/translation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 8.120000000000374
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/translation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 26.282929789125333
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 21.599999999999852
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/rotation/0/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 92.85636611626491
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 3.58238469518831
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/rotation/0/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 100.27596238042095
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 6.394935971384686
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/rotation/1/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 102.08734559901785
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 29.088804686054985
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/rotation/1/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 110.67211292150519
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 3.985647047998063
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/rotation/2/-1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 303.3690246144224
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 1.6589985517662227
+        }
+      ]
+    },
+    {
+      "probe": "SideMotorL/rotation/2/1",
+      "blocked": true,
+      "contacts": [
+        {
+          "target": "PendulumFrame",
+          "mm3": 336.92725776274096
+        },
+        {
+          "target": "GArmLidL",
+          "mm3": 1.4871070594987121
+        }
+      ]
+    }
+  ]
+}

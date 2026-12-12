@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "cad_only_acceptance": true,
+  "model": "Ball_v8_spatial_elbows_compact.FCStd",
+  "model_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b",
+  "checks": [
+    "validation.json",
+    "environment.json",
+    "routing-proof.json",
+    "fastener-clearance.json",
+    "geometry-evidence.json",
+    "persistence.json",
+    "slider-check/verification.json",
+    "delta-validation.json",
+    "final-preservation.json",
+    "moving-clearances.json",
+    "packing-rationale.json",
+    "print-manifest.json",
+    "front-closure-view.json"
+  ],
+  "neutral_axial_mm": {
+    "baseline": 54.5,
+    "compact": 41.6,
+    "reduction_percent": 23.66972477064221
+  },
+  "plastic_volume_mm3_right": {
+    "baseline": 41307.07955502033,
+    "compact": 38863.46207111055,
+    "reduction_percent": 5.915735293401514
+  },
+  "scope": "Both-side full root0..50/fold-35..35 grid5deg plus forward shoulder samples; actual shield/frame/motor environment, exact unowned preservation, routing/wrap/tails, nonzero persistence, actual Qt fast sliders, final STL manifold/closed/one-component/nonselfintersecting verification",
+  "unexamined": "Mechanical/environment motion between5deg samples and shoulder intervals not globally continuously certified; analytic shell/cross-side continuous bounds reported separately. Physical fit/slip/load/tension/creep/wear untested.",
+  "canonical_installation": "NOT performed. Parent must combine elbow-only apply(document) with latest shield+motor delta, then verify combined environment/integration."
+}

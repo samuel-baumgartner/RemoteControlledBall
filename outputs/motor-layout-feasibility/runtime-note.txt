@@ -1,0 +1,21 @@
+Execution host: pop-os. T3 t3_environment_links returned current environmentId 5ba7006e-b7f9-4496-aa9e-09376052e9df (links empty because this is that host). No remote child, SSH, worktree, GUI, or input document writes.
+Runtime launcher: outputs/motor-layout-feasibility/run.sh (adapted copy of prior motor launcher).
+PYTHONHOME=reports/v9-resume/deps/squashfs-root/usr
+Interpreter=reports/v9-resume/deps/squashfs-root/usr/bin/python
+PYTHONPATH=$PYTHONHOME/lib; PATH=reports/v9-resume/deps:$PATH
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 QT_QPA_PLATFORM=offscreen; DISPLAY and WAYLAND_DISPLAY unset.
+Collision library=CAD/tools/parallel_collision.py:check_pairs, fresh BREP subprocess snapshots, 8 requested workers, pair_timeout=120 seconds. No live document shared with workers. Caller never modifies/recomputes source document.
+Executed from project root:
+outputs/motor-layout-feasibility/run.sh probe.py > outputs/motor-layout-feasibility/probe.log 2>&1
+outputs/motor-layout-feasibility/run.sh explore.py > outputs/motor-layout-feasibility/explore.log 2>&1
+outputs/motor-layout-feasibility/run.sh full_inventory.py > outputs/motor-layout-feasibility/full-inventory.log 2>&1
+Exploration initial saved-shape ranking was stopped before results and replaced by intact-core geometry. Only final intact-core exploration results are evidence.
+Full-inventory first attempt computed pairs but failed at headless ViewObject extras listing; fixed None guard and reran. Final results only are evidence.
+
+Additional executed commands:
+outputs/motor-layout-feasibility/run.sh upper.py > outputs/motor-layout-feasibility/upper.log 2>&1
+outputs/motor-layout-feasibility/run.sh proposal.py > outputs/motor-layout-feasibility/proposal.log 2>&1
+python3 outputs/motor-layout-feasibility/package.py
+Proposal initial collar/bearing spacing and loose pulley bore were revised; proposal.py was rerun fully. Only final proposal.json/BREPs are delivery evidence. Pulley now has Ø4 bore and separate axial bearings. This is still a blocked concept, not a stock-part purchase specification.
+Read-only FCStd archive inspection found no GuiDocument.xml. No visibility conclusion drawn from absent headless ViewObjects.
+Official dimension sources consulted: EZO MR84ZZ catalog https://www.ezo-brg.co.jp/product/result.php?page=4&product_category=1 and Habasit TPU round-belt brochure https://www.habasit.com/-/media/Project/Habasit/PublicWebSite/Documents/English/Habasit-America/Literature/4051-Brochure-Habasit-Profiles-Cleats-Guides-and-HySEAL.pdf . Habasit listing does NOT qualify proposed 1mm belt. No procurement recommendation.

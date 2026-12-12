@@ -1,0 +1,44 @@
+Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "x86_64"
+   Kernel cache:
+     /home/oliver/.cache/warp/1.17.0
+Module validate_and_correct_inertia_kernel_1ff2ac62 6ad45b8 load on device 'cpu' took 1.33 ms  (cached)
+Module newton._src.geometry.bvh 4a1c07f load on device 'cpu' took 0.28 ms  (cached)
+Module newton._src.solvers.mujoco.kernels 90c0c67 load on device 'cpu' took 0.53 ms  (cached)
+Module newton._src.sim.articulation 2e73608 load on device 'cpu' took 0.36 ms  (cached)
+{
+  "backend": "Newton 1.6.1 SolverMuJoCo CPU",
+  "num_envs": 4,
+  "control_hz": 50,
+  "physics_hz": 500,
+  "total_training_transitions": 768,
+  "updates": [
+    {
+      "iteration": 0,
+      "mean_reward": 0.0636927487219694,
+      "loss": -0.02122652716934681
+    },
+    {
+      "iteration": 1,
+      "mean_reward": 0.05583420173929099,
+      "loss": -0.05919269099831581
+    },
+    {
+      "iteration": 2,
+      "mean_reward": 0.057486185335591244,
+      "loss": -0.06182662397623062
+    }
+  ],
+  "reset_max_error": 0.0,
+  "reset_repeatable": true,
+  "finite": true,
+  "claim": "policy-gradient plumbing only, no demonstrated drive/turn skill or sim-to-real readiness",
+  "sensor_model": "finite-difference chassis-point specific force at 50Hz; configurable unknown mount pose defaults, COM-to-mount lever, one-pole 21Hz DLPF approximation, no noise; EMA wrapped alpha .2 and firmware angle formulas; NOT firmware-faithful calibration",
+  "effort_limit_Nm": 0.3,
+  "requested_speed_limit_rad_s": 0.5,
+  "actor_observation": "4 history frames of pitch roll 8 command counts 2 previous actions; no privileged velocity",
+  "privileged_reward": "world Y velocity tracking .10m/s"
+}

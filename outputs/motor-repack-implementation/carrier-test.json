@@ -1,0 +1,118 @@
+{
+  "carrier_valid_one_solid": true,
+  "released_valid_one_solid": true,
+  "spec": {
+    "clearance_mm": 0.3,
+    "hook_overlap_mm": 1,
+    "release_tip_travel_mm": 2,
+    "leaf_thickness_mm": 1.2,
+    "leaf_width_mm": 6,
+    "active_length_mm": 42.599999999999994,
+    "root_z_mm": -20.15,
+    "bottom_z_mm": -23.849999999999998,
+    "opening": "+W",
+    "status": "prototype requires complete assembly validation"
+  },
+  "pairs": [
+    {
+      "pair": [
+        "motor",
+        "carrier"
+      ],
+      "mm3": 0.0
+    },
+    {
+      "pair": [
+        "sweep",
+        "released"
+      ],
+      "mm3": 0.0
+    },
+    {
+      "pair": [
+        "wplus",
+        "carrier"
+      ],
+      "mm3": 3.8999999999998454
+    },
+    {
+      "pair": [
+        "wminus",
+        "carrier"
+      ],
+      "mm3": 590.9010809709791
+    },
+    {
+      "pair": [
+        "uplus",
+        "carrier"
+      ],
+      "mm3": 480.1699999999966
+    },
+    {
+      "pair": [
+        "uminus",
+        "carrier"
+      ],
+      "mm3": 896.265000000006
+    },
+    {
+      "pair": [
+        "vplus",
+        "carrier"
+      ],
+      "mm3": 683.661080970968
+    },
+    {
+      "pair": [
+        "vminus",
+        "carrier"
+      ],
+      "mm3": 683.6610809709761
+    },
+    {
+      "pair": [
+        "r0-1",
+        "carrier"
+      ],
+      "mm3": 138.46069978477277
+    },
+    {
+      "pair": [
+        "r01",
+        "carrier"
+      ],
+      "mm3": 138.4606997847696
+    },
+    {
+      "pair": [
+        "r1-1",
+        "carrier"
+      ],
+      "mm3": 250.6497095274536
+    },
+    {
+      "pair": [
+        "r11",
+        "carrier"
+      ],
+      "mm3": 239.2987524364836
+    },
+    {
+      "pair": [
+        "r2-1",
+        "carrier"
+      ],
+      "mm3": 332.17632531037253
+    },
+    {
+      "pair": [
+        "r21",
+        "carrier"
+      ],
+      "mm3": 332.1763254611208
+    }
+  ],
+  "passed": true,
+  "qualification": "Local carrier prototype only. No installed frame roots, tool corridor, loaded force or fatigue qualification."
+}

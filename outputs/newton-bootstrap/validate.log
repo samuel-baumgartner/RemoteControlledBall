@@ -1,0 +1,199 @@
+Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "x86_64"
+   Kernel cache:
+     /home/oliver/.cache/warp/1.17.0
+Module validate_and_correct_inertia_kernel_1ff2ac62 6ad45b8 load on device 'cpu' took 1.60 ms  (cached)
+Module newton._src.geometry.bvh 4a1c07f load on device 'cpu' took 0.41 ms  (cached)
+Module newton._src.solvers.mujoco.kernels 90c0c67 load on device 'cpu' took 0.72 ms  (cached)
+Module newton._src.sim.articulation 2e73608 load on device 'cpu' took 10.77 ms  (cached)
+{
+  "mjcf_import": {
+    "passed": true,
+    "nbody": 10,
+    "nq": 15,
+    "nv": 14,
+    "nu": 8
+  },
+  "mass": {
+    "total_kg_estimate": 3.0407167061462648,
+    "neutral_com_m": [
+      6.98460604470931e-05,
+      -0.0018943316185084879,
+      -0.004105005089366045
+    ],
+    "mujoco_total_kg": 3.040716706146265,
+    "passed": true
+  },
+  "inertia": {
+    "passed": true,
+    "min_eigenvalue": 5.265406777633319e-08
+  },
+  "attachments": {
+    "passed": true,
+    "battery": "chassis",
+    "weight_cradle": "swing",
+    "weight_motor": "swing",
+    "source": "saved Battery fixed-bay label and Placement; cradle/motor Motion.swing expressions"
+  },
+  "balance": {
+    "S_kg_mm": 13.744672785005536,
+    "fixed_moment_kg_mm": [
+      -0.6150835016040421,
+      -23.387564826109458,
+      1.179737426800977
+    ],
+    "swing_moment_kg_mm": [
+      4.200506856602254e-05,
+      17.62743902454644,
+      -13.659199783691191
+    ],
+    "lean_deg": [
+      -67.96351620639201,
+      66.10435527684663
+    ],
+    "legacy_practical_reference": {
+      "S": 23.32,
+      "lean_deg": [
+        -51.7,
+        51.72
+      ],
+      "fixed": [
+        0,
+        -22.4,
+        -9.37
+      ],
+      "moving": [
+        0,
+        17.45,
+        -13.42
+      ]
+    },
+    "status": "comparison only, revisions incompatible; not a matching acceptance target"
+  },
+  "cad_pose": {
+    "passed": true,
+    "max_tip_error_m": 2.3698139981517496e-12,
+    "poses": 6,
+    "scope": "FreeCAD saved expression contract vs MJCF FK; chassis attachment intentionally reconstructed"
+  },
+  "newton_settle": {
+    "passed": true,
+    "device": "cpu",
+    "solver": "SolverMuJoCo(use_mujoco_cpu=True)",
+    "start_root_z": 0.20000000298023224,
+    "final_root_z": 0.09733864665031433,
+    "max_body_speed": 0.7418888807296753,
+    "steps": 5000
+  },
+  "newton_actuation": {
+    "passed": true,
+    "results": [
+      {
+        "index": 0,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 1,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 2,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 3,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 4,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 5,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 6,
+        "finite": true,
+        "peak_effort": 0.3
+      },
+      {
+        "index": 7,
+        "finite": true,
+        "peak_effort": 0.3
+      }
+    ],
+    "scope": "command speed bounded; speed cutoff removes positive actuator work above .5rad/s, external loads may backdrive"
+  },
+  "bounded_actuation": {
+    "passed": true,
+    "results": [
+      {
+        "joint": "chassis",
+        "finite": true,
+        "max_abs_joint_speed": 10.37046481100272,
+        "peak_final_effort": 0.3,
+        "delta_q": 0.24294493630889466
+      },
+      {
+        "joint": "swing",
+        "finite": true,
+        "max_abs_joint_speed": 10.364058063956943,
+        "peak_final_effort": 0.3,
+        "delta_q": 0.13534223366699352
+      },
+      {
+        "joint": "shoulderR",
+        "finite": true,
+        "max_abs_joint_speed": 10.355503309331343,
+        "peak_final_effort": 0.3,
+        "delta_q": -0.07844998235124918
+      },
+      {
+        "joint": "elbowR",
+        "finite": true,
+        "max_abs_joint_speed": 10.163708923427546,
+        "peak_final_effort": 0.3,
+        "delta_q": 0.01622414370175875
+      },
+      {
+        "joint": "forearmR",
+        "finite": true,
+        "max_abs_joint_speed": 10.154763069770508,
+        "peak_final_effort": 0.3,
+        "delta_q": 0.06068931451907645
+      },
+      {
+        "joint": "shoulderL",
+        "finite": true,
+        "max_abs_joint_speed": 10.355084041549823,
+        "peak_final_effort": 0.3,
+        "delta_q": -0.056340344797912535
+      },
+      {
+        "joint": "elbowL",
+        "finite": true,
+        "max_abs_joint_speed": 10.356613747880044,
+        "peak_final_effort": 0.3,
+        "delta_q": 0.022629211884318542
+      },
+      {
+        "joint": "forearmL",
+        "finite": true,
+        "max_abs_joint_speed": 10.153645193282298,
+        "peak_final_effort": 0.3,
+        "delta_q": 0.061090886481078785
+      }
+    ],
+    "scope": "MuJoCo CPU same MJCF; effort and requested speed bounds, load can backdrive joints"
+  }
+}

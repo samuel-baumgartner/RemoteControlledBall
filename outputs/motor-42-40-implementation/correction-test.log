@@ -1,0 +1,23 @@
+Collision batch: 6 pairs, 0 bounding-box rejects, 1 worker processes
+Collision progress: 0/6 complete (5.1s)
+Collision batch finished: 6 pairs in 9.39s
+{
+  "accepted_integrated": false,
+  "hardware_correction_applied_to_populated_document": true,
+  "idempotent_in_memory": true,
+  "save_reopen_geometric_idempotence": true,
+  "preserved_other_physical_parts_before_save": 240,
+  "brep_identical_other_parts": 234,
+  "recomputed_representation_changes_geometrically_equal": [
+    "MainGear",
+    "MainMotor",
+    "SideMotorL",
+    "SideMotorR",
+    "WSGearPrint",
+    "WSMotor"
+  ],
+  "scratch_file": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/motor-42-40-implementation/scratch/hardware-correction-test.FCStd",
+  "output_sha256": "ea8c9f1c3e512338e9d572e577019ac97a2f6137c353c082cff542c6978266fd",
+  "source_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b",
+  "qualification": "Retains colliding old poses and old inboard drives; NEVER INSTALL"
+}

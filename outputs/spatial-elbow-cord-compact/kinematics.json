@@ -1,0 +1,2685 @@
+{
+  "version": "spatial-v1",
+  "units": "mm, degrees",
+  "names": {
+    "R": {
+      "arm": "GArmR",
+      "link": "GArmLinkR",
+      "fore": "Compact_fore_R",
+      "pin1": "Compact_pin1_R",
+      "retainer1": "Compact_retainer1_R",
+      "pin2": "Compact_pin2_R",
+      "clip2": "Compact_clip2_R",
+      "clamp": "Compact_clamp_R"
+    },
+    "L": {
+      "arm": "GArmL",
+      "link": "GArmLinkL",
+      "fore": "Compact_fore_L",
+      "pin1": "Compact_pin1_L",
+      "retainer1": "Compact_retainer1_L",
+      "pin2": "Compact_pin2_L",
+      "clip2": "Compact_clip2_L",
+      "clamp": "Compact_clamp_L"
+    }
+  },
+  "Joint1PivotR": [
+    116.0,
+    24.0,
+    -42.0
+  ],
+  "Joint1PivotL": [
+    -116.0,
+    24.0,
+    -42.0
+  ],
+  "Joint1AxisR": [
+    0.0,
+    0.8682431421244593,
+    0.49613893835683387
+  ],
+  "Joint1AxisL": [
+    -0.0,
+    -0.8682431421244593,
+    -0.49613893835683387
+  ],
+  "Joint2PivotR": [
+    116.0,
+    39.87644602741868,
+    -69.7837805479827
+  ],
+  "Joint2PivotL": [
+    -116.0,
+    39.87644602741868,
+    -69.7837805479827
+  ],
+  "Joint2AxisR": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "Joint2AxisL": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "ElbowPartsR": [
+    "GArmLinkR",
+    "Compact_pin2_R",
+    "Compact_clip2_R",
+    "Cord_axis_m_wheel_R",
+    "Cord_axis_m_bearing_R",
+    "Cord_axis_m_pin_R",
+    "Cord_axis_m_inner_spacer_minus_R",
+    "Cord_axis_m_inner_spacer_plus_R",
+    "Cord_axis_m_retainer_R",
+    "Cord_fold_m_moving_R",
+    "Cord_root_m_contact_R",
+    "Cord_axis_p_wheel_R",
+    "Cord_axis_p_bearing_R",
+    "Cord_axis_p_pin_R",
+    "Cord_axis_p_inner_spacer_minus_R",
+    "Cord_axis_p_inner_spacer_plus_R",
+    "Cord_axis_p_retainer_R",
+    "Cord_fold_p_moving_R",
+    "Cord_root_p_contact_R",
+    "Cord_root_m_shoe_R",
+    "Cord_root_m_screw_R",
+    "Cord_root_p_shoe_R",
+    "Cord_root_p_screw_R"
+  ],
+  "ElbowPartsL": [
+    "GArmLinkL",
+    "Compact_pin2_L",
+    "Compact_clip2_L",
+    "Cord_axis_m_wheel_L",
+    "Cord_axis_m_bearing_L",
+    "Cord_axis_m_pin_L",
+    "Cord_axis_m_inner_spacer_minus_L",
+    "Cord_axis_m_inner_spacer_plus_L",
+    "Cord_axis_m_retainer_L",
+    "Cord_fold_m_moving_L",
+    "Cord_root_m_contact_L",
+    "Cord_axis_p_wheel_L",
+    "Cord_axis_p_bearing_L",
+    "Cord_axis_p_pin_L",
+    "Cord_axis_p_inner_spacer_minus_L",
+    "Cord_axis_p_inner_spacer_plus_L",
+    "Cord_axis_p_retainer_L",
+    "Cord_fold_p_moving_L",
+    "Cord_root_p_contact_L",
+    "Cord_root_m_shoe_L",
+    "Cord_root_m_screw_L",
+    "Cord_root_p_shoe_L",
+    "Cord_root_p_screw_L"
+  ],
+  "ForearmPartsR": [
+    "Compact_fore_R",
+    "Cord_fold_contact_R",
+    "Cord_fold_m_shoe_R",
+    "Cord_fold_m_screw_R",
+    "Cord_fold_p_shoe_R",
+    "Cord_fold_p_screw_R"
+  ],
+  "ForearmPartsL": [
+    "Compact_fore_L",
+    "Cord_fold_contact_L",
+    "Cord_fold_m_shoe_L",
+    "Cord_fold_m_screw_L",
+    "Cord_fold_p_shoe_L",
+    "Cord_fold_p_screw_L"
+  ],
+  "limits_deg": {
+    "elbow": [
+      0,
+      50
+    ],
+    "forearm": [
+      -35,
+      35
+    ]
+  },
+  "neutral_local_placements": "identity for all replaced/listed shapes",
+  "composition": "shoulder X * rotateAround(Joint1Pivot,Joint1Axis,elbow); forearm adds rotateAround(Joint2Pivot,Joint2Axis,fold)",
+  "cable_handling": "supported thin bare cords; invariant on-axis root contacts; whole-circle conservative contact envelopes; runtime Placement only",
+  "TipPointR": [
+    115.65,
+    84.52895047953373,
+    -147.92566333918404
+  ],
+  "TipPointL": [
+    -115.65,
+    84.52895047953373,
+    -147.92566333918404
+  ],
+  "drive_validated": true,
+  "geometry": {
+    "GArmR": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19068.155994854886,
+      "role": "frame/retained hardware"
+    },
+    "GArmL": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19068.155994854886,
+      "role": "frame/retained hardware"
+    },
+    "GArmLinkR": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7892.729707880962,
+      "role": "frame/retained hardware"
+    },
+    "GArmLinkL": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7892.729707880962,
+      "role": "frame/retained hardware"
+    },
+    "Compact_fore_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5535.74953785075,
+      "role": "frame/retained hardware"
+    },
+    "Compact_pin1_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 945.3680613182406,
+      "role": "frame/retained hardware"
+    },
+    "Compact_pin2_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 656.0265369774028,
+      "role": "frame/retained hardware"
+    },
+    "Compact_clip2_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 22.669180806301974,
+      "role": "frame/retained hardware"
+    },
+    "Compact_fore_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5535.749537850754,
+      "role": "frame/retained hardware"
+    },
+    "Compact_pin1_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 945.3680613182403,
+      "role": "frame/retained hardware"
+    },
+    "Compact_pin2_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 656.0265369774028,
+      "role": "frame/retained hardware"
+    },
+    "Compact_clip2_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 22.669180806301974,
+      "role": "frame/retained hardware"
+    },
+    "Compact_clamp_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 65.14877765381834,
+      "role": "frame/retained hardware"
+    },
+    "Compact_clamp_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 65.14877765381834,
+      "role": "frame/retained hardware"
+    },
+    "Compact_retainer1_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 105.83776437134765,
+      "role": "frame/retained hardware"
+    },
+    "Compact_retainer1_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 105.83776437134776,
+      "role": "frame/retained hardware"
+    },
+    "Cord_root_pin_washer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 15.221016406642496,
+      "role": "washer"
+    },
+    "Cord_root_pin_spacer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 58.216853463672436,
+      "role": "spacer"
+    },
+    "Cord_axis_m_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534056,
+      "role": "pulley"
+    },
+    "Cord_axis_m_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_axis_m_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_axis_m_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.26962897731519,
+      "role": "spacer"
+    },
+    "Cord_axis_m_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.26962897731519,
+      "role": "spacer"
+    },
+    "Cord_axis_m_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.63014315740621,
+      "role": "retainer"
+    },
+    "Cord_fold_m_moving_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8.02196082033284,
+      "role": "cord"
+    },
+    "Cord_fold_m_incoming_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.374043062930724,
+      "role": "cord"
+    },
+    "Cord_fold_m_fixed_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.3903558753405,
+      "role": "pulley"
+    },
+    "Cord_fold_m_fixed_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769383,
+      "role": "bearing"
+    },
+    "Cord_fold_m_fixed_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_fold_m_fixed_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315187,
+      "role": "spacer"
+    },
+    "Cord_fold_m_fixed_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315187,
+      "role": "spacer"
+    },
+    "Cord_fold_m_fixed_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.63014315740621,
+      "role": "retainer"
+    },
+    "Cord_root_m_incoming_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.157775645990931,
+      "role": "cord"
+    },
+    "Cord_root_m_first_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534028,
+      "role": "pulley"
+    },
+    "Cord_root_m_first_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.2477796076938,
+      "role": "bearing"
+    },
+    "Cord_root_m_first_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689897,
+      "role": "pin"
+    },
+    "Cord_root_m_first_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315185,
+      "role": "spacer"
+    },
+    "Cord_root_m_first_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315136,
+      "role": "spacer"
+    },
+    "Cord_root_m_first_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.63014315740621,
+      "role": "retainer"
+    },
+    "Cord_root_m_turn_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534073,
+      "role": "pulley"
+    },
+    "Cord_root_m_turn_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769379,
+      "role": "bearing"
+    },
+    "Cord_root_m_turn_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.103392366899,
+      "role": "pin"
+    },
+    "Cord_root_m_turn_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315174,
+      "role": "spacer"
+    },
+    "Cord_root_m_turn_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315172,
+      "role": "spacer"
+    },
+    "Cord_root_m_turn_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406207,
+      "role": "retainer"
+    },
+    "Cord_root_m_contact_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11.596785171279953,
+      "role": "envelope"
+    },
+    "Cord_motor_root_m_contact_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10.363084621143784,
+      "role": "envelope"
+    },
+    "Cord_axis_p_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.3903558753405,
+      "role": "pulley"
+    },
+    "Cord_axis_p_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.2477796076938,
+      "role": "bearing"
+    },
+    "Cord_axis_p_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_axis_p_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315182,
+      "role": "spacer"
+    },
+    "Cord_axis_p_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315182,
+      "role": "spacer"
+    },
+    "Cord_axis_p_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406213,
+      "role": "retainer"
+    },
+    "Cord_fold_p_moving_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8.021960820332826,
+      "role": "cord"
+    },
+    "Cord_fold_contact_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10.363084621143784,
+      "role": "envelope"
+    },
+    "Cord_fold_p_incoming_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.374043062930726,
+      "role": "cord"
+    },
+    "Cord_fold_p_fixed_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.3903558753405,
+      "role": "pulley"
+    },
+    "Cord_fold_p_fixed_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769379,
+      "role": "bearing"
+    },
+    "Cord_fold_p_fixed_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_fold_p_fixed_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315182,
+      "role": "spacer"
+    },
+    "Cord_fold_p_fixed_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315182,
+      "role": "spacer"
+    },
+    "Cord_fold_p_fixed_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406211,
+      "role": "retainer"
+    },
+    "Cord_root_p_incoming_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 16.892380147808627,
+      "role": "cord"
+    },
+    "Cord_root_p_first_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534053,
+      "role": "pulley"
+    },
+    "Cord_root_p_first_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_root_p_first_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689899,
+      "role": "pin"
+    },
+    "Cord_root_p_first_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315143,
+      "role": "spacer"
+    },
+    "Cord_root_p_first_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315143,
+      "role": "spacer"
+    },
+    "Cord_root_p_first_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406208,
+      "role": "retainer"
+    },
+    "Cord_root_p_turn_wheel_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534048,
+      "role": "pulley"
+    },
+    "Cord_root_p_turn_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_root_p_turn_pin_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.103392366899,
+      "role": "pin"
+    },
+    "Cord_root_p_turn_inner_spacer_minus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315167,
+      "role": "spacer"
+    },
+    "Cord_root_p_turn_inner_spacer_plus_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.2696289773151905,
+      "role": "spacer"
+    },
+    "Cord_root_p_turn_retainer_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406205,
+      "role": "retainer"
+    },
+    "Cord_root_p_contact_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11.596785171279969,
+      "role": "envelope"
+    },
+    "Cord_motor_root_p_contact_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10.363084621143896,
+      "role": "envelope"
+    },
+    "Cord_motor_fold_contact_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.804406601633998,
+      "role": "envelope"
+    },
+    "Cord_shaft_bearing_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_shaft_cap_bolt__1_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.24866957327747,
+      "role": "anchor"
+    },
+    "Cord_shaft_cap_bolt_1_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.24866957327747,
+      "role": "anchor"
+    },
+    "Cord_shaft_cap_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 161.2108270189602,
+      "role": "printed"
+    },
+    "Cord_fold_m_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.005309649148737,
+      "role": "saddle"
+    },
+    "Cord_fold_m_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883212,
+      "role": "anchor"
+    },
+    "Cord_root_m_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487303,
+      "role": "saddle"
+    },
+    "Cord_root_m_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883226,
+      "role": "anchor"
+    },
+    "Cord_fold_p_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487337,
+      "role": "saddle"
+    },
+    "Cord_fold_p_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.89730917888323,
+      "role": "anchor"
+    },
+    "Cord_root_p_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.005309649148733,
+      "role": "saddle"
+    },
+    "Cord_root_p_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883248,
+      "role": "anchor"
+    },
+    "Cord_root_coupler_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6.283185307179584,
+      "role": "anchor"
+    },
+    "Cord_fold_coupler_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.424777960769374,
+      "role": "anchor"
+    },
+    "Cord_motor_root_m_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487332,
+      "role": "saddle"
+    },
+    "Cord_motor_fold_m_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.89730917888323,
+      "role": "anchor"
+    },
+    "Cord_motor_fold_m_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487332,
+      "role": "saddle"
+    },
+    "Cord_motor_root_m_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883216,
+      "role": "anchor"
+    },
+    "Cord_motor_fold_p_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883223,
+      "role": "anchor"
+    },
+    "Cord_motor_fold_p_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487332,
+      "role": "saddle"
+    },
+    "Cord_motor_root_p_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.89730917888322,
+      "role": "anchor"
+    },
+    "Cord_motor_root_p_shoe_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.005309649148734,
+      "role": "saddle"
+    },
+    "Cord_rear_shaft_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.424777960769376,
+      "role": "anchor"
+    },
+    "Cord_front_shaft_screw_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.424777960769402,
+      "role": "anchor"
+    },
+    "Cord_root_steel_shaft_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 111.76271053219244,
+      "role": "metal_shaft"
+    },
+    "Cord_root_rear_coupler_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 244.74946467874574,
+      "role": "coupler"
+    },
+    "Cord_root_extension_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2080.853334644305,
+      "role": "coupler"
+    },
+    "Cord_fold_extension_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2412.8903571791743,
+      "role": "coupler"
+    },
+    "Cord_root_output_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 809.7602191132689,
+      "role": "rotor"
+    },
+    "Cord_fold_output_R": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 928.801531587929,
+      "role": "rotor"
+    },
+    "Cord_root_pin_washer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 15.221016406642493,
+      "role": "washer"
+    },
+    "Cord_root_pin_spacer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 58.21685346367248,
+      "role": "spacer"
+    },
+    "Cord_axis_m_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534065,
+      "role": "pulley"
+    },
+    "Cord_axis_m_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_axis_m_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_axis_m_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.2696289773152,
+      "role": "spacer"
+    },
+    "Cord_axis_m_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.2696289773152,
+      "role": "spacer"
+    },
+    "Cord_axis_m_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406203,
+      "role": "retainer"
+    },
+    "Cord_fold_m_moving_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8.02196082033284,
+      "role": "cord"
+    },
+    "Cord_fold_m_incoming_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.374043062930724,
+      "role": "cord"
+    },
+    "Cord_fold_m_fixed_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534065,
+      "role": "pulley"
+    },
+    "Cord_fold_m_fixed_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769383,
+      "role": "bearing"
+    },
+    "Cord_fold_m_fixed_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_fold_m_fixed_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315198,
+      "role": "spacer"
+    },
+    "Cord_fold_m_fixed_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315198,
+      "role": "spacer"
+    },
+    "Cord_fold_m_fixed_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406203,
+      "role": "retainer"
+    },
+    "Cord_root_m_incoming_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.157775645990931,
+      "role": "cord"
+    },
+    "Cord_root_m_first_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.3903558753403,
+      "role": "pulley"
+    },
+    "Cord_root_m_first_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.2477796076938,
+      "role": "bearing"
+    },
+    "Cord_root_m_first_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689899,
+      "role": "pin"
+    },
+    "Cord_root_m_first_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315183,
+      "role": "spacer"
+    },
+    "Cord_root_m_first_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315136,
+      "role": "spacer"
+    },
+    "Cord_root_m_first_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406207,
+      "role": "retainer"
+    },
+    "Cord_root_m_turn_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.3903558753408,
+      "role": "pulley"
+    },
+    "Cord_root_m_turn_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769379,
+      "role": "bearing"
+    },
+    "Cord_root_m_turn_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689896,
+      "role": "pin"
+    },
+    "Cord_root_m_turn_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315174,
+      "role": "spacer"
+    },
+    "Cord_root_m_turn_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315174,
+      "role": "spacer"
+    },
+    "Cord_root_m_turn_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.63014315740621,
+      "role": "retainer"
+    },
+    "Cord_root_m_contact_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11.596785171279953,
+      "role": "envelope"
+    },
+    "Cord_motor_root_m_contact_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10.363084621143784,
+      "role": "envelope"
+    },
+    "Cord_axis_p_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534045,
+      "role": "pulley"
+    },
+    "Cord_axis_p_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.2477796076938,
+      "role": "bearing"
+    },
+    "Cord_axis_p_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_axis_p_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.26962897731518,
+      "role": "spacer"
+    },
+    "Cord_axis_p_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.26962897731518,
+      "role": "spacer"
+    },
+    "Cord_axis_p_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406206,
+      "role": "retainer"
+    },
+    "Cord_fold_p_moving_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8.021960820332826,
+      "role": "cord"
+    },
+    "Cord_fold_contact_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10.363084621143784,
+      "role": "envelope"
+    },
+    "Cord_fold_p_incoming_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.374043062930726,
+      "role": "cord"
+    },
+    "Cord_fold_p_fixed_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534045,
+      "role": "pulley"
+    },
+    "Cord_fold_p_fixed_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769379,
+      "role": "bearing"
+    },
+    "Cord_fold_p_fixed_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689893,
+      "role": "pin"
+    },
+    "Cord_fold_p_fixed_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.26962897731518,
+      "role": "spacer"
+    },
+    "Cord_fold_p_fixed_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.26962897731518,
+      "role": "spacer"
+    },
+    "Cord_fold_p_fixed_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406209,
+      "role": "retainer"
+    },
+    "Cord_root_p_incoming_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 16.89238014780862,
+      "role": "cord"
+    },
+    "Cord_root_p_first_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534053,
+      "role": "pulley"
+    },
+    "Cord_root_p_first_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_root_p_first_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689899,
+      "role": "pin"
+    },
+    "Cord_root_p_first_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315143,
+      "role": "spacer"
+    },
+    "Cord_root_p_first_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315143,
+      "role": "spacer"
+    },
+    "Cord_root_p_first_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.63014315740621,
+      "role": "retainer"
+    },
+    "Cord_root_p_turn_wheel_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 183.39035587534053,
+      "role": "pulley"
+    },
+    "Cord_root_p_turn_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769384,
+      "role": "bearing"
+    },
+    "Cord_root_p_turn_pin_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 95.10339236689903,
+      "role": "pin"
+    },
+    "Cord_root_p_turn_inner_spacer_minus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315185,
+      "role": "spacer"
+    },
+    "Cord_root_p_turn_inner_spacer_plus_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.269628977315201,
+      "role": "spacer"
+    },
+    "Cord_root_p_turn_retainer_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.630143157406205,
+      "role": "retainer"
+    },
+    "Cord_root_p_contact_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11.596785171279969,
+      "role": "envelope"
+    },
+    "Cord_motor_root_p_contact_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10.363084621143896,
+      "role": "envelope"
+    },
+    "Cord_motor_fold_contact_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.804406601633998,
+      "role": "envelope"
+    },
+    "Cord_shaft_bearing_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769381,
+      "role": "bearing"
+    },
+    "Cord_shaft_cap_bolt__1_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.24866957327747,
+      "role": "anchor"
+    },
+    "Cord_shaft_cap_bolt_1_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.24866957327747,
+      "role": "anchor"
+    },
+    "Cord_shaft_cap_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 161.2108270189602,
+      "role": "printed"
+    },
+    "Cord_fold_m_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487383,
+      "role": "saddle"
+    },
+    "Cord_fold_m_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.89730917888319,
+      "role": "anchor"
+    },
+    "Cord_root_m_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487314,
+      "role": "saddle"
+    },
+    "Cord_root_m_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883315,
+      "role": "anchor"
+    },
+    "Cord_fold_p_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487354,
+      "role": "saddle"
+    },
+    "Cord_fold_p_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.89730917888317,
+      "role": "anchor"
+    },
+    "Cord_root_p_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487332,
+      "role": "saddle"
+    },
+    "Cord_root_p_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883255,
+      "role": "anchor"
+    },
+    "Cord_root_coupler_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6.2831853071795845,
+      "role": "anchor"
+    },
+    "Cord_fold_coupler_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.424777960769378,
+      "role": "anchor"
+    },
+    "Cord_motor_root_m_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.005309649148733,
+      "role": "saddle"
+    },
+    "Cord_motor_fold_m_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883233,
+      "role": "anchor"
+    },
+    "Cord_motor_fold_m_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487332,
+      "role": "saddle"
+    },
+    "Cord_motor_root_m_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883212,
+      "role": "anchor"
+    },
+    "Cord_motor_fold_p_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.89730917888323,
+      "role": "anchor"
+    },
+    "Cord_motor_fold_p_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487337,
+      "role": "saddle"
+    },
+    "Cord_motor_root_p_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 29.897309178883223,
+      "role": "anchor"
+    },
+    "Cord_motor_root_p_shoe_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0053096491487339,
+      "role": "saddle"
+    },
+    "Cord_rear_shaft_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.424777960769376,
+      "role": "anchor"
+    },
+    "Cord_front_shaft_screw_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9.424777960769402,
+      "role": "anchor"
+    },
+    "Cord_root_steel_shaft_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 111.76271053219244,
+      "role": "metal_shaft"
+    },
+    "Cord_root_rear_coupler_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 244.74946467874574,
+      "role": "coupler"
+    },
+    "Cord_root_extension_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2080.853334644305,
+      "role": "coupler"
+    },
+    "Cord_fold_extension_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2412.8903571791743,
+      "role": "coupler"
+    },
+    "Cord_root_output_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 809.7602191132689,
+      "role": "rotor"
+    },
+    "Cord_fold_output_L": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 928.801531587929,
+      "role": "rotor"
+    }
+  },
+  "limits_geometry_verified": true,
+  "powered_acceptance_passed": true,
+  "groups": {
+    "R": {
+      "root": [
+        "GArmLinkR",
+        "Compact_pin2_R",
+        "Compact_clip2_R",
+        "Cord_axis_m_wheel_R",
+        "Cord_axis_m_bearing_R",
+        "Cord_axis_m_pin_R",
+        "Cord_axis_m_inner_spacer_minus_R",
+        "Cord_axis_m_inner_spacer_plus_R",
+        "Cord_axis_m_retainer_R",
+        "Cord_fold_m_moving_R",
+        "Cord_root_m_contact_R",
+        "Cord_axis_p_wheel_R",
+        "Cord_axis_p_bearing_R",
+        "Cord_axis_p_pin_R",
+        "Cord_axis_p_inner_spacer_minus_R",
+        "Cord_axis_p_inner_spacer_plus_R",
+        "Cord_axis_p_retainer_R",
+        "Cord_fold_p_moving_R",
+        "Cord_root_p_contact_R",
+        "Cord_root_m_shoe_R",
+        "Cord_root_m_screw_R",
+        "Cord_root_p_shoe_R",
+        "Cord_root_p_screw_R"
+      ],
+      "fore": [
+        "Compact_fore_R",
+        "Cord_fold_contact_R",
+        "Cord_fold_m_shoe_R",
+        "Cord_fold_m_screw_R",
+        "Cord_fold_p_shoe_R",
+        "Cord_fold_p_screw_R"
+      ],
+      "shoulder": [
+        "Cord_root_pin_washer_R",
+        "Cord_root_pin_spacer_R",
+        "Cord_fold_m_incoming_R",
+        "Cord_fold_m_fixed_wheel_R",
+        "Cord_fold_m_fixed_bearing_R",
+        "Cord_fold_m_fixed_pin_R",
+        "Cord_fold_m_fixed_inner_spacer_minus_R",
+        "Cord_fold_m_fixed_inner_spacer_plus_R",
+        "Cord_fold_m_fixed_retainer_R",
+        "Cord_root_m_incoming_R",
+        "Cord_root_m_first_wheel_R",
+        "Cord_root_m_first_bearing_R",
+        "Cord_root_m_first_pin_R",
+        "Cord_root_m_first_inner_spacer_minus_R",
+        "Cord_root_m_first_inner_spacer_plus_R",
+        "Cord_root_m_first_retainer_R",
+        "Cord_root_m_turn_wheel_R",
+        "Cord_root_m_turn_bearing_R",
+        "Cord_root_m_turn_pin_R",
+        "Cord_root_m_turn_inner_spacer_minus_R",
+        "Cord_root_m_turn_inner_spacer_plus_R",
+        "Cord_root_m_turn_retainer_R",
+        "Cord_fold_p_incoming_R",
+        "Cord_fold_p_fixed_wheel_R",
+        "Cord_fold_p_fixed_bearing_R",
+        "Cord_fold_p_fixed_pin_R",
+        "Cord_fold_p_fixed_inner_spacer_minus_R",
+        "Cord_fold_p_fixed_inner_spacer_plus_R",
+        "Cord_fold_p_fixed_retainer_R",
+        "Cord_root_p_incoming_R",
+        "Cord_root_p_first_wheel_R",
+        "Cord_root_p_first_bearing_R",
+        "Cord_root_p_first_pin_R",
+        "Cord_root_p_first_inner_spacer_minus_R",
+        "Cord_root_p_first_inner_spacer_plus_R",
+        "Cord_root_p_first_retainer_R",
+        "Cord_root_p_turn_wheel_R",
+        "Cord_root_p_turn_bearing_R",
+        "Cord_root_p_turn_pin_R",
+        "Cord_root_p_turn_inner_spacer_minus_R",
+        "Cord_root_p_turn_inner_spacer_plus_R",
+        "Cord_root_p_turn_retainer_R",
+        "Cord_shaft_bearing_R",
+        "Cord_shaft_cap_bolt__1_R",
+        "Cord_shaft_cap_bolt_1_R",
+        "Cord_shaft_cap_R"
+      ],
+      "drive_root": [
+        "Cord_motor_root_m_contact_R",
+        "Cord_motor_root_p_contact_R",
+        "Cord_root_coupler_screw_R",
+        "Cord_motor_root_m_shoe_R",
+        "Cord_motor_root_m_screw_R",
+        "Cord_motor_root_p_screw_R",
+        "Cord_motor_root_p_shoe_R",
+        "Cord_rear_shaft_screw_R",
+        "Cord_front_shaft_screw_R",
+        "Cord_root_steel_shaft_R",
+        "Cord_root_rear_coupler_R",
+        "Cord_root_extension_R",
+        "Cord_root_output_R"
+      ],
+      "drive_fold": [
+        "Cord_motor_fold_contact_R",
+        "Cord_fold_coupler_screw_R",
+        "Cord_motor_fold_m_screw_R",
+        "Cord_motor_fold_m_shoe_R",
+        "Cord_motor_fold_p_screw_R",
+        "Cord_motor_fold_p_shoe_R",
+        "Cord_fold_extension_R",
+        "Cord_fold_output_R"
+      ]
+    },
+    "L": {
+      "root": [
+        "GArmLinkL",
+        "Compact_pin2_L",
+        "Compact_clip2_L",
+        "Cord_axis_m_wheel_L",
+        "Cord_axis_m_bearing_L",
+        "Cord_axis_m_pin_L",
+        "Cord_axis_m_inner_spacer_minus_L",
+        "Cord_axis_m_inner_spacer_plus_L",
+        "Cord_axis_m_retainer_L",
+        "Cord_fold_m_moving_L",
+        "Cord_root_m_contact_L",
+        "Cord_axis_p_wheel_L",
+        "Cord_axis_p_bearing_L",
+        "Cord_axis_p_pin_L",
+        "Cord_axis_p_inner_spacer_minus_L",
+        "Cord_axis_p_inner_spacer_plus_L",
+        "Cord_axis_p_retainer_L",
+        "Cord_fold_p_moving_L",
+        "Cord_root_p_contact_L",
+        "Cord_root_m_shoe_L",
+        "Cord_root_m_screw_L",
+        "Cord_root_p_shoe_L",
+        "Cord_root_p_screw_L"
+      ],
+      "fore": [
+        "Compact_fore_L",
+        "Cord_fold_contact_L",
+        "Cord_fold_m_shoe_L",
+        "Cord_fold_m_screw_L",
+        "Cord_fold_p_shoe_L",
+        "Cord_fold_p_screw_L"
+      ],
+      "shoulder": [
+        "Cord_root_pin_washer_L",
+        "Cord_root_pin_spacer_L",
+        "Cord_fold_m_incoming_L",
+        "Cord_fold_m_fixed_wheel_L",
+        "Cord_fold_m_fixed_bearing_L",
+        "Cord_fold_m_fixed_pin_L",
+        "Cord_fold_m_fixed_inner_spacer_minus_L",
+        "Cord_fold_m_fixed_inner_spacer_plus_L",
+        "Cord_fold_m_fixed_retainer_L",
+        "Cord_root_m_incoming_L",
+        "Cord_root_m_first_wheel_L",
+        "Cord_root_m_first_bearing_L",
+        "Cord_root_m_first_pin_L",
+        "Cord_root_m_first_inner_spacer_minus_L",
+        "Cord_root_m_first_inner_spacer_plus_L",
+        "Cord_root_m_first_retainer_L",
+        "Cord_root_m_turn_wheel_L",
+        "Cord_root_m_turn_bearing_L",
+        "Cord_root_m_turn_pin_L",
+        "Cord_root_m_turn_inner_spacer_minus_L",
+        "Cord_root_m_turn_inner_spacer_plus_L",
+        "Cord_root_m_turn_retainer_L",
+        "Cord_fold_p_incoming_L",
+        "Cord_fold_p_fixed_wheel_L",
+        "Cord_fold_p_fixed_bearing_L",
+        "Cord_fold_p_fixed_pin_L",
+        "Cord_fold_p_fixed_inner_spacer_minus_L",
+        "Cord_fold_p_fixed_inner_spacer_plus_L",
+        "Cord_fold_p_fixed_retainer_L",
+        "Cord_root_p_incoming_L",
+        "Cord_root_p_first_wheel_L",
+        "Cord_root_p_first_bearing_L",
+        "Cord_root_p_first_pin_L",
+        "Cord_root_p_first_inner_spacer_minus_L",
+        "Cord_root_p_first_inner_spacer_plus_L",
+        "Cord_root_p_first_retainer_L",
+        "Cord_root_p_turn_wheel_L",
+        "Cord_root_p_turn_bearing_L",
+        "Cord_root_p_turn_pin_L",
+        "Cord_root_p_turn_inner_spacer_minus_L",
+        "Cord_root_p_turn_inner_spacer_plus_L",
+        "Cord_root_p_turn_retainer_L",
+        "Cord_shaft_bearing_L",
+        "Cord_shaft_cap_bolt__1_L",
+        "Cord_shaft_cap_bolt_1_L",
+        "Cord_shaft_cap_L"
+      ],
+      "drive_root": [
+        "Cord_motor_root_m_contact_L",
+        "Cord_motor_root_p_contact_L",
+        "Cord_root_coupler_screw_L",
+        "Cord_motor_root_m_shoe_L",
+        "Cord_motor_root_m_screw_L",
+        "Cord_motor_root_p_screw_L",
+        "Cord_motor_root_p_shoe_L",
+        "Cord_rear_shaft_screw_L",
+        "Cord_front_shaft_screw_L",
+        "Cord_root_steel_shaft_L",
+        "Cord_root_rear_coupler_L",
+        "Cord_root_extension_L",
+        "Cord_root_output_L"
+      ],
+      "drive_fold": [
+        "Cord_motor_fold_contact_L",
+        "Cord_fold_coupler_screw_L",
+        "Cord_motor_fold_m_screw_L",
+        "Cord_motor_fold_m_shoe_L",
+        "Cord_motor_fold_p_screw_L",
+        "Cord_motor_fold_p_shoe_L",
+        "Cord_fold_extension_L",
+        "Cord_fold_output_L"
+      ]
+    }
+  },
+  "paths": [
+    {
+      "minimum_nonadjacent_centerline_distance_mm": 1000000000.0,
+      "edge_checks": [
+        {
+          "start": [
+            116.0,
+            1.4256783047640589,
+            -54.89961239727768
+          ],
+          "end": [
+            116.0,
+            6.93508679745079,
+            -55.26252536524421
+          ],
+          "start_tangent": [
+            0.0,
+            0.8682431421244591,
+            0.49613893835683404
+          ],
+          "end_tangent": [
+            0.0,
+            0.7956605485311535,
+            -0.6057427601805109
+          ],
+          "length": 5.8492258211000765
+        },
+        {
+          "start": [
+            116.0,
+            6.93508679745079,
+            -55.26252536524421
+          ],
+          "end": [
+            116.0,
+            34.78820684190238,
+            -76.46732915564438
+          ],
+          "start_tangent": [
+            0.0,
+            0.7956605485311525,
+            -0.6057427601805123
+          ],
+          "end_tangent": [
+            0.0,
+            0.7956605485311525,
+            -0.6057427601805123
+          ],
+          "length": 35.00628514995557
+        }
+      ],
+      "name": "fold_m_moving",
+      "frame": "root",
+      "length": 40.85551097105565,
+      "ends": [
+        [
+          116.0,
+          1.4256783047640589,
+          -54.89961239727768
+        ],
+        [
+          116.0,
+          34.78820684190238,
+          -76.46732915564438
+        ]
+      ]
+    },
+    {
+      "minimum_nonadjacent_centerline_distance_mm": 8.6947469544147,
+      "edge_checks": [
+        {
+          "start": [
+            116.0,
+            -11.997983381885195,
+            0.21998810878491482
+          ],
+          "end": [
+            116.0,
+            -13.00012126646795,
+            -54.43584648151634
+          ],
+          "start_tangent": [
+            0.0,
+            -0.01833234239874286,
+            -0.9998319484904328
+          ],
+          "end_tangent": [
+            0.0,
+            -0.01833234239874286,
+            -0.9998319484904328
+          ],
+          "length": 54.66502112962262
+        },
+        {
+          "start": [
+            116.0,
+            -13.00012126646795,
+            -54.43584648151634
+          ],
+          "end": [
+            116.0,
+            -5.5202668322316155,
+            -58.86872390413235
+          ],
+          "start_tangent": [
+            0.0,
+            -0.018332342398744587,
+            -0.9998319484904327
+          ],
+          "end_tangent": [
+            -0.0,
+            0.8682431421244582,
+            0.49613893835683565
+          ],
+          "length": 10.541379052175687
+        },
+        {
+          "start": [
+            116.0,
+            -5.520266832231616,
+            -58.86872390413235
+          ],
+          "end": [
+            116.0,
+            1.4256783047640589,
+            -54.89961239727768
+          ],
+          "start_tangent": [
+            0.0,
+            0.8682431421244592,
+            0.49613893835683404
+          ],
+          "end_tangent": [
+            0.0,
+            0.8682431421244592,
+            0.49613893835683404
+          ],
+          "length": 8.000000000000004
+        }
+      ],
+      "name": "fold_m_incoming",
+      "frame": "shoulder",
+      "length": 73.20640018179832,
+      "ends": [
+        [
+          116.0,
+          -11.997983381885195,
+          0.21998810878491482
+        ],
+        [
+          116.0,
+          1.4256783047640589,
+          -54.89961239727768
+        ]
+      ]
+    },
+    {
+      "minimum_nonadjacent_centerline_distance_mm": 1.4493242389755807,
+      "edge_checks": [
+        {
+          "start": [
+            126.6,
+            -5.791571068875007,
+            -6.084217661636541
+          ],
+          "end": [
+            126.6,
+            6.42419736161422,
+            -17.712416217417342
+          ],
+          "start_tangent": [
+            0.0,
+            0.7243116263853024,
+            -0.6894727462946437
+          ],
+          "end_tangent": [
+            0.0,
+            0.7243116263853024,
+            -0.6894727462946437
+          ],
+          "length": 16.865349092147483
+        },
+        {
+          "start": [
+            126.6,
+            6.424197361614221,
+            -17.712416217417342
+          ],
+          "end": [
+            126.6,
+            7.3180493407633,
+            -18.853279657559685
+          ],
+          "start_tangent": [
+            0.0,
+            0.7243116263853007,
+            -0.6894727462946454
+          ],
+          "end_tangent": [
+            0.0,
+            0.49613893835683587,
+            -0.868243142124458
+          ],
+          "length": 1.4544467494795614
+        },
+        {
+          "start": [
+            126.6,
+            7.318049340763299,
+            -18.853279657559685
+          ],
+          "end": [
+            126.6,
+            12.781111226410014,
+            -28.413637957441438
+          ],
+          "start_tangent": [
+            0.0,
+            0.4961389383568338,
+            -0.8682431421244593
+          ],
+          "end_tangent": [
+            0.0,
+            0.4961389383568338,
+            -0.8682431421244593
+          ],
+          "length": 11.011153254247429
+        },
+        {
+          "start": [
+            126.6,
+            12.781111226410015,
+            -28.413637957441438
+          ],
+          "end": [
+            123.31010071662834,
+            15.112201722702373,
+            -32.49304632595306
+          ],
+          "start_tangent": [
+            5.287918778657643e-16,
+            0.49613893835683365,
+            -0.8682431421244594
+          ],
+          "end_tangent": [
+            -0.9396926207859082,
+            0.16968951080625022,
+            -0.29695664391093696
+          ],
+          "length": 6.108652381980151
+        },
+        {
+          "start": [
+            123.31010071662834,
+            15.11220172270237,
+            -32.49304632595306
+          ],
+          "end": [
+            112.78501065273872,
+            17.01282044059699,
+            -35.819129082268645
+          ],
+          "start_tangent": [
+            -0.9396926207859082,
+            0.16968951080624958,
+            -0.29695664391093685
+          ],
+          "end_tangent": [
+            -0.9396926207859082,
+            0.16968951080624958,
+            -0.29695664391093685
+          ],
+          "length": 11.200566899298416
+        }
+      ],
+      "name": "root_m_incoming",
+      "frame": "shoulder",
+      "length": 46.64016837715304,
+      "ends": [
+        [
+          126.6,
+          -5.791571068875007,
+          -6.084217661636541
+        ],
+        [
+          112.78501065273872,
+          17.01282044059699,
+          -35.819129082268645
+        ]
+      ]
+    },
+    {
+      "minimum_nonadjacent_centerline_distance_mm": 1000000000.0,
+      "edge_checks": [
+        {
+          "start": [
+            116.0,
+            46.57432169523594,
+            -29.10038760272232
+          ],
+          "end": [
+            116.0,
+            44.08990086365846,
+            -34.031203041696976
+          ],
+          "start_tangent": [
+            0.0,
+            -0.8682431421244582,
+            -0.4961389383568355
+          ],
+          "end_tangent": [
+            0.0,
+            0.117919945670469,
+            -0.9930231046723302
+          ],
+          "length": 5.849225821100076
+        },
+        {
+          "start": [
+            116.0,
+            44.08990086365846,
+            -34.031203041696976
+          ],
+          "end": [
+            116.0,
+            48.21784010666625,
+            -68.79325300435075
+          ],
+          "start_tangent": [
+            0.0,
+            0.11791994567047148,
+            -0.9930231046723299
+          ],
+          "end_tangent": [
+            0.0,
+            0.11791994567047148,
+            -0.9930231046723299
+          ],
+          "length": 35.00628514995558
+        }
+      ],
+      "name": "fold_p_moving",
+      "frame": "root",
+      "length": 40.85551097105566,
+      "ends": [
+        [
+          116.0,
+          46.57432169523594,
+          -29.10038760272232
+        ],
+        [
+          116.0,
+          48.21784010666625,
+          -68.79325300435075
+        ]
+      ]
+    },
+    {
+      "minimum_nonadjacent_centerline_distance_mm": 8.6947469544147,
+      "edge_checks": [
+        {
+          "start": [
+            116.0,
+            5.901755654003941,
+            10.448410415007277
+          ],
+          "end": [
+            116.0,
+            53.49863699628242,
+            -16.43655604565899
+          ],
+          "start_tangent": [
+            0.0,
+            0.870700867917273,
+            -0.4918129711669951
+          ],
+          "end_tangent": [
+            0.0,
+            0.870700867917273,
+            -0.4918129711669951
+          ],
+          "length": 54.665021129622616
+        },
+        {
+          "start": [
+            116.0,
+            53.49863699628242,
+            -16.43655604565899
+          ],
+          "end": [
+            116.0,
+            53.52026683223161,
+            -25.131276095867655
+          ],
+          "start_tangent": [
+            0.0,
+            0.8707008679172731,
+            -0.49181297116699485
+          ],
+          "end_tangent": [
+            -0.0,
+            -0.8682431421244596,
+            -0.49613893835683304
+          ],
+          "length": 10.541379052175685
+        },
+        {
+          "start": [
+            116.0,
+            53.52026683223161,
+            -25.13127609586765
+          ],
+          "end": [
+            116.0,
+            46.57432169523594,
+            -29.10038760272232
+          ],
+          "start_tangent": [
+            0.0,
+            -0.8682431421244593,
+            -0.4961389383568337
+          ],
+          "end_tangent": [
+            0.0,
+            -0.8682431421244593,
+            -0.4961389383568337
+          ],
+          "length": 8.000000000000002
+        }
+      ],
+      "name": "fold_p_incoming",
+      "frame": "shoulder",
+      "length": 73.2064001817983,
+      "ends": [
+        [
+          116.0,
+          5.901755654003941,
+          10.448410415007277
+        ],
+        [
+          116.0,
+          46.57432169523594,
+          -29.10038760272232
+        ]
+      ]
+    },
+    {
+      "minimum_nonadjacent_centerline_distance_mm": 1.44932423897558,
+      "edge_checks": [
+        {
+          "start": [
+            131.4,
+            8.182123604992638,
+            1.9007507234306869
+          ],
+          "end": [
+            131.4,
+            11.998412234493877,
+            -14.527150575771827
+          ],
+          "start_tangent": [
+            0.0,
+            0.22627984802746265,
+            -0.974062333927695
+          ],
+          "end_tangent": [
+            0.0,
+            0.22627984802746265,
+            -0.974062333927695
+          ],
+          "length": 16.86534909214749
+        },
+        {
+          "start": [
+            131.4,
+            11.998412234493877,
+            -14.527150575771827
+          ],
+          "end": [
+            131.4,
+            12.527508193510055,
+            -15.876446027418684
+          ],
+          "start_tangent": [
+            0.0,
+            0.22627984802746295,
+            -0.9740623339276949
+          ],
+          "end_tangent": [
+            0.0,
+            0.4961389383568327,
+            -0.8682431421244599
+          ],
+          "length": 1.454446749479561
+        },
+        {
+          "start": [
+            131.4,
+            12.527508193510055,
+            -15.876446027418684
+          ],
+          "end": [
+            131.4,
+            32.88265651973716,
+            -51.497955598316125
+          ],
+          "start_tangent": [
+            0.0,
+            0.49613893835683376,
+            -0.8682431421244593
+          ],
+          "end_tangent": [
+            0.0,
+            0.49613893835683376,
+            -0.8682431421244593
+          ],
+          "length": 41.02711307772269
+        },
+        {
+          "start": [
+            131.4,
+            32.882656519737154,
+            -51.497955598316125
+          ],
+          "end": [
+            123.53211781824476,
+            34.91472264776901,
+            -55.054071322371875
+          ],
+          "start_tangent": [
+            -7.05055837154351e-16,
+            0.49613893835683387,
+            -0.8682431421244592
+          ],
+          "end_tangent": [
+            -0.8191520442889927,
+            -0.2845736041977036,
+            0.49800380734598065
+          ],
+          "length": 10.908307824964563
+        },
+        {
+          "start": [
+            123.53211781824477,
+            34.91472264776901,
+            -55.05407132237187
+          ],
+          "end": [
+            110.60838149830016,
+            30.425013747073262,
+            -47.19708074615429
+          ],
+          "start_tangent": [
+            -0.8191520442889918,
+            -0.2845736041977037,
+            0.4980038073459825
+          ],
+          "end_tangent": [
+            -0.8191520442889918,
+            -0.2845736041977037,
+            0.4980038073459825
+          ],
+          "length": 15.776968891241875
+        }
+      ],
+      "name": "root_p_incoming",
+      "frame": "shoulder",
+      "length": 86.03218563555619,
+      "ends": [
+        [
+          131.4,
+          8.182123604992638,
+          1.9007507234306869
+        ],
+        [
+          110.60838149830016,
+          30.425013747073262,
+          -47.19708074615429
+        ]
+      ]
+    }
+  ],
+  "pulleys": [
+    {
+      "name": "axis_m",
+      "center": [
+        116.0,
+        3.906372996548228,
+        -59.24082810789997
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "frame": "root"
+    },
+    {
+      "name": "fold_m_fixed",
+      "center": [
+        116.0,
+        -8.000961524015786,
+        -54.52750819351006
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "frame": "shoulder"
+    },
+    {
+      "name": "root_m_first",
+      "center": [
+        126.6,
+        2.9768336301410026,
+        -21.333974349343855
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "frame": "shoulder"
+    },
+    {
+      "name": "root_m_turn",
+      "center": [
+        121.6,
+        12.781111226410014,
+        -28.413637957441438
+      ],
+      "axis": [
+        0.0,
+        0.8682431421244593,
+        0.49613893835683387
+      ],
+      "frame": "shoulder"
+    },
+    {
+      "name": "axis_p",
+      "center": [
+        116.0,
+        49.0550163870201,
+        -33.441603313344615
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "frame": "root"
+    },
+    {
+      "name": "fold_p_fixed",
+      "center": [
+        116.0,
+        51.03957214044745,
+        -20.790060385245354
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "frame": "shoulder"
+    },
+    {
+      "name": "root_p_first",
+      "center": [
+        131.4,
+        16.868723904132352,
+        -13.395751335634515
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "frame": "shoulder"
+    },
+    {
+      "name": "root_p_turn",
+      "center": [
+        126.4,
+        32.88265651973716,
+        -51.497955598316125
+      ],
+      "axis": [
+        0.0,
+        0.8682431421244593,
+        0.49613893835683387
+      ],
+      "frame": "shoulder"
+    }
+  ],
+  "commands": {
+    "fold_drive_l": "arm_angle_l + 0.7 * elbow_fold_l",
+    "fold_drive_r": "arm_angle_r + 0.7 * elbow_fold_r",
+    "root_drive_l": "arm_angle_l - 1.11904761904762 * elbow_pitch_l",
+    "root_drive_r": "arm_angle_r - 1.11904761904762 * elbow_pitch_r"
+  },
+  "anchors": [
+    {
+      "name": "fold_m",
+      "center": [
+        116.0,
+        39.87644602741868,
+        -69.7837805479827
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 8.4,
+      "radial": [
+        0.0,
+        0.16926145534753495,
+        -0.9855711845085746
+      ],
+      "frame": "fore",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "root_m",
+      "center": [
+        116.0,
+        21.39527057362662,
+        -43.4884168150705
+      ],
+      "axis": [
+        0.0,
+        0.8682431421244593,
+        0.49613893835683387
+      ],
+      "radius": 9.4,
+      "radial": [
+        -0.573576436351046,
+        0.40641322560637055,
+        -0.7112231448111485
+      ],
+      "frame": "root",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "fold_p",
+      "center": [
+        116.0,
+        39.87644602741868,
+        -69.7837805479827
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 8.4,
+      "radial": [
+        0.0,
+        0.763174743169408,
+        -0.6461921628960756
+      ],
+      "frame": "fore",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "root_p",
+      "center": [
+        116.0,
+        26.60472942637338,
+        -40.5115831849295
+      ],
+      "axis": [
+        0.0,
+        0.8682431421244593,
+        0.49613893835683387
+      ],
+      "radius": 9.4,
+      "radial": [
+        0.3420201433256687,
+        -0.46621809925847146,
+        0.8158816737023251
+      ],
+      "frame": "root",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_fold_m",
+      "center": [
+        116.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 12.0,
+      "radial": [
+        -0.0,
+        -0.763174743169408,
+        0.6461921628960756
+      ],
+      "frame": "drive_fold",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_root_m",
+      "center": [
+        126.6,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 8.4,
+      "radial": [
+        -0.0,
+        0.6894727462946437,
+        0.7243116263853024
+      ],
+      "frame": "drive_root",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_fold_p",
+      "center": [
+        116.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 12.0,
+      "radial": [
+        0.0,
+        -0.16926145534753495,
+        0.9855711845085746
+      ],
+      "frame": "drive_fold",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_root_p",
+      "center": [
+        131.4,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 8.4,
+      "radial": [
+        -0.0,
+        -0.974062333927695,
+        -0.2262798480274627
+      ],
+      "frame": "drive_root",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_fold_m",
+      "center": [
+        116.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 12.0,
+      "radial": [
+        -0.0,
+        -0.763174743169408,
+        0.6461921628960756
+      ],
+      "frame": "drive_fold",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_root_m",
+      "center": [
+        126.6,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 8.4,
+      "radial": [
+        -0.0,
+        0.6894727462946437,
+        0.7243116263853024
+      ],
+      "frame": "drive_root",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_fold_p",
+      "center": [
+        116.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 12.0,
+      "radial": [
+        0.0,
+        -0.16926145534753495,
+        0.9855711845085746
+      ],
+      "frame": "drive_fold",
+      "shoe_half_length": 0.8
+    },
+    {
+      "name": "motor_root_p",
+      "center": [
+        131.4,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "radius": 8.4,
+      "radial": [
+        -0.0,
+        -0.974062333927695,
+        -0.2262798480274627
+      ],
+      "frame": "drive_root",
+      "shoe_half_length": 0.8
+    }
+  ],
+  "radii_mm": {
+    "root": 9.4,
+    "fold": 8.4,
+    "root_motor": 8.4,
+    "fold_motor": 12.0
+  },
+  "ShoulderPartsR": [
+    "Cord_root_pin_washer_R",
+    "Cord_root_pin_spacer_R",
+    "Cord_fold_m_incoming_R",
+    "Cord_fold_m_fixed_wheel_R",
+    "Cord_fold_m_fixed_bearing_R",
+    "Cord_fold_m_fixed_pin_R",
+    "Cord_fold_m_fixed_inner_spacer_minus_R",
+    "Cord_fold_m_fixed_inner_spacer_plus_R",
+    "Cord_fold_m_fixed_retainer_R",
+    "Cord_root_m_incoming_R",
+    "Cord_root_m_first_wheel_R",
+    "Cord_root_m_first_bearing_R",
+    "Cord_root_m_first_pin_R",
+    "Cord_root_m_first_inner_spacer_minus_R",
+    "Cord_root_m_first_inner_spacer_plus_R",
+    "Cord_root_m_first_retainer_R",
+    "Cord_root_m_turn_wheel_R",
+    "Cord_root_m_turn_bearing_R",
+    "Cord_root_m_turn_pin_R",
+    "Cord_root_m_turn_inner_spacer_minus_R",
+    "Cord_root_m_turn_inner_spacer_plus_R",
+    "Cord_root_m_turn_retainer_R",
+    "Cord_fold_p_incoming_R",
+    "Cord_fold_p_fixed_wheel_R",
+    "Cord_fold_p_fixed_bearing_R",
+    "Cord_fold_p_fixed_pin_R",
+    "Cord_fold_p_fixed_inner_spacer_minus_R",
+    "Cord_fold_p_fixed_inner_spacer_plus_R",
+    "Cord_fold_p_fixed_retainer_R",
+    "Cord_root_p_incoming_R",
+    "Cord_root_p_first_wheel_R",
+    "Cord_root_p_first_bearing_R",
+    "Cord_root_p_first_pin_R",
+    "Cord_root_p_first_inner_spacer_minus_R",
+    "Cord_root_p_first_inner_spacer_plus_R",
+    "Cord_root_p_first_retainer_R",
+    "Cord_root_p_turn_wheel_R",
+    "Cord_root_p_turn_bearing_R",
+    "Cord_root_p_turn_pin_R",
+    "Cord_root_p_turn_inner_spacer_minus_R",
+    "Cord_root_p_turn_inner_spacer_plus_R",
+    "Cord_root_p_turn_retainer_R",
+    "Cord_shaft_bearing_R",
+    "Cord_shaft_cap_bolt__1_R",
+    "Cord_shaft_cap_bolt_1_R",
+    "Cord_shaft_cap_R"
+  ],
+  "DrivePartsR": [
+    "Cord_motor_root_m_contact_R",
+    "Cord_motor_root_p_contact_R",
+    "Cord_root_coupler_screw_R",
+    "Cord_motor_root_m_shoe_R",
+    "Cord_motor_root_m_screw_R",
+    "Cord_motor_root_p_screw_R",
+    "Cord_motor_root_p_shoe_R",
+    "Cord_rear_shaft_screw_R",
+    "Cord_front_shaft_screw_R",
+    "Cord_root_steel_shaft_R",
+    "Cord_root_rear_coupler_R",
+    "Cord_root_extension_R",
+    "Cord_root_output_R",
+    "Cord_motor_fold_contact_R",
+    "Cord_fold_coupler_screw_R",
+    "Cord_motor_fold_m_screw_R",
+    "Cord_motor_fold_m_shoe_R",
+    "Cord_motor_fold_p_screw_R",
+    "Cord_motor_fold_p_shoe_R",
+    "Cord_fold_extension_R",
+    "Cord_fold_output_R"
+  ],
+  "ShoulderPartsL": [
+    "Cord_root_pin_washer_L",
+    "Cord_root_pin_spacer_L",
+    "Cord_fold_m_incoming_L",
+    "Cord_fold_m_fixed_wheel_L",
+    "Cord_fold_m_fixed_bearing_L",
+    "Cord_fold_m_fixed_pin_L",
+    "Cord_fold_m_fixed_inner_spacer_minus_L",
+    "Cord_fold_m_fixed_inner_spacer_plus_L",
+    "Cord_fold_m_fixed_retainer_L",
+    "Cord_root_m_incoming_L",
+    "Cord_root_m_first_wheel_L",
+    "Cord_root_m_first_bearing_L",
+    "Cord_root_m_first_pin_L",
+    "Cord_root_m_first_inner_spacer_minus_L",
+    "Cord_root_m_first_inner_spacer_plus_L",
+    "Cord_root_m_first_retainer_L",
+    "Cord_root_m_turn_wheel_L",
+    "Cord_root_m_turn_bearing_L",
+    "Cord_root_m_turn_pin_L",
+    "Cord_root_m_turn_inner_spacer_minus_L",
+    "Cord_root_m_turn_inner_spacer_plus_L",
+    "Cord_root_m_turn_retainer_L",
+    "Cord_fold_p_incoming_L",
+    "Cord_fold_p_fixed_wheel_L",
+    "Cord_fold_p_fixed_bearing_L",
+    "Cord_fold_p_fixed_pin_L",
+    "Cord_fold_p_fixed_inner_spacer_minus_L",
+    "Cord_fold_p_fixed_inner_spacer_plus_L",
+    "Cord_fold_p_fixed_retainer_L",
+    "Cord_root_p_incoming_L",
+    "Cord_root_p_first_wheel_L",
+    "Cord_root_p_first_bearing_L",
+    "Cord_root_p_first_pin_L",
+    "Cord_root_p_first_inner_spacer_minus_L",
+    "Cord_root_p_first_inner_spacer_plus_L",
+    "Cord_root_p_first_retainer_L",
+    "Cord_root_p_turn_wheel_L",
+    "Cord_root_p_turn_bearing_L",
+    "Cord_root_p_turn_pin_L",
+    "Cord_root_p_turn_inner_spacer_minus_L",
+    "Cord_root_p_turn_inner_spacer_plus_L",
+    "Cord_root_p_turn_retainer_L",
+    "Cord_shaft_bearing_L",
+    "Cord_shaft_cap_bolt__1_L",
+    "Cord_shaft_cap_bolt_1_L",
+    "Cord_shaft_cap_L"
+  ],
+  "DrivePartsL": [
+    "Cord_motor_root_m_contact_L",
+    "Cord_motor_root_p_contact_L",
+    "Cord_root_coupler_screw_L",
+    "Cord_motor_root_m_shoe_L",
+    "Cord_motor_root_m_screw_L",
+    "Cord_motor_root_p_screw_L",
+    "Cord_motor_root_p_shoe_L",
+    "Cord_rear_shaft_screw_L",
+    "Cord_front_shaft_screw_L",
+    "Cord_root_steel_shaft_L",
+    "Cord_root_rear_coupler_L",
+    "Cord_root_extension_L",
+    "Cord_root_output_L",
+    "Cord_motor_fold_contact_L",
+    "Cord_fold_coupler_screw_L",
+    "Cord_motor_fold_m_screw_L",
+    "Cord_motor_fold_m_shoe_L",
+    "Cord_motor_fold_p_screw_L",
+    "Cord_motor_fold_p_shoe_L",
+    "Cord_fold_extension_L",
+    "Cord_fold_output_L"
+  ],
+  "drive_validation_scope": "Compact CAD transmission, see all same-SHA reports; physical load/slip/fit untested",
+  "chassis_parent": "Preserved shield-integrated Pendulum; elbow-only shape delta",
+  "model_sha256": "2d39c5d4a7ec0ee0fbddddf4849fc179cb0e7ca3df71bfc577bf0df94f7e485b"
+}

@@ -1,0 +1,23 @@
+Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "x86_64"
+   Kernel cache:
+     /home/oliver/.cache/warp/1.17.0
+Module validate_and_correct_inertia_kernel_1ff2ac62 6ad45b8 load on device 'cpu' took 1.39 ms  (cached)
+Module newton._src.geometry.bvh 4a1c07f load on device 'cpu' took 0.30 ms  (cached)
+Module newton._src.solvers.mujoco.kernels 90c0c67 load on device 'cpu' took 0.55 ms  (cached)
+['_expand_model_fields', '_initial_model_sync', '_notify_model_changed', '_update_model_inertial_properties', '_update_model_properties', '_validate_model_for_separate_worlds', 'mj_model', 'mjw_model', 'model', 'notify_model_changed']
+geom_contype [1 2 2 2 2 2]
+geom_conaffinity [2 1 1 1 1 1]
+geom_type [0 2 3 3 3 3]
+geom_pos [[ 0.          0.          0.        ]
+ [ 0.          0.          0.        ]
+ [ 0.          0.00793822 -0.01389189]
+ [-0.000175    0.02232625 -0.03907094]
+ [ 0.          0.00793822 -0.01389189]
+ [ 0.000175    0.02232625 -0.03907094]]
+exclude_signature [ 65538  65539  65540  65543 131075 131076 131077 131078 131079 131080
+ 131081 196612 196613 196614 196615 196616 196617 262149 262150 262151
+ 262152 262153 327686 327687 393223 458760 458761 524297]

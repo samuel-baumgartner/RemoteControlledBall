@@ -1,0 +1,27 @@
+Execution host: pop-os (this T3 checkout is already on the required remote host).
+Read ~/.agents/remote-work/POLICY.md before running. No delegate agents used.
+T3 environment discovery returned current environmentId 5ba7006e-b7f9-4496-aa9e-09376052e9df; links=[] (already on target).
+T3 project-list call against that environment failed: encoded bytes exceeds gRPC message limit. No copy, alternate host or AWS used.
+
+From /home/oliver/.t3/projects/remotecontrolledball-cad-validation:
+cat ~/.agents/remote-work/POLICY.md
+hostname
+df -h /
+lspci | rg -i 'vga|display'
+ls /dev/dri
+command -v Xvfb
+outputs/elbow-motor-overlap-audit/run.sh > outputs/elbow-motor-overlap-audit/audit.log 2>&1
+outputs/elbow-motor-overlap-audit/render.sh > outputs/elbow-motor-overlap-audit/render.log 2>&1
+outputs/elbow-motor-overlap-audit/run.sh rigid_proof.py > outputs/elbow-motor-overlap-audit/rigid-proof.log 2>&1
+
+run.sh uses bundled FreeCAD 1.1.4 Python3.11 from reports/v9-resume/deps/squashfs-root/usr.
+All booleans on pop-os. All source files opened read-only in practice (no save call); pose mutations in memory only, document closed unsaved.
+Rendering imports only diagnostic BREPs in a new unsaved document, isolated Xvfb.
+Initial disk: /dev/sda1 912G total, 322G used, 544G available. No project/input copies made.
+GPU: AMD Ellesmere Radeon RX470/480/570/580 family, /dev/dri/card1 and renderD128.
+Actual isolated renderer: Mesa llvmpipe (LLVM20.1.2,256bits). No GPU performance conclusions.
+Original child claimed both PNGs visually inspected using view_image. First overview capture was white; render.py corrected to capture after scene initialization, then both inspected again.
+outputs/elbow-motor-overlap-audit/run.sh shape_details.py > outputs/elbow-motor-overlap-audit/shape-details.log 2>&1
+python3 outputs/elbow-motor-overlap-audit/finalize.py > outputs/elbow-motor-overlap-audit/finalize.log 2>&1
+
+Parent retrieval correction: overview contains visible geometry and was inspected; cutaway is all-white and is excluded from evidence. No CAD checks repeated and no input changed.

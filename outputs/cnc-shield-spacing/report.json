@@ -1,0 +1,53 @@
+{
+  "cad_validation_passed": true,
+  "input": {
+    "path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/spatial-elbow-cord/Ball_v8_spatial_elbows.FCStd",
+    "sha256": "98461adc73ad4b3c4d96def1e0e856d584cb8aa9faa17cb5aaab95cdc033624f"
+  },
+  "candidate": {
+    "path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/cnc-shield-spacing/Ball_v8_cnc_shields_candidate.FCStd",
+    "sha256": "13fb0965d904e1089c2e5e0ec5e759fbf060d782a2ef4188f370036c88dd0adc"
+  },
+  "shield_envelopes_mm": [
+    69,
+    54,
+    9.8
+  ],
+  "minimum_shield_separation_mm": 42.99127818523193,
+  "reserved_component_face_clearance_mm": [
+    12,
+    10
+  ],
+  "approximate_full_corner_normal_shell_headroom_mm": [
+    15.9302248648,
+    10.9302248648
+  ],
+  "positive_retention": "two independent opposing release tongues per shield; 0.6mm overlap; 1.6mm release; lift test 5.28mm3 block and zero after ideal release",
+  "unchanged_source_object_count": 431,
+  "unrelated_archived_shape_count": 408,
+  "collision_pairs": 9584,
+  "frame_solids": 1,
+  "frame_delta_outside_declared_domains_mm3": [
+    0.0,
+    0.0
+  ],
+  "manufacturing": "CAD envelope/contact and insertion/removal verified; integrated orthogonal cradle planes require removable supports. No physical print/load/elastic/contact qualification or support-free print claim.",
+  "commands": [
+    "outputs/cnc-shield-spacing/run.sh apply_shields.py /home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/spatial-elbow-cord/Ball_v8_spatial_elbows.FCStd /home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/cnc-shield-spacing/Ball_v8_cnc_shields_candidate.FCStd",
+    "outputs/cnc-shield-spacing/run.sh validate.py",
+    "outputs/cnc-shield-spacing/run.sh check_reopen.py",
+    "outputs/cnc-shield-spacing/run.sh engagement.py",
+    "outputs/cnc-shield-spacing/run.sh continuous_bounds.py",
+    "outputs/cnc-shield-spacing/run.sh parent_motion.py",
+    "outputs/cnc-shield-spacing/run.sh continuous_shell.py"
+  ],
+  "dependency_python": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/deps/squashfs-root/usr/bin/python",
+  "dependency_freecad_lib": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/deps/squashfs-root/usr/lib",
+  "collision_worker_launcher": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/deps/FreeCADCmd",
+  "parent_integration": "Apply only after parent coordinates latest elbow input; candidate never overwritten shared source. Repeat validation and update continuous motion evidence for any different latest input.",
+  "continuous_shell_passed": true,
+  "shell_continuous_rotation_pairs": 10,
+  "shield_geometry": "actual unchanged saved 12-face solids; 1.6mm substrate plus raised top",
+  "unrelated_geometry_maximum_numeric_roundoff_mm": 2.220446049250313e-16,
+  "derived_assembly_note": "App::Part aggregate Shape follows its authorized child changes; all original Group/placement/properties preserved."
+}

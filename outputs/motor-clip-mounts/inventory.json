@@ -1,0 +1,7811 @@
+[
+  {
+    "name": "X_Axis",
+    "label": "X-axis",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "Y_Axis",
+    "label": "Y-axis",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(90,6.36111e-15,90)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "Z_Axis",
+    "label": "Z-axis",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,-90,90)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "XY_Plane",
+    "label": "XY-plane",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -1e+100,
+      1e+100,
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "XZ_Plane",
+    "label": "XZ-plane",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,90)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "YZ_Plane",
+    "label": "YZ-plane",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100,
+      -1e+100,
+      1e+100
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(90,6.36111e-15,90)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "Origin001",
+    "label": "Origin001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Origin"
+    ]
+  },
+  {
+    "name": "ShellOuter",
+    "label": "Shell outer",
+    "volume": 3882419.471214436,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellBody"
+    ]
+  },
+  {
+    "name": "ShellInner",
+    "label": "Shell inner",
+    "volume": 3534956.1821347508,
+    "solids": 1,
+    "bounds": [
+      -94.5,
+      94.5,
+      -94.5,
+      94.5,
+      -94.5,
+      94.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellBody"
+    ]
+  },
+  {
+    "name": "RingBlank",
+    "label": "Internal gear blank",
+    "volume": 188495.5592153876,
+    "solids": 1,
+    "bounds": [
+      59.49999999999998,
+      65.50000000000003,
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "placement": "Placement [Pos=(59.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingRim"
+    ]
+  },
+  {
+    "name": "RingTrim",
+    "label": "Internal gear trim sphere",
+    "volume": 3591364.001828732,
+    "solids": 1,
+    "bounds": [
+      -95.0,
+      95.0,
+      -95.0,
+      95.0,
+      -95.0,
+      95.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingRim"
+    ]
+  },
+  {
+    "name": "RingRim",
+    "label": "Internal gear rim",
+    "volume": 96429.61575712654,
+    "solids": 1,
+    "bounds": [
+      37.214068105641736,
+      95.0,
+      -74.12536839986865,
+      74.125368399861,
+      -74.05909802313288,
+      74.05909802313292
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingGear"
+    ]
+  },
+  {
+    "name": "RingProfile",
+    "label": "Internal gear profile",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      59.499999999999986,
+      59.500000000000014,
+      -62.41887946593574,
+      62.41887946593574,
+      -62.41887946593574,
+      62.41887946593574
+    ],
+    "placement": "Placement [Pos=(59.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingProfileFace"
+    ]
+  },
+  {
+    "name": "RingHole",
+    "label": "Internal gear tooth space",
+    "volume": 68255.99284067166,
+    "solids": 1,
+    "bounds": [
+      59.49975781191329,
+      65.50024218808579,
+      -62.468879465935736,
+      62.468879465935736,
+      -62.468879465935736,
+      62.468879465935736
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingGear"
+    ]
+  },
+  {
+    "name": "RingGear",
+    "label": "Internal gear (printed with shell)",
+    "volume": 28173.622916455082,
+    "solids": 1,
+    "bounds": [
+      37.214068105641736,
+      95.0,
+      -74.12536839986865,
+      74.125368399861,
+      -74.05909802313288,
+      74.05909802313292
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ]
+  },
+  {
+    "name": "HousingBlankR",
+    "label": "Bearing housing blank right",
+    "volume": 11309.733552923257,
+    "solids": 1,
+    "bounds": [
+      89.0,
+      105.0,
+      -15.0,
+      15.0,
+      -15.0,
+      15.000000000000004
+    ],
+    "placement": "Placement [Pos=(89,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "HousingR"
+    ]
+  },
+  {
+    "name": "HousingTrimR",
+    "label": "Housing trim right",
+    "volume": 3882419.471214436,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "HousingR"
+    ]
+  },
+  {
+    "name": "HousingR",
+    "label": "Bearing housing right",
+    "volume": 4936.318291707287,
+    "solids": 1,
+    "bounds": [
+      89.0,
+      97.5,
+      -15.326981085880025,
+      15.326981085781481,
+      -15.000000000000025,
+      15.000000000000023
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ]
+  },
+  {
+    "name": "SeatR",
+    "label": "Bearing seat right",
+    "volume": 2759.7634824724896,
+    "solids": 1,
+    "bounds": [
+      88.0,
+      94.0,
+      -12.1,
+      12.1,
+      -12.1,
+      12.100000000000001
+    ],
+    "placement": "Placement [Pos=(88,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ]
+  },
+  {
+    "name": "PoleHoleR",
+    "label": "Pole hole right",
+    "volume": 6809.402076655877,
+    "solids": 1,
+    "bounds": [
+      70.0,
+      100.0,
+      -8.5,
+      8.5,
+      -8.5,
+      8.500000000000007
+    ],
+    "placement": "Placement [Pos=(70,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ]
+  },
+  {
+    "name": "BearingOuterR",
+    "label": "Pole bearing right outer",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingR"
+    ]
+  },
+  {
+    "name": "BearingInnerR",
+    "label": "Pole bearing right bore",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingR"
+    ]
+  },
+  {
+    "name": "PoleBearingR",
+    "label": "Right 6802, 15 x 24 x 5, in the printed V2 seat",
+    "volume": 1348.9067937779428,
+    "solids": 1,
+    "bounds": [
+      89.04,
+      93.96,
+      -11.98,
+      11.98,
+      -11.98,
+      11.98
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly"
+    ]
+  },
+  {
+    "name": "HousingBlankL",
+    "label": "Bearing housing blank left",
+    "volume": 11309.733552923257,
+    "solids": 1,
+    "bounds": [
+      -105.0,
+      -89.0,
+      -15.0,
+      15.0,
+      -15.0,
+      15.000000000000004
+    ],
+    "placement": "Placement [Pos=(-105,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "HousingL"
+    ]
+  },
+  {
+    "name": "HousingTrimL",
+    "label": "Housing trim left",
+    "volume": 3882419.471214436,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "HousingL"
+    ]
+  },
+  {
+    "name": "HousingL",
+    "label": "Bearing housing left",
+    "volume": 4936.318288127268,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      -89.0,
+      -15.05114161238299,
+      15.324211478467378,
+      -15.000000000000025,
+      15.02093393822167
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ]
+  },
+  {
+    "name": "SeatL",
+    "label": "Bearing seat left",
+    "volume": 2759.7634824724896,
+    "solids": 1,
+    "bounds": [
+      -94.0,
+      -88.0,
+      -12.1,
+      12.1,
+      -12.1,
+      12.100000000000001
+    ],
+    "placement": "Placement [Pos=(-94,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ]
+  },
+  {
+    "name": "PoleHoleL",
+    "label": "Pole hole left",
+    "volume": 6809.402076655877,
+    "solids": 1,
+    "bounds": [
+      -100.0,
+      -70.0,
+      -8.5,
+      8.5,
+      -8.5,
+      8.500000000000007
+    ],
+    "placement": "Placement [Pos=(-100,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ]
+  },
+  {
+    "name": "BearingOuterL",
+    "label": "Pole bearing left outer",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingL"
+    ]
+  },
+  {
+    "name": "BearingInnerL",
+    "label": "Pole bearing left bore",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingL"
+    ]
+  },
+  {
+    "name": "PoleBearingL",
+    "label": "Left 6802, 15 x 24 x 5, in the printed V2 seat",
+    "volume": 1348.9067937779428,
+    "solids": 1,
+    "bounds": [
+      -93.96,
+      -89.04,
+      -11.98,
+      11.98,
+      -11.98,
+      11.98
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly"
+    ]
+  },
+  {
+    "name": "ShellBody",
+    "label": "Shell body",
+    "volume": 347463.28907968523,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ]
+  },
+  {
+    "name": "ShellAll0",
+    "label": "Shell with housings and gear",
+    "volume": 380781.2933703313,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "Shell"
+    ]
+  },
+  {
+    "name": "ShellHoles",
+    "label": "Shell holes and seats",
+    "volume": 16414.57028759438,
+    "solids": 2,
+    "bounds": [
+      -100.0,
+      100.0,
+      -12.1,
+      12.1,
+      -12.1,
+      12.1
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "Shell"
+    ]
+  },
+  {
+    "name": "Shell",
+    "label": "Shell complete",
+    "volume": 374677.03291764186,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellRight",
+      "ShellLeft"
+    ]
+  },
+  {
+    "name": "HalfBoxR",
+    "label": "Half box right",
+    "volume": 3999999.9999999995,
+    "solids": 1,
+    "bounds": [
+      0.0,
+      100.0,
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "placement": "Placement [Pos=(0,-100,-100), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellRight"
+    ]
+  },
+  {
+    "name": "HalfBoxL",
+    "label": "Half box left",
+    "volume": 3999999.9999999995,
+    "solids": 1,
+    "bounds": [
+      -100.0,
+      0.0,
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "placement": "Placement [Pos=(-100,-100,-100), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellLeft"
+    ]
+  },
+  {
+    "name": "ShellRight",
+    "label": "Shell right half (with internal gear)",
+    "volume": 200532.33004892472,
+    "solids": 1,
+    "bounds": [
+      -3.7328544814537754e-14,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellRightJ"
+    ]
+  },
+  {
+    "name": "ShellLeft",
+    "label": "Shell left half",
+    "volume": 174144.70247241223,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      5.970153148272342e-15,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftBored"
+    ]
+  },
+  {
+    "name": "X_Axis001",
+    "label": "X-axis001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "Y_Axis001",
+    "label": "Y-axis001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(90,6.36111e-15,90)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "Z_Axis001",
+    "label": "Z-axis001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,-90,90)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "XY_Plane001",
+    "label": "XY-plane001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -1e+100,
+      1e+100,
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "XZ_Plane001",
+    "label": "XZ-plane001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -1e+100,
+      1e+100,
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,90)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "YZ_Plane001",
+    "label": "YZ-plane001",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      -1e+100,
+      1e+100,
+      -1e+100,
+      1e+100
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(90,6.36111e-15,90)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "Origin003",
+    "label": "Origin003",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Origin002"
+    ]
+  },
+  {
+    "name": "Spine",
+    "label": "Spine",
+    "volume": 12626.689193308097,
+    "solids": 1,
+    "bounds": [
+      -31.400000000000006,
+      31.400000000000006,
+      -8.0,
+      8.0,
+      -8.0,
+      8.000000000000014
+    ],
+    "placement": "Placement [Pos=(-31.4,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "SpineFlareR",
+    "label": "Spine flare right",
+    "volume": 3753.156023488607,
+    "solids": 1,
+    "bounds": [
+      23.400000000000006,
+      31.40000000000001,
+      -16.0,
+      16.0,
+      -15.999999999999998,
+      16.000000000000004
+    ],
+    "placement": "Placement [Pos=(23.4,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "SpineFlareL",
+    "label": "Spine flare left",
+    "volume": 3753.1560234886065,
+    "solids": 1,
+    "bounds": [
+      -31.40000000000001,
+      -23.400000000000006,
+      -16.0,
+      16.0,
+      -16.0,
+      16.0
+    ],
+    "placement": "Placement [Pos=(-31.4,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "HolderCylR",
+    "label": "Side holder right",
+    "volume": 145227.79767923537,
+    "solids": 1,
+    "bounds": [
+      31.4,
+      74.50000000000001,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75000000000001
+    ],
+    "placement": "Placement [Pos=(31.4,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "PocketR",
+    "label": "Side motor pocket right (open front)",
+    "volume": 130301.028,
+    "solids": 1,
+    "bounds": [
+      5.7,
+      76.5,
+      -45.53870182891889,
+      -2.63870182891889,
+      -48.20321371718619,
+      -5.303213717186189
+    ],
+    "placement": "Placement [Pos=(5.7,-45.5387,-48.2032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "ConnSlitR",
+    "label": "Side connector slit right (full length, on top)",
+    "volume": 11894.399999999998,
+    "solids": 1,
+    "bounds": [
+      5.7,
+      76.5,
+      -32.48870182891889,
+      -15.68870182891889,
+      -56.20321371718619,
+      -46.20321371718619
+    ],
+    "placement": "Placement [Pos=(5.7,-32.4887,-56.2032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "HousingSweepR",
+    "label": "Keep-out bearing housing right",
+    "volume": 25735.92701820759,
+    "solids": 1,
+    "bounds": [
+      88.0,
+      120.0,
+      -16.0,
+      16.0,
+      -16.0,
+      16.000000000000007
+    ],
+    "placement": "Placement [Pos=(88,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "CapDiscR",
+    "label": "Cap disc right",
+    "volume": 13478.21788206361,
+    "solids": 1,
+    "bounds": [
+      74.49999999999999,
+      78.50000000000001,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75
+    ],
+    "placement": "Placement [Pos=(74.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimR"
+    ]
+  },
+  {
+    "name": "CapTrimR",
+    "label": "Cap trim right",
+    "volume": 3423918.684188722,
+    "solids": 1,
+    "bounds": [
+      -93.5,
+      93.5,
+      -93.5,
+      93.5,
+      -93.5,
+      93.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimR"
+    ]
+  },
+  {
+    "name": "CapKeepR",
+    "label": "Cap keep-out right",
+    "volume": 25735.92701820759,
+    "solids": 1,
+    "bounds": [
+      88.0,
+      120.0,
+      -16.0,
+      16.0,
+      -16.0,
+      16.000000000000007
+    ],
+    "placement": "Placement [Pos=(88,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscCutR"
+    ]
+  },
+  {
+    "name": "CapDiscTrimR",
+    "label": "Cap disc trimmed right",
+    "volume": 13478.217882063609,
+    "solids": 1,
+    "bounds": [
+      74.5,
+      78.5,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscCutR"
+    ]
+  },
+  {
+    "name": "CapDiscCutR",
+    "label": "Cap disc keep-out right",
+    "volume": 13478.217882063609,
+    "solids": 1,
+    "bounds": [
+      74.5,
+      78.5,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ]
+  },
+  {
+    "name": "CapFlareR",
+    "label": "Cap flare right",
+    "volume": 2215.608218944202,
+    "solids": 1,
+    "bounds": [
+      78.5,
+      85.5,
+      -11.5,
+      11.5,
+      -11.5,
+      11.5
+    ],
+    "placement": "Placement [Pos=(78.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ]
+  },
+  {
+    "name": "AxleR",
+    "label": "Axle tube right",
+    "volume": 1307.7468469190062,
+    "solids": 1,
+    "bounds": [
+      78.0,
+      85.5,
+      -7.45,
+      7.45,
+      -7.45,
+      7.450000000000002
+    ],
+    "placement": "Placement [Pos=(78,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ]
+  },
+  {
+    "name": "CapRecessR",
+    "label": "Cap boss recess right",
+    "volume": 1404.0248807790824,
+    "solids": 1,
+    "bounds": [
+      73.5,
+      77.0,
+      -11.3,
+      11.3,
+      -11.3,
+      11.3
+    ],
+    "placement": "Placement [Pos=(73.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ]
+  },
+  {
+    "name": "CapBoreR",
+    "label": "Cap shaft bore right",
+    "volume": 3468.71098864483,
+    "solids": 1,
+    "bounds": [
+      73.5,
+      110.0,
+      -5.5,
+      5.5,
+      -5.5,
+      5.500000000000008
+    ],
+    "placement": "Placement [Pos=(73.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ]
+  },
+  {
+    "name": "CapBodyR",
+    "label": "Cap body right",
+    "volume": 16929.493274118013,
+    "solids": 1,
+    "bounds": [
+      54.5,
+      85.5,
+      -32.75,
+      32.75,
+      -55.3,
+      49.79120482927947
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapR"
+    ]
+  },
+  {
+    "name": "CapHolesR",
+    "label": "Cap holes right",
+    "volume": 254287.19404775565,
+    "solids": 3,
+    "bounds": [
+      -0.01,
+      110.0,
+      -34.55,
+      83.00000000000003,
+      -63.7604853077665,
+      48.01594186701729
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapR"
+    ]
+  },
+  {
+    "name": "CapR",
+    "label": "Right cap: two broad long integral outside-release catches",
+    "volume": 7994.66553723283,
+    "solids": 1,
+    "bounds": [
+      54.5,
+      85.5,
+      -32.75,
+      32.75,
+      -55.3,
+      49.79120482927947
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "HolderCylL",
+    "label": "Side holder left",
+    "volume": 145227.79767923537,
+    "solids": 1,
+    "bounds": [
+      -74.50000000000001,
+      -31.4,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75000000000001
+    ],
+    "placement": "Placement [Pos=(-74.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "PocketL",
+    "label": "Side motor pocket left (open front)",
+    "volume": 130301.028,
+    "solids": 1,
+    "bounds": [
+      -76.5,
+      -5.700000000000003,
+      -45.53870182891889,
+      -2.63870182891889,
+      -48.20321371718619,
+      -5.303213717186189
+    ],
+    "placement": "Placement [Pos=(-76.5,-45.5387,-48.2032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "ConnSlitL",
+    "label": "Side connector slit left (full length, on top)",
+    "volume": 11894.399999999998,
+    "solids": 1,
+    "bounds": [
+      -76.5,
+      -5.700000000000003,
+      -32.48870182891889,
+      -15.68870182891889,
+      -56.20321371718619,
+      -46.20321371718619
+    ],
+    "placement": "Placement [Pos=(-76.5,-32.4887,-56.2032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "HousingSweepL",
+    "label": "Keep-out bearing housing left",
+    "volume": 25735.927018207585,
+    "solids": 1,
+    "bounds": [
+      -120.0,
+      -88.0,
+      -16.0,
+      16.0,
+      -16.0,
+      16.000000000000007
+    ],
+    "placement": "Placement [Pos=(-120,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "CapDiscL",
+    "label": "Cap disc left",
+    "volume": 13478.21788206361,
+    "solids": 1,
+    "bounds": [
+      -78.50000000000001,
+      -74.49999999999999,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75
+    ],
+    "placement": "Placement [Pos=(-78.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimL"
+    ]
+  },
+  {
+    "name": "CapTrimL",
+    "label": "Cap trim left",
+    "volume": 3423918.684188722,
+    "solids": 1,
+    "bounds": [
+      -93.5,
+      93.5,
+      -93.5,
+      93.5,
+      -93.5,
+      93.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimL"
+    ]
+  },
+  {
+    "name": "CapKeepL",
+    "label": "Cap keep-out left",
+    "volume": 25735.927018207585,
+    "solids": 1,
+    "bounds": [
+      -120.0,
+      -88.0,
+      -16.0,
+      16.0,
+      -16.0,
+      16.000000000000007
+    ],
+    "placement": "Placement [Pos=(-120,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscCutL"
+    ]
+  },
+  {
+    "name": "CapDiscTrimL",
+    "label": "Cap disc trimmed left",
+    "volume": 13478.217882063609,
+    "solids": 1,
+    "bounds": [
+      -78.5,
+      -74.5,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapDiscCutL"
+    ]
+  },
+  {
+    "name": "CapDiscCutL",
+    "label": "Cap disc keep-out left",
+    "volume": 13478.217882063609,
+    "solids": 1,
+    "bounds": [
+      -78.5,
+      -74.5,
+      -32.75,
+      32.75,
+      -32.75,
+      32.75
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ]
+  },
+  {
+    "name": "CapFlareL",
+    "label": "Cap flare left",
+    "volume": 2215.608218944202,
+    "solids": 1,
+    "bounds": [
+      -85.5,
+      -78.5,
+      -11.5,
+      11.5,
+      -11.499999999999998,
+      11.500000000000002
+    ],
+    "placement": "Placement [Pos=(-85.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ]
+  },
+  {
+    "name": "AxleL",
+    "label": "Axle tube left",
+    "volume": 1307.7468469190062,
+    "solids": 1,
+    "bounds": [
+      -85.5,
+      -78.0,
+      -7.45,
+      7.45,
+      -7.45,
+      7.450000000000002
+    ],
+    "placement": "Placement [Pos=(-85.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ]
+  },
+  {
+    "name": "CapRecessL",
+    "label": "Cap boss recess left",
+    "volume": 1404.0248807790824,
+    "solids": 1,
+    "bounds": [
+      -77.0,
+      -73.5,
+      -11.3,
+      11.3,
+      -11.3,
+      11.3
+    ],
+    "placement": "Placement [Pos=(-77,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ]
+  },
+  {
+    "name": "CapBoreL",
+    "label": "Cap shaft bore left",
+    "volume": 3468.71098864483,
+    "solids": 1,
+    "bounds": [
+      -110.0,
+      -73.5,
+      -5.5,
+      5.5,
+      -5.5,
+      5.500000000000008
+    ],
+    "placement": "Placement [Pos=(-110,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ]
+  },
+  {
+    "name": "CapBodyL",
+    "label": "Cap body left",
+    "volume": 16929.49327384817,
+    "solids": 1,
+    "bounds": [
+      -85.5,
+      -54.5,
+      -32.75,
+      32.75,
+      -55.3,
+      49.79120482927947
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapL"
+    ]
+  },
+  {
+    "name": "CapHolesL",
+    "label": "Cap holes left",
+    "volume": 254296.8627290976,
+    "solids": 3,
+    "bounds": [
+      -110.0,
+      0.01,
+      -34.55,
+      83.00000000000003,
+      -63.76019740814328,
+      47.99643625649743
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapL"
+    ]
+  },
+  {
+    "name": "CapL",
+    "label": "Left cap: two broad long integral outside-release catches",
+    "volume": 7994.665536963366,
+    "solids": 1,
+    "bounds": [
+      -85.5,
+      -54.5,
+      -32.75,
+      32.75,
+      -55.3,
+      49.79120482927947
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "MainHolderBox",
+    "label": "Main motor holder",
+    "volume": 129006.701,
+    "solids": 1,
+    "bounds": [
+      -23.24793159890346,
+      22.852068401096542,
+      -67.90538552146504,
+      6.621830071946832,
+      -11.55210340924432,
+      62.97511218416754
+    ],
+    "placement": "Placement [Pos=(-23.2479,-67.9054,22.4514), Yaw-Pitch-Roll=(0,-0,-40)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "MainSlot",
+    "label": "Main motor slot (open to -Y)",
+    "volume": 226132.1205,
+    "solids": 1,
+    "bounds": [
+      -20.24793159890346,
+      19.852068401096542,
+      -128.69446069562292,
+      -0.4223301920806932,
+      -4.507943145216686,
+      112.84979475788303
+    ],
+    "placement": "Placement [Pos=(-20.2479,-128.694,79.9865), Yaw-Pitch-Roll=(0,-0,-40)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "MainUSlot",
+    "label": "Main motor shaft U-slot (open to -Y)",
+    "volume": 13175.800000000003,
+    "solids": 1,
+    "bounds": [
+      18.552068401096534,
+      23.852068401096535,
+      -122.17016645730456,
+      -23.378277735301154,
+      17.055202180217194,
+      105.0744436602254
+    ],
+    "placement": "Placement [Pos=(18.5521,-122.17,87.7618), Yaw-Pitch-Roll=(0,-0,-40)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "MainBossHole",
+    "label": "Main motor boss hole",
+    "volume": 2126.094819465468,
+    "solids": 1,
+    "bounds": [
+      18.552068401096534,
+      23.852068401096535,
+      -41.94177772475911,
+      -19.341777724759112,
+      14.411504387461584,
+      37.011504387461585
+    ],
+    "placement": "Placement [Pos=(18.5521,-30.6418,25.7115), Yaw-Pitch-Roll=(-90,50,-90)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "MainGearPass",
+    "label": "Main gear sleeve clearance",
+    "volume": 11946.793438000452,
+    "solids": 1,
+    "bounds": [
+      19.552068401096534,
+      66.5,
+      -39.64177772475911,
+      -21.64177772475911,
+      16.71150438746158,
+      34.71150438746159
+    ],
+    "placement": "Placement [Pos=(19.5521,-30.6418,25.7115), Yaw-Pitch-Roll=(-90,50,-90)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "RingSweepOuter",
+    "label": "Ring sweep outer",
+    "volume": 251327.41228718348,
+    "solids": 1,
+    "bounds": [
+      58.49999999999998,
+      66.50000000000003,
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "placement": "Placement [Pos=(58.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "RingSweep"
+    ]
+  },
+  {
+    "name": "RingSweepInner",
+    "label": "Ring sweep inner",
+    "volume": 102070.34531513239,
+    "solids": 1,
+    "bounds": [
+      57.499999999999986,
+      67.50000000000001,
+      -57.0,
+      57.0,
+      -57.0,
+      57.0
+    ],
+    "placement": "Placement [Pos=(57.5,0,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "RingSweep"
+    ]
+  },
+  {
+    "name": "RingSweep",
+    "label": "Keep-out internal gear",
+    "volume": 169671.13603507754,
+    "solids": 1,
+    "bounds": [
+      58.499999999999986,
+      66.50000000000001,
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "PendulumBallSpace",
+    "label": "Inner ball space (pendulum)",
+    "volume": 3423918.684188722,
+    "solids": 1,
+    "bounds": [
+      -93.5,
+      93.5,
+      -93.5,
+      93.5,
+      -93.5,
+      93.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "PendulumSolids",
+    "label": "Pendulum solids",
+    "volume": 819908.825121068,
+    "solids": 2,
+    "bounds": [
+      -74.5,
+      74.5,
+      -67.90538552146504,
+      52.3966124859232,
+      -86.9,
+      69.36717523440032
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "SideMotorRBody",
+    "label": "Stepper motor right (arm) body",
+    "volume": 70676.95499999999,
+    "solids": 1,
+    "bounds": [
+      6.0,
+      45.5,
+      -45.23870182891889,
+      -2.9387018289188944,
+      -47.90321371718619,
+      -5.603213717186193
+    ],
+    "placement": "Placement [Pos=(6,-45.2387,-47.9032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorRBodyChamfer",
+      "SideMotorRBodyChamfer"
+    ]
+  },
+  {
+    "name": "SideMotorRBoss",
+    "label": "Stepper motor right (arm) boss",
+    "volume": 950.3317777109124,
+    "solids": 1,
+    "bounds": [
+      45.5,
+      48.0,
+      -35.08870182891889,
+      -13.088701828918893,
+      -37.7532137171862,
+      -15.753213717186195
+    ],
+    "placement": "Placement [Pos=(45.5,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ]
+  },
+  {
+    "name": "SideMotorRShaft",
+    "label": "Stepper motor right (arm) shaft",
+    "volume": 461.42142099600085,
+    "solids": 1,
+    "bounds": [
+      45.5,
+      69.0,
+      -26.588701828918893,
+      -21.588701828918893,
+      -29.253213717186195,
+      -24.253213717186192
+    ],
+    "placement": "Placement [Pos=(45.5,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorRShaftD",
+      "SideMotorRShaftFlat"
+    ]
+  },
+  {
+    "name": "SideMotorRConn",
+    "label": "Stepper motor right (arm) connector",
+    "volume": 1218.2399999999998,
+    "solids": 1,
+    "bounds": [
+      6.0,
+      15.399999999999999,
+      -32.188701828918894,
+      -15.988701828918895,
+      -55.90321371718619,
+      -47.90321371718619
+    ],
+    "placement": "Placement [Pos=(6,-32.1887,-55.9032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ]
+  },
+  {
+    "name": "SideMotorR",
+    "label": "Stepper motor right (arm, connector up)",
+    "volume": 71639.71693875533,
+    "solids": 1,
+    "bounds": [
+      6.0,
+      69.0,
+      -45.23870182891889,
+      -2.9387018289188944,
+      -55.90321371718619,
+      -5.603213717186193
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "SideMotorLBody",
+    "label": "Stepper motor left (arm) body",
+    "volume": 70676.95499999999,
+    "solids": 1,
+    "bounds": [
+      -45.5,
+      -6.0,
+      -45.23870182891889,
+      -2.9387018289188944,
+      -47.90321371718619,
+      -5.603213717186193
+    ],
+    "placement": "Placement [Pos=(-45.5,-45.2387,-47.9032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorLBodyChamfer",
+      "SideMotorLBodyChamfer"
+    ]
+  },
+  {
+    "name": "SideMotorLBoss",
+    "label": "Stepper motor left (arm) boss",
+    "volume": 950.3317777109124,
+    "solids": 1,
+    "bounds": [
+      -48.0,
+      -45.5,
+      -35.08870182891889,
+      -13.088701828918893,
+      -37.7532137171862,
+      -15.753213717186195
+    ],
+    "placement": "Placement [Pos=(-48,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ]
+  },
+  {
+    "name": "SideMotorLShaft",
+    "label": "Stepper motor left (arm) shaft",
+    "volume": 461.42142099600085,
+    "solids": 1,
+    "bounds": [
+      -69.0,
+      -45.5,
+      -26.588701828918893,
+      -21.588701828918893,
+      -29.253213717186195,
+      -24.253213717186192
+    ],
+    "placement": "Placement [Pos=(-69,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorLShaftD",
+      "SideMotorLShaftFlat"
+    ]
+  },
+  {
+    "name": "SideMotorLConn",
+    "label": "Stepper motor left (arm) connector",
+    "volume": 1218.2399999999998,
+    "solids": 1,
+    "bounds": [
+      -15.4,
+      -6.000000000000002,
+      -32.188701828918894,
+      -15.988701828918895,
+      -55.90321371718619,
+      -47.90321371718619
+    ],
+    "placement": "Placement [Pos=(-15.4,-32.1887,-55.9032), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ]
+  },
+  {
+    "name": "SideMotorL",
+    "label": "Stepper motor left (arm, connector up)",
+    "volume": 71639.71693875531,
+    "solids": 1,
+    "bounds": [
+      -69.0,
+      -6.0,
+      -45.23870182891889,
+      -2.9387018289188944,
+      -55.90321371718619,
+      -5.603213717186193
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "MainMotorBody",
+    "label": "Stepper motor main body",
+    "volume": 70676.955,
+    "solids": 1,
+    "bounds": [
+      -19.947931598903462,
+      19.552068401096538,
+      -61.15,
+      -18.85,
+      -21.15,
+      21.15
+    ],
+    "placement": "Placement [Pos=(-19.9479,-61.15,-21.15), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ]
+  },
+  {
+    "name": "MainMotorBoss",
+    "label": "Stepper motor main boss",
+    "volume": 950.3317777109125,
+    "solids": 1,
+    "bounds": [
+      19.552068401096534,
+      22.05206840109654,
+      -51.0,
+      -29.0,
+      -11.0,
+      11.0
+    ],
+    "placement": "Placement [Pos=(19.5521,-40,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ]
+  },
+  {
+    "name": "MainMotorShaft",
+    "label": "Stepper motor main shaft",
+    "volume": 461.4214209960008,
+    "solids": 1,
+    "bounds": [
+      19.552068401096534,
+      43.052068401096534,
+      -42.5,
+      -37.5,
+      -2.5,
+      2.5000000000000053
+    ],
+    "placement": "Placement [Pos=(19.5521,-40,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "MainMotorShaftD",
+      "MainMotorShaftFlat"
+    ]
+  },
+  {
+    "name": "MainMotorConn",
+    "label": "Stepper motor main connector",
+    "volume": 1218.2400000000002,
+    "solids": 1,
+    "bounds": [
+      -19.947931598903462,
+      -10.547931598903462,
+      -48.1,
+      -31.9,
+      21.15,
+      29.15
+    ],
+    "placement": "Placement [Pos=(-19.9479,-48.1,21.15), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ]
+  },
+  {
+    "name": "MainMotor",
+    "label": "Stepper motor main",
+    "volume": 73239.46693875531,
+    "solids": 1,
+    "bounds": [
+      -19.947931598903462,
+      43.052068401096534,
+      -60.43857564159582,
+      -0.8449798079224315,
+      -4.085293529375107,
+      55.50830230429828
+    ],
+    "placement": "Placement [Pos=(0,-4.93027,56.3533), Yaw-Pitch-Roll=(-0,0,50)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "PinionProfile",
+    "label": "Main gear profile",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      59.49999999999999,
+      59.50000000000001,
+      -61.9974224066887,
+      -18.0025775933113,
+      -21.997422406688703,
+      21.997422406688703
+    ],
+    "placement": "Placement [Pos=(59.5,-40,0), Yaw-Pitch-Roll=(90,87,90)]",
+    "parents": [
+      "Pendulum",
+      "PinionProfileFace"
+    ]
+  },
+  {
+    "name": "PinionTeeth",
+    "label": "Main gear teeth",
+    "volume": 7309.311684906348,
+    "solids": 1,
+    "bounds": [
+      59.49964166291137,
+      65.50035833708849,
+      -61.94714304987305,
+      -18.05285695012695,
+      -21.947143049873052,
+      21.947143049873045
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainGearBody"
+    ]
+  },
+  {
+    "name": "GearSleeve",
+    "label": "Main gear sleeve",
+    "volume": 7529.353395407884,
+    "solids": 1,
+    "bounds": [
+      22.552068401096534,
+      60.0,
+      -48.0,
+      -32.0,
+      -8.0,
+      8.000000000000009
+    ],
+    "placement": "Placement [Pos=(22.5521,-40,0), Yaw-Pitch-Roll=(0,90,0)]",
+    "parents": [
+      "Pendulum",
+      "MainGearBody"
+    ]
+  },
+  {
+    "name": "MainGearBody",
+    "label": "Main gear body",
+    "volume": 14738.134115399345,
+    "solids": 1,
+    "bounds": [
+      22.552068401096534,
+      65.50035833708849,
+      -61.94714304987305,
+      -18.05285695012695,
+      -21.947143049873052,
+      21.947143049873045
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainGear"
+    ]
+  },
+  {
+    "name": "MainGear",
+    "label": "Main pinion: unchanged user-tested stock stepper press fit",
+    "volume": 13805.417967273132,
+    "solids": 1,
+    "bounds": [
+      22.552068401096538,
+      65.50035833708849,
+      -52.59229534055723,
+      -8.691260108961,
+      3.760986771663468,
+      47.6620220032597
+    ],
+    "placement": "Placement [Pos=(0,-4.93027,56.3533), Yaw-Pitch-Roll=(-0,0,50)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "WSMotorBody",
+    "label": "Stepper motor weight shift body",
+    "volume": 70676.95499999999,
+    "solids": 1,
+    "bounds": [
+      -21.15,
+      21.15,
+      -59.0,
+      -19.5,
+      -21.15,
+      21.15
+    ],
+    "placement": "Placement [Pos=(-21.15,-59,-21.15), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ]
+  },
+  {
+    "name": "WSMotorBoss",
+    "label": "Stepper motor weight shift boss",
+    "volume": 950.3317777109123,
+    "solids": 1,
+    "bounds": [
+      -11.0,
+      11.0,
+      -61.5,
+      -59.0,
+      -11.0,
+      11.0
+    ],
+    "placement": "Placement [Pos=(0,-61.5,0), Yaw-Pitch-Roll=(0,-0,-90)]",
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ]
+  },
+  {
+    "name": "WSMotorShaft",
+    "label": "Stepper motor weight shift shaft",
+    "volume": 461.42142099600085,
+    "solids": 1,
+    "bounds": [
+      -2.5,
+      2.5,
+      -82.5,
+      -59.0,
+      -2.5000000000000053,
+      2.5
+    ],
+    "placement": "Placement [Pos=(0,-82.5,0), Yaw-Pitch-Roll=(0,-0,-90)]",
+    "parents": [
+      "Pendulum",
+      "WSMotorShaftD",
+      "WSMotorShaftFlat"
+    ]
+  },
+  {
+    "name": "WSMotorConn",
+    "label": "Stepper motor weight shift connector",
+    "volume": 1218.2399999999998,
+    "solids": 1,
+    "bounds": [
+      -8.1,
+      8.1,
+      -28.9,
+      -19.5,
+      21.15,
+      29.15
+    ],
+    "placement": "Placement [Pos=(-8.1,-28.9,21.15), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ]
+  },
+  {
+    "name": "WSMotor",
+    "label": "Stepper motor weight shift (on the axle, carries the arm)",
+    "volume": 73239.46693875531,
+    "solids": 1,
+    "bounds": [
+      -21.150000000000013,
+      21.150000000000002,
+      19.499999999999986,
+      82.5,
+      -62.150000000000006,
+      -11.849999999999998
+    ],
+    "placement": "Placement [Pos=(0,0,-33), Yaw-Pitch-Roll=(1.14592e-14,-1.14592e-14,180)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "CaseCut",
+    "label": "ArmCut",
+    "volume": 43543.96034960393,
+    "solids": 1,
+    "bounds": [
+      -44.6,
+      44.6,
+      19.49999999999999,
+      64.0,
+      -49.50000000000001,
+      7.25
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GIntegralCaseBody"
+    ]
+  },
+  {
+    "name": "Travel0",
+    "label": "ArmTrimSphere",
+    "volume": 4188790.2047863905,
+    "solids": 1,
+    "bounds": [
+      -100.0,
+      100.0,
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GIntegralCaseBody"
+    ]
+  },
+  {
+    "name": "Travel1",
+    "label": "ArmBallSphere",
+    "volume": 3423918.684188722,
+    "solids": 1,
+    "bounds": [
+      -93.5,
+      93.5,
+      -93.5,
+      93.5,
+      -93.5,
+      93.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GIntegralCaseBody"
+    ]
+  },
+  {
+    "name": "Battery",
+    "label": "Battery (fixed, flat in the bay)",
+    "volume": 39375.0,
+    "solids": 1,
+    "bounds": [
+      -18.33535300890561,
+      11.66464699109439,
+      -0.3,
+      17.2,
+      -83.5,
+      -8.5
+    ],
+    "placement": "Placement [Pos=(-18.3354,-0.3,-83.5), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GBayonetSlotsR",
+    "label": "Cap clip groove right (holder end)",
+    "volume": 4.188790204785541e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      199.99,
+      200.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GBayonetSlotsL",
+    "label": "Cap clip groove left (holder end)",
+    "volume": 4.188790204785541e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      199.99,
+      200.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GCapLugsR",
+    "label": "Cap clip skirt right (snap arms + key tab)",
+    "volume": 4.188790204785541e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      199.99,
+      200.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GCapLugsL",
+    "label": "Cap clip skirt left (snap arms + key tab)",
+    "volume": 4.188790204785541e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      199.99,
+      200.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GMainLatchCuts",
+    "label": "Main motor latch slits + connector slit",
+    "volume": 1783.5999999999997,
+    "solids": 2,
+    "bounds": [
+      2.4999999999999982,
+      14.5,
+      -68.73570872555267,
+      -15.835597794782487,
+      7.269247871227973,
+      63.694504238165926
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GMainLatchHooks",
+    "label": "Main latch hooks + battery snap",
+    "volume": 5525.8672844698,
+    "solids": 6,
+    "bounds": [
+      -39.05,
+      39.05,
+      -63.95754241039771,
+      78.39999999999999,
+      -86.7,
+      34.949999999999996
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GWebMain",
+    "label": "Web spine to main holder",
+    "volume": 4442.694671058464,
+    "solids": 1,
+    "bounds": [
+      -21.79793159890346,
+      19.152068401096535,
+      -14.521443751402217,
+      1.1539682189760474,
+      -1.8750206945558154,
+      13.091664483585923
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GWebSled",
+    "label": "BatteryBayWeb",
+    "volume": 1976.4360000000001,
+    "solids": 2,
+    "bounds": [
+      -31.900000000000006,
+      31.900000000000006,
+      -2.3,
+      19.089999999999996,
+      -1.5,
+      1.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GSledBlock",
+    "label": "WSMotorPocket",
+    "volume": 59306.54,
+    "solids": 1,
+    "bounds": [
+      -20.33535300890561,
+      13.66464699109439,
+      -2.3000000000000007,
+      19.099999999999998,
+      -86.9,
+      6.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GSledChannel",
+    "label": "FrameKeepOuts",
+    "volume": 541318.6938843748,
+    "solids": 3,
+    "bounds": [
+      -63.76691955878522,
+      63.766811841444195,
+      -19.099999999999998,
+      83.0,
+      -106.9,
+      48.01594186701729
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GElectronicsTrays",
+    "label": "Electronics stands (groove + snap) and ESP8266 mount",
+    "volume": 32041.81678480681,
+    "solids": 4,
+    "bounds": [
+      -66.1,
+      37.3,
+      -58.7,
+      52.3966124859232,
+      -43.75,
+      69.36717523440032
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GCaseOuter",
+    "label": "ArmOuter",
+    "volume": 64343.82129364244,
+    "solids": 1,
+    "bounds": [
+      -44.6,
+      44.6,
+      19.5,
+      64.0,
+      -49.5,
+      7.25
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CaseCut"
+    ]
+  },
+  {
+    "name": "GRack",
+    "label": "BatteryBay + BackTube",
+    "volume": 2648.047499999996,
+    "solids": 1,
+    "bounds": [
+      -5.5,
+      5.5,
+      -31.0,
+      -1.5999999999999996,
+      -63.5,
+      -53.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GCaseCavity",
+    "label": "ArmCavity",
+    "volume": 165992.02669363335,
+    "solids": 8,
+    "bounds": [
+      -44.75,
+      44.75,
+      18.5,
+      65.0,
+      -93.0,
+      4.75
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CaseCut"
+    ]
+  },
+  {
+    "name": "GMainBore",
+    "label": "Main gear bore (5 mm shaft)",
+    "volume": 987.3500151684693,
+    "solids": 2,
+    "bounds": [
+      21.552068401096538,
+      59.099999999999994,
+      -48.2,
+      -31.8,
+      -8.2,
+      8.2
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainGear"
+    ]
+  },
+  {
+    "name": "GBoard_steck",
+    "label": "NodeMCU ESP8266 \u2014 seated in printed corner rests and snap fingers",
+    "volume": 8773.464800000007,
+    "solids": 1,
+    "bounds": [
+      -55.7,
+      -30.3,
+      -64.9,
+      -50.300000000000004,
+      -24.690000000000005,
+      38.05
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GBoard_stepdown",
+    "label": "Step Down",
+    "volume": 15496.935999999994,
+    "solids": 1,
+    "bounds": [
+      -31.85,
+      31.85,
+      28.072139213105988,
+      53.17442994522841,
+      45.04270196158304,
+      70.14499269370549
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GFree_cnc",
+    "label": "CNC Shield free space (cnc_free)",
+    "volume": 93150.0,
+    "solids": 1,
+    "bounds": [
+      -34.5,
+      34.5,
+      -32.0,
+      22.0,
+      70.5,
+      95.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GFree_steck",
+    "label": "ESP8266 free space (pins + Dupont housings)",
+    "volume": 3883.1519999999937,
+    "solids": 2,
+    "bounds": [
+      -55.73,
+      -30.27,
+      -72.9,
+      -58.900000000000006,
+      -19.990000000000006,
+      33.349999999999994
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GFree_stepdown",
+    "label": "Step Down free space (stepdown_free)",
+    "volume": 21498.750000000004,
+    "solids": 1,
+    "bounds": [
+      -31.85,
+      31.85,
+      35.00178566873416,
+      62.932503525602776,
+      51.9723484172112,
+      79.90306627407983
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "PinionProfileFace",
+    "label": "PinionProfileFace",
+    "volume": -2.9150020318214555e-11,
+    "solids": 0,
+    "bounds": [
+      59.5,
+      59.5,
+      -61.9974224066887,
+      -18.0025775933113,
+      -21.9974224066887,
+      21.9974224066887
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PinionProfileBL"
+    ]
+  },
+  {
+    "name": "PinionProfileBL",
+    "label": "PinionProfileBL",
+    "volume": -2.5967891605550527e-11,
+    "solids": 0,
+    "bounds": [
+      59.49964166291137,
+      59.500358337088485,
+      -61.94714304987305,
+      -18.05285695012695,
+      -21.947143049873052,
+      21.947143049873045
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PinionTeeth"
+    ]
+  },
+  {
+    "name": "RingProfileFace",
+    "label": "RingProfileFace",
+    "volume": -1.7185574030163607e-09,
+    "solids": 0,
+    "bounds": [
+      59.5,
+      59.5,
+      -62.41887946593574,
+      62.41887946593574,
+      -62.41887946593574,
+      62.41887946593574
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingProfileBL"
+    ]
+  },
+  {
+    "name": "RingProfileBL",
+    "label": "RingProfileBL",
+    "volume": -1.589199563881293e-09,
+    "solids": 0,
+    "bounds": [
+      59.49975781191329,
+      59.5002421880858,
+      -62.468879465935736,
+      62.468879465935736,
+      -62.468879465935736,
+      62.468879465935736
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "RingHole"
+    ]
+  },
+  {
+    "name": "WSGearProfile",
+    "label": "ArmCouplerProfile",
+    "volume": 0.0,
+    "solids": 0,
+    "bounds": [
+      -8.500488061119656,
+      8.389684635689763,
+      64.5,
+      64.5,
+      -41.476209880245065,
+      -24.512802207374115
+    ],
+    "placement": "Placement [Pos=(0,64.5,-33), Yaw-Pitch-Roll=(-2.43429e-15,11.5,-90)]",
+    "parents": [
+      "Pendulum",
+      "WSGearProfileFace"
+    ]
+  },
+  {
+    "name": "WSGearProfileFace",
+    "label": "WSGearProfileFace",
+    "volume": -7.308910836670492e-12,
+    "solids": 0,
+    "bounds": [
+      -8.50048806111966,
+      8.389684635689767,
+      64.5,
+      64.5,
+      -41.476209880245065,
+      -24.512802207374115
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSGearProfileBL"
+    ]
+  },
+  {
+    "name": "WSGearProfileBL",
+    "label": "WSGearProfileBL",
+    "volume": -5.529034936248167e-12,
+    "solids": 0,
+    "bounds": [
+      -8.450488061119659,
+      8.336109637638481,
+      64.49983199949034,
+      64.5001680005094,
+      -41.424525767392225,
+      -24.564175645046113
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSGearTeeth"
+    ]
+  },
+  {
+    "name": "WSGearTeeth",
+    "label": "ArmCouplerTeeth",
+    "volume": 1000.4689156616205,
+    "solids": 1,
+    "bounds": [
+      -8.450488061119659,
+      8.336109637638481,
+      64.49983199949034,
+      70.5001680005094,
+      -41.424525767392225,
+      -24.564175645046113
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSGearBody"
+    ]
+  },
+  {
+    "name": "GWSHub",
+    "label": "ArmCouplerFlange",
+    "volume": 408.412280954429,
+    "solids": 1,
+    "bounds": [
+      -6.0,
+      6.0,
+      70.3,
+      74.7,
+      -39.0,
+      -27.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSGearBody"
+    ]
+  },
+  {
+    "name": "WSGearBody",
+    "label": "ArmCouplerBody",
+    "volume": 1386.2617295102168,
+    "solids": 1,
+    "bounds": [
+      -8.450488061119659,
+      8.336109637638481,
+      64.49983199949034,
+      74.7,
+      -41.424525767392225,
+      -24.564175645046113
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSGearPrint"
+    ]
+  },
+  {
+    "name": "GWSBore",
+    "label": "ArmCouplerBore",
+    "volume": 257.66575184124156,
+    "solids": 1,
+    "bounds": [
+      -2.65,
+      2.65,
+      63.5,
+      75.7,
+      -35.65,
+      -30.35
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSGearPrint"
+    ]
+  },
+  {
+    "name": "WSGearPrint",
+    "label": "WS pinion: unchanged stock stepper D press fit",
+    "volume": 1171.6656439236194,
+    "solids": 1,
+    "bounds": [
+      -8.450488061119659,
+      8.336109637638481,
+      64.49983199949034,
+      74.7,
+      -41.424525767392225,
+      -24.564175645046113
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GPinionPass",
+    "label": "Main pinion clearance",
+    "volume": 13295.220109991995,
+    "solids": 1,
+    "bounds": [
+      58.49999999999999,
+      66.5,
+      -53.64177772475912,
+      -7.641777724759127,
+      2.7115043874615665,
+      48.71150438746156
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GJointSweep",
+    "label": "Keep-out shell joint collar",
+    "volume": 476685.38297421776,
+    "solids": 1,
+    "bounds": [
+      -13.0,
+      4.0,
+      -130.0,
+      130.0,
+      -130.0,
+      130.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GSideExtR",
+    "label": "Right shoulder stub, 14.9 mm OD, 6.2 mm bore. The arm clamps on this.",
+    "volume": 2569.422479963504,
+    "solids": 1,
+    "bounds": [
+      77.10000000000001,
+      103.08,
+      -8.6,
+      8.6,
+      -8.6,
+      8.6
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GExtPocketR",
+    "label": "Cap cutter R (flange pocket + arm keep-out)",
+    "volume": 250729.8917128869,
+    "solids": 2,
+    "bounds": [
+      -4.684274019232365e-15,
+      76.9,
+      -34.55,
+      83.00000000000003,
+      -63.7604853077665,
+      48.01594186701729
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ]
+  },
+  {
+    "name": "GSideExtL",
+    "label": "Left shoulder stub, 14.9 mm OD, 6.2 mm bore. The arm clamps on this.",
+    "volume": 2569.422479963504,
+    "solids": 1,
+    "bounds": [
+      -103.08,
+      -77.10000000000001,
+      -8.6,
+      8.6,
+      -8.6,
+      8.6
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GExtPocketL",
+    "label": "Cap cutter L (flange pocket + arm keep-out)",
+    "volume": 250739.5603942294,
+    "solids": 2,
+    "bounds": [
+      -76.9,
+      6.661338147750939e-16,
+      -34.55,
+      83.00000000000003,
+      -63.76019740814328,
+      47.99643625649743
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ]
+  },
+  {
+    "name": "GJointCollar",
+    "label": "Shell joint collar (right half)",
+    "volume": 34633.899516860874,
+    "solids": 1,
+    "bounds": [
+      -12.00000000000002,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellRightJ"
+    ]
+  },
+  {
+    "name": "GJointLugs",
+    "label": "Shell joint lugs (left half)",
+    "volume": 11474.78759495504,
+    "solids": 1,
+    "bounds": [
+      -12.5,
+      0.0,
+      -95.5,
+      95.5,
+      -95.5,
+      95.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftJ"
+    ]
+  },
+  {
+    "name": "GJointBore",
+    "label": "Shell joint bore (left half)",
+    "volume": 347266.49971586384,
+    "solids": 1,
+    "bounds": [
+      -12.5,
+      0.00999999999999979,
+      -94.0,
+      94.0,
+      -94.0,
+      94.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftBored"
+    ]
+  },
+  {
+    "name": "ShellRightJ",
+    "label": "Shell right half (internal gear + twist collar)",
+    "volume": 229737.55741951306,
+    "solids": 1,
+    "bounds": [
+      -12.00000000000002,
+      97.5,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly"
+    ]
+  },
+  {
+    "name": "ShellLeftBored",
+    "label": "Shell left bored",
+    "volume": 173811.4054100642,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      5.970153148272342e-15,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftJ"
+    ]
+  },
+  {
+    "name": "ShellLeftJ",
+    "label": "Shell left half (twist lugs)",
+    "volume": 176153.7010291419,
+    "solids": 1,
+    "bounds": [
+      -97.5,
+      5.970153148272342e-15,
+      -97.5,
+      97.5,
+      -97.5,
+      97.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly"
+    ]
+  },
+  {
+    "name": "GArmR",
+    "label": "R spatial arm",
+    "volume": 21541.4137186938,
+    "solids": 1,
+    "bounds": [
+      98.0,
+      152.5,
+      -13.271716601045306,
+      53.839572140447444,
+      -57.62837655824033,
+      11.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmL",
+    "label": "L spatial arm",
+    "volume": 21541.413718693795,
+    "solids": 1,
+    "bounds": [
+      -152.5,
+      -98.0,
+      -13.271716601045306,
+      53.839572140447444,
+      -57.62837655824033,
+      11.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GEndstopCuts",
+    "label": "WSConnectorSlot",
+    "volume": 4.188790204785541e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      199.99,
+      200.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GStriker",
+    "label": "BackTubePlug",
+    "volume": 4.188790204785541e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      199.99,
+      200.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GSwitchA",
+    "label": "End-stop switch +x (6x6 tact)",
+    "volume": 133.2034561394042,
+    "solids": 1,
+    "bounds": [
+      29.45,
+      36.55,
+      25.5,
+      31.5,
+      23.559999999999995,
+      31.249999999999996
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GSwitchB",
+    "label": "End-stop switch -x (6x6 tact)",
+    "volume": 133.20345613940418,
+    "solids": 1,
+    "bounds": [
+      -36.550000000000004,
+      -29.45,
+      25.5,
+      31.5,
+      23.559999999999995,
+      31.249999999999996
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GCableRibs",
+    "label": "Three enclosed U housings. The thick leg holds 1 m of stepper cable",
+    "volume": 25612.113720105273,
+    "solids": 3,
+    "bounds": [
+      -54.00000000000001,
+      54.00000000000001,
+      -0.5999999999999996,
+      63.0,
+      22.4,
+      59.1
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GSwitchHolderA",
+    "label": "unused_SwitchHolderA",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GSwitchHolderB",
+    "label": "unused_SwitchHolderB",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "MainMotorShaftFlat",
+    "label": "Main motor shaft D-flat cutter",
+    "volume": 325.80000000000007,
+    "solids": 1,
+    "bounds": [
+      25.052068401096538,
+      43.15206840109654,
+      -43.0,
+      -37.0,
+      2.0,
+      5.0
+    ],
+    "placement": "Placement [Pos=(25.0521,-43,2), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainMotorShaftD"
+    ]
+  },
+  {
+    "name": "MainMotorShaftD",
+    "label": "Main motor shaft (D-cut)",
+    "volume": 443.0275462567564,
+    "solids": 1,
+    "bounds": [
+      19.552068401096534,
+      43.052068401096534,
+      -42.5,
+      -37.5,
+      -2.5,
+      2.5000000000000013
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ]
+  },
+  {
+    "name": "SideMotorRShaftFlat",
+    "label": "Side motor R shaft D-flat cutter",
+    "volume": 325.8,
+    "solids": 1,
+    "bounds": [
+      51.0,
+      69.1,
+      -27.088701828918893,
+      -21.088701828918893,
+      -24.753213717186195,
+      -21.753213717186195
+    ],
+    "placement": "Placement [Pos=(51,-27.0887,-24.7532), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorRShaftD"
+    ]
+  },
+  {
+    "name": "SideMotorRShaftD",
+    "label": "Side motor R shaft (D-cut)",
+    "volume": 443.02754625675635,
+    "solids": 1,
+    "bounds": [
+      45.5,
+      69.0,
+      -26.588701828918893,
+      -21.588701828918893,
+      -29.253213717186195,
+      -24.253213717186195
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ]
+  },
+  {
+    "name": "SideMotorLShaftFlat",
+    "label": "Side motor L shaft D-flat cutter",
+    "volume": 325.8,
+    "solids": 1,
+    "bounds": [
+      -69.1,
+      -50.99999999999999,
+      -27.088701828918893,
+      -21.088701828918893,
+      -24.753213717186195,
+      -21.753213717186195
+    ],
+    "placement": "Placement [Pos=(-69.1,-27.0887,-24.7532), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorLShaftD"
+    ]
+  },
+  {
+    "name": "SideMotorLShaftD",
+    "label": "Side motor L shaft (D-cut)",
+    "volume": 443.0275462567563,
+    "solids": 1,
+    "bounds": [
+      -69.0,
+      -45.5,
+      -26.588701828918893,
+      -21.588701828918893,
+      -29.253213717186195,
+      -24.253213717186192
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ]
+  },
+  {
+    "name": "WSMotorShaftFlat",
+    "label": "Weight-shift motor shaft D-flat cutter",
+    "volume": 325.79999999999995,
+    "solids": 1,
+    "bounds": [
+      -3.0,
+      3.0,
+      -82.6,
+      -64.5,
+      2.0,
+      5.0
+    ],
+    "placement": "Placement [Pos=(-3,-82.6,2), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSMotorShaftD"
+    ]
+  },
+  {
+    "name": "WSMotorShaftD",
+    "label": "Weight-shift motor shaft (D-cut)",
+    "volume": 443.0275462567563,
+    "solids": 1,
+    "bounds": [
+      -2.5,
+      2.5,
+      -82.5,
+      -59.0,
+      -2.5,
+      2.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ]
+  },
+  {
+    "name": "GCoins",
+    "label": "32lower moving10Rp coins",
+    "volume": 13364.275458110564,
+    "solids": 32,
+    "bounds": [
+      -42.8,
+      42.8,
+      35.0,
+      58.2,
+      -42.575,
+      -23.425
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GXT60",
+    "label": "XT60 battery plug pair (beside the bay)",
+    "volume": 3956.475,
+    "solids": 1,
+    "bounds": [
+      -4.449999999999999,
+      3.6500000000000004,
+      -18.9,
+      -3.3999999999999986,
+      -86.5,
+      -46.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmPlateR",
+    "label": "Fixed sun with integral2mm axial release fingers",
+    "volume": 12054.650376627556,
+    "solids": 1,
+    "bounds": [
+      -26.41923233877794,
+      26.4499996645063,
+      64.50000000000045,
+      79.2,
+      -26.445915492231425,
+      26.445915492231425
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmPlateL",
+    "label": "unused_ArmPlateL",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": []
+  },
+  {
+    "name": "GArmGearR",
+    "label": "ArmGearR",
+    "volume": 24620.09340930995,
+    "solids": 1,
+    "bounds": [
+      66.0,
+      76.55,
+      -46.2,
+      46.2,
+      -46.2,
+      46.2
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmGearL",
+    "label": "ArmGearL",
+    "volume": 24620.09340930995,
+    "solids": 1,
+    "bounds": [
+      -76.55,
+      -66.0,
+      -46.2,
+      46.2,
+      -46.2,
+      46.2
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmPinionR",
+    "label": "Right side pinion: unchanged stock stepper D press fit",
+    "volume": 1087.137581693489,
+    "solids": 1,
+    "bounds": [
+      62.0,
+      74.00000000000001,
+      -31.088701828918893,
+      -17.088701828918893,
+      -33.7532137171862,
+      -19.753213717186195
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmPinionL",
+    "label": "Left side pinion: unchanged stock stepper D press fit",
+    "volume": 1087.137581693489,
+    "solids": 1,
+    "bounds": [
+      -74.00000000000001,
+      -62.0,
+      -31.088701828918893,
+      -17.088701828918893,
+      -33.7532137171862,
+      -19.753213717186195
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmSaddle",
+    "label": "ArmSaddle",
+    "volume": 362136.6157427539,
+    "solids": 2,
+    "bounds": [
+      -65.6,
+      65.6,
+      -48.338701828918886,
+      0.161298171081107,
+      -57.80321371718619,
+      8.200000000000005
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ]
+  },
+  {
+    "name": "GArmDriveCut",
+    "label": "ArmDriveCut",
+    "volume": 541295.5820184163,
+    "solids": 10,
+    "bounds": [
+      -76.85,
+      76.85,
+      -59.0,
+      51.0,
+      -55.0,
+      73.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GArmLidR",
+    "label": "Right motor lid; pinion retained by unchanged D press fit",
+    "volume": 15442.03708435725,
+    "solids": 1,
+    "bounds": [
+      3.499999999999968,
+      48.0,
+      -48.7387018289189,
+      -0.4387018289188873,
+      -11.603213717186197,
+      10.600000000000037
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmLidL",
+    "label": "Left motor lid; pinion retained by unchanged D press fit",
+    "volume": 15413.630423347146,
+    "solids": 1,
+    "bounds": [
+      -48.0,
+      -3.5,
+      -47.738701828918884,
+      0.5612981710811098,
+      -11.603213717186197,
+      10.600000000000037
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "SideMotorRBodyChamfer",
+    "label": "SideMotorRBodyChamfer",
+    "volume": 69077.20499999999,
+    "solids": 1,
+    "bounds": [
+      6.0,
+      45.5,
+      -45.23870182891889,
+      -2.9387018289188944,
+      -47.90321371718619,
+      -5.603213717186193
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ]
+  },
+  {
+    "name": "SideMotorLBodyChamfer",
+    "label": "SideMotorLBodyChamfer",
+    "volume": 69077.20499999999,
+    "solids": 1,
+    "bounds": [
+      -45.5,
+      -6.0,
+      -45.23870182891889,
+      -2.9387018289188944,
+      -47.90321371718619,
+      -5.603213717186193
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ]
+  },
+  {
+    "name": "CncEdgeRelief",
+    "label": "CncEdgeRelief",
+    "volume": 139.90763888396106,
+    "solids": 1,
+    "bounds": [
+      -13.399999999999999,
+      23.65,
+      -32.6,
+      -30.590547850010598,
+      60.1,
+      61.97921100051177
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GPoleAdapterR",
+    "label": "Right adapter removed; the 6802 sits in the shell seat",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly"
+    ]
+  },
+  {
+    "name": "GPoleAdapterL",
+    "label": "Left adapter removed; the 6802 sits in the shell seat",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "ShellAssembly"
+    ]
+  },
+  {
+    "name": "GAxleClampR",
+    "label": "Thick clamp on the right arm neck",
+    "volume": 122.64169390832353,
+    "solids": 1,
+    "bounds": [
+      110.85,
+      113.94999999999999,
+      -5.0,
+      5.0,
+      -2.1200000000000014,
+      5.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": []
+  },
+  {
+    "name": "GAxleClampL",
+    "label": "Thick clamp on the left arm neck",
+    "volume": 122.64169390832353,
+    "solids": 1,
+    "bounds": [
+      -113.94999999999999,
+      -110.85,
+      -5.0,
+      5.0,
+      -2.1200000000000014,
+      5.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": []
+  },
+  {
+    "name": "GArmSweep",
+    "label": "GArmSweep",
+    "volume": 483093.82978471345,
+    "solids": 1,
+    "bounds": [
+      -63.76691955878522,
+      63.766811841444195,
+      19.0,
+      83.0,
+      -63.7604853077665,
+      48.01594186701729
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GCapMounts",
+    "label": "GCapMounts",
+    "volume": 4926.928000000002,
+    "solids": 4,
+    "bounds": [
+      -76.70000000000002,
+      76.70000000000002,
+      -3.8,
+      29.04089653438087,
+      -51.5,
+      46.5003082948986
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GBoardMountReliefs",
+    "label": "GBoardMountReliefs",
+    "volume": 38037.79199999997,
+    "solids": 1,
+    "bounds": [
+      -34.8,
+      34.8,
+      -32.3,
+      22.299999999999997,
+      60.400000000000006,
+      70.8
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GXT60TailClearance",
+    "label": "GXT60TailClearance",
+    "volume": 4874.4360000000015,
+    "solids": 1,
+    "bounds": [
+      -4.750000000000001,
+      3.95,
+      -19.200000000000003,
+      -3.099999999999998,
+      -98.5,
+      -63.7
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ]
+  },
+  {
+    "name": "GCoinRetainerR",
+    "label": "Removable coin snap cover R",
+    "volume": 578.7802772846961,
+    "solids": 1,
+    "bounds": [
+      24.249999999999996,
+      45.75,
+      33.19999999999999,
+      42.599999999999994,
+      -45.525,
+      -20.475
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GCoinRetainerL",
+    "label": "Removable coin snap cover L",
+    "volume": 578.7802772846935,
+    "solids": 1,
+    "bounds": [
+      -45.75,
+      -24.25,
+      33.199999999999996,
+      42.599999999999994,
+      -45.525,
+      -20.475
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GOutputSpacerR",
+    "label": "Right 608 spacer removed; the shaft shoulders take the thrust",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GCapTabsR",
+    "label": "GCapTabsR",
+    "volume": 1300.7563668545388,
+    "solids": 2,
+    "bounds": [
+      54.5,
+      80.44425420905911,
+      -3.9053941593155237,
+      30.940896534380865,
+      -55.3,
+      49.79120482927947
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ]
+  },
+  {
+    "name": "GCapClearanceR",
+    "label": "GCapClearanceR",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ]
+  },
+  {
+    "name": "GOutputSpacerL",
+    "label": "Left 608 spacer removed; the shaft shoulders take the thrust",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GCapTabsL",
+    "label": "GCapTabsL",
+    "volume": 1300.7563665641408,
+    "solids": 2,
+    "bounds": [
+      -80.44425420905912,
+      -54.5,
+      -3.9053941593154957,
+      30.940896534380865,
+      -55.3,
+      49.79120482927947
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ]
+  },
+  {
+    "name": "GCapClearanceL",
+    "label": "GCapClearanceL",
+    "volume": 4.188790204786391e-06,
+    "solids": 1,
+    "bounds": [
+      -0.01,
+      0.01,
+      -0.01,
+      0.01,
+      -0.01,
+      0.01
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ]
+  },
+  {
+    "name": "GSwitchKeeperA",
+    "label": "GSwitchKeeperA",
+    "volume": 259.90399999999875,
+    "solids": 1,
+    "bounds": [
+      26.0,
+      40.0,
+      16.5,
+      32.9,
+      24.299999999999994,
+      35.849999999999994
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GSwitchKeeperB",
+    "label": "GSwitchKeeperB",
+    "volume": 259.90399999999886,
+    "solids": 1,
+    "bounds": [
+      -40.0,
+      -26.0,
+      16.5,
+      32.9,
+      24.299999999999994,
+      35.849999999999994
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GMainForkSlots",
+    "label": "GMainForkSlots",
+    "volume": 12783.085149914363,
+    "solids": 1,
+    "bounds": [
+      39.1,
+      42.9,
+      -20.141777724759113,
+      100.0,
+      11.711504387461584,
+      39.71150438746159
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GLidSlots",
+    "label": "GLidSlots",
+    "volume": 2512.253073761031,
+    "solids": 12,
+    "bounds": [
+      -48.3,
+      48.3,
+      -49.13870182891888,
+      0.961298171081097,
+      -11.903213717186198,
+      10.2
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GLidCounterfaces",
+    "label": "GLidCounterfaces",
+    "volume": 44.06399999999992,
+    "solids": 4,
+    "bounds": [
+      -37.949999999999996,
+      37.949999999999996,
+      -49.13870182891889,
+      0.9612981710811042,
+      4.8,
+      8.2
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GPCBBridges",
+    "label": "GPCBBridges",
+    "volume": 523.184,
+    "solids": 2,
+    "bounds": [
+      -39.7,
+      39.0,
+      16.0,
+      24.0,
+      21.0,
+      51.4
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GSwitchPocketClearance",
+    "label": "GSwitchPocketClearance",
+    "volume": 3637.7643242611007,
+    "solids": 2,
+    "bounds": [
+      -37.85,
+      37.85,
+      24.65,
+      53.5,
+      22.449999999999996,
+      33.75
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "PendulumFrame",
+    "label": "Connected frame with explicit complete WS clearance",
+    "volume": 238513.55073771195,
+    "solids": 1,
+    "bounds": [
+      -76.70000000000002,
+      76.70000000000002,
+      -85.78521674771135,
+      78.39999999999999,
+      -86.90000000000003,
+      70.3
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GIntegralCaseBody",
+    "label": "Cradle with integral saddle and top-access motor latches",
+    "volume": 38912.94131820825,
+    "solids": 1,
+    "bounds": [
+      -44.6,
+      44.6,
+      18.0,
+      64.0,
+      -57.5,
+      7.25
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GPracticalFrameSource",
+    "label": "Frame source with all original keep-outs applied sequentially",
+    "volume": 291811.0220576187,
+    "solids": 1,
+    "bounds": [
+      -74.5,
+      74.50000000000001,
+      -67.90538552146504,
+      52.3966124859232,
+      -86.9,
+      69.36717523440032
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ]
+  },
+  {
+    "name": "GCncShield1",
+    "label": "CNC shield 1, 69 x 54 x 9.8 mm, the v2 measurement.",
+    "volume": 35043.71999999999,
+    "solids": 1,
+    "bounds": [
+      -34.5,
+      34.5,
+      -27.0,
+      27.0,
+      58.0,
+      67.8
+    ],
+    "placement": "Placement [Pos=(0,5,-2.7), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GElbowR",
+    "label": "Elbow drive. Shafts stop at pulleys outside the bearing.",
+    "volume": 120292.18881629076,
+    "solids": 9,
+    "bounds": [
+      24.0,
+      65.86794982379433,
+      -52.69435985903547,
+      43.0,
+      -18.0,
+      42.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GElbowL",
+    "label": "Elbow drive. Shafts stop at pulleys outside the bearing.001",
+    "volume": 120492.85887485935,
+    "solids": 9,
+    "bounds": [
+      -63.800000000000004,
+      -24.0,
+      -48.00007588183058,
+      43.0,
+      -18.0,
+      42.00008572165869
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmLinkR",
+    "label": "R spatial link",
+    "volume": 7837.889836587973,
+    "solids": 1,
+    "bounds": [
+      103.0,
+      126.40503622141078,
+      1.1063729965482283,
+      56.21254470894528,
+      -79.7837805479827,
+      -29.619585171833346
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GArmLinkL",
+    "label": "L spatial link",
+    "volume": 7837.889836587975,
+    "solids": 1,
+    "bounds": [
+      -126.40503622141078,
+      -103.0,
+      1.1063729965482283,
+      56.21254470894528,
+      -79.7837805479827,
+      -29.619585171833346
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "GCncShield2",
+    "label": "CNC shield 2, 69 x 54 x 9.8 mm, the v2 measurement.",
+    "volume": 35043.71999999997,
+    "solids": 1,
+    "bounds": [
+      -27.000000000000018,
+      27.000000000000014,
+      -72.80000000000001,
+      -62.99999999999998,
+      -34.5,
+      34.50000000000002
+    ],
+    "placement": "Placement [Pos=(-5,-2.3,-1.24e-14), Yaw-Pitch-Roll=(0,-90,90)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "BatteryCase",
+    "label": "WS cradle with integral saddle and top-release motor tongues; no pinion thrust fork",
+    "volume": 48789.20535116986,
+    "solids": 1,
+    "bounds": [
+      -44.6,
+      44.6,
+      14.599999999999998,
+      64.00000000000003,
+      -60.97129032554712,
+      7.25
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_fore_R",
+    "label": "R spatial fore",
+    "volume": 5535.74953785075,
+    "solids": 1,
+    "bounds": [
+      109.0,
+      119.65,
+      29.87644602741868,
+      88.00192304803157,
+      -149.91021909261138,
+      -59.7837805479827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_pin1_R",
+    "label": "R spatial pin1",
+    "volume": 945.3680613182406,
+    "solids": 1,
+    "bounds": [
+      111.5,
+      120.5,
+      7.875484503402898,
+      40.24855023118631,
+      -53.845317153269406,
+      -30.960908621560453
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_pin2_R",
+    "label": "R spatial pin2",
+    "volume": 656.0265369774028,
+    "solids": 1,
+    "bounds": [
+      103.0,
+      125.0,
+      35.37644602741868,
+      44.37644602741868,
+      -74.2837805479827,
+      -65.2837805479827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_clip2_R",
+    "label": "R spatial clip2",
+    "volume": 22.669180806301977,
+    "solids": 1,
+    "bounds": [
+      122.76076951545868,
+      126.91739490651302,
+      30.258754573794704,
+      46.59094178284621,
+      -73.3837805479827,
+      -67.9837805479827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_fore_L",
+    "label": "L spatial fore",
+    "volume": 5535.749537850754,
+    "solids": 1,
+    "bounds": [
+      -119.65,
+      -109.0,
+      29.87644602741868,
+      88.00192304803157,
+      -149.91021909261138,
+      -59.7837805479827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_pin1_L",
+    "label": "L spatial pin1",
+    "volume": 945.3680613182403,
+    "solids": 1,
+    "bounds": [
+      -120.5,
+      -111.5,
+      7.875484503402898,
+      40.24855023118631,
+      -53.845317153269406,
+      -30.960908621560453
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_pin2_L",
+    "label": "L spatial pin2",
+    "volume": 656.0265369774028,
+    "solids": 1,
+    "bounds": [
+      -125.0,
+      -103.0,
+      35.37644602741868,
+      44.37644602741868,
+      -74.2837805479827,
+      -65.2837805479827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_clip2_L",
+    "label": "L spatial clip2",
+    "volume": 22.669180806301977,
+    "solids": 1,
+    "bounds": [
+      -126.91739490651302,
+      -122.76076951545868,
+      30.258754573794704,
+      46.59094178284621,
+      -73.3837805479827,
+      -67.9837805479827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_clamp_R",
+    "label": "R spatial clamp",
+    "volume": 65.14877765381834,
+    "solids": 1,
+    "bounds": [
+      98.0,
+      103.0,
+      -14.0,
+      -7.45,
+      -2.5,
+      2.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_clamp_L",
+    "label": "L spatial clamp",
+    "volume": 65.14877765381834,
+    "solids": 1,
+    "bounds": [
+      -103.0,
+      -98.0,
+      -14.0,
+      -7.45,
+      -2.5,
+      2.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_retainer1_R",
+    "label": "R spatial retainer1",
+    "volume": 105.83776437134766,
+    "solids": 1,
+    "bounds": [
+      113.25,
+      118.75,
+      33.240587726896024,
+      43.16336649403271,
+      -37.5967669220831,
+      -29.44148312284264
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Compact_retainer1_L",
+    "label": "L spatial retainer1",
+    "volume": 105.83776437134776,
+    "solids": 1,
+    "bounds": [
+      -118.75,
+      -113.25,
+      33.240587726896024,
+      43.16336649403271,
+      -37.5967669220831,
+      -29.44148312284264
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_pin_washer_R",
+    "label": "Cord_root_pin_washer_R",
+    "volume": 15.221016406642498,
+    "solids": 1,
+    "bounds": [
+      112.5,
+      119.5,
+      37.02364713186689,
+      40.93074127142695,
+      -36.604489045369434,
+      -30.2787175813198
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_pin_spacer_R",
+    "label": "Cord_root_pin_spacer_R",
+    "volume": 58.21685346367242,
+    "solids": 1,
+    "bounds": [
+      112.0,
+      120.0,
+      34.25767255052754,
+      40.74468916954314,
+      -38.47741353766648,
+      -30.092665479435986
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_wheel_R",
+    "label": "Cord_axis_m_wheel_R",
+    "volume": 183.3903558753405,
+    "solids": 1,
+    "bounds": [
+      114.2,
+      117.8,
+      -1.7361375435760218,
+      9.548883536672477,
+      -64.88333864802422,
+      -53.59831756777572
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_bearing_R",
+    "label": "Cord_axis_m_bearing_R",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      114.5,
+      117.5,
+      0.4063729965482281,
+      7.406372996548228,
+      -62.74082810789997,
+      -55.74082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_pin_R",
+    "label": "Cord_axis_m_pin_R",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      110.0,
+      122.0,
+      1.4063729965482281,
+      6.406372996548228,
+      -61.74082810789997,
+      -56.74082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_inner_spacer_minus_R",
+    "label": "Cord_axis_m_inner_spacer_minus_R",
+    "volume": 5.269628977315191,
+    "solids": 1,
+    "bounds": [
+      113.45,
+      114.5,
+      1.9063729965482281,
+      5.906372996548228,
+      -61.24082810789997,
+      -57.24082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_inner_spacer_plus_R",
+    "label": "Cord_axis_m_inner_spacer_plus_R",
+    "volume": 5.269628977315192,
+    "solids": 1,
+    "bounds": [
+      117.5,
+      118.55,
+      1.9063729965482281,
+      5.906372996548228,
+      -61.24082810789997,
+      -57.24082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_retainer_R",
+    "label": "Cord_axis_m_retainer_R",
+    "volume": 7.63014315740621,
+    "solids": 1,
+    "bounds": [
+      121.12,
+      121.62,
+      1.5063729965482282,
+      6.3063729965482285,
+      -61.64082810789997,
+      -56.84082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_moving_R",
+    "label": "Cord_fold_m_moving_R",
+    "volume": 8.02196082033284,
+    "solids": 1,
+    "bounds": [
+      115.75,
+      116.25,
+      1.087034181569602,
+      34.93964253194752,
+      -76.66624429277715,
+      -53.758500722931934
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_incoming_R",
+    "label": "Cord_fold_m_incoming_R",
+    "volume": 14.374043062930728,
+    "solids": 1,
+    "bounds": [
+      115.75,
+      116.25,
+      -13.682565612924039,
+      1.5497130393532623,
+      -60.20911228241832,
+      0.2245711943846006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_wheel_R",
+    "label": "Cord_fold_m_fixed_wheel_R",
+    "volume": 183.3903558753405,
+    "solids": 1,
+    "bounds": [
+      114.2,
+      117.8,
+      -13.643472064140035,
+      -2.3584509838915357,
+      -60.17001873363431,
+      -48.88499765338581
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_bearing_R",
+    "label": "Cord_fold_m_fixed_bearing_R",
+    "volume": 94.24777960769383,
+    "solids": 1,
+    "bounds": [
+      114.5,
+      117.5,
+      -11.500961524015786,
+      -4.500961524015786,
+      -58.02750819351006,
+      -51.02750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_pin_R",
+    "label": "Cord_fold_m_fixed_pin_R",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      110.0,
+      122.0,
+      -10.500961524015786,
+      -5.500961524015786,
+      -57.02750819351006,
+      -52.02750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_inner_spacer_minus_R",
+    "label": "Cord_fold_m_fixed_inner_spacer_minus_R",
+    "volume": 5.269628977315189,
+    "solids": 1,
+    "bounds": [
+      113.45,
+      114.5,
+      -10.000961524015786,
+      -6.000961524015786,
+      -56.52750819351006,
+      -52.52750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_inner_spacer_plus_R",
+    "label": "Cord_fold_m_fixed_inner_spacer_plus_R",
+    "volume": 5.26962897731519,
+    "solids": 1,
+    "bounds": [
+      117.5,
+      118.55,
+      -10.000961524015786,
+      -6.000961524015786,
+      -56.52750819351006,
+      -52.52750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_retainer_R",
+    "label": "Cord_fold_m_fixed_retainer_R",
+    "volume": 7.63014315740621,
+    "solids": 1,
+    "bounds": [
+      121.12,
+      121.62,
+      -10.400961524015786,
+      -5.600961524015785,
+      -56.92750819351006,
+      -52.12750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_incoming_R",
+    "label": "Cord_root_m_incoming_R",
+    "volume": 11.142311005034937,
+    "solids": 1,
+    "bounds": [
+      116.0,
+      138.28255905153506,
+      -5.963939255448668,
+      17.18538810750138,
+      -35.939489134887225,
+      -5.903139755040216
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_wheel_R",
+    "label": "Cord_root_m_first_wheel_R",
+    "volume": 183.39035587534048,
+    "solids": 1,
+    "bounds": [
+      135.79999999999998,
+      139.39999999999998,
+      -2.6656769099832474,
+      8.619344170265252,
+      -26.976484889468104,
+      -15.691463809219606
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_bearing_R",
+    "label": "Cord_root_m_first_bearing_R",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      136.1,
+      139.1,
+      -0.5231663698589974,
+      6.4768336301410026,
+      -24.833974349343855,
+      -17.833974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_pin_R",
+    "label": "Cord_root_m_first_pin_R",
+    "volume": 95.10339236689897,
+    "solids": 1,
+    "bounds": [
+      131.6,
+      143.6,
+      0.47683363014100255,
+      5.4768336301410026,
+      -23.833974349343855,
+      -18.833974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_inner_spacer_minus_R",
+    "label": "Cord_root_m_first_inner_spacer_minus_R",
+    "volume": 5.26962897731514,
+    "solids": 1,
+    "bounds": [
+      135.04999999999998,
+      136.1,
+      0.9768336301410026,
+      4.9768336301410026,
+      -23.333974349343855,
+      -19.333974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_inner_spacer_plus_R",
+    "label": "Cord_root_m_first_inner_spacer_plus_R",
+    "volume": 5.269628977315136,
+    "solids": 1,
+    "bounds": [
+      139.1,
+      140.15,
+      0.9768336301410026,
+      4.9768336301410026,
+      -23.333974349343855,
+      -19.333974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_retainer_R",
+    "label": "Cord_root_m_first_retainer_R",
+    "volume": 7.63014315740621,
+    "solids": 1,
+    "bounds": [
+      142.72,
+      143.22,
+      0.5768336301410026,
+      5.376833630141002,
+      -23.733974349343853,
+      -18.933974349343856
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_wheel_R",
+    "label": "Cord_root_m_turn_wheel_R",
+    "volume": 183.3903558753407,
+    "solids": 1,
+    "bounds": [
+      126.95748945987575,
+      138.24251054012424,
+      9.959268044501599,
+      18.542471678074826,
+      -36.65410293920512,
+      -25.31732819775146
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_bearing_R",
+    "label": "Cord_root_m_turn_bearing_R",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      129.1,
+      136.1,
+      11.212018863852604,
+      17.28972085872382,
+      -34.76877497344915,
+      -27.20265616350743
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_pin_R",
+    "label": "Cord_root_m_turn_pin_R",
+    "volume": 95.1033923668991,
+    "solids": 1,
+    "bounds": [
+      130.1,
+      135.1,
+      7.801063662649371,
+      20.20453712157022,
+      -36.13315705393044,
+      -26.7065172251506
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_inner_spacer_minus_R",
+    "label": "Cord_root_m_turn_inner_spacer_minus_R",
+    "volume": 5.269628977315155,
+    "solids": 1,
+    "bounds": [
+      130.6,
+      134.6,
+      11.044571972157172,
+      13.940783024815191,
+      -33.987356145537134,
+      -29.993437691764623
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_inner_spacer_plus_R",
+    "label": "Cord_root_m_turn_inner_spacer_plus_R",
+    "volume": 5.2696289773151594,
+    "solids": 1,
+    "bounds": [
+      130.6,
+      134.6,
+      14.560956697761233,
+      17.457167750419252,
+      -31.977993445191956,
+      -27.984074991419444
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_retainer_R",
+    "label": "Cord_root_m_turn_retainer_R",
+    "volume": 7.6301431574062,
+    "solids": 1,
+    "bounds": [
+      130.2,
+      135.0,
+      17.50554129690904,
+      20.321129772084074,
+      -30.529267745189998,
+      -26.11363119381418
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_contact_R",
+    "label": "Cord_root_m_contact_R",
+    "volume": 11.596785171279953,
+    "solids": 1,
+    "bounds": [
+      105.5549152671784,
+      126.4450847328216,
+      16.097877892002806,
+      26.692663255250437,
+      -52.5772206434481,
+      -34.3996129866929
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_m_contact_R",
+    "label": "Cord_motor_root_m_contact_R",
+    "volume": 10.363084621143896,
+    "solids": 1,
+    "bounds": [
+      137.35,
+      137.85,
+      -9.36269253252921,
+      9.36269253252921,
+      -9.36269253252921,
+      9.36269253252921
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_wheel_R",
+    "label": "Cord_axis_p_wheel_R",
+    "volume": 183.39035587534045,
+    "solids": 1,
+    "bounds": [
+      114.2,
+      117.8,
+      43.412505846895854,
+      54.69752692714435,
+      -39.084113853468864,
+      -27.799092773220366
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_bearing_R",
+    "label": "Cord_axis_p_bearing_R",
+    "volume": 94.2477796076938,
+    "solids": 1,
+    "bounds": [
+      114.5,
+      117.5,
+      45.5550163870201,
+      52.5550163870201,
+      -36.941603313344615,
+      -29.941603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_pin_R",
+    "label": "Cord_axis_p_pin_R",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      110.0,
+      122.0,
+      46.5550163870201,
+      51.5550163870201,
+      -35.941603313344615,
+      -30.941603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_inner_spacer_minus_R",
+    "label": "Cord_axis_p_inner_spacer_minus_R",
+    "volume": 5.269628977315183,
+    "solids": 1,
+    "bounds": [
+      113.45,
+      114.5,
+      47.0550163870201,
+      51.0550163870201,
+      -35.441603313344615,
+      -31.441603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_inner_spacer_plus_R",
+    "label": "Cord_axis_p_inner_spacer_plus_R",
+    "volume": 5.269628977315184,
+    "solids": 1,
+    "bounds": [
+      117.5,
+      118.55,
+      47.0550163870201,
+      51.0550163870201,
+      -35.441603313344615,
+      -31.441603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_retainer_R",
+    "label": "Cord_axis_p_retainer_R",
+    "volume": 7.630143157406213,
+    "solids": 1,
+    "bounds": [
+      121.12,
+      121.62,
+      46.655016387020105,
+      51.4550163870201,
+      -35.84160331334461,
+      -31.041603313344616
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_moving_R",
+    "label": "Cord_fold_p_moving_R",
+    "volume": 8.021960820332826,
+    "solids": 1,
+    "bounds": [
+      115.75,
+      116.25,
+      43.412103955180896,
+      48.46609588283435,
+      -68.82273299076836,
+      -28.507760387132024
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_contact_R",
+    "label": "Cord_fold_contact_R",
+    "volume": 10.363084621143784,
+    "solids": 1,
+    "bounds": [
+      115.75,
+      116.25,
+      30.51375349488947,
+      49.23913855994789,
+      -79.14647308051191,
+      -60.42108801545349
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_incoming_R",
+    "label": "Cord_fold_p_incoming_R",
+    "volume": 14.374043062930726,
+    "solids": 1,
+    "bounds": [
+      115.75,
+      116.25,
+      5.778802411212192,
+      56.514392602597326,
+      -29.31744838825344,
+      10.666085631986595
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_wheel_R",
+    "label": "Cord_fold_p_fixed_wheel_R",
+    "volume": 183.39035587534045,
+    "solids": 1,
+    "bounds": [
+      114.2,
+      117.8,
+      45.3970616003232,
+      56.682082680571696,
+      -26.432570925369603,
+      -15.147549845121105
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_bearing_R",
+    "label": "Cord_fold_p_fixed_bearing_R",
+    "volume": 94.24777960769379,
+    "solids": 1,
+    "bounds": [
+      114.5,
+      117.5,
+      47.53957214044745,
+      54.53957214044745,
+      -24.290060385245354,
+      -17.290060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_pin_R",
+    "label": "Cord_fold_p_fixed_pin_R",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      110.0,
+      122.0,
+      48.53957214044745,
+      53.53957214044745,
+      -23.290060385245354,
+      -18.290060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_inner_spacer_minus_R",
+    "label": "Cord_fold_p_fixed_inner_spacer_minus_R",
+    "volume": 5.269628977315183,
+    "solids": 1,
+    "bounds": [
+      113.45,
+      114.5,
+      49.03957214044745,
+      53.03957214044745,
+      -22.790060385245354,
+      -18.790060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_inner_spacer_plus_R",
+    "label": "Cord_fold_p_fixed_inner_spacer_plus_R",
+    "volume": 5.269628977315184,
+    "solids": 1,
+    "bounds": [
+      117.5,
+      118.55,
+      49.03957214044745,
+      53.03957214044745,
+      -22.790060385245354,
+      -18.790060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_retainer_R",
+    "label": "Cord_fold_p_fixed_retainer_R",
+    "volume": 7.630143157406211,
+    "solids": 1,
+    "bounds": [
+      121.12,
+      121.62,
+      48.63957214044745,
+      53.439572140447446,
+      -23.190060385245353,
+      -18.390060385245356
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_incoming_R",
+    "label": "Cord_root_p_incoming_R",
+    "volume": 15.776160169079903,
+    "solids": 1,
+    "bounds": [
+      116.0,
+      143.08255905153507,
+      7.938608021510714,
+      31.722259001356615,
+      -49.28562657668609,
+      1.9573206854375527
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_wheel_R",
+    "label": "Cord_root_p_first_wheel_R",
+    "volume": 183.39035587534048,
+    "solids": 1,
+    "bounds": [
+      140.6,
+      144.2,
+      11.226213364008103,
+      22.5112344442566,
+      -19.038261875758764,
+      -7.753240795510265
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_bearing_R",
+    "label": "Cord_root_p_first_bearing_R",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      140.9,
+      143.9,
+      13.368723904132352,
+      20.368723904132352,
+      -16.895751335634515,
+      -9.895751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_pin_R",
+    "label": "Cord_root_p_first_pin_R",
+    "volume": 95.10339236689899,
+    "solids": 1,
+    "bounds": [
+      136.4,
+      148.4,
+      14.368723904132352,
+      19.368723904132352,
+      -15.895751335634515,
+      -10.895751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_inner_spacer_minus_R",
+    "label": "Cord_root_p_first_inner_spacer_minus_R",
+    "volume": 5.269628977315145,
+    "solids": 1,
+    "bounds": [
+      139.85,
+      140.9,
+      14.868723904132352,
+      18.868723904132352,
+      -15.395751335634515,
+      -11.395751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_inner_spacer_plus_R",
+    "label": "Cord_root_p_first_inner_spacer_plus_R",
+    "volume": 5.269628977315142,
+    "solids": 1,
+    "bounds": [
+      143.9,
+      144.95000000000002,
+      14.868723904132352,
+      18.868723904132352,
+      -15.395751335634515,
+      -11.395751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_retainer_R",
+    "label": "Cord_root_p_first_retainer_R",
+    "volume": 7.630143157406208,
+    "solids": 1,
+    "bounds": [
+      147.52,
+      148.02,
+      14.468723904132352,
+      19.26872390413235,
+      -15.795751335634515,
+      -10.995751335634514
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_wheel_R",
+    "label": "Cord_root_p_turn_wheel_R",
+    "volume": 183.39035587534053,
+    "solids": 1,
+    "bounds": [
+      131.75748945987576,
+      143.04251054012425,
+      24.496138938356836,
+      33.07934257193006,
+      -50.00024038100395,
+      -38.66346563955029
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_bearing_R",
+    "label": "Cord_root_p_turn_bearing_R",
+    "volume": 94.24777960769383,
+    "solids": 1,
+    "bounds": [
+      133.9,
+      140.9,
+      25.748889757707843,
+      31.82659175257906,
+      -48.114912415247986,
+      -40.548793605306265
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_pin_R",
+    "label": "Cord_root_p_turn_pin_R",
+    "volume": 95.10339236689912,
+    "solids": 1,
+    "bounds": [
+      134.9,
+      139.9,
+      22.337934556504607,
+      34.74140801542546,
+      -49.47929449572927,
+      -40.05265466694942
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_inner_spacer_minus_R",
+    "label": "Cord_root_p_turn_inner_spacer_minus_R",
+    "volume": 5.269628977315156,
+    "solids": 1,
+    "bounds": [
+      135.4,
+      139.4,
+      25.58144286601241,
+      28.477653918670427,
+      -47.333493587335965,
+      -43.33957513356345
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_inner_spacer_plus_R",
+    "label": "Cord_root_p_turn_inner_spacer_plus_R",
+    "volume": 5.269628977315142,
+    "solids": 1,
+    "bounds": [
+      135.4,
+      139.4,
+      29.09782759161647,
+      31.994038644274486,
+      -45.32413088699079,
+      -41.33021243321827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_retainer_R",
+    "label": "Cord_root_p_turn_retainer_R",
+    "volume": 7.6301431574062,
+    "solids": 1,
+    "bounds": [
+      135.0,
+      139.8,
+      32.04241219076428,
+      34.85800066593931,
+      -43.875405186988836,
+      -39.45976863561301
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_contact_R",
+    "label": "Cord_root_p_contact_R",
+    "volume": 11.596785171279969,
+    "solids": 1,
+    "bounds": [
+      105.5549152671784,
+      126.4450847328216,
+      21.307336744749563,
+      31.902122107997194,
+      -49.6003870133071,
+      -31.4227793565519
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_p_contact_R",
+    "label": "Cord_motor_root_p_contact_R",
+    "volume": 10.363084621143896,
+    "solids": 1,
+    "bounds": [
+      142.15,
+      142.65,
+      -9.36269253252921,
+      9.36269253252921,
+      -9.36269253252921,
+      9.36269253252921
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_contact_R",
+    "label": "Cord_motor_fold_contact_R",
+    "volume": 14.804406601633998,
+    "solids": 1,
+    "bounds": [
+      115.75,
+      116.25,
+      -13.259304453581827,
+      13.259304453581827,
+      -13.259304453581827,
+      13.259304453581827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_bearing_R",
+    "label": "Cord_shaft_bearing_R",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      128.5,
+      131.5,
+      -3.5,
+      3.5,
+      -3.5,
+      3.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_cap_bolt__1_R",
+    "label": "Cord_shaft_cap_bolt__1_R",
+    "volume": 35.24866957327747,
+    "solids": 1,
+    "bounds": [
+      129.0,
+      135.0,
+      -6.675337281684525,
+      -2.875337281684526,
+      -4.628764160962586,
+      -0.8287641609625864
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_cap_bolt_1_R",
+    "label": "Cord_shaft_cap_bolt_1_R",
+    "volume": 35.24866957327747,
+    "solids": 1,
+    "bounds": [
+      129.0,
+      135.0,
+      2.875337281684526,
+      6.675337281684525,
+      0.8287641609625864,
+      4.628764160962586
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_cap_R",
+    "label": "Cord_shaft_cap_R",
+    "volume": 161.2108270189602,
+    "solids": 1,
+    "bounds": [
+      131.5,
+      133.0,
+      -6.8,
+      6.8,
+      -6.8,
+      6.8
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_shoe_R",
+    "label": "Cord_fold_m_shoe_R",
+    "volume": 1.0053096491487374,
+    "solids": 1,
+    "bounds": [
+      115.2,
+      116.8,
+      40.550408054014525,
+      42.211952676902015,
+      -78.92731033866912,
+      -78.16370641785876
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_screw_R",
+    "label": "Cord_fold_m_screw_R",
+    "volume": 29.89730917888322,
+    "solids": 1,
+    "bounds": [
+      114.1,
+      117.9,
+      40.058694844771466,
+      44.14238825659911,
+      -84.04135386209427,
+      -78.62263971904353
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_shoe_R",
+    "label": "Cord_root_m_shoe_R",
+    "volume": 1.0053096491487303,
+    "solids": 1,
+    "bounds": [
+      109.52861329996921,
+      111.12604478900711,
+      24.582142561439298,
+      26.247252188307954,
+      -51.2625925544656,
+      -49.782234880039915
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_screw_R",
+    "label": "Cord_root_m_screw_R",
+    "volume": 29.897309178883226,
+    "solids": 1,
+    "bounds": [
+      105.75966386949608,
+      111.00308697968939,
+      24.6026112974843,
+      29.284376638509816,
+      -55.59197122366018,
+      -49.99725318969297
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_shoe_R",
+    "label": "Cord_fold_p_shoe_R",
+    "volume": 1.0053096491487337,
+    "solids": 1,
+    "bounds": [
+      115.2,
+      116.8,
+      45.9533220780855,
+      47.36881691030393,
+      -76.30051671138837,
+      -74.75634104086927
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_screw_R",
+    "label": "Cord_fold_p_screw_R",
+    "volume": 29.89730917888323,
+    "solids": 1,
+    "bounds": [
+      114.1,
+      117.9,
+      46.20567101709099,
+      51.89550200533665,
+      -80.37096974335509,
+      -74.92680217368343
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_shoe_R",
+    "label": "Cord_root_p_shoe_R",
+    "volume": 1.0053096491487303,
+    "solids": 1,
+    "bounds": [
+      120.87395521099289,
+      122.47138670003079,
+      21.752747811692046,
+      23.417857438560702,
+      -34.217765119960085,
+      -32.7374074455344
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_screw_R",
+    "label": "Cord_root_p_screw_R",
+    "volume": 29.897309178883216,
+    "solids": 1,
+    "bounds": [
+      120.99691302031061,
+      126.24033613050392,
+      18.715623361490184,
+      23.3973887025157,
+      -34.00274681030703,
+      -28.408028776339822
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_coupler_screw_R",
+    "label": "Cord_root_coupler_screw_R",
+    "volume": 6.2831853071795845,
+    "solids": 1,
+    "bounds": [
+      117.5,
+      119.5,
+      0.3721042037676253,
+      3.1008683647302115,
+      -4.403233077916901,
+      -1.6744689169543143
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_coupler_screw_R",
+    "label": "Cord_fold_coupler_screw_R",
+    "volume": 9.424777960769374,
+    "solids": 1,
+    "bounds": [
+      106.5,
+      108.5,
+      1.6124515496597098,
+      4.83735464897913,
+      -7.442084075352508,
+      -3.8450767722654624
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_m_screw_R",
+    "label": "Cord_motor_root_m_screw_R",
+    "volume": 29.897309178883223,
+    "solids": 1,
+    "bounds": [
+      135.7,
+      139.5,
+      5.577469274747742,
+      11.125336722738338,
+      5.930735518867021,
+      11.551764615048
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_m_shoe_R",
+    "label": "Cord_motor_fold_m_shoe_R",
+    "volume": 1.0053096491487332,
+    "solids": 1,
+    "bounds": [
+      115.2,
+      116.8,
+      -10.23979995829512,
+      -8.824305126076695,
+      7.298852279312439,
+      8.84302794983153
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_m_screw_R",
+    "label": "Cord_motor_fold_m_screw_R",
+    "volume": 29.89730917888323,
+    "solids": 1,
+    "bounds": [
+      114.1,
+      117.9,
+      -14.766485053327845,
+      -9.076654065082183,
+      7.469313412126596,
+      12.913480981798259
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_m_shoe_R",
+    "label": "Cord_motor_root_m_shoe_R",
+    "volume": 1.0053096491487348,
+    "solids": 1,
+    "bounds": [
+      136.79999999999998,
+      138.4,
+      5.377595226877481,
+      6.881230202241286,
+      5.7064742549332985,
+      7.17178646219738
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_p_shoe_R",
+    "label": "Cord_motor_root_p_shoe_R",
+    "volume": 1.005309649148734,
+    "solids": 1,
+    "bounds": [
+      141.6,
+      143.20000000000002,
+      -9.083953610521103,
+      -8.234874686713317,
+      -2.847447678113165,
+      -1.175808019815122
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_p_screw_R",
+    "label": "Cord_motor_root_p_screw_R",
+    "volume": 29.89730917888322,
+    "solids": 1,
+    "bounds": [
+      140.5,
+      144.3,
+      -14.203173112989788,
+      -8.67664988407167,
+      -5.050315485570943,
+      -0.8963189205907771
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_p_screw_R",
+    "label": "Cord_motor_fold_p_screw_R",
+    "volume": 29.897309178883226,
+    "solids": 1,
+    "bounds": [
+      114.1,
+      117.9,
+      -4.875283468431562,
+      -0.7915900566039087,
+      12.386915435291707,
+      17.80562957834243
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_p_shoe_R",
+    "label": "Cord_motor_fold_p_shoe_R",
+    "volume": 1.0053096491487334,
+    "solids": 1,
+    "bounds": [
+      115.2,
+      116.8,
+      -2.944847888734455,
+      -1.283303265846968,
+      11.927982134106925,
+      12.69158605491727
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_rear_shaft_screw_R",
+    "label": "Cord_rear_shaft_screw_R",
+    "volume": 9.424777960769376,
+    "solids": 1,
+    "bounds": [
+      120.5,
+      122.5,
+      -0.2728764160962587,
+      2.9520266832231616,
+      -4.142760135279563,
+      -0.5457528321925172
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_front_shaft_screw_R",
+    "label": "Cord_front_shaft_screw_R",
+    "volume": 9.424777960769402,
+    "solids": 1,
+    "bounds": [
+      139.0,
+      141.0,
+      -0.2728764160962587,
+      2.9520266832231616,
+      -4.142760135279563,
+      -0.5457528321925172
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_steel_shaft_R",
+    "label": "Cord_root_steel_shaft_R",
+    "volume": 168.3113783777562,
+    "solids": 1,
+    "bounds": [
+      119.6,
+      143.6,
+      -1.5,
+      1.525753079381414,
+      -1.7491099845926006,
+      1.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_rear_coupler_R",
+    "label": "Cord_root_rear_coupler_R",
+    "volume": 244.74946467874582,
+    "solids": 1,
+    "bounds": [
+      117.79999999999916,
+      123.0,
+      -4.5,
+      4.5,
+      -4.5,
+      4.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_extension_R",
+    "label": "Cord_root_extension_R",
+    "volume": 2106.0529660082066,
+    "solids": 1,
+    "bounds": [
+      135.4,
+      144.6,
+      -12.322932399542637,
+      9.963684718064641,
+      -9.32264402111839,
+      10.309983186165788
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_extension_R",
+    "label": "Cord_fold_extension_R",
+    "volume": 2412.8903571791743,
+    "solids": 1,
+    "bounds": [
+      106.79999999999916,
+      118.2,
+      -13.43399321585785,
+      13.219255942171007,
+      -13.219255942171007,
+      15.885265645929543
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_output_R",
+    "label": "Cord_root_output_R",
+    "volume": 809.7602191132689,
+    "solids": 1,
+    "bounds": [
+      58.3,
+      119.0,
+      -3.0,
+      3.0,
+      -3.100868364730212,
+      3.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_output_R",
+    "label": "Cord_fold_output_R",
+    "volume": 928.8015315879286,
+    "solids": 1,
+    "bounds": [
+      61.1,
+      108.00000000000001,
+      -6.15,
+      6.15,
+      -6.15,
+      6.15
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_pin_washer_L",
+    "label": "Cord_root_pin_washer_L",
+    "volume": 15.221016406642494,
+    "solids": 1,
+    "bounds": [
+      -119.5,
+      -112.5,
+      37.02364713186689,
+      40.93074127142695,
+      -36.604489045369434,
+      -30.2787175813198
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_pin_spacer_L",
+    "label": "Cord_root_pin_spacer_L",
+    "volume": 58.216853463672464,
+    "solids": 1,
+    "bounds": [
+      -120.0,
+      -112.0,
+      34.25767255052754,
+      40.74468916954314,
+      -38.47741353766648,
+      -30.092665479435986
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_wheel_L",
+    "label": "Cord_axis_m_wheel_L",
+    "volume": 183.3903558753406,
+    "solids": 1,
+    "bounds": [
+      -117.8,
+      -114.2,
+      -1.7361375435760218,
+      9.548883536672477,
+      -64.88333864802422,
+      -53.59831756777572
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_bearing_L",
+    "label": "Cord_axis_m_bearing_L",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      -117.5,
+      -114.5,
+      0.4063729965482281,
+      7.406372996548228,
+      -62.74082810789997,
+      -55.74082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_pin_L",
+    "label": "Cord_axis_m_pin_L",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      -122.0,
+      -110.0,
+      1.4063729965482281,
+      6.406372996548228,
+      -61.74082810789997,
+      -56.74082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_inner_spacer_minus_L",
+    "label": "Cord_axis_m_inner_spacer_minus_L",
+    "volume": 5.269628977315202,
+    "solids": 1,
+    "bounds": [
+      -114.5,
+      -113.45,
+      1.9063729965482281,
+      5.906372996548228,
+      -61.24082810789997,
+      -57.24082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_inner_spacer_plus_L",
+    "label": "Cord_axis_m_inner_spacer_plus_L",
+    "volume": 5.269628977315203,
+    "solids": 1,
+    "bounds": [
+      -118.55,
+      -117.5,
+      1.9063729965482281,
+      5.906372996548228,
+      -61.24082810789997,
+      -57.24082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_m_retainer_L",
+    "label": "Cord_axis_m_retainer_L",
+    "volume": 7.630143157406203,
+    "solids": 1,
+    "bounds": [
+      -121.62,
+      -121.12,
+      1.5063729965482282,
+      6.3063729965482285,
+      -61.64082810789997,
+      -56.84082810789997
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_moving_L",
+    "label": "Cord_fold_m_moving_L",
+    "volume": 8.02196082033284,
+    "solids": 1,
+    "bounds": [
+      -116.25,
+      -115.75,
+      1.087034181569602,
+      34.93964253194752,
+      -76.66624429277715,
+      -53.758500722931934
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_incoming_L",
+    "label": "Cord_fold_m_incoming_L",
+    "volume": 14.374043062930728,
+    "solids": 1,
+    "bounds": [
+      -116.25,
+      -115.75,
+      -13.682565612924039,
+      1.5497130393532623,
+      -60.20911228241832,
+      0.2245711943846006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_wheel_L",
+    "label": "Cord_fold_m_fixed_wheel_L",
+    "volume": 183.3903558753406,
+    "solids": 1,
+    "bounds": [
+      -117.8,
+      -114.2,
+      -13.643472064140035,
+      -2.3584509838915357,
+      -60.17001873363431,
+      -48.88499765338581
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_bearing_L",
+    "label": "Cord_fold_m_fixed_bearing_L",
+    "volume": 94.24777960769383,
+    "solids": 1,
+    "bounds": [
+      -117.5,
+      -114.5,
+      -11.500961524015786,
+      -4.500961524015786,
+      -58.02750819351006,
+      -51.02750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_pin_L",
+    "label": "Cord_fold_m_fixed_pin_L",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      -122.0,
+      -110.0,
+      -10.500961524015786,
+      -5.500961524015786,
+      -57.02750819351006,
+      -52.02750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_inner_spacer_minus_L",
+    "label": "Cord_fold_m_fixed_inner_spacer_minus_L",
+    "volume": 5.269628977315199,
+    "solids": 1,
+    "bounds": [
+      -114.5,
+      -113.45,
+      -10.000961524015786,
+      -6.000961524015786,
+      -56.52750819351006,
+      -52.52750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_inner_spacer_plus_L",
+    "label": "Cord_fold_m_fixed_inner_spacer_plus_L",
+    "volume": 5.2696289773152,
+    "solids": 1,
+    "bounds": [
+      -118.55,
+      -117.5,
+      -10.000961524015786,
+      -6.000961524015786,
+      -56.52750819351006,
+      -52.52750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_fixed_retainer_L",
+    "label": "Cord_fold_m_fixed_retainer_L",
+    "volume": 7.630143157406203,
+    "solids": 1,
+    "bounds": [
+      -121.62,
+      -121.12,
+      -10.400961524015786,
+      -5.600961524015785,
+      -56.92750819351006,
+      -52.12750819351006
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_incoming_L",
+    "label": "Cord_root_m_incoming_L",
+    "volume": 11.142311005034937,
+    "solids": 1,
+    "bounds": [
+      -138.28255905153506,
+      -116.0,
+      -5.963939255448668,
+      17.18538810750138,
+      -35.939489134887225,
+      -5.903139755040216
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_wheel_L",
+    "label": "Cord_root_m_first_wheel_L",
+    "volume": 183.39035587534048,
+    "solids": 1,
+    "bounds": [
+      -139.39999999999998,
+      -135.79999999999998,
+      -2.6656769099832474,
+      8.619344170265252,
+      -26.976484889468104,
+      -15.691463809219606
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_bearing_L",
+    "label": "Cord_root_m_first_bearing_L",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      -139.1,
+      -136.1,
+      -0.5231663698589974,
+      6.4768336301410026,
+      -24.833974349343855,
+      -17.833974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_pin_L",
+    "label": "Cord_root_m_first_pin_L",
+    "volume": 95.10339236689899,
+    "solids": 1,
+    "bounds": [
+      -143.6,
+      -131.6,
+      0.47683363014100255,
+      5.4768336301410026,
+      -23.833974349343855,
+      -18.833974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_inner_spacer_minus_L",
+    "label": "Cord_root_m_first_inner_spacer_minus_L",
+    "volume": 5.269628977315138,
+    "solids": 1,
+    "bounds": [
+      -136.1,
+      -135.04999999999998,
+      0.9768336301410026,
+      4.9768336301410026,
+      -23.333974349343855,
+      -19.333974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_inner_spacer_plus_L",
+    "label": "Cord_root_m_first_inner_spacer_plus_L",
+    "volume": 5.269628977315135,
+    "solids": 1,
+    "bounds": [
+      -140.15,
+      -139.1,
+      0.9768336301410026,
+      4.9768336301410026,
+      -23.333974349343855,
+      -19.333974349343855
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_first_retainer_L",
+    "label": "Cord_root_m_first_retainer_L",
+    "volume": 7.630143157406207,
+    "solids": 1,
+    "bounds": [
+      -143.22,
+      -142.72,
+      0.5768336301410026,
+      5.376833630141002,
+      -23.733974349343853,
+      -18.933974349343856
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_wheel_L",
+    "label": "Cord_root_m_turn_wheel_L",
+    "volume": 183.39035587534076,
+    "solids": 1,
+    "bounds": [
+      -138.24251054012424,
+      -126.95748945987575,
+      9.959268044501599,
+      18.542471678074826,
+      -36.65410293920512,
+      -25.31732819775146
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_bearing_L",
+    "label": "Cord_root_m_turn_bearing_L",
+    "volume": 94.24777960769379,
+    "solids": 1,
+    "bounds": [
+      -136.1,
+      -129.1,
+      11.212018863852604,
+      17.28972085872382,
+      -34.76877497344915,
+      -27.20265616350743
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_pin_L",
+    "label": "Cord_root_m_turn_pin_L",
+    "volume": 95.1033923668991,
+    "solids": 1,
+    "bounds": [
+      -135.1,
+      -130.1,
+      7.801063662649371,
+      20.20453712157022,
+      -36.13315705393044,
+      -26.7065172251506
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_inner_spacer_minus_L",
+    "label": "Cord_root_m_turn_inner_spacer_minus_L",
+    "volume": 5.269628977315159,
+    "solids": 1,
+    "bounds": [
+      -134.6,
+      -130.6,
+      11.044571972157172,
+      13.940783024815191,
+      -33.987356145537134,
+      -29.993437691764623
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_inner_spacer_plus_L",
+    "label": "Cord_root_m_turn_inner_spacer_plus_L",
+    "volume": 5.269628977315161,
+    "solids": 1,
+    "bounds": [
+      -134.6,
+      -130.6,
+      14.560956697761233,
+      17.457167750419252,
+      -31.977993445191956,
+      -27.984074991419444
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_turn_retainer_L",
+    "label": "Cord_root_m_turn_retainer_L",
+    "volume": 7.630143157406195,
+    "solids": 1,
+    "bounds": [
+      -135.0,
+      -130.2,
+      17.50554129690904,
+      20.321129772084074,
+      -30.529267745189998,
+      -26.11363119381418
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_contact_L",
+    "label": "Cord_root_m_contact_L",
+    "volume": 11.596785171279953,
+    "solids": 1,
+    "bounds": [
+      -126.4450847328216,
+      -105.5549152671784,
+      16.097877892002806,
+      26.692663255250437,
+      -52.5772206434481,
+      -34.3996129866929
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_m_contact_L",
+    "label": "Cord_motor_root_m_contact_L",
+    "volume": 10.363084621143896,
+    "solids": 1,
+    "bounds": [
+      -137.85,
+      -137.35,
+      -9.36269253252921,
+      9.36269253252921,
+      -9.36269253252921,
+      9.36269253252921
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_wheel_L",
+    "label": "Cord_axis_p_wheel_L",
+    "volume": 183.3903558753404,
+    "solids": 1,
+    "bounds": [
+      -117.8,
+      -114.2,
+      43.412505846895854,
+      54.69752692714435,
+      -39.084113853468864,
+      -27.799092773220366
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_bearing_L",
+    "label": "Cord_axis_p_bearing_L",
+    "volume": 94.2477796076938,
+    "solids": 1,
+    "bounds": [
+      -117.5,
+      -114.5,
+      45.5550163870201,
+      52.5550163870201,
+      -36.941603313344615,
+      -29.941603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_pin_L",
+    "label": "Cord_axis_p_pin_L",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      -122.0,
+      -110.0,
+      46.5550163870201,
+      51.5550163870201,
+      -35.941603313344615,
+      -30.941603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_inner_spacer_minus_L",
+    "label": "Cord_axis_p_inner_spacer_minus_L",
+    "volume": 5.269628977315182,
+    "solids": 1,
+    "bounds": [
+      -114.5,
+      -113.45,
+      47.0550163870201,
+      51.0550163870201,
+      -35.441603313344615,
+      -31.441603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_inner_spacer_plus_L",
+    "label": "Cord_axis_p_inner_spacer_plus_L",
+    "volume": 5.2696289773151825,
+    "solids": 1,
+    "bounds": [
+      -118.55,
+      -117.5,
+      47.0550163870201,
+      51.0550163870201,
+      -35.441603313344615,
+      -31.441603313344615
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_axis_p_retainer_L",
+    "label": "Cord_axis_p_retainer_L",
+    "volume": 7.630143157406206,
+    "solids": 1,
+    "bounds": [
+      -121.62,
+      -121.12,
+      46.655016387020105,
+      51.4550163870201,
+      -35.84160331334461,
+      -31.041603313344616
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_moving_L",
+    "label": "Cord_fold_p_moving_L",
+    "volume": 8.021960820332826,
+    "solids": 1,
+    "bounds": [
+      -116.25,
+      -115.75,
+      43.412103955180896,
+      48.46609588283435,
+      -68.82273299076836,
+      -28.507760387132024
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_contact_L",
+    "label": "Cord_fold_contact_L",
+    "volume": 10.363084621143784,
+    "solids": 1,
+    "bounds": [
+      -116.25,
+      -115.75,
+      30.51375349488947,
+      49.23913855994789,
+      -79.14647308051191,
+      -60.42108801545349
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_incoming_L",
+    "label": "Cord_fold_p_incoming_L",
+    "volume": 14.374043062930726,
+    "solids": 1,
+    "bounds": [
+      -116.25,
+      -115.75,
+      5.778802411212192,
+      56.514392602597326,
+      -29.31744838825344,
+      10.666085631986595
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_wheel_L",
+    "label": "Cord_fold_p_fixed_wheel_L",
+    "volume": 183.3903558753404,
+    "solids": 1,
+    "bounds": [
+      -117.8,
+      -114.2,
+      45.3970616003232,
+      56.682082680571696,
+      -26.432570925369603,
+      -15.147549845121105
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_bearing_L",
+    "label": "Cord_fold_p_fixed_bearing_L",
+    "volume": 94.24777960769379,
+    "solids": 1,
+    "bounds": [
+      -117.5,
+      -114.5,
+      47.53957214044745,
+      54.53957214044745,
+      -24.290060385245354,
+      -17.290060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_pin_L",
+    "label": "Cord_fold_p_fixed_pin_L",
+    "volume": 95.10339236689893,
+    "solids": 1,
+    "bounds": [
+      -122.0,
+      -110.0,
+      48.53957214044745,
+      53.53957214044745,
+      -23.290060385245354,
+      -18.290060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_inner_spacer_minus_L",
+    "label": "Cord_fold_p_fixed_inner_spacer_minus_L",
+    "volume": 5.269628977315182,
+    "solids": 1,
+    "bounds": [
+      -114.5,
+      -113.45,
+      49.03957214044745,
+      53.03957214044745,
+      -22.790060385245354,
+      -18.790060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_inner_spacer_plus_L",
+    "label": "Cord_fold_p_fixed_inner_spacer_plus_L",
+    "volume": 5.2696289773151825,
+    "solids": 1,
+    "bounds": [
+      -118.55,
+      -117.5,
+      49.03957214044745,
+      53.03957214044745,
+      -22.790060385245354,
+      -18.790060385245354
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_fixed_retainer_L",
+    "label": "Cord_fold_p_fixed_retainer_L",
+    "volume": 7.630143157406209,
+    "solids": 1,
+    "bounds": [
+      -121.62,
+      -121.12,
+      48.63957214044745,
+      53.439572140447446,
+      -23.190060385245353,
+      -18.390060385245356
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_incoming_L",
+    "label": "Cord_root_p_incoming_L",
+    "volume": 15.776160169079903,
+    "solids": 1,
+    "bounds": [
+      -143.08255905153507,
+      -116.0,
+      7.938608021510714,
+      31.722259001356615,
+      -49.28562657668609,
+      1.9573206854375527
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_wheel_L",
+    "label": "Cord_root_p_first_wheel_L",
+    "volume": 183.3903558753404,
+    "solids": 1,
+    "bounds": [
+      -144.2,
+      -140.6,
+      11.226213364008103,
+      22.5112344442566,
+      -19.038261875758764,
+      -7.753240795510265
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_bearing_L",
+    "label": "Cord_root_p_first_bearing_L",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      -143.9,
+      -140.9,
+      13.368723904132352,
+      20.368723904132352,
+      -16.895751335634515,
+      -9.895751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_pin_L",
+    "label": "Cord_root_p_first_pin_L",
+    "volume": 95.10339236689899,
+    "solids": 1,
+    "bounds": [
+      -148.4,
+      -136.4,
+      14.368723904132352,
+      19.368723904132352,
+      -15.895751335634515,
+      -10.895751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_inner_spacer_minus_L",
+    "label": "Cord_root_p_first_inner_spacer_minus_L",
+    "volume": 5.2696289773151435,
+    "solids": 1,
+    "bounds": [
+      -140.9,
+      -139.85,
+      14.868723904132352,
+      18.868723904132352,
+      -15.395751335634515,
+      -11.395751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_inner_spacer_plus_L",
+    "label": "Cord_root_p_first_inner_spacer_plus_L",
+    "volume": 5.26962897731514,
+    "solids": 1,
+    "bounds": [
+      -144.95000000000002,
+      -143.9,
+      14.868723904132352,
+      18.868723904132352,
+      -15.395751335634515,
+      -11.395751335634515
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_first_retainer_L",
+    "label": "Cord_root_p_first_retainer_L",
+    "volume": 7.63014315740621,
+    "solids": 1,
+    "bounds": [
+      -148.02,
+      -147.52,
+      14.468723904132352,
+      19.26872390413235,
+      -15.795751335634515,
+      -10.995751335634514
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_wheel_L",
+    "label": "Cord_root_p_turn_wheel_L",
+    "volume": 183.3903558753406,
+    "solids": 1,
+    "bounds": [
+      -143.04251054012425,
+      -131.75748945987576,
+      24.496138938356836,
+      33.07934257193006,
+      -50.00024038100395,
+      -38.66346563955029
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_bearing_L",
+    "label": "Cord_root_p_turn_bearing_L",
+    "volume": 94.24777960769387,
+    "solids": 1,
+    "bounds": [
+      -140.9,
+      -133.9,
+      25.748889757707843,
+      31.82659175257906,
+      -48.114912415247986,
+      -40.548793605306265
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_pin_L",
+    "label": "Cord_root_p_turn_pin_L",
+    "volume": 95.10339236689916,
+    "solids": 1,
+    "bounds": [
+      -139.9,
+      -134.9,
+      22.337934556504607,
+      34.74140801542546,
+      -49.47929449572927,
+      -40.05265466694942
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_inner_spacer_minus_L",
+    "label": "Cord_root_p_turn_inner_spacer_minus_L",
+    "volume": 5.269628977315174,
+    "solids": 1,
+    "bounds": [
+      -139.4,
+      -135.4,
+      25.58144286601241,
+      28.477653918670427,
+      -47.333493587335965,
+      -43.33957513356345
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_inner_spacer_plus_L",
+    "label": "Cord_root_p_turn_inner_spacer_plus_L",
+    "volume": 5.2696289773151594,
+    "solids": 1,
+    "bounds": [
+      -139.4,
+      -135.4,
+      29.09782759161647,
+      31.994038644274486,
+      -45.32413088699079,
+      -41.33021243321827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_turn_retainer_L",
+    "label": "Cord_root_p_turn_retainer_L",
+    "volume": 7.6301431574062,
+    "solids": 1,
+    "bounds": [
+      -139.8,
+      -135.0,
+      32.04241219076428,
+      34.85800066593931,
+      -43.875405186988836,
+      -39.45976863561301
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_contact_L",
+    "label": "Cord_root_p_contact_L",
+    "volume": 11.596785171279969,
+    "solids": 1,
+    "bounds": [
+      -126.4450847328216,
+      -105.5549152671784,
+      21.307336744749563,
+      31.902122107997194,
+      -49.6003870133071,
+      -31.4227793565519
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_p_contact_L",
+    "label": "Cord_motor_root_p_contact_L",
+    "volume": 10.363084621143896,
+    "solids": 1,
+    "bounds": [
+      -142.65,
+      -142.15,
+      -9.36269253252921,
+      9.36269253252921,
+      -9.36269253252921,
+      9.36269253252921
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_contact_L",
+    "label": "Cord_motor_fold_contact_L",
+    "volume": 14.804406601633998,
+    "solids": 1,
+    "bounds": [
+      -116.25,
+      -115.75,
+      -13.259304453581827,
+      13.259304453581827,
+      -13.259304453581827,
+      13.259304453581827
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_bearing_L",
+    "label": "Cord_shaft_bearing_L",
+    "volume": 94.24777960769381,
+    "solids": 1,
+    "bounds": [
+      -131.5,
+      -128.5,
+      -3.5,
+      3.5,
+      -3.5,
+      3.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_cap_bolt__1_L",
+    "label": "Cord_shaft_cap_bolt__1_L",
+    "volume": 35.24866957327747,
+    "solids": 1,
+    "bounds": [
+      -135.0,
+      -129.0,
+      -6.675337281684525,
+      -2.875337281684526,
+      -4.628764160962586,
+      -0.8287641609625864
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_cap_bolt_1_L",
+    "label": "Cord_shaft_cap_bolt_1_L",
+    "volume": 35.24866957327747,
+    "solids": 1,
+    "bounds": [
+      -135.0,
+      -129.0,
+      2.875337281684526,
+      6.675337281684525,
+      0.8287641609625864,
+      4.628764160962586
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_shaft_cap_L",
+    "label": "Cord_shaft_cap_L",
+    "volume": 161.2108270189602,
+    "solids": 1,
+    "bounds": [
+      -133.0,
+      -131.5,
+      -6.8,
+      6.8,
+      -6.8,
+      6.8
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_shoe_L",
+    "label": "Cord_fold_m_shoe_L",
+    "volume": 1.0053096491487383,
+    "solids": 1,
+    "bounds": [
+      -116.8,
+      -115.2,
+      40.550408054014525,
+      42.211952676902015,
+      -78.92731033866912,
+      -78.16370641785876
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_m_screw_L",
+    "label": "Cord_fold_m_screw_L",
+    "volume": 29.89730917888319,
+    "solids": 1,
+    "bounds": [
+      -117.9,
+      -114.1,
+      40.058694844771466,
+      44.14238825659911,
+      -84.04135386209427,
+      -78.62263971904353
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_shoe_L",
+    "label": "Cord_root_m_shoe_L",
+    "volume": 1.0053096491487312,
+    "solids": 1,
+    "bounds": [
+      -111.12604478900711,
+      -109.52861329996921,
+      24.582142561439298,
+      26.247252188307954,
+      -51.2625925544656,
+      -49.782234880039915
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_m_screw_L",
+    "label": "Cord_root_m_screw_L",
+    "volume": 29.89730917888332,
+    "solids": 1,
+    "bounds": [
+      -111.00308697968939,
+      -105.75966386949608,
+      24.6026112974843,
+      29.284376638509816,
+      -55.59197122366018,
+      -49.99725318969297
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_shoe_L",
+    "label": "Cord_fold_p_shoe_L",
+    "volume": 1.0053096491487354,
+    "solids": 1,
+    "bounds": [
+      -116.8,
+      -115.2,
+      45.9533220780855,
+      47.36881691030393,
+      -76.30051671138837,
+      -74.75634104086927
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_p_screw_L",
+    "label": "Cord_fold_p_screw_L",
+    "volume": 29.89730917888317,
+    "solids": 1,
+    "bounds": [
+      -117.9,
+      -114.1,
+      46.20567101709099,
+      51.89550200533665,
+      -80.37096974335509,
+      -74.92680217368343
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_shoe_L",
+    "label": "Cord_root_p_shoe_L",
+    "volume": 1.0053096491487314,
+    "solids": 1,
+    "bounds": [
+      -122.47138670003079,
+      -120.87395521099289,
+      21.752747811692046,
+      23.417857438560702,
+      -34.217765119960085,
+      -32.7374074455344
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_p_screw_L",
+    "label": "Cord_root_p_screw_L",
+    "volume": 29.8973091788833,
+    "solids": 1,
+    "bounds": [
+      -126.24033613050392,
+      -120.99691302031061,
+      18.715623361490184,
+      23.3973887025157,
+      -34.00274681030703,
+      -28.408028776339822
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_coupler_screw_L",
+    "label": "Cord_root_coupler_screw_L",
+    "volume": 6.283185307179585,
+    "solids": 1,
+    "bounds": [
+      -119.5,
+      -117.5,
+      0.3721042037676253,
+      3.1008683647302115,
+      -4.403233077916901,
+      -1.6744689169543143
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_coupler_screw_L",
+    "label": "Cord_fold_coupler_screw_L",
+    "volume": 9.424777960769378,
+    "solids": 1,
+    "bounds": [
+      -108.5,
+      -106.5,
+      1.6124515496597098,
+      4.83735464897913,
+      -7.442084075352508,
+      -3.8450767722654624
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_m_screw_L",
+    "label": "Cord_motor_root_m_screw_L",
+    "volume": 29.89730917888322,
+    "solids": 1,
+    "bounds": [
+      -139.5,
+      -135.7,
+      5.577469274747742,
+      11.125336722738338,
+      5.930735518867021,
+      11.551764615048
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_m_shoe_L",
+    "label": "Cord_motor_fold_m_shoe_L",
+    "volume": 1.0053096491487332,
+    "solids": 1,
+    "bounds": [
+      -116.8,
+      -115.2,
+      -10.23979995829512,
+      -8.824305126076695,
+      7.298852279312439,
+      8.84302794983153
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_m_screw_L",
+    "label": "Cord_motor_fold_m_screw_L",
+    "volume": 29.897309178883237,
+    "solids": 1,
+    "bounds": [
+      -117.9,
+      -114.1,
+      -14.766485053327845,
+      -9.076654065082183,
+      7.469313412126596,
+      12.913480981798259
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_m_shoe_L",
+    "label": "Cord_motor_root_m_shoe_L",
+    "volume": 1.0053096491487346,
+    "solids": 1,
+    "bounds": [
+      -138.4,
+      -136.79999999999998,
+      5.377595226877481,
+      6.881230202241286,
+      5.7064742549332985,
+      7.17178646219738
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_p_shoe_L",
+    "label": "Cord_motor_root_p_shoe_L",
+    "volume": 1.0053096491487339,
+    "solids": 1,
+    "bounds": [
+      -143.20000000000002,
+      -141.6,
+      -9.083953610521103,
+      -8.234874686713317,
+      -2.847447678113165,
+      -1.175808019815122
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_root_p_screw_L",
+    "label": "Cord_motor_root_p_screw_L",
+    "volume": 29.897309178883223,
+    "solids": 1,
+    "bounds": [
+      -144.3,
+      -140.5,
+      -14.203173112989788,
+      -8.67664988407167,
+      -5.050315485570943,
+      -0.8963189205907771
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_p_screw_L",
+    "label": "Cord_motor_fold_p_screw_L",
+    "volume": 29.89730917888323,
+    "solids": 1,
+    "bounds": [
+      -117.9,
+      -114.1,
+      -4.875283468431562,
+      -0.7915900566039087,
+      12.386915435291707,
+      17.80562957834243
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_motor_fold_p_shoe_L",
+    "label": "Cord_motor_fold_p_shoe_L",
+    "volume": 1.0053096491487337,
+    "solids": 1,
+    "bounds": [
+      -116.8,
+      -115.2,
+      -2.944847888734455,
+      -1.283303265846968,
+      11.927982134106925,
+      12.69158605491727
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_rear_shaft_screw_L",
+    "label": "Cord_rear_shaft_screw_L",
+    "volume": 9.424777960769376,
+    "solids": 1,
+    "bounds": [
+      -122.5,
+      -120.5,
+      -0.2728764160962587,
+      2.9520266832231616,
+      -4.142760135279563,
+      -0.5457528321925172
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_front_shaft_screw_L",
+    "label": "Cord_front_shaft_screw_L",
+    "volume": 9.424777960769402,
+    "solids": 1,
+    "bounds": [
+      -141.0,
+      -139.0,
+      -0.2728764160962587,
+      2.9520266832231616,
+      -4.142760135279563,
+      -0.5457528321925172
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_steel_shaft_L",
+    "label": "Cord_root_steel_shaft_L",
+    "volume": 168.3113783777562,
+    "solids": 1,
+    "bounds": [
+      -143.6,
+      -119.6,
+      -1.5,
+      1.525753079381414,
+      -1.7491099845926006,
+      1.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_rear_coupler_L",
+    "label": "Cord_root_rear_coupler_L",
+    "volume": 244.74946467874582,
+    "solids": 1,
+    "bounds": [
+      -123.0,
+      -117.79999999999916,
+      -4.5,
+      4.5,
+      -4.5,
+      4.5
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_extension_L",
+    "label": "Cord_root_extension_L",
+    "volume": 2106.0529660082066,
+    "solids": 1,
+    "bounds": [
+      -144.6,
+      -135.4,
+      -12.322932399542637,
+      9.963684718064641,
+      -9.32264402111839,
+      10.309983186165788
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_extension_L",
+    "label": "Cord_fold_extension_L",
+    "volume": 2412.8903571791743,
+    "solids": 1,
+    "bounds": [
+      -118.2,
+      -106.79999999999916,
+      -13.43399321585785,
+      13.219255942171007,
+      -13.219255942171007,
+      15.885265645929543
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_root_output_L",
+    "label": "Cord_root_output_L",
+    "volume": 809.7602191132689,
+    "solids": 1,
+    "bounds": [
+      -119.0,
+      -58.3,
+      -3.0,
+      3.0,
+      -3.100868364730212,
+      3.0
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  },
+  {
+    "name": "Cord_fold_output_L",
+    "label": "Cord_fold_output_L",
+    "volume": 928.8015315879286,
+    "solids": 1,
+    "bounds": [
+      -108.00000000000001,
+      -61.1,
+      -6.15,
+      6.15,
+      -6.15,
+      6.15
+    ],
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+    "parents": [
+      "Pendulum"
+    ]
+  }
+]

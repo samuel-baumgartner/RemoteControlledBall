@@ -1,0 +1,2740 @@
+[
+  {
+    "name": "ShellAssembly",
+    "type": "App::Part",
+    "group": [
+      "ShellInner",
+      "RingBlank",
+      "RingTrim",
+      "RingRim",
+      "RingProfile",
+      "RingHole",
+      "RingGear",
+      "HousingBlankR",
+      "HousingTrimR",
+      "HousingR",
+      "SeatR",
+      "PoleHoleR",
+      "HousingBlankL",
+      "HousingTrimL",
+      "HousingL",
+      "SeatL",
+      "PoleHoleL",
+      "ShellBody",
+      "ShellAll0",
+      "ShellHoles",
+      "Shell",
+      "HalfBoxR",
+      "HalfBoxL",
+      "ShellRight",
+      "ShellLeft",
+      "GJointCollar",
+      "GJointLugs",
+      "GJointBore",
+      "ShellRightJ",
+      "ShellLeftBored",
+      "ShellLeftJ",
+      "ShellOuter",
+      "BearingInnerR",
+      "PoleBearingR",
+      "BearingOuterR",
+      "BearingInnerL",
+      "PoleBearingL",
+      "BearingOuterL",
+      "RingProfileFace",
+      "RingProfileBL",
+      "GPoleAdapterR",
+      "GPoleAdapterL"
+    ],
+    "parents": [],
+    "volume": 408587.508967506,
+    "expr": "[('.Placement', 'placement(vector(0; 0; 0); rotation(vector(1; 0; 0); <<Motion>>.shell_angle))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellOuter",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellBody"
+    ],
+    "volume": 3882419.471214436,
+    "expr": "[('Radius', 'Params.outer_ball_radius')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellInner",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellBody"
+    ],
+    "volume": 3534956.1821347508,
+    "expr": "[('Radius', 'Params.inner_ball_radius')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "RingBlank",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "RingRim"
+    ],
+    "volume": 188495.5592153876,
+    "expr": "[('.Placement.Base.x', 'Params.ring_x'), ('Height', 'Params.ring_x + Params.ring_width - Params.ring_x')]",
+    "placement": "Placement [Pos=(59.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "RingTrim",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "RingRim"
+    ],
+    "volume": 3591364.001828732,
+    "expr": "[('Radius', 'Params.inner_ball_radius + 0.5 mm')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "RingRim",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "RingGear"
+    ],
+    "volume": 96429.61575712654,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "RingHole",
+    "type": "Part::Extrusion",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "RingGear"
+    ],
+    "volume": 68255.99284067166,
+    "expr": "[('LengthFwd', 'Params.ring_width')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "RingGear",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ],
+    "volume": 28173.622916455082,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HousingBlankR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "HousingR"
+    ],
+    "volume": 11309.733552923257,
+    "expr": "[('.Placement.Base.x', 'Params.pole_bearing_x'), ('Height', '105 mm - Params.pole_bearing_x'), ('Radius', 'Params.pole_bearing_od / 2 + Params.housing_wall')]",
+    "placement": "Placement [Pos=(89,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "HousingTrimR",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "HousingR"
+    ],
+    "volume": 3882419.471214436,
+    "expr": "[('Radius', 'Params.outer_ball_radius')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HousingR",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ],
+    "volume": 4936.318291707287,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SeatR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ],
+    "volume": 2759.7634824724896,
+    "expr": "[('.Placement.Base.x', 'Params.pole_bearing_x - 1 mm'), ('Height', 'Params.pole_bearing_x + Params.pole_bearing_width - (Params.pole_bearing_x - 1 mm)'), ('Radius', 'Params.pole_bearing_od / 2 + Params.bearing_seat_fit')]",
+    "placement": "Placement [Pos=(88,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "PoleHoleR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ],
+    "volume": 6809.402076655877,
+    "expr": "[('Radius', 'Params.axle_od / 2 + Params.rotation_gap')]",
+    "placement": "Placement [Pos=(70,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "BearingOuterR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingR"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('.Placement.Base.x', 'Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width'), ('Height', 'Params.bearing_width'), ('Radius', 'Params.bearing_od / 2')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "BearingInnerR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingR"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('.Placement.Base.x', 'Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - 1 mm'), ('Height', 'Params.bearing_width + 2 mm'), ('Radius', 'Params.bearing_bore / 2')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "PoleBearingR",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "ShellAssembly"
+    ],
+    "volume": 1348.9067937779428,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HousingBlankL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "HousingL"
+    ],
+    "volume": 11309.733552923257,
+    "expr": "[('.Placement.Base.x', '-105 mm'), ('Height', '-Params.pole_bearing_x - -105 mm'), ('Radius', 'Params.pole_bearing_od / 2 + Params.housing_wall')]",
+    "placement": "Placement [Pos=(-105,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "HousingTrimL",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "HousingL"
+    ],
+    "volume": 3882419.471214436,
+    "expr": "[('Radius', 'Params.outer_ball_radius')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HousingL",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ],
+    "volume": 4936.318288127268,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SeatL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ],
+    "volume": 2759.7634824724896,
+    "expr": "[('.Placement.Base.x', '-(Params.pole_bearing_x + Params.pole_bearing_width)'), ('Height', '-(Params.pole_bearing_x - 1 mm) - -(Params.pole_bearing_x + Params.pole_bearing_width)'), ('Radius', 'Params.pole_bearing_od / 2 + Params.bearing_seat_fit')]",
+    "placement": "Placement [Pos=(-94,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "PoleHoleL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellHoles"
+    ],
+    "volume": 6809.402076655877,
+    "expr": "[('Radius', 'Params.axle_od / 2 + Params.rotation_gap')]",
+    "placement": "Placement [Pos=(-100,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "BearingOuterL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingL"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('.Placement.Base.x', '-(Params.pole_bearing_x + Params.pole_bearing_width)'), ('Height', 'Params.bearing_width'), ('Radius', 'Params.bearing_od / 2')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "BearingInnerL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "PoleBearingL"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('.Placement.Base.x', '-(Params.pole_bearing_x + Params.pole_bearing_width + 1 mm)'), ('Height', 'Params.bearing_width + 2 mm'), ('Radius', 'Params.bearing_bore / 2')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "PoleBearingL",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "ShellAssembly"
+    ],
+    "volume": 1348.9067937779428,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellBody",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellAll0"
+    ],
+    "volume": 347463.28907968523,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellAll0",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "Shell"
+    ],
+    "volume": 380781.2933703313,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellHoles",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "Shell"
+    ],
+    "volume": 16414.57028759438,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Shell",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellRight",
+      "ShellLeft"
+    ],
+    "volume": 374677.03291764186,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HalfBoxR",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellRight"
+    ],
+    "volume": 3999999.9999999995,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,-100,-100), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HalfBoxL",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellLeft"
+    ],
+    "volume": 3999999.9999999995,
+    "expr": "[]",
+    "placement": "Placement [Pos=(-100,-100,-100), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellRight",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellRightJ"
+    ],
+    "volume": 200532.33004892472,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellLeft",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftBored"
+    ],
+    "volume": 174144.70247241223,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Pendulum",
+    "type": "App::Part",
+    "group": [
+      "PocketR",
+      "SpineFlareR",
+      "SpineFlareL",
+      "HolderCylL",
+      "GSledChannel",
+      "ConnSlitR",
+      "PendulumBallSpace",
+      "HousingSweepL",
+      "GMainLatchCuts",
+      "MainSlot",
+      "MainHolderBox",
+      "GMainLatchHooks",
+      "PocketL",
+      "PendulumSolids",
+      "GBayonetSlotsL",
+      "GSledBlock",
+      "GWebSled",
+      "RingSweepOuter",
+      "GWebMain",
+      "HolderCylR",
+      "HousingSweepR",
+      "ConnSlitL",
+      "RingSweepInner",
+      "RingSweep",
+      "GJointSweep",
+      "GBayonetSlotsR",
+      "MainBossHole",
+      "MainUSlot",
+      "MainGearPass",
+      "GPinionPass",
+      "Spine",
+      "CapKeepR",
+      "CapBoreR",
+      "CapR",
+      "GSideExtR",
+      "GExtPocketR",
+      "AxleR",
+      "GCapLugsR",
+      "CapDiscTrimR",
+      "CapFlareR",
+      "CapBodyR",
+      "CapDiscCutR",
+      "CapTrimR",
+      "CapRecessR",
+      "CapHolesR",
+      "CapDiscR",
+      "CapKeepL",
+      "CapBodyL",
+      "CapL",
+      "GSideExtL",
+      "GExtPocketL",
+      "GCapLugsL",
+      "AxleL",
+      "CapFlareL",
+      "CapRecessL",
+      "CapHolesL",
+      "CapDiscCutL",
+      "CapDiscTrimL",
+      "CapTrimL",
+      "CapBoreL",
+      "CapDiscL",
+      "SideMotorR",
+      "SideMotorRConn",
+      "SideMotorRBoss",
+      "SideMotorRShaft",
+      "SideMotorRShaftFlat",
+      "SideMotorRShaftD",
+      "SideMotorRBody",
+      "GArmR",
+      "SideMotorLConn",
+      "SideMotorLBoss",
+      "SideMotorLShaft",
+      "SideMotorLShaftFlat",
+      "SideMotorLShaftD",
+      "SideMotorL",
+      "SideMotorLBody",
+      "GArmL",
+      "MainMotorShaft",
+      "MainMotorShaftFlat",
+      "MainMotorShaftD",
+      "MainMotorConn",
+      "MainMotorBoss",
+      "MainMotor",
+      "MainMotorBody",
+      "PinionTeeth",
+      "GearSleeve",
+      "MainGear",
+      "GMainBore",
+      "MainGearBody",
+      "PinionProfile",
+      "WSMotorBoss",
+      "WSMotorShaft",
+      "WSMotorShaftFlat",
+      "WSMotorShaftD",
+      "WSMotorConn",
+      "WSMotor",
+      "WSMotorBody",
+      "WSGearPrint",
+      "GCaseCavity",
+      "Travel1",
+      "BatteryCase",
+      "CaseCut",
+      "Travel0",
+      "GCaseOuter",
+      "GRack",
+      "Battery",
+      "GBoard_steck",
+      "GBoard_stepdown",
+      "GFree_cnc",
+      "GFree_steck",
+      "GFree_stepdown",
+      "GSwitchA",
+      "GSwitchB",
+      "GSwitchHolderA",
+      "GSwitchHolderB",
+      "GStriker",
+      "GElectronicsTrays",
+      "GEndstopCuts",
+      "GCableRibs",
+      "PinionProfileFace",
+      "PinionProfileBL",
+      "WSGearProfileFace",
+      "WSGearProfile",
+      "WSGearBody",
+      "WSGearTeeth",
+      "GWSHub",
+      "GWSBore",
+      "WSGearProfileBL",
+      "GCapMounts",
+      "GBoardMountReliefs",
+      "GXT60TailClearance",
+      "GCapTabsR",
+      "GCapClearanceR",
+      "GCapTabsL",
+      "GCapClearanceL",
+      "GArmLidR",
+      "GCoinRetainerL",
+      "SideMotorLBodyChamfer",
+      "GArmGearL",
+      "GCoins",
+      "GArmPinionR",
+      "GArmGearR",
+      "GOutputSpacerL",
+      "GArmLidL",
+      "GOutputSpacerR",
+      "GArmPinionL",
+      "GArmPlateR",
+      "GArmSaddle",
+      "GArmDriveCut",
+      "CncEdgeRelief",
+      "GArmSweep",
+      "GCoinRetainerR",
+      "GXT60",
+      "SideMotorRBodyChamfer",
+      "GSwitchKeeperA",
+      "GSwitchKeeperB",
+      "GMainForkSlots",
+      "GLidSlots",
+      "GLidCounterfaces",
+      "GPCBBridges",
+      "GSwitchPocketClearance",
+      "PendulumFrame",
+      "GIntegralCaseBody",
+      "GPracticalFrameSource"
+    ],
+    "parents": [],
+    "volume": 792648.9868803853,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.chassis_angle))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Spine",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 12626.689193308099,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall)'), ('Height', 'Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall - -(Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall)'), ('Radius', 'Params.spine_radius')]",
+    "placement": "Placement [Pos=(-31.4,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "SpineFlareR",
+    "type": "Part::Cone",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 3753.156023488607,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall - 8 mm'), ('Height', 'Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall - (Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall - 8 mm)'), ('Radius1', 'Params.spine_radius'), ('Radius2', 'Params.spine_radius + 8 mm')]",
+    "placement": "Placement [Pos=(23.4,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "SpineFlareL",
+    "type": "Part::Cone",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 3753.1560234886065,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall)'), ('Height', '-(Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall - 8 mm) - -(Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall)'), ('Radius1', 'Params.spine_radius + 8 mm'), ('Radius2', 'Params.spine_radius')]",
+    "placement": "Placement [Pos=(-31.4,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "HolderCylR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 145227.7976792354,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall'), ('Height', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance - (Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall)'), ('Radius', 'Params.side_holder_radius')]",
+    "placement": "Placement [Pos=(31.4,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "PocketR",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 130301.028,
+    "expr": "[('.Placement.Base.x', 'Params.arm_motor_x - Params.motor_clearance'), ('.Placement.Base.y', 'Params.arm_axis_y - 21.15 mm - Params.motor_clearance'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm - Params.motor_clearance'), ('Height', '21.15 mm + Params.motor_clearance - (-21.15 mm - Params.motor_clearance)'), ('Length', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + 2 mm - (Params.arm_motor_x - Params.motor_clearance)'), ('Width', '21.15 mm + Params.motor_clearance - (-21.15 mm - Params.motor_clearance)')]",
+    "placement": "Placement [Pos=(5.7,-45.5387,-48.2032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ConnSlitR",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 11894.399999999998,
+    "expr": "[('.Placement.Base.x', 'Params.arm_motor_x - Params.motor_clearance'), ('.Placement.Base.y', 'Params.arm_axis_y - 8.1 mm - Params.motor_clearance'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm - 8 mm - Params.motor_clearance'), ('Height', '10 mm'), ('Length', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + 2 mm - (Params.arm_motor_x - Params.motor_clearance)'), ('Width', '8.1 mm + Params.motor_clearance - (-8.1 mm - Params.motor_clearance)')]",
+    "placement": "Placement [Pos=(5.7,-32.4887,-56.2032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HousingSweepR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 25735.92701820758,
+    "expr": "[('.Placement.Base.x', 'Params.pole_bearing_x - Params.rotation_gap'), ('Height', '120 mm - (Params.pole_bearing_x - Params.rotation_gap)'), ('Radius', 'Params.pole_bearing_od / 2 + Params.housing_wall + Params.rotation_gap')]",
+    "placement": "Placement [Pos=(88,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapDiscR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimR"
+    ],
+    "volume": 13478.217882063609,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance'), ('.Placement.Base.y', '0 mm'), ('.Placement.Base.z', '0 mm'), ('Height', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance)'), ('Radius', 'Params.side_holder_radius')]",
+    "placement": "Placement [Pos=(74.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapTrimR",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimR"
+    ],
+    "volume": 3423918.684188722,
+    "expr": "[('Radius', 'Params.inner_ball_radius - Params.rotation_gap')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapKeepR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscCutR"
+    ],
+    "volume": 25735.92701820758,
+    "expr": "[('.Placement.Base.x', 'Params.pole_bearing_x - Params.rotation_gap'), ('Height', '120 mm - (Params.pole_bearing_x - Params.rotation_gap)'), ('Radius', 'Params.pole_bearing_od / 2 + Params.housing_wall + Params.rotation_gap')]",
+    "placement": "Placement [Pos=(88,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapDiscTrimR",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscCutR"
+    ],
+    "volume": 13478.217882063609,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapDiscCutR",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ],
+    "volume": 13478.217882063609,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapFlareR",
+    "type": "Part::Cone",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ],
+    "volume": 2215.608218944202,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness'), ('Height', 'Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - Params.rotation_gap - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness)'), ('Radius1', 'Params.axle_od / 2 + 4 mm'), ('Radius2', 'Params.axle_od / 2 + Params.axle_shoulder')]",
+    "placement": "Placement [Pos=(78.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "AxleR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ],
+    "volume": 1307.7468469190064,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness - 0.5 mm'), ('Height', 'Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - Params.rotation_gap - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness - 0.5 mm)'), ('Radius', 'Params.axle_od / 2 - Params.bearing_shaft_fit')]",
+    "placement": "Placement [Pos=(78,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapRecessR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ],
+    "volume": 1404.0248807790829,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance - 1 mm'), ('Height', 'Params.side_stepper_position + Params.motor_length + 2.5 mm + Params.motor_clearance - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance - 1 mm)'), ('Radius', '11 mm + Params.motor_clearance')]",
+    "placement": "Placement [Pos=(73.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapBoreR",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ],
+    "volume": 3468.71098864483,
+    "expr": "[('.Placement.Base.x', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance - 1 mm'), ('Height', '110 mm - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance - 1 mm)'), ('Radius', 'Params.ext_od / 2 + Params.ext_fit')]",
+    "placement": "Placement [Pos=(73.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapBodyR",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapR"
+    ],
+    "volume": 16929.493274118013,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapHolesR",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapR"
+    ],
+    "volume": 254287.19404775565,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapR",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 7994.66553723283,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HolderCylL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 145227.7976792354,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance)'), ('Height', '-(Params.side_stepper_position - Params.motor_clearance - Params.motor_back_wall) - -(Params.side_stepper_position + Params.motor_length + Params.motor_clearance)'), ('Radius', 'Params.side_holder_radius')]",
+    "placement": "Placement [Pos=(-74.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "PocketL",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 130301.028,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance + 2 mm)'), ('.Placement.Base.y', 'Params.arm_axis_y - 21.15 mm - Params.motor_clearance'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm - Params.motor_clearance'), ('Height', '21.15 mm + Params.motor_clearance - (-21.15 mm - Params.motor_clearance)'), ('Length', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + 2 mm - (Params.arm_motor_x - Params.motor_clearance)'), ('Width', '21.15 mm + Params.motor_clearance - (-21.15 mm - Params.motor_clearance)')]",
+    "placement": "Placement [Pos=(-76.5,-45.5387,-48.2032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ConnSlitL",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 11894.399999999998,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance + 2 mm)'), ('.Placement.Base.y', 'Params.arm_axis_y - 8.1 mm - Params.motor_clearance'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm - 8 mm - Params.motor_clearance'), ('Height', '10 mm'), ('Length', 'Params.side_stepper_position + Params.motor_length + Params.motor_clearance + 2 mm - Params.arm_motor_x + Params.motor_clearance'), ('Width', '8.1 mm + Params.motor_clearance - (-8.1 mm - Params.motor_clearance)')]",
+    "placement": "Placement [Pos=(-76.5,-32.4887,-56.2032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "HousingSweepL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 25735.92701820758,
+    "expr": "[('Height', '-(Params.pole_bearing_x - Params.rotation_gap) - -120 mm'), ('Radius', 'Params.pole_bearing_od / 2 + Params.housing_wall + Params.rotation_gap')]",
+    "placement": "Placement [Pos=(-120,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapDiscL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimL"
+    ],
+    "volume": 13478.217882063609,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness)'), ('.Placement.Base.y', '0 mm'), ('.Placement.Base.z', '0 mm'), ('Height', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance) - -(Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness)'), ('Radius', 'Params.side_holder_radius')]",
+    "placement": "Placement [Pos=(-78.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapTrimL",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscTrimL"
+    ],
+    "volume": 3423918.684188722,
+    "expr": "[('Radius', 'Params.inner_ball_radius - Params.rotation_gap')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapKeepL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscCutL"
+    ],
+    "volume": 25735.92701820758,
+    "expr": "[('Height', '-(Params.pole_bearing_x - Params.rotation_gap) - -120 mm'), ('Radius', 'Params.pole_bearing_od / 2 + Params.housing_wall + Params.rotation_gap')]",
+    "placement": "Placement [Pos=(-120,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapDiscTrimL",
+    "type": "Part::MultiCommon",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapDiscCutL"
+    ],
+    "volume": 13478.217882063609,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapDiscCutL",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ],
+    "volume": 13478.217882063609,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapFlareL",
+    "type": "Part::Cone",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ],
+    "volume": 2215.608218944202,
+    "expr": "[('.Placement.Base.x', '-(Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - Params.rotation_gap)'), ('Height', 'Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - Params.rotation_gap - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness)'), ('Radius1', 'Params.axle_od / 2 + Params.axle_shoulder'), ('Radius2', 'Params.axle_od / 2 + 4 mm')]",
+    "placement": "Placement [Pos=(-85.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "AxleL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ],
+    "volume": 1307.7468469190064,
+    "expr": "[('.Placement.Base.x', '-(Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - Params.rotation_gap)'), ('Height', 'Params.pole_bearing_x + Params.pole_bearing_width - Params.bearing_width - Params.rotation_gap - (Params.side_stepper_position + Params.motor_length + Params.motor_clearance + Params.side_cap_thickness - 0.5 mm)'), ('Radius', 'Params.axle_od / 2 - Params.bearing_shaft_fit')]",
+    "placement": "Placement [Pos=(-85.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapRecessL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ],
+    "volume": 1404.0248807790829,
+    "expr": "[('.Placement.Base.x', '-(Params.side_stepper_position + Params.motor_length + 2.5 mm + Params.motor_clearance)'), ('Height', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance - 1 mm) - -(Params.side_stepper_position + Params.motor_length + 2.5 mm + Params.motor_clearance)'), ('Radius', '11 mm + Params.motor_clearance')]",
+    "placement": "Placement [Pos=(-77,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapBoreL",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ],
+    "volume": 3468.71098864483,
+    "expr": "[('Height', '-(Params.side_stepper_position + Params.motor_length + Params.motor_clearance - 1 mm) - -110 mm'), ('Radius', 'Params.ext_od / 2 + Params.ext_fit')]",
+    "placement": "Placement [Pos=(-110,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "CapBodyL",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapL"
+    ],
+    "volume": 16929.49327384817,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapHolesL",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapL"
+    ],
+    "volume": 254296.8627290976,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CapL",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 7994.665536963366,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainHolderBox",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 129006.70100000004,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(Params.main_motor_front_x - Params.motor_length - Params.motor_clearance - Params.motor_back_wall; -Params.main_motor_radius - 21.15 mm - Params.motor_clearance - Params.motor_wall; -21.15 mm - Params.motor_clearance - Params.motor_wall); rotation(vector(0; 0; 1); 0))'), ('Height', '21.15 mm + Params.motor_clearance + Params.motor_wall - (-21.15 mm - Params.motor_clearance - Params.motor_wall)'), ('Length', 'Params.main_motor_front_x + Params.motor_clearance + Params.motor_front_wall - (Params.main_motor_front_x - Params.motor_length - Params.motor_clearance - Params.motor_back_wall)'), ('Width', '-Params.main_motor_radius + 21.15 mm + Params.motor_clearance + Params.motor_wall - (-Params.main_motor_radius - 21.15 mm - Params.motor_clearance - Params.motor_wall)')]",
+    "placement": "Placement [Pos=(-23.2479,-67.9054,22.4514), Yaw-Pitch-Roll=(0,-0,-40)]"
+  },
+  {
+    "name": "MainSlot",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 226132.12050000008,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(Params.main_motor_front_x - Params.motor_length - Params.motor_clearance; -150 mm; -21.15 mm - Params.motor_clearance); rotation(vector(0; 0; 1); 0))'), ('Height', '2 * (21.15 mm + Params.motor_clearance)'), ('Length', 'Params.main_motor_front_x + Params.motor_clearance - (Params.main_motor_front_x - Params.motor_length - Params.motor_clearance)'), ('Width', '-Params.main_motor_radius + 21.15 mm + Params.motor_clearance + 150 mm')]",
+    "placement": "Placement [Pos=(-20.2479,-128.694,79.9865), Yaw-Pitch-Roll=(0,-0,-40)]"
+  },
+  {
+    "name": "MainUSlot",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 13175.80000000001,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(Params.main_motor_front_x - 1 mm; -150 mm; -(11 mm + Params.motor_clearance)); rotation(vector(0; 0; 1); 0))'), ('Height', '2 * (11 mm + Params.motor_clearance)'), ('Length', 'Params.main_motor_front_x + Params.motor_clearance + Params.motor_front_wall + 1 mm - (Params.main_motor_front_x - 1 mm)'), ('Width', '-Params.main_motor_radius + 150 mm')]",
+    "placement": "Placement [Pos=(18.5521,-122.17,87.7618), Yaw-Pitch-Roll=(0,-0,-40)]"
+  },
+  {
+    "name": "MainBossHole",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 2126.0948194654693,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(Params.main_motor_front_x - 1 mm; -Params.main_motor_radius; 0 mm); rotation(vector(0; 1; 0); 90))'), ('Height', 'Params.main_motor_front_x + Params.motor_clearance + Params.motor_front_wall + 1 mm - (Params.main_motor_front_x - 1 mm)'), ('Radius', '11 mm + Params.motor_clearance')]",
+    "placement": "Placement [Pos=(18.5521,-30.6418,25.7115), Yaw-Pitch-Roll=(-90,50,-90)]"
+  },
+  {
+    "name": "MainGearPass",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 11946.793438000455,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(Params.main_motor_front_x; -Params.main_motor_radius; 0 mm); rotation(vector(0; 1; 0); 90))'), ('Height', 'Params.ring_x + Params.ring_width + 1 mm - Params.main_motor_front_x'), ('Radius', 'Params.gear_sleeve_radius + 1 mm')]",
+    "placement": "Placement [Pos=(19.5521,-30.6418,25.7115), Yaw-Pitch-Roll=(-90,50,-90)]"
+  },
+  {
+    "name": "RingSweepOuter",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "RingSweep"
+    ],
+    "volume": 251327.41228718346,
+    "expr": "[('.Placement.Base.x', 'Params.ring_x - Params.rotation_gap'), ('Height', 'Params.ring_x + Params.ring_width + Params.rotation_gap - (Params.ring_x - Params.rotation_gap)')]",
+    "placement": "Placement [Pos=(58.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "RingSweepInner",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "RingSweep"
+    ],
+    "volume": 102070.3453151324,
+    "expr": "[('.Placement.Base.x', 'Params.ring_x - 2 mm'), ('Height', 'Params.ring_x + Params.ring_width + 2 mm - (Params.ring_x - 2 mm)'), ('Radius', 'Params.ring_pitch_radius - Params.module_size - Params.rotation_gap')]",
+    "placement": "Placement [Pos=(57.5,0,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "RingSweep",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 169671.13603507754,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "PendulumBallSpace",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 3423918.684188722,
+    "expr": "[('Radius', 'Params.inner_ball_radius - Params.rotation_gap')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "PendulumSolids",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 819908.825121068,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorRBody",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorRBodyChamfer",
+      "SideMotorRBodyChamfer"
+    ],
+    "volume": 70676.95499999999,
+    "expr": "[('.Placement.Base.x', 'Params.arm_motor_x'), ('.Placement.Base.y', 'Params.arm_axis_y - 21.15 mm'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm'), ('Length', 'Params.side_stepper_position + Params.motor_length - Params.side_stepper_position')]",
+    "placement": "Placement [Pos=(6,-45.2387,-47.9032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorRBoss",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ],
+    "volume": 950.3317777109125,
+    "expr": "[('.Placement.Base.x', 'Params.arm_motor_x + Params.motor_length'), ('.Placement.Base.y', 'Params.arm_axis_y'), ('.Placement.Base.z', 'Params.arm_axis_z'), ('Height', 'Params.side_stepper_position + Params.motor_length + 2.5 mm - (Params.side_stepper_position + Params.motor_length)')]",
+    "placement": "Placement [Pos=(45.5,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "SideMotorRShaft",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorRShaftD",
+      "SideMotorRShaftFlat"
+    ],
+    "volume": 461.4214209960008,
+    "expr": "[('.Placement.Base.x', 'Params.arm_motor_x + Params.motor_length'), ('.Placement.Base.y', 'Params.arm_axis_y'), ('.Placement.Base.z', 'Params.arm_axis_z'), ('Height', 'Params.motor_shaft_length')]",
+    "placement": "Placement [Pos=(45.5,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "SideMotorRConn",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ],
+    "volume": 1218.2399999999998,
+    "expr": "[('.Placement.Base.x', 'Params.arm_motor_x'), ('.Placement.Base.y', 'Params.arm_axis_y - 8.1 mm'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm - 8 mm'), ('Length', 'Params.side_stepper_position + 9.4 mm - Params.side_stepper_position')]",
+    "placement": "Placement [Pos=(6,-32.1887,-55.9032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorR",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 71639.71693875533,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorLBody",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorLBodyChamfer",
+      "SideMotorLBodyChamfer"
+    ],
+    "volume": 70676.95499999999,
+    "expr": "[('.Placement.Base.x', '-(Params.arm_motor_x + Params.motor_length)'), ('.Placement.Base.y', 'Params.arm_axis_y - 21.15 mm'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm'), ('Length', '-Params.side_stepper_position - -(Params.side_stepper_position + Params.motor_length)')]",
+    "placement": "Placement [Pos=(-45.5,-45.2387,-47.9032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorLBoss",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ],
+    "volume": 950.3317777109125,
+    "expr": "[('.Placement.Base.x', '-(Params.arm_motor_x + Params.motor_length + 2.5 mm)'), ('.Placement.Base.y', 'Params.arm_axis_y'), ('.Placement.Base.z', 'Params.arm_axis_z'), ('Height', '-(Params.side_stepper_position + Params.motor_length) - -(Params.side_stepper_position + Params.motor_length + 2.5 mm)')]",
+    "placement": "Placement [Pos=(-48,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "SideMotorLShaft",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorLShaftD",
+      "SideMotorLShaftFlat"
+    ],
+    "volume": 461.4214209960008,
+    "expr": "[('.Placement.Base.x', '-(Params.arm_motor_x + Params.motor_length + Params.motor_shaft_length)'), ('.Placement.Base.y', 'Params.arm_axis_y'), ('.Placement.Base.z', 'Params.arm_axis_z'), ('Height', 'Params.motor_shaft_length')]",
+    "placement": "Placement [Pos=(-69,-24.0887,-26.7532), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "SideMotorLConn",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ],
+    "volume": 1218.2399999999998,
+    "expr": "[('.Placement.Base.x', '-(Params.arm_motor_x + 9.4 mm)'), ('.Placement.Base.y', 'Params.arm_axis_y - 8.1 mm'), ('.Placement.Base.z', 'Params.arm_axis_z - 21.15 mm - 8 mm'), ('Length', '-Params.side_stepper_position - -(Params.side_stepper_position + 9.4 mm)')]",
+    "placement": "Placement [Pos=(-15.4,-32.1887,-55.9032), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorL",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 71639.71693875531,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainMotorBody",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ],
+    "volume": 70676.955,
+    "expr": "[('.Placement.Base.x', 'Params.main_motor_front_x - Params.motor_length'), ('.Placement.Base.y', '-Params.main_motor_radius - 21.15 mm'), ('Length', 'Params.main_motor_front_x - (Params.main_motor_front_x - Params.motor_length)'), ('Width', '-Params.main_motor_radius + 21.15 mm - (-Params.main_motor_radius - 21.15 mm)')]",
+    "placement": "Placement [Pos=(-19.9479,-61.15,-21.15), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainMotorBoss",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ],
+    "volume": 950.3317777109124,
+    "expr": "[('.Placement.Base.x', 'Params.main_motor_front_x'), ('.Placement.Base.y', '-Params.main_motor_radius'), ('Height', 'Params.main_motor_front_x + 2.5 mm - Params.main_motor_front_x')]",
+    "placement": "Placement [Pos=(19.5521,-40,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "MainMotorShaft",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainMotorShaftD",
+      "MainMotorShaftFlat"
+    ],
+    "volume": 461.4214209960008,
+    "expr": "[('.Placement.Base.x', 'Params.main_motor_front_x'), ('.Placement.Base.y', '-Params.main_motor_radius'), ('Height', 'Params.motor_shaft_length')]",
+    "placement": "Placement [Pos=(19.5521,-40,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "MainMotorConn",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ],
+    "volume": 1218.2400000000002,
+    "expr": "[('.Placement.Base.x', 'Params.main_motor_front_x - Params.motor_length'), ('.Placement.Base.y', '-Params.main_motor_radius - 8.1 mm'), ('Length', 'Params.main_motor_front_x - Params.motor_length + 9.4 mm - (Params.main_motor_front_x - Params.motor_length)'), ('Width', '-Params.main_motor_radius + 8.1 mm - (-Params.main_motor_radius - 8.1 mm)')]",
+    "placement": "Placement [Pos=(-19.9479,-48.1,21.15), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainMotor",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 73239.46693875536,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(0 mm; -Params.main_motor_radius; 0 mm); rotation(vector(1; 0; 0); 90 deg)) * placement(vector(0 mm; Params.main_motor_radius; 0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,-4.93027,56.3533), Yaw-Pitch-Roll=(-0,0,50)]"
+  },
+  {
+    "name": "PinionTeeth",
+    "type": "Part::Extrusion",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainGearBody"
+    ],
+    "volume": 7309.311684906348,
+    "expr": "[('LengthFwd', 'Params.ring_width')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GearSleeve",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainGearBody"
+    ],
+    "volume": 7529.353395407884,
+    "expr": "[('.Placement.Base.x', 'Params.main_motor_front_x + 2.5 mm + 0.5 mm'), ('.Placement.Base.y', '-Params.main_motor_radius'), ('Height', 'Params.ring_x + 0.5 mm - (Params.main_motor_front_x + 2.5 mm + 0.5 mm)'), ('Radius', 'Params.gear_sleeve_radius')]",
+    "placement": "Placement [Pos=(22.5521,-40,0), Yaw-Pitch-Roll=(0,90,0)]"
+  },
+  {
+    "name": "MainGearBody",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainGear"
+    ],
+    "volume": 14738.134115399345,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainGear",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 13805.417967273139,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Params.main_tilt)) * placement(vector(0 mm; -Params.main_motor_radius; 0 mm); rotation(vector(1; 0; 0); 90 deg + (<<Motion>>.shell_angle - <<Motion>>.chassis_angle) * Params.ring_teeth / Params.pinion_teeth)) * placement(vector(0 mm; Params.main_motor_radius; 0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,-4.93027,56.3533), Yaw-Pitch-Roll=(-0,0,50)]"
+  },
+  {
+    "name": "WSMotorBody",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ],
+    "volume": 70676.95499999999,
+    "expr": "[('.Placement.Base.y', '-Params.ws_motor_face_y'), ('Width', 'Params.motor_length')]",
+    "placement": "Placement [Pos=(-21.15,-59,-21.15), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSMotorBoss",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ],
+    "volume": 950.3317777109124,
+    "expr": "[('.Placement.Base.y', '-Params.ws_motor_face_y - Height')]",
+    "placement": "Placement [Pos=(0,-61.5,0), Yaw-Pitch-Roll=(0,-0,-90)]"
+  },
+  {
+    "name": "WSMotorShaft",
+    "type": "Part::Cylinder",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSMotorShaftD",
+      "WSMotorShaftFlat"
+    ],
+    "volume": 461.4214209960008,
+    "expr": "[('.Placement.Base.y', '-Params.ws_motor_face_y - Height'), ('Height', 'Params.ws_shaft_length')]",
+    "placement": "Placement [Pos=(0,-82.5,0), Yaw-Pitch-Roll=(0,-0,-90)]"
+  },
+  {
+    "name": "WSMotorConn",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ],
+    "volume": 1218.2399999999998,
+    "expr": "[('.Placement.Base.y', '-Params.ws_motor_face_y + Params.motor_length - 9.4 mm')]",
+    "placement": "Placement [Pos=(-8.1,-28.9,21.15), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSMotor",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 73239.46693875531,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing)) * placement(vector(0 mm; 0 mm; -Params.ws_depth); rotation(vector(0; 1; 0); 180)) * placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 0; 1); 180))')]",
+    "placement": "Placement [Pos=(0,0,-33), Yaw-Pitch-Roll=(1.14592e-14,-1.14592e-14,180)]"
+  },
+  {
+    "name": "CaseCut",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GIntegralCaseBody"
+    ],
+    "volume": 43543.96034960393,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Travel0",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GIntegralCaseBody"
+    ],
+    "volume": 4188790.2047863905,
+    "expr": "[('Radius', 'Params.arm_trim_radius')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Travel1",
+    "type": "Part::Sphere",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GIntegralCaseBody"
+    ],
+    "volume": 3423918.684188722,
+    "expr": "[('Radius', 'Params.inner_ball_radius - Params.rotation_gap')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Battery",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 39375.0,
+    "expr": "[('.Placement', 'placement(vector(Params.battery_x - Params.battery_width / 2; Params.battery_y0; Params.battery_z0); rotation(vector(0; 0; 1); 0))'), ('Height', 'Params.battery_length'), ('Length', 'Params.battery_width'), ('Width', 'Params.battery_height')]",
+    "placement": "Placement [Pos=(-18.3354,-0.3,-83.5), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GBayonetSlotsR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 4.188790204785541e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GBayonetSlotsL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 4.188790204785541e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapLugsR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204785541e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapLugsL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204785541e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GMainLatchCuts",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 1783.5999999999997,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GMainLatchHooks",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 5525.8672844698,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GWebMain",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 4442.694671058464,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GWebSled",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 1976.4360000000001,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSledBlock",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 59306.54,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSledChannel",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 541318.6938843748,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GElectronicsTrays",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 32041.81678480681,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCaseOuter",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CaseCut"
+    ],
+    "volume": 64343.82129364244,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GRack",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 2648.047499999996,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCaseCavity",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CaseCut"
+    ],
+    "volume": 165992.02669363335,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GMainBore",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainGear"
+    ],
+    "volume": 987.3500151684693,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GBoard_steck",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 8773.464800000007,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GBoard_stepdown",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 15496.935999999994,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GFree_cnc",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 93150.0,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GFree_steck",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 3883.1519999999937,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GFree_stepdown",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 21498.750000000004,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSGearTeeth",
+    "type": "Part::Extrusion",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSGearBody"
+    ],
+    "volume": 1000.4689156616205,
+    "expr": "[('LengthFwd', 'Params.ws_gear_width')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GWSHub",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSGearBody"
+    ],
+    "volume": 408.412280954429,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSGearBody",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSGearPrint"
+    ],
+    "volume": 1386.2617295102168,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GWSBore",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSGearPrint"
+    ],
+    "volume": 257.66575184124156,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSGearPrint",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 1171.6656439236194,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GPinionPass",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 13295.220109991995,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GJointSweep",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 476685.38297421776,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSideExtR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 2569.422479963504,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_r))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GExtPocketR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ],
+    "volume": 250729.8917128869,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSideExtL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 2569.422479963504,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_l))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GExtPocketL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ],
+    "volume": 250739.5603942294,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GJointCollar",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellRightJ"
+    ],
+    "volume": 34633.899516860874,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GJointLugs",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftJ"
+    ],
+    "volume": 11474.78759495504,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GJointBore",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftBored"
+    ],
+    "volume": 347266.49971586384,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellRightJ",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "ShellAssembly"
+    ],
+    "volume": 229737.55741951306,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellLeftBored",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "ShellAssembly",
+      "ShellLeftJ"
+    ],
+    "volume": 173811.4054100642,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "ShellLeftJ",
+    "type": "Part::MultiFuse",
+    "group": [],
+    "parents": [
+      "ShellAssembly"
+    ],
+    "volume": 176153.7010291419,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 5705.6729490690495,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 5705.672949069051,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GEndstopCuts",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 4.188790204785541e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GStriker",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204785541e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchA",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 133.2034561394042,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchB",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 133.20345613940418,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCableRibs",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 25612.113720105273,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchHolderA",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchHolderB",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainMotorShaftFlat",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainMotorShaftD"
+    ],
+    "volume": 325.80000000000007,
+    "expr": "[('.Placement.Base.x', 'MainMotorShaft.Placement.Base.x + Params.shaft_round_length'), ('.Placement.Base.y', 'MainMotorShaft.Placement.Base.y - 3 mm'), ('.Placement.Base.z', 'MainMotorShaft.Placement.Base.z + 2.5 mm - Params.shaft_flat_depth'), ('Height', '3 mm'), ('Length', 'MainMotorShaft.Height - Params.shaft_round_length + 0.1 mm'), ('Width', '6 mm')]",
+    "placement": "Placement [Pos=(25.0521,-43,2), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "MainMotorShaftD",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "MainMotor"
+    ],
+    "volume": 443.0275462567564,
+    "expr": "[('Placement', 'placement(vector(0 mm; -Params.main_motor_radius; 0 mm); rotation(vector(1; 0; 0); (<<Motion>>.shell_angle - <<Motion>>.chassis_angle) * Params.ring_teeth / Params.pinion_teeth)) * placement(vector(0 mm; --Params.main_motor_radius; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorRShaftFlat",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorRShaftD"
+    ],
+    "volume": 325.8,
+    "expr": "[('.Placement.Base.x', 'SideMotorRShaft.Placement.Base.x + Params.shaft_round_length'), ('.Placement.Base.y', 'SideMotorRShaft.Placement.Base.y - 3 mm'), ('.Placement.Base.z', 'SideMotorRShaft.Placement.Base.z + 2.5 mm - Params.shaft_flat_depth'), ('Height', '3 mm'), ('Length', 'SideMotorRShaft.Height - Params.shaft_round_length + 0.1 mm'), ('Width', '6 mm')]",
+    "placement": "Placement [Pos=(51,-27.0887,-24.7532), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorRShaftD",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ],
+    "volume": 443.02754625675635,
+    "expr": "[('Placement', 'placement(vector(0 mm; Params.arm_axis_y; Params.arm_axis_z); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_r * Params.arm_gear_teeth / Params.arm_pinion_teeth)) * placement(vector(0 mm; -Params.arm_axis_y; -Params.arm_axis_z); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorLShaftFlat",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorLShaftD"
+    ],
+    "volume": 325.8,
+    "expr": "[('.Placement.Base.x', 'SideMotorLShaft.Placement.Base.x - 0.1 mm'), ('.Placement.Base.y', 'SideMotorLShaft.Placement.Base.y - 3 mm'), ('.Placement.Base.z', 'SideMotorLShaft.Placement.Base.z + 2.5 mm - Params.shaft_flat_depth'), ('Height', '3 mm'), ('Length', 'SideMotorLShaft.Height - Params.shaft_round_length + 0.1 mm'), ('Width', '6 mm')]",
+    "placement": "Placement [Pos=(-69.1,-27.0887,-24.7532), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorLShaftD",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ],
+    "volume": 443.0275462567563,
+    "expr": "[('Placement', 'placement(vector(0 mm; Params.arm_axis_y; Params.arm_axis_z); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_l * Params.arm_gear_teeth / Params.arm_pinion_teeth)) * placement(vector(0 mm; -Params.arm_axis_y; -Params.arm_axis_z); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSMotorShaftFlat",
+    "type": "Part::Box",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSMotorShaftD"
+    ],
+    "volume": 325.79999999999995,
+    "expr": "[('.Placement.Base.x', 'WSMotorShaft.Placement.Base.x - 3 mm'), ('.Placement.Base.y', 'WSMotorShaft.Placement.Base.y - 0.1 mm'), ('.Placement.Base.z', 'WSMotorShaft.Placement.Base.z + 2.5 mm - Params.shaft_flat_depth'), ('Height', '3 mm'), ('Length', '6 mm'), ('Width', 'WSMotorShaft.Height - Params.shaft_round_length + 0.1 mm')]",
+    "placement": "Placement [Pos=(-3,-82.6,2), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "WSMotorShaftD",
+    "type": "Part::Cut",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "WSMotor"
+    ],
+    "volume": 443.0275462567563,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); <<Motion>>.swing * Params.ws_sun_teeth / Params.ws_gear_teeth))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCoins",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 13364.275458110564,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GXT60",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 3956.475,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmPlateR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 12054.650376627556,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmPlateL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [],
+    "volume": 4.188790204786391e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmGearR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 24620.09340930995,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_r))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmGearL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 24620.09340930995,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_l))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmPinionR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 1087.137581693489,
+    "expr": "[('Placement', 'placement(vector(0 mm; Params.arm_axis_y; Params.arm_axis_z); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_r * Params.arm_gear_teeth / Params.arm_pinion_teeth)) * placement(vector(0 mm; -Params.arm_axis_y; -Params.arm_axis_z); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmPinionL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 1087.137581693489,
+    "expr": "[('Placement', 'placement(vector(0 mm; Params.arm_axis_y; Params.arm_axis_z); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_l * Params.arm_gear_teeth / Params.arm_pinion_teeth)) * placement(vector(0 mm; -Params.arm_axis_y; -Params.arm_axis_z); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmSaddle",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumSolids"
+    ],
+    "volume": 362136.6157427539,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmDriveCut",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 541295.5820184163,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmLidR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 15442.03708435725,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmLidL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 15413.630423347146,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorRBodyChamfer",
+    "type": "Part::Chamfer",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorR"
+    ],
+    "volume": 69077.20499999999,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "SideMotorLBodyChamfer",
+    "type": "Part::Chamfer",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "SideMotorL"
+    ],
+    "volume": 69077.20499999999,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "CncEdgeRelief",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 139.90763888396106,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GPoleAdapterR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "ShellAssembly"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('.Placement', 'placement(vector(0; 0; 0); rotation(vector(1; 0; 0); <<Motion>>.shell_angle))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GPoleAdapterL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "ShellAssembly"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('.Placement', 'placement(vector(0; 0; 0); rotation(vector(1; 0; 0); <<Motion>>.shell_angle))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GAxleClampR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [],
+    "volume": 122.64169390832353,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GAxleClampL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [],
+    "volume": 122.64169390832353,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmSweep",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame",
+      "GPracticalFrameSource"
+    ],
+    "volume": 483093.82978471345,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapMounts",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 4926.928000000002,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GBoardMountReliefs",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 38037.79199999997,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GXT60TailClearance",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "GPracticalFrameSource"
+    ],
+    "volume": 4874.4360000000015,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCoinRetainerR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 578.7802772846961,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCoinRetainerL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 578.7802772846935,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GOutputSpacerR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_r))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapTabsR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyR"
+    ],
+    "volume": 1300.7563668545388,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapClearanceR",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesR"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GOutputSpacerL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); <<Motion>>.arm_angle_l))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapTabsL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapBodyL"
+    ],
+    "volume": 1300.7563665641408,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCapClearanceL",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "CapHolesL"
+    ],
+    "volume": 4.188790204786391e-06,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchKeeperA",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 259.90399999999875,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchKeeperB",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 259.90399999999886,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GMainForkSlots",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 12783.085149914363,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GLidSlots",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 2512.253073761031,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GLidCounterfaces",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 44.06399999999992,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GPCBBridges",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 523.184,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GSwitchPocketClearance",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 3637.7643242611007,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "PendulumFrame",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 229349.97445776573,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GIntegralCaseBody",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 38912.94131820825,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GPracticalFrameSource",
+    "type": "Part::FeaturePython",
+    "group": [],
+    "parents": [
+      "Pendulum",
+      "PendulumFrame"
+    ],
+    "volume": 291811.0220576187,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCncShield1",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 35043.71999999999,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GElbowR",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 123287.48064162118,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GElbowL",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 123488.15066817033,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmLinkR",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 7284.138296246618,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GArmLinkL",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 7284.138296246619,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "GCncShield2",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 35043.71999999999,
+    "expr": "[]",
+    "placement": "Placement [Pos=(0,0,11.8), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "BatteryCase",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [
+      "Pendulum"
+    ],
+    "volume": 48789.20535116986,
+    "expr": "[('.Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -<<Motion>>.swing))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_fore_R",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 5086.455553723799,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 39.8764460274187 mm; -69.7837805479827 mm); rotation(vector(1; 0; 0); Motion.elbow_fold_r)) * placement(vector(-116 mm; -39.8764460274187 mm; 69.7837805479827 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_pin1_R",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 945.3680613182406,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_pin2_R",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 627.7522059586561,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_clip2_R",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 22.56528358699481,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(116 mm; 24 mm; -42 mm); rotation(vector(0; 0.868243142124459; 0.496138938356834); Motion.elbow_pitch_r)) * placement(vector(-116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_fore_L",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 5086.455553723804,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 39.8764460274187 mm; -69.7837805479827 mm); rotation(vector(1; 0; 0); Motion.elbow_fold_l)) * placement(vector(116 mm; -39.8764460274187 mm; 69.7837805479827 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_pin1_L",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 945.3680613182403,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_pin2_L",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 627.7522059586561,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_clip2_L",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 22.56528358699478,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg)) * placement(vector(-116 mm; 24 mm; -42 mm); rotation(vector(-0; -0.868243142124459; -0.496138938356834); Motion.elbow_pitch_l)) * placement(vector(116 mm; -24 mm; 42 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_clamp_R",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 65.14877765381834,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_clamp_L",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 65.14877765381834,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_retainer1_R",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 141.37166941154084,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_r)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  },
+  {
+    "name": "Compact_retainer1_L",
+    "type": "Part::Feature",
+    "group": [],
+    "parents": [],
+    "volume": 141.37166941154092,
+    "expr": "[('Placement', 'placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(1; 0; 0); Motion.arm_angle_l)) * placement(vector(-0 mm; -0 mm; -0 mm); rotation(vector(1; 0; 0); 0 deg))')]",
+    "placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+  }
+]

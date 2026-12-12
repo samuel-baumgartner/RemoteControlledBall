@@ -1,0 +1,230 @@
+Active request: user said "finish it, make that it actually works" after rejecting
+an unpowered inward-elbow prototype. Finish connected compact CAD, validation,
+print artifacts and actual two-slider deployment. Do not settle for disconnected
+motors again. Physical bench/load/fit testing is still necessarily unperformed.
+
+Remote implementation is RUNNING, do not duplicate or cancel:
+environment 5ba7006e-b7f9-4496-aa9e-09376052e9df (pop-os, reachable/full access)
+project 79e2f827-e1eb-48cf-8f6e-69ddf68b6113
+root /home/oliver/.t3/projects/remotecontrolledball-cad-validation
+thread mcp:launch:95e63c4ee6dd4a93a06117b48a36c645d0dd7a1b8a2e036d70c0da3a28ec850c
+task node:delegated-task:command%3Amcp%3A06705996-53fa-4c71-8972-f7694328a42a%3Aremote-delegate%3Ad6fccb6a-e7d3-4478-bb0d-6c176ae38d13
+link [Finish compact spatial elbow power transmission with supported cord pulleys](t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:95e63c4ee6dd4a93a06117b48a36c645d0dd7a1b8a2e036d70c0da3a28ec850c)
+Remote owns outputs/spatial-elbow-cord/ only. No subagents there. Inputs unchanged
+outputs/spatial-elbow/ and compact-elbow/. Runtime reports/v9-resume/deps.
+orchestrator_capabilities already called once earlier; linked host verified this
+turn. Heavy CAD through this T3 delegate; laptop only light edits/live placement.
+Wait with t3_thread_wait timeout45sec; no task_status polling. Read new thread
+messages when needed for actual implementation findings; last messages read
+through position484. Every new formal review/recheck must fresh delegate.
+
+Mechanism: root S=(0,.8682431421,.4961389384), left -S; distal +X both; H=(116,24,-42),
+J=H+32*U, U=normalize(0,24,-42), root0..50, fold-35..35. Thin bare antagonistic
+cords over supported pulleys, NO bulky Bowden. Root-mounted guide circles normalX,
+centers H +/-26S +5U, pitchR5; incoming tangent contacts H +/-26S lie exactly on
+root axis and stay invariant. Downstream internal tangents to distal R8.4 avoid
+strand crossing. Fixed incoming one guide per fore strand. Source fore capstan
+extended to x116, pitchR12; source root moved to x140, pitchR8.4, 2fixed turns per
+root strand. Root source grooves widened to4.8mm separation, driven root3mm.
+Separate real3mm steelshaft, rear coupler and frontcapstan. Existing internal
+motors/6802/shields/mainarmgear preserved. Guide bearings683ZZ3x7x3. Actual M2
+headD3.8/H2 and M2x3 clamp screws press captive smooth shoes, not braid directly.
+Commands both sides root_drive=shoulder+(9.4/8.4)root;
+fold_drive=shoulder+(8.4/12)fold. Parent independently derived tangent velocities
+and signs as consistent; root term absent in fold command (axis routing invariant).
+
+Most recent SUBSTANTIVE child results (before final small geometry changes):
+- both-side combined linkage motion grids pass
+- path-length invariance<3e-14mm, tangency numerical precision, minimum wrap reserve
+  beyond shoe0.96mm atfullfold travel
+- nonzero chassis23/shoulder60/root25/fold-20 persistence passed
+- actual parent Qt slider verifier passed on checked revision
+- chassis keepout check caught remaining forearm sleeve vs retained axleclamp
+  interference on eachside; child measuring and changing sleeve, still in tests.
+- distal clampboss required moving outerfork cheek0.8mm and pin/keeper1mm.
+
+Parent review findings sent as steers, must confirm addressed in final evidence:
+1. ALL elbow features + GElbow stators/outboards must belong to Pendulum App::Part,
+   like original GArmR/L. Old link/fore/pins were outside and detached at nonzero
+   chassis. Child implemented common parent, local expressions unchanged.
+2. Exact chassis keepouts separate from own-linkage groups. Original motors,
+   outerbearing GSideExt, armgears/CNCshields/shell must be covered. Chassis-fixed
+   keepouts don't share shoulderB; cannot cancel B for these pairs. Existing
+   actuator internal mesh may be bounded below|x|103; no broad external masking.
+3. Fixed common rail was only radius1.5 rod ~49mm long. Parent beam estimate~5mm/N
+   if unbraced, unsuitable for cord preload. Child told reinforce with connected
+   box/triangulated cage atsamebounds; example2 ribs6Sx10/12U fromcollar(x100,
+   U20,S±15) tofront(x149,U25,S±18), crosslinked, actualcollisionchecks required.
+4. Thread host/fastener pair exclusions must NOT hide embedded screwheads. Check
+   head and insertion/Allen clearances separately, allow only threaded-shank
+   overlap. Foreoutput +U±20deg clampheads may need counterbores into rod. Don't
+   arbitrarily move anchors to-U: would require overlapping long wraps.
+5. Exact standard screw lengths/head envelopes; retainergrooves real. Child
+   already used DIN6799 grooveD1.9 width.54 with clipenvelopeD4.8/.5 on3mm axles.
+   Parent later offered simpler standard M3x12bolt/nut with inner-ring-only
+   spacers (threads static relative clamped bearinginner). Optional, not mandated.
+   Avoid need custom grooved16pins if realstandardbolt solution simpler.
+6. Identify source6mmroot/distalpins asprinted or actualcustom/sourcedmetal; no
+   silently omitted fabrication. Real M3rootretainer envelope/length needed.
+7. Deliver final bed-oriented changedPRINTEDpart STLs only, manifold/closed checks,
+   orientation/support manifest and practicalBOM/assembly. Not entireball/metal.
+   No fake self-support claims. Physical preload/slip/fit/load remain bench limits.
+
+Final expected remote outputs: Ball_v8_spatial_elbows.FCStd, build/verify sources,
+validation.json pluschassis/routing/persistence evidence, kinematics.json,
+README.txt, overview.png/inward_pose.png, STLs/manifest, deliverables.zip+SHA.
+Parent local draft source snapshots in this directory are STALE; do not mistake
+them for final. Read accepted final code/reports/images and hash before install.
+
+Parent-owned local files already updated/syntax checked:
+CAD/macros/compact_elbow_sliders.FCMacro
+ - supports spatial-v1 Joint1/2 metadata and root/forepart lists
+ - optional DrivePartsR/L: evaluates scalarcommands then saved Placement exprs
+ - no Part/recompute/collision calls; coalesced33ms; names notstale wrappers
+ - prefers root/Ball_v8_spatial_elbows_connected.FCStd (NOT INSTALLED YET)
+ - closes chosen file -> pause, no fallback to unrelated older compatible file
+CAD/tools/verify_spatial_elbow_sliders.py
+ - envSPATIAL_REQUIRE_DRIVE=1 rejects absent drive/UNPOWERED
+ - checks allangle-dependent Placement objs represented in slider lists
+ - allmoving+ShoulderParts+GElbow attached tocommonPendulum
+ - root commandchangesroot only; foldcommandfold only; drivePlacement expr matches
+ - noforbidden runtimecalls, rapidinput, closes with competingMotiondoc then
+   samefilereopen safe (latest addition after child's earlier GUI pass)
+CAD/tools/check_live_elbow_sliders.FCMacro
+ - laptop5briefplacement poses, restore originalposes/angles, no save
+ - checksdriveexpressions andcommandindependence/commonchassis/gearunchanged
+ - report outputs/elbow-sliders/live-spatial-verification.json
+Latest macro/verifier SCPed to remote outputs/compact-elbow/; child told runlatest.
+Wrappers in both FreeCAD macrodirs exec canonical source.
+
+Install AFTER final accepted CAD/tests:
+scp package to local outputs/spatial-elbow-cord/, verifySHA and safely extract.
+copy accepted CAD to root/Ball_v8_spatial_elbows_connected.FCStd (newfilename,
+never overwrite/discard user's open old/prototype docs, which may be unsaved).
+Prepared launcher outputs/elbow-sliders/open_connected_elbows.FCMacro loads that
+explicit file, unique label, panel and fitaxon view, writes connected-launch.json.
+Launch through user's running FreeCAD:
+DISPLAY=:1 flatpak run --filesystem=host --env=QT_QPA_PLATFORM=xcb org.freecad.FreeCAD --single-instance /abs/launcher.FCMacro
+Actual running FreeCAD1.1.3 PID21826. No CUA/browser required; SSH/scp works now.
+Run outputs/elbow-sliders/check_live_spatial.FCMacro (wrapper execs canonical live
+checker explicit __file__). Read report, ensure actual connected file/drive_count
+and independent_motor_commands, noerrors/forbiddencalls, timings, restoredpose.
+Screenshot macro outputs/elbow-sliders/capture_spatial_panel.FCMacro grabsownapp
+to live-spatial-panel.png; inspect withview_image without changing user's pose.
+No heavy geometry or collision tests on laptop. Remote renders isolatedXvfb,
+llvmpipe appearance notGPUperformance.
+
+User currently has old practical model and root/Ball_v8_spatial_elbows.FCStd
+unpowered prototype open; live old prototype passed5poses max1.51ms. DO NOT reuse
+that evidence for connected final candidate. New live report will overwrite old.
+Don't re-open SSH auth/browser saga; it is resolved.
+
+Plan: connectedmechanism build completed, finalvalidation/fixes inprogress,
+install+actual laptop verification pending. Last user update: 'Both arm sweeps,
+cord-routing proof, save/reopen andQt passed on checked revision; finalchassis
+check foundsleeve vsretainedaxleclamp, beingfixed thenfinalgeometryrechecked.'
+Continue concise meaningful commentary atmost60sec intervals, don't claimdone
+beforeaccepted tests. Final concise files+actual result+physicalbenchlimit. Must
+mention remote thread byitslink ifcitingit. No goalobjectcreated. No gitcommit/PR
+requested; manyunrelatedgit changes preserve. Don't sendmessages topeople.
+
+Later updates (last actual child message520, activity read through557, messages583):
+Both-side joint sweeps, routing, nonzero persistence and Qt had passed before the
+last frame/spacer edits. Retained axleclamp interference is now resolved via sleeve
+clearance bridge; final environment/chassis JSON passedTrue, nofailures. New cage
+uses2 ribs6x12, broad collarfootprint, crossmembers/localbraces; estimated weaker
+compliance.052mm/N assumedE2GPa (NOTloadqualification). RealM2head andAllen-host
+checks pass. Child correcting2 localspacer/endcapclearances; added32inner-ring
+metalspacersD4/D3.1/L1.05,2perbearing. Rebuilding/rerunning current file. Addedhash
+traces to reports, mustverify final reporthashes matchdeliverygeometry, notolder
+passedrevision. Childhadmultiple ownvalidationruns; stoppedoldverify439615 after
+spaceredit, donotinterfere withjobs. OwnsweepR~2226activepairs canbe slow; automatic
+memorysizing yielded1worker. Parent sentOPTIONALperfidea: unused`placed`shapes
+plusdeepcopies inflateRSS; use shallowcopy(False) iftested anddropunusedcopies,
+notchangehelperorforcesizebeyondmemory. DoNOTcancelcurrentprogressedruns justfor
+optimization. Noadditional design demands pending after finalstructural/headcheck
+review. Wait foracceptedfullpackage, theninstall andlivecheck asabove.
+
+CRITICAL latest message627: child self-crossing test found original source-root
+first guide EXTERNAL tangent caused almostfull333degwrap and first/thirdstraights
+crossing. Child switched to INTERNAL tangent, rootcommand NOW NEGATIVE:
+root_drive=shoulder-(9.4/8.4)*root, both sides. Foldunchangedpositive. This means
+oldpassedgrid/geometry is superseded; rerunrequired. Parentagreed andsent:
+verify.py drive_root transform must change b+ratio*q tob-ratio*q too;
+newguideQrad=-nn andErad=-sg*S so safest supportbackdir=+(nn+sg*S), NOT old
+-(nn-sg*S). Newarc~22deg, not333. Keep everypath nonadjacentselfsegment clearance
+andcrossstrand test; Shape.isValid alone misses self-overlappingpipes. Latest
+parentsteer sentthis; no newGUIedits needed (scalar evalsignagnostic). Finalroot
+command sign androuting proof mustbe reviewed againstactualfinalgeometry.
+
+Latest actual child message662: correctednegative rootphase inbothverifiers;
+rootfirstsupportback=+(nn+sgS). EVERYcordnonadjacentsegmentcheck passes,
+minimumcordsurfacegap0.949mm; crossstrandpairsstayinthefullsweep. Unusedcopycleanup
+appliedforrequirednewrun, sharedparallelhelperunchanged. Final fullsweeps pending.
+Local README-draft.txt copied fromremote later: updatedrootdrivengroovesS±3
+(6mmseparation), sourceplanes140±2.4. Eighteen683ZZ bearingstotal(two extra source
+shaftsupportbearings). 30physicalpolymerparts=14handedframes/couplers/caps and16
+guidewheels. README fullydescribesstandardM2x3heads, clippedcustommetalaxles,
+32inner-ringmetalspacers, custommetalD6root/distalpins, customD1.6x0.5metalshoes,
+externalstubmachining/flats, sourcebearingservice and actualrootdriveraccess
+requirespositivecord/guidewheelremoval. Source-onlyoldhardwareotherfastenersnot
+newlycertified. Usercommentaryexplicitlynotifiedcustommetalpiecefabricationneeded.
+Don'tclaimallparts3Dprintorphysicalbenchtested. Continueuntilacceptedpackageand
+newlaptopcheck. Macronewconnectedfilenameispreparedbutstillnotinstalled.
+
+Further current state (20:30+UTC): correctedinternaltangent motion/chassischecks
+PASSED; child message760 is packagingprint/metalrefs/images/finalfilecheck.
+Localreview/current nowhasJSONreports, PNGs, finalize_model.py,audit_brep.py,
+final-model.FCStd. Images inspected: realconnectedcord/cage mechanismvisible.
+BUTprovenancegapcaught: validation.model_sha42a7b32a79bc2815d652caf28953c7d83fbb8b63c3958a9a15a58a87e661bf9d,
+metadata-confirmationtested07690251... ->post0f0a1ebece96aa196a6ea058b0f9e64616a828e75d36af519decc25e3c1e46c4.
+finalize_model comparedimmediatebefore0769 toafter0f only, notactualtest42a7.
+RawBREPserializationchangedonlymax2.22e-16 +OCCTCheckedflagperhelper, butneed
+explicitdirectchainfromrealtestedinputorread-onlyrerunonfinalfrozenfile.
+TriedSCPexact42a7FCBak .20261115-210150.FCBak; removedbybackuprotation.
+Parentnotifiedchildtoresolveandpreservearchives. DuringtransfercurrentCADwas
+ALREADYsha98461adc73ad4b3c4d96def1e0e856d584cb8aa9faa17cb5aaab95cdc033624f
+(likelyrender/color/persistencesave), notmetadata0f. CopyguardFAILED, targetroot
+Ball_v8_spatial_elbows_connected.FCStd stillABSENT. Parentmistakenlyranlauncher
+afterfailedcopy (acknowledged), connected-launch.json openedFalse/OSErrormissing
+file; user'soldmodelsunchanged. Neverreuseoldlivepassedreportasfinal.
+ChildtoldFREEZEafterlastCADsave, validatorsmustread-onlyorusecopies, thenpackage
+oneconsistentSHA/reportprovenance; NOnewgeometryfindings. WaitforfinalZIP+SHA.
+Noadditionalgeometrydemandsneeded; nextactionsfinaldownload/hash/audit/install
+withSUCCESSGUARDDEPENDENCY(beforelaunch), laptoplive5posesandactualscreenshot.
+
+LATEST OVERRIDES PREVIOUS NOT-INSTALLED STATE (childmessages811/825):
+Child acknowledgedprovenancegap andisrerunningfullmotion+chassischecks directly
+onFROZEN FINAL98461adc73ad4b3c4d96def1e0e856d584cb8aa9faa17cb5aaab95cdc033624f.
+No furtherCADsavesplanned. Willretainattestedcopy/perBREPhashmanifest andrename
+oldmetadatafieldpre_metadata_model_sha256. Wait finalZIP+SHA, no newgeometry.
+UsingexplicitfrozenSHA, parentSUCCESSFULLYcopiedcurrent/final-model.FCStd to
+ROOT/Ball_v8_spatial_elbows_connected.FCStd, openeduniqueconnectedtab, olddocsleft
+alone. Launcherinitialreportwasstale; afterbriefUIloadlatestopenedTRUE, visible,
+exactly2sliders,42DriveParts. Actual5poseLAPTOPcheckPASSEDonFreeCAD1.1.3:
+max13.4846ms,median12.9506ms placementcallback(notFPS), forbidden_calls[],
+notifications0,independentmotorcommandsTrue; rootdrive-55.95238atElbow50,
+fold±24.5atForearm±35, originalpose restored. RootfileSHAremains98461... .
+outputs/elbow-sliders/live-spatial-verification.json nowISFINALCONNECTEDTEST,
+withmodel_sha25698461andmachinescopeappended. Uploadedtochildownoutputfolderas
+laptop-verification.json forpackage. ActualappPNG live-connected-panel.png
+inspected: connectedmodelandtwoslidersvisible; userhaszoomed/orbitedit, don't
+resetvieworpose. Usercurrentlyseesnewconnectedmodel. PriorFileNotFoundreportold
+resolved; no slider errors. NO furtherappworkneededunlessfinalCADhashchanges.
+Plan1buildcomplete,2frozenhashrerun+packageinprogress,3load/livecheckcomplete.
+Parentjusttoldchildlaptoppassedandsamehash, awaitfinalpackage. NeeddownloadZIP,
+verifySHA,safeextracttooutputs/spatial-elbow-cord/, inspectfinalacceptanceallhashes
+98461+STLmanifest/proof. ThenplancompleteandconciseFINALwithCAD/ZIP/guide links,
+actualproofscopeandphysicalload/fit/preloadstilluntested/custommetalpartsrequired.
+
+Lateractivity readthrough870: FROZEN984directchecks PASSED (validation/environment/
+fasteners/geometry/persistence/Qt allTrue). Provenanceproblem superseded bydirect
+rerun+attestedexactcopy+brep-manifest on984; modelchmoda-w,no moreCADsaves.
+Remainingblock isPRINTMESHONLY: export_prints.py GArmR one nonmanifoldedge4faces
+nearbedZ29; two tinyfoldtrianglesZ29.0028. SourceCADvalidsingleSolid; meshself-
+intersectionFalse butmeshSolidFalse/nonmanTrue. ChildexploringremoveFolds etc;
+parenttoldlocalizedtessellationrepair/retessellation okay withdocumented<.01mm
+repairbounds/negligiblevolumedelta, closed/manifold/winding/no-self+singlecomponent
+checks, noCADgeometryedit/rebuild. NeedfinalZIPaftermeshfix, nothingelse.
+Parentuserupdateallfrozenchecks passed, printdefectbeingfixed. DoNOTrepeatlaptop
+testsorresetusercamera; source984stillinstalled&userusingconnectedtab.

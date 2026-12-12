@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "samples": 40,
+  "max_abs_error": 1.1917833861452287e-07,
+  "max_abs_error_vs_pytorch": 1.1921854248253538e-07,
+  "compiler": "g++ -O2 -std=c++11",
+  "comparison": "actual latest policy.h vs JSON deterministic actor and trained PyTorch checkpoint",
+  "policy_json_sha256": "ba56652c6ca7b9a91ad2c7e6dd300b061b5083a63bd12e1889c6efd5e3c233b0",
+  "policy_header_sha256": "7bdab216c3c99ccba63775cb048b7d87450fb0ef49f4bfa94610de9eaa186cce",
+  "checkpoint_sha256": "d7e47788832e8845bb88e98ec7cdab95c2483c6de65a936726d83e115f5bb78f",
+  "exporter_sha256": "831e61e6e8a1254d6c6a8672444849d5b4f55c2d6b8147951178e759b2cc6c6e"
+}

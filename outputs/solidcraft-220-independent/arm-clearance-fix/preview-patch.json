@@ -1,0 +1,21 @@
+{
+  "source_sha256": "87cb9ebcbaa3578e2210e9b773673413b1fc6b509305188d97d632347dc865cd",
+  "output_sha256": "811107e7bb70c0422a729c2e9a78b38cdab78ce61d0e847172bdc1994dc10d9f",
+  "full_checkpoint": false,
+  "replacement_imports": [
+    756
+  ],
+  "original_shell_blob_preserved": "567470bb8f0913ff0c14e8432e80ff73feae637bb4fd1846e10a7b2ebb11db95",
+  "pole_relief_feature_ids": [
+    43747,
+    43748
+  ],
+  "guarded_drives": {
+    "SideLEffective": "max(-210 deg, min(210 deg, SideLInput))",
+    "PitchLEffective": "max((arm_angle_l - 50 deg * 47 / 42) * 91 / 83, min(arm_angle_l * 91 / 83, PitchLInput))",
+    "HandLEffective": "max(arm_angle_l - 24.5 deg, min(arm_angle_l + 24.5 deg, HandLInput))",
+    "SideREffective": "max(-210 deg, min(210 deg, SideRInput))",
+    "PitchREffective": "max((arm_angle_r - 50 deg * 47 / 42) * 91 / 83, min(arm_angle_r * 91 / 83, PitchRInput))",
+    "HandREffective": "max(arm_angle_r - 24.5 deg, min(arm_angle_r + 24.5 deg, HandRInput))"
+  }
+}

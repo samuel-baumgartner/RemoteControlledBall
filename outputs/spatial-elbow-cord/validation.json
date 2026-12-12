@@ -1,0 +1,893 @@
+{
+  "model_sha256": "98461adc73ad4b3c4d96def1e0e856d584cb8aa9faa17cb5aaab95cdc033624f",
+  "passed": true,
+  "failures": [],
+  "acceptance_failures": [],
+  "intentional_contacts": [
+    {
+      "pair": [
+        "Compact_pin1_R",
+        "Compact_retainer1_R"
+      ],
+      "reason": "nominal M3 thread envelope"
+    },
+    {
+      "pair": [
+        "Compact_pin2_R",
+        "Compact_clip2_R"
+      ],
+      "reason": "keeper cross-bore"
+    },
+    {
+      "pair": [
+        "Cord_axis_m_pin_R",
+        "Cord_axis_m_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_fixed_pin_R",
+        "Cord_fold_m_fixed_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_m_first_pin_R",
+        "Cord_root_m_first_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_m_turn_pin_R",
+        "Cord_root_m_turn_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_axis_p_pin_R",
+        "Cord_axis_p_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_fixed_pin_R",
+        "Cord_fold_p_fixed_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_p_first_pin_R",
+        "Cord_root_p_first_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_p_turn_pin_R",
+        "Cord_root_p_turn_retainer_R"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_axis_m_wheel_R",
+        "Cord_axis_m_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_fixed_wheel_R",
+        "Cord_fold_m_fixed_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_m_first_wheel_R",
+        "Cord_root_m_first_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_m_turn_wheel_R",
+        "Cord_root_m_turn_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_axis_p_wheel_R",
+        "Cord_axis_p_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_fixed_wheel_R",
+        "Cord_fold_p_fixed_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_p_first_wheel_R",
+        "Cord_root_p_first_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_p_turn_wheel_R",
+        "Cord_root_p_turn_bearing_R"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "GArmR",
+        "Cord_shaft_cap_bolt__1_R"
+      ],
+      "reason": "M2x4 nominal housing thread engagement"
+    },
+    {
+      "pair": [
+        "GArmR",
+        "Cord_shaft_cap_bolt_1_R"
+      ],
+      "reason": "M2x4 nominal housing thread engagement"
+    },
+    {
+      "pair": [
+        "Compact_fore_R",
+        "Cord_fold_m_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_shoe_R",
+        "Cord_fold_m_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_contact_R",
+        "Cord_fold_m_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "GArmLinkR",
+        "Cord_root_m_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_root_m_shoe_R",
+        "Cord_root_m_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_m_contact_R",
+        "Cord_root_m_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Compact_fore_R",
+        "Cord_fold_p_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_shoe_R",
+        "Cord_fold_p_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_contact_R",
+        "Cord_fold_p_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "GArmLinkR",
+        "Cord_root_p_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_root_p_shoe_R",
+        "Cord_root_p_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_p_contact_R",
+        "Cord_root_p_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_extension_R",
+        "Cord_motor_fold_m_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_m_shoe_R",
+        "Cord_motor_fold_m_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_contact_R",
+        "Cord_motor_fold_m_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_extension_R",
+        "Cord_motor_root_m_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_m_shoe_R",
+        "Cord_motor_root_m_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_m_contact_R",
+        "Cord_motor_root_m_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_extension_R",
+        "Cord_motor_fold_p_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_p_shoe_R",
+        "Cord_motor_fold_p_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_contact_R",
+        "Cord_motor_fold_p_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_extension_R",
+        "Cord_motor_root_p_screw_R"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_p_shoe_R",
+        "Cord_motor_root_p_screw_R"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_p_contact_R",
+        "Cord_motor_root_p_shoe_R"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_moving_R",
+        "Cord_fold_contact_R"
+      ],
+      "reason": "same strand tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_incoming_R",
+        "Cord_motor_fold_contact_R"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_p_incoming_R",
+        "Cord_root_p_contact_R"
+      ],
+      "reason": "same strand driven tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_p_incoming_R",
+        "Cord_motor_root_p_contact_R"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_moving_R",
+        "Cord_fold_contact_R"
+      ],
+      "reason": "same strand tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_incoming_R",
+        "Cord_motor_fold_contact_R"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_m_incoming_R",
+        "Cord_root_m_contact_R"
+      ],
+      "reason": "same strand driven tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_m_incoming_R",
+        "Cord_motor_root_m_contact_R"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_rear_coupler_R",
+        "Cord_root_coupler_screw_R"
+      ],
+      "reason": "nominal threaded coupler screw engagement"
+    },
+    {
+      "pair": [
+        "Cord_root_output_R",
+        "Cord_root_coupler_screw_R"
+      ],
+      "reason": "coupler set screw clamps original output stub"
+    },
+    {
+      "pair": [
+        "Cord_fold_extension_R",
+        "Cord_fold_coupler_screw_R"
+      ],
+      "reason": "nominal threaded coupler screw engagement"
+    },
+    {
+      "pair": [
+        "Cord_fold_output_R",
+        "Cord_fold_coupler_screw_R"
+      ],
+      "reason": "coupler set screw clamps original output stub"
+    },
+    {
+      "pair": [
+        "Cord_root_rear_coupler_R",
+        "Cord_rear_shaft_screw_R"
+      ],
+      "reason": "nominal M2 threaded shaft clamp engagement"
+    },
+    {
+      "pair": [
+        "Cord_root_steel_shaft_R",
+        "Cord_rear_shaft_screw_R"
+      ],
+      "reason": "steel shaft clamping contact"
+    },
+    {
+      "pair": [
+        "Cord_root_extension_R",
+        "Cord_front_shaft_screw_R"
+      ],
+      "reason": "nominal M2 threaded shaft clamp engagement"
+    },
+    {
+      "pair": [
+        "Cord_root_steel_shaft_R",
+        "Cord_front_shaft_screw_R"
+      ],
+      "reason": "steel shaft clamping contact"
+    },
+    {
+      "pair": [
+        "Compact_pin1_L",
+        "Compact_retainer1_L"
+      ],
+      "reason": "nominal M3 thread envelope"
+    },
+    {
+      "pair": [
+        "Compact_pin2_L",
+        "Compact_clip2_L"
+      ],
+      "reason": "keeper cross-bore"
+    },
+    {
+      "pair": [
+        "Cord_axis_m_pin_L",
+        "Cord_axis_m_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_fixed_pin_L",
+        "Cord_fold_m_fixed_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_m_first_pin_L",
+        "Cord_root_m_first_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_m_turn_pin_L",
+        "Cord_root_m_turn_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_axis_p_pin_L",
+        "Cord_axis_p_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_fixed_pin_L",
+        "Cord_fold_p_fixed_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_p_first_pin_L",
+        "Cord_root_p_first_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_root_p_turn_pin_L",
+        "Cord_root_p_turn_retainer_L"
+      ],
+      "reason": "DIN6799 nominal1.9 retaining clip in D1.9x0.54 groove; conservative full clip envelope"
+    },
+    {
+      "pair": [
+        "Cord_axis_m_wheel_L",
+        "Cord_axis_m_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_fixed_wheel_L",
+        "Cord_fold_m_fixed_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_m_first_wheel_L",
+        "Cord_root_m_first_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_m_turn_wheel_L",
+        "Cord_root_m_turn_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_axis_p_wheel_L",
+        "Cord_axis_p_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_fixed_wheel_L",
+        "Cord_fold_p_fixed_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_p_first_wheel_L",
+        "Cord_root_p_first_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "Cord_root_p_turn_wheel_L",
+        "Cord_root_p_turn_bearing_L"
+      ],
+      "reason": "0.02mm radial nominal outer-race press fit; qualify printed fit"
+    },
+    {
+      "pair": [
+        "GArmL",
+        "Cord_shaft_cap_bolt__1_L"
+      ],
+      "reason": "M2x4 nominal housing thread engagement"
+    },
+    {
+      "pair": [
+        "GArmL",
+        "Cord_shaft_cap_bolt_1_L"
+      ],
+      "reason": "M2x4 nominal housing thread engagement"
+    },
+    {
+      "pair": [
+        "Compact_fore_L",
+        "Cord_fold_m_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_shoe_L",
+        "Cord_fold_m_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_contact_L",
+        "Cord_fold_m_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "GArmLinkL",
+        "Cord_root_m_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_root_m_shoe_L",
+        "Cord_root_m_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_m_contact_L",
+        "Cord_root_m_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Compact_fore_L",
+        "Cord_fold_p_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_shoe_L",
+        "Cord_fold_p_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_contact_L",
+        "Cord_fold_p_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "GArmLinkL",
+        "Cord_root_p_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_root_p_shoe_L",
+        "Cord_root_p_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_p_contact_L",
+        "Cord_root_p_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_extension_L",
+        "Cord_motor_fold_m_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_m_shoe_L",
+        "Cord_motor_fold_m_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_contact_L",
+        "Cord_motor_fold_m_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_extension_L",
+        "Cord_motor_root_m_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_m_shoe_L",
+        "Cord_motor_root_m_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_m_contact_L",
+        "Cord_motor_root_m_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_extension_L",
+        "Cord_motor_fold_p_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_p_shoe_L",
+        "Cord_motor_fold_p_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_fold_contact_L",
+        "Cord_motor_fold_p_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_root_extension_L",
+        "Cord_motor_root_p_screw_L"
+      ],
+      "reason": "nominal threaded screw engagement in clamp boss"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_p_shoe_L",
+        "Cord_motor_root_p_screw_L"
+      ],
+      "reason": "screw bears on captive smooth shoe"
+    },
+    {
+      "pair": [
+        "Cord_motor_root_p_contact_L",
+        "Cord_motor_root_p_shoe_L"
+      ],
+      "reason": "0.01mm nominal braid compression beneath smooth clamp shoe"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_moving_L",
+        "Cord_fold_contact_L"
+      ],
+      "reason": "same strand tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_fold_p_incoming_L",
+        "Cord_motor_fold_contact_L"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_p_incoming_L",
+        "Cord_root_p_contact_L"
+      ],
+      "reason": "same strand driven tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_p_incoming_L",
+        "Cord_motor_root_p_contact_L"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_moving_L",
+        "Cord_fold_contact_L"
+      ],
+      "reason": "same strand tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_fold_m_incoming_L",
+        "Cord_motor_fold_contact_L"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_m_incoming_L",
+        "Cord_root_m_contact_L"
+      ],
+      "reason": "same strand driven tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_m_incoming_L",
+        "Cord_motor_root_m_contact_L"
+      ],
+      "reason": "same strand source tangent/contact envelope junction"
+    },
+    {
+      "pair": [
+        "Cord_root_rear_coupler_L",
+        "Cord_root_coupler_screw_L"
+      ],
+      "reason": "nominal threaded coupler screw engagement"
+    },
+    {
+      "pair": [
+        "Cord_root_output_L",
+        "Cord_root_coupler_screw_L"
+      ],
+      "reason": "coupler set screw clamps original output stub"
+    },
+    {
+      "pair": [
+        "Cord_fold_extension_L",
+        "Cord_fold_coupler_screw_L"
+      ],
+      "reason": "nominal threaded coupler screw engagement"
+    },
+    {
+      "pair": [
+        "Cord_fold_output_L",
+        "Cord_fold_coupler_screw_L"
+      ],
+      "reason": "coupler set screw clamps original output stub"
+    },
+    {
+      "pair": [
+        "Cord_root_rear_coupler_L",
+        "Cord_rear_shaft_screw_L"
+      ],
+      "reason": "nominal M2 threaded shaft clamp engagement"
+    },
+    {
+      "pair": [
+        "Cord_root_steel_shaft_L",
+        "Cord_rear_shaft_screw_L"
+      ],
+      "reason": "steel shaft clamping contact"
+    },
+    {
+      "pair": [
+        "Cord_root_extension_L",
+        "Cord_front_shaft_screw_L"
+      ],
+      "reason": "nominal M2 threaded shaft clamp engagement"
+    },
+    {
+      "pair": [
+        "Cord_root_steel_shaft_L",
+        "Cord_front_shaft_screw_L"
+      ],
+      "reason": "steel shaft clamping contact"
+    }
+  ],
+  "checked_R": {
+    "poses": 169,
+    "pairs": 151146,
+    "active": 2319
+  },
+  "checked_L": {
+    "poses": 169,
+    "pairs": 151146,
+    "active": 2319
+  },
+  "status": "ACCEPTED_CAD_TRANSMISSION",
+  "drive_validated": true,
+  "powered_acceptance_passed": true,
+  "full_sweep_collision_verified": true,
+  "parent_slider_candidate_verified": true,
+  "saved_reopened": true,
+  "rendered": true,
+  "acceptance_scope": "CAD transmission geometry and command closure; physical load/tension/slip/fit remain unqualified",
+  "environment_exact_candidate_pairs": 494,
+  "environment_analytic_sphere_rejects": 158480,
+  "print_meshes_verified": true,
+  "physical_polymer_print_count": 30,
+  "stl_file_count": 15,
+  "external_neutral_axial_span_mm": 54.5,
+  "root_axis_span_mm": 63.000000000000014,
+  "reports": [
+    "routing-proof.json",
+    "fastener-clearance.json",
+    "geometry-evidence.json",
+    "persistence.json",
+    "slider-check/verification.json",
+    "laptop-verification.json",
+    "print-manifest.json",
+    "environment.json",
+    "brep-manifest.json",
+    "collision-frame-classification.json",
+    "structural-assumptions.json",
+    "metal-fabrication.json"
+  ],
+  "limits": [
+    "Discrete obstacle sweep at5 degrees, plus specified shoulder60 poses; continuous shell/separating-halfspace scope is in geometry-evidence.json.",
+    "No physical tension, slip, load, fatigue, holding torque, print-material or hardware-fit qualification.",
+    "Whole-circle contact features are conservative envelopes; exact paths, wraps, tails and minimum reserves are proven separately.",
+    "STL-only microcontact regularization is bounded below0.01mm and recorded per part; the CAD remains frozen."
+  ]
+}

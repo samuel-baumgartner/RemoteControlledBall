@@ -1,0 +1,17 @@
+{
+  "scope":"Four added pitch/hand motors only; original named purchase hardware preserved exactly",
+  "source_image":"../motor-repack-implementation/selected-motor-dimensions.png",
+  "added_body_mm":[40,42,42],
+  "shaft_diameter_mm":5,
+  "shaft_label_mm":23.5,
+  "datum":"Not explicitly dimensioned; body face versus boss face remains distinct",
+  "boss_design_reserve":{"diameter_mm":24,"height_mm":3,"measured":false,"condition":"Final fit requires actual boss to remain inside this reserve"},
+  "shaft_body_face_tip_bounds_mm":[23.5,26.5],
+  "minimum_shaft_beyond_reserved_boss_mm":20.5,
+  "proposed_hub_land_from_body_face_mm":[4,16],
+  "proposed_hub_engagement_mm":12,
+  "minimum_tip_margin_mm":7.5,
+  "connector_wire_reserve":{"measured":false,"status":"Optimization allowance only; no prewired insertion acceptance","local_box_mm":[-20,-8,-7,7,-29.5,-20.5]},
+  "purchase_spec_originals":"original-motors.json describes actual source CAD, not a manufacturer drawing",
+  "no_force_or_fatigue_test":true
+}

@@ -1,0 +1,60 @@
+from pathlib import Path
+import json, traceback, sys
+import FreeCAD as App
+import FreeCADGui as Gui
+_source = Path('/home/cybersaemi/projects/RemoteControlledBall/CAD/macros/compact_elbow_sliders.FCMacro')
+_output = Path('/home/cybersaemi/projects/RemoteControlledBall/outputs/elbow-sliders/live-fast-verification.json')
+_report = {"passed": False}
+_original_angles = {}
+_original_placements = {}
+_panel = None
+try:
+ _ns = {"__file__": str(_source), "__name__": "ball_compact_elbow_sliders"}
+ exec(compile(_source.read_text(), str(_source), "exec"), _ns)
+ _panel = _ns["show_panel"]()
+ _doc = _panel.doc
+ _motion = _doc.getObject("Motion")
+ _stems = ("elbow_pitch_", "elbow_fold_", "root_drive_", "fold_drive_")
+ _original_angles = {stem+side: _ns["degrees"](getattr(_motion,stem+side)) for stem in _stems for side in ("r","l")}
+ _original_placements = {stem+side:_doc.getObject(stem+side).Placement for stem in _ns["MOVING"] for side in ("R","L")}
+ _fixed_names = ("GArmR","GArmL","GArmGearR","GArmGearL","GSideExtR","GSideExtL")
+ _fixed = {n:list(_doc.getObject(n).Placement.toMatrix().A) for n in _fixed_names}
+ _bad_calls = []
+ def _profile(frame,event,arg):
+  if event == "c_call" and getattr(arg,"__name__","") in {"recompute","common","distToShape","cut","fuse"}:
+   _bad_calls.append(arg.__name__)
+ _moved = False
+ sys.setprofile(_profile)
+ try:
+  for elbow,forearm in [(0,0),(20,-15),(40,35),(10,-35),(25,20)]:
+   _panel.sliders["elbow"].setValue(elbow*10)
+   _panel.sliders["forearm"].setValue(forearm*10)
+   _panel.apply_pending()
+   assert _panel.last_error is None,_panel.last_error
+   assert _motion.elbow_pitch_r.Value == elbow
+   assert _motion.elbow_fold_r.Value == forearm
+   _moved = _moved or list(_doc.getObject("Compact_fore_R").Placement.toMatrix().A) != list(_original_placements["Compact_fore_R"].toMatrix().A)
+ finally:
+  sys.setprofile(None)
+ assert _moved
+ assert _bad_calls == [],_bad_calls
+ assert all(list(_doc.getObject(n).Placement.toMatrix().A)==v for n,v in _fixed.items())
+ _times = _panel.update_durations_ms
+ _report.update(passed=True,document=_doc.FileName,visible=_panel.isVisible(),
+  poses_checked=5,joints_moved=True,arm_gears_unchanged=True,forbidden_calls=_bad_calls,
+  max_update_ms=max(_times),median_update_ms=sorted(_times)[len(_times)//2],
+  freecad_version=App.Version()[:3],sliders=list(_panel.sliders),notifications=_panel.error_count)
+except Exception:
+ _report["error"] = traceback.format_exc()
+finally:
+ sys.setprofile(None)
+ if _panel is not None and _original_angles:
+  try:
+   _panel.timer.stop();_panel.pending.clear()
+   for name,value in _original_angles.items():setattr(_panel.motion,name,value)
+   for name,placement in _original_placements.items():_panel.doc.getObject(name).Placement=placement
+   _panel.refresh_binding()
+   Gui.getDocument(_panel.doc_name).activeView().redraw()
+   _report["original_pose_restored"] = True
+  except Exception:_report["restore_error"] = traceback.format_exc()
+ _output.write_text(json.dumps(_report,indent=2))

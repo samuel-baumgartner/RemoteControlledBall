@@ -1,0 +1,19 @@
+import os,sys,runpy,traceback
+root=os.environ['CORD_OUTPUT_DIR'];sys.path.insert(0,root)
+try:
+ from build import *
+ import FreeCADGui as G,re
+ d=A.openDocument(str(ROOT/'render-copy.FCStd'));m=d.Motion
+ for lo in ['r','l']:
+  m.setExpression('elbow_pitch_'+lo,None);setattr(m,'arm_angle_'+lo,60);setattr(m,'elbow_pitch_'+lo,50);setattr(m,'elbow_fold_'+lo,0)
+ d.recompute();G.updateGui()
+ k=json.loads((ROOT/'kinematics.json').read_text());foreground={n for g in k['groups'].values() for ns in g.values() for n in ns}|{'GArmR','GArmL'}
+ for o in d.Objects:
+  if hasattr(o,'Shape') and hasattr(o.ViewObject,'Transparency') and o.Name not in foreground:o.ViewObject.Transparency=90
+ G.updateGui();v=G.activeDocument().activeView();v.setCameraType('Orthographic');v.viewRear();v.fitAll();G.updateGui()
+ cam=v.getCamera();cam=re.sub(r'(?m)^(\s*nearDistance)\s+[^\n]+',r'\g<1> 0.1',cam);cam=re.sub(r'(?m)^(\s*farDistance)\s+[^\n]+',r'\g<1> 5000',cam);v.setCamera(cam);v.redraw();G.updateGui();v.saveImage(str(ROOT/'front_closure.png'),1600,1200,'White')
+ direction=v.getCameraOrientation().multVec(V(0,0,-1));assert direction.y<-.99,('wrong viewing direction',direction)
+ (ROOT/'front-closure-view.json').write_text(json.dumps({'passed':True,'camera_direction':list(direction),'view':'Rear: +Y looking-Y','pose':{'shoulder':60,'root':50,'fold':0},'context_transparency_percent':90,'frozen_model_unchanged':True},indent=2))
+ (ROOT/'front_closure.done').write_text('Render-copy only; viewRear from+Y looking-Y; shoulder60/root50/fold0; context hardware90% translucent to expose inward tips')
+except Exception:open(os.path.join(root,'front_closure.error'),'w').write(traceback.format_exc())
+os._exit(0)

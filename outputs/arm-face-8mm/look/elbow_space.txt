@@ -1,0 +1,33 @@
+ShellRightJ vis ? label Shell right half (internal gear + twist collar)
+  vol 229738  x -12.0..97.5  y -97.5..97.5  z -97.5..97.5 solids 1
+BearingOuterR vis ? label Pole bearing right outer
+  vol 0  x -0.0..0.0  y -0.0..0.0  z -0.0..0.0 solids 1
+BearingInnerR vis ? label Pole bearing right bore
+  vol 0  x -0.0..0.0  y -0.0..0.0  z -0.0..0.0 solids 1
+GArmGearR vis ? label ArmGearR
+  vol 24620  x 66.0..76.5  y -46.2..46.2  z -46.2..46.2 solids 1
+GArmR vis ? label Upper arm. Printed pitch knuckles, no bearings.
+  vol 9744  x 88.2..120.4  y -19.5..33.2  z -53.2..11.2 solids 1
+GArmLinkR vis ? label Forearm and yoke. Plastic pins in plastic bores.
+  vol 8886  x 80.8..122.0  y -6.5..41.4  z -120.5..6.5 solids 8
+GElbowR vis ? label Right arm drives, inside the shell. 4 mm shaft and 5.7 mm sleeve.
+  vol 121699  x 24.0..109.0  y -48.0..43.0  z -18.0..42.0 solids 11
+GCableRibs vis ? label Three enclosed U housings. The thick leg holds 1 m of stepper cable
+  vol 25612  x -54.0..54.0  y -0.6..63.0  z 22.4..59.1 solids 3
+SideMotorR vis ? label Stepper motor right (arm, connector up)
+  vol 71640  x 6.0..69.0  y -45.2..-2.9  z -55.9..-5.6 solids 1
+CapR vis ? label Right cap: two broad long integral outside-release catches
+  vol 7995  x 54.5..85.5  y -32.8..32.8  z -55.3..49.8 solids 1
+link solids
+  vol 221  x 95.0..97.6  y -6.5..6.5  z -6.5..6.5  shell 1.9499999999998723  bearing 95.01547026981765  arm 0.7999999999999972
+  vol 48  x 95.8..96.9  y 4.2..29.8  z -41.1..2.9  shell 0.0  bearing 95.8912830396776  arm 0.0
+  vol 48  x 95.8..96.9  y -5.5..14.8  z -48.4..-1.9  shell 0.0  bearing 95.8912830396776  arm 1.1499999999999886
+  vol 274  x 99.2..112.2  y 16.2..27.8  z -50.8..-39.2  shell 11.13810076539683  bearing 108.62810076539684  arm 0.0
+  vol 39  x 99.8..100.8  y 3.6..26.5  z -43.2..2.2  shell 2.671219507295362  bearing 99.89089641034089  arm 0.0
+  vol 39  x 99.8..100.8  y -4.5..18.4  z -47.2..-1.8  shell 2.671219507295362  bearing 99.89089641034087  arm 0.0
+  vol 5239  x 80.8..122.0  y 2.6..41.4  z -67.2..-30.9  shell 1.8244723547287331  bearing 99.31447235472874  arm 0.0
+  vol 2978  x 99.2..114.7  y 5.3..38.7  z -120.5..-37.8  shell 10.956749859235734  bearing 108.44674985923575  arm 0.0
+elbow-shell 0.0
+elbow-bearing 24.01082429892863
+elbow-arm 1.4285874401852083
+elbow-link 1.4210854715202004e-14

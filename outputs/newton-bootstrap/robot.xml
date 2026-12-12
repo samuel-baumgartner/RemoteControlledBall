@@ -1,0 +1,277 @@
+<mujoco model="RemoteControlledBall_spatial_v1">
+  <compiler angle="radian" meshdir="." autolimits="true" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" iterations="50" />
+  <default>
+    <joint damping=".015" armature=".00001" />
+    <geom friction=".7 .005 .0001" condim="3" contype="2" conaffinity="1" />
+  </default>
+  <asset>
+    <mesh name="PoleBearingL_0" file="meshes/PoleBearingL_0.obj" />
+    <mesh name="PoleBearingR_0" file="meshes/PoleBearingR_0.obj" />
+    <mesh name="ShellLeftJ_0" file="meshes/ShellLeftJ_0.obj" />
+    <mesh name="ShellRightJ_0" file="meshes/ShellRightJ_0.obj" />
+    <mesh name="Battery_0" file="meshes/Battery_0.obj" />
+    <mesh name="CapL_0" file="meshes/CapL_0.obj" />
+    <mesh name="CapR_0" file="meshes/CapR_0.obj" />
+    <mesh name="GArmLidL_0" file="meshes/GArmLidL_0.obj" />
+    <mesh name="GArmLidR_0" file="meshes/GArmLidR_0.obj" />
+    <mesh name="GArmPinionL_0" file="meshes/GArmPinionL_0.obj" />
+    <mesh name="GArmPinionR_0" file="meshes/GArmPinionR_0.obj" />
+    <mesh name="GArmPlateR_0" file="meshes/GArmPlateR_0.obj" />
+    <mesh name="GBoard_steck_0" file="meshes/GBoard_steck_0.obj" />
+    <mesh name="GBoard_stepdown_0" file="meshes/GBoard_stepdown_0.obj" />
+    <mesh name="GCncShield1_0" file="meshes/GCncShield1_0.obj" />
+    <mesh name="GCncShield2_0" file="meshes/GCncShield2_0.obj" />
+    <mesh name="GElbowL_0" file="meshes/GElbowL_0.obj" />
+    <mesh name="GElbowL_1" file="meshes/GElbowL_1.obj" />
+    <mesh name="GElbowL_2" file="meshes/GElbowL_2.obj" />
+    <mesh name="GElbowL_3" file="meshes/GElbowL_3.obj" />
+    <mesh name="GElbowL_4" file="meshes/GElbowL_4.obj" />
+    <mesh name="GElbowL_5" file="meshes/GElbowL_5.obj" />
+    <mesh name="GElbowL_6" file="meshes/GElbowL_6.obj" />
+    <mesh name="GElbowL_7" file="meshes/GElbowL_7.obj" />
+    <mesh name="GElbowL_8" file="meshes/GElbowL_8.obj" />
+    <mesh name="GElbowL_9" file="meshes/GElbowL_9.obj" />
+    <mesh name="GElbowL_10" file="meshes/GElbowL_10.obj" />
+    <mesh name="GElbowR_0" file="meshes/GElbowR_0.obj" />
+    <mesh name="GElbowR_1" file="meshes/GElbowR_1.obj" />
+    <mesh name="GElbowR_2" file="meshes/GElbowR_2.obj" />
+    <mesh name="GElbowR_3" file="meshes/GElbowR_3.obj" />
+    <mesh name="GElbowR_4" file="meshes/GElbowR_4.obj" />
+    <mesh name="GElbowR_5" file="meshes/GElbowR_5.obj" />
+    <mesh name="GElbowR_6" file="meshes/GElbowR_6.obj" />
+    <mesh name="GElbowR_7" file="meshes/GElbowR_7.obj" />
+    <mesh name="GElbowR_8" file="meshes/GElbowR_8.obj" />
+    <mesh name="GElbowR_9" file="meshes/GElbowR_9.obj" />
+    <mesh name="GElbowR_10" file="meshes/GElbowR_10.obj" />
+    <mesh name="GSwitchA_0" file="meshes/GSwitchA_0.obj" />
+    <mesh name="GSwitchB_0" file="meshes/GSwitchB_0.obj" />
+    <mesh name="GSwitchKeeperA_0" file="meshes/GSwitchKeeperA_0.obj" />
+    <mesh name="GSwitchKeeperB_0" file="meshes/GSwitchKeeperB_0.obj" />
+    <mesh name="GXT60_0" file="meshes/GXT60_0.obj" />
+    <mesh name="MainGear_0" file="meshes/MainGear_0.obj" />
+    <mesh name="MainMotor_0" file="meshes/MainMotor_0.obj" />
+    <mesh name="PendulumFrame_0" file="meshes/PendulumFrame_0.obj" />
+    <mesh name="SideMotorL_0" file="meshes/SideMotorL_0.obj" />
+    <mesh name="SideMotorR_0" file="meshes/SideMotorR_0.obj" />
+    <mesh name="BatteryCase_0" file="meshes/BatteryCase_0.obj" />
+    <mesh name="GCoinRetainerL_0" file="meshes/GCoinRetainerL_0.obj" />
+    <mesh name="GCoinRetainerR_0" file="meshes/GCoinRetainerR_0.obj" />
+    <mesh name="GCoins_0" file="meshes/GCoins_0.obj" />
+    <mesh name="GCoins_1" file="meshes/GCoins_1.obj" />
+    <mesh name="GCoins_2" file="meshes/GCoins_2.obj" />
+    <mesh name="GCoins_3" file="meshes/GCoins_3.obj" />
+    <mesh name="GCoins_4" file="meshes/GCoins_4.obj" />
+    <mesh name="GCoins_5" file="meshes/GCoins_5.obj" />
+    <mesh name="GCoins_6" file="meshes/GCoins_6.obj" />
+    <mesh name="GCoins_7" file="meshes/GCoins_7.obj" />
+    <mesh name="GCoins_8" file="meshes/GCoins_8.obj" />
+    <mesh name="GCoins_9" file="meshes/GCoins_9.obj" />
+    <mesh name="GCoins_10" file="meshes/GCoins_10.obj" />
+    <mesh name="GCoins_11" file="meshes/GCoins_11.obj" />
+    <mesh name="GCoins_12" file="meshes/GCoins_12.obj" />
+    <mesh name="GCoins_13" file="meshes/GCoins_13.obj" />
+    <mesh name="GCoins_14" file="meshes/GCoins_14.obj" />
+    <mesh name="GCoins_15" file="meshes/GCoins_15.obj" />
+    <mesh name="GCoins_16" file="meshes/GCoins_16.obj" />
+    <mesh name="GCoins_17" file="meshes/GCoins_17.obj" />
+    <mesh name="GCoins_18" file="meshes/GCoins_18.obj" />
+    <mesh name="GCoins_19" file="meshes/GCoins_19.obj" />
+    <mesh name="GCoins_20" file="meshes/GCoins_20.obj" />
+    <mesh name="GCoins_21" file="meshes/GCoins_21.obj" />
+    <mesh name="GCoins_22" file="meshes/GCoins_22.obj" />
+    <mesh name="GCoins_23" file="meshes/GCoins_23.obj" />
+    <mesh name="GCoins_24" file="meshes/GCoins_24.obj" />
+    <mesh name="GCoins_25" file="meshes/GCoins_25.obj" />
+    <mesh name="GCoins_26" file="meshes/GCoins_26.obj" />
+    <mesh name="GCoins_27" file="meshes/GCoins_27.obj" />
+    <mesh name="GCoins_28" file="meshes/GCoins_28.obj" />
+    <mesh name="GCoins_29" file="meshes/GCoins_29.obj" />
+    <mesh name="GCoins_30" file="meshes/GCoins_30.obj" />
+    <mesh name="GCoins_31" file="meshes/GCoins_31.obj" />
+    <mesh name="WSGearPrint_0" file="meshes/WSGearPrint_0.obj" />
+    <mesh name="WSMotor_0" file="meshes/WSMotor_0.obj" />
+    <mesh name="Compact_clamp_R_0" file="meshes/Compact_clamp_R_0.obj" />
+    <mesh name="Compact_pin1_R_0" file="meshes/Compact_pin1_R_0.obj" />
+    <mesh name="Compact_retainer1_R_0" file="meshes/Compact_retainer1_R_0.obj" />
+    <mesh name="GArmGearR_0" file="meshes/GArmGearR_0.obj" />
+    <mesh name="GArmR_0" file="meshes/GArmR_0.obj" />
+    <mesh name="GSideExtR_0" file="meshes/GSideExtR_0.obj" />
+    <mesh name="Compact_clip2_R_0" file="meshes/Compact_clip2_R_0.obj" />
+    <mesh name="Compact_pin2_R_0" file="meshes/Compact_pin2_R_0.obj" />
+    <mesh name="GArmLinkR_0" file="meshes/GArmLinkR_0.obj" />
+    <mesh name="Compact_fore_R_0" file="meshes/Compact_fore_R_0.obj" />
+    <mesh name="Compact_clamp_L_0" file="meshes/Compact_clamp_L_0.obj" />
+    <mesh name="Compact_pin1_L_0" file="meshes/Compact_pin1_L_0.obj" />
+    <mesh name="Compact_retainer1_L_0" file="meshes/Compact_retainer1_L_0.obj" />
+    <mesh name="GArmGearL_0" file="meshes/GArmGearL_0.obj" />
+    <mesh name="GArmL_0" file="meshes/GArmL_0.obj" />
+    <mesh name="GSideExtL_0" file="meshes/GSideExtL_0.obj" />
+    <mesh name="Compact_clip2_L_0" file="meshes/Compact_clip2_L_0.obj" />
+    <mesh name="Compact_pin2_L_0" file="meshes/Compact_pin2_L_0.obj" />
+    <mesh name="GArmLinkL_0" file="meshes/GArmLinkL_0.obj" />
+    <mesh name="Compact_fore_L_0" file="meshes/Compact_fore_L_0.obj" />
+  </asset>
+  <worldbody>
+    <geom name="floor" type="plane" size="3 3 .1" rgba=".7 .7 .7 1" contype="1" conaffinity="2" />
+    <light pos="0 -1 2" dir="0 0 -1" diffuse=".9 .9 .9" ambient=".4 .4 .4" />
+    <body name="shell" pos="0 0 0.2">
+      <freejoint name="floating" />
+      <inertial pos="0.002111959721 5.572428309e-12 -6.879363828e-06" mass="0.39178" fullinertia="0.002281264358 0.002407926287 0.002407721938 9.070294491e-14 -1.611263533e-08 2.111234828e-13" />
+      <geom name="PoleBearingL_0" type="mesh" mesh="PoleBearingL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".4 .65 .85 .20" />
+      <geom name="PoleBearingR_0" type="mesh" mesh="PoleBearingR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".4 .65 .85 .20" />
+      <geom name="ShellLeftJ_0" type="mesh" mesh="ShellLeftJ_0" contype="0" conaffinity="0" group="2" density="0" rgba=".4 .65 .85 .20" />
+      <geom name="ShellRightJ_0" type="mesh" mesh="ShellRightJ_0" contype="0" conaffinity="0" group="2" density="0" rgba=".4 .65 .85 .20" />
+      <geom name="shell_contact" type="sphere" size=".0975" rgba=".2 .6 .9 .12" group="3" density="0" contype="2" conaffinity="1" />
+      <body name="chassis" pos="0 0 0">
+        <joint name="chassis" type="hinge" axis="1 0 0" />
+        <inertial pos="-0.0002900209569 -0.01192900689 0.002089421995" mass="2.1208243302168484" fullinertia="0.003313648199 0.004628757877 0.004017209143 -1.987314876e-05 -2.804363442e-05 6.494166967e-06" />
+        <geom name="Battery_0" type="mesh" mesh="Battery_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="CapL_0" type="mesh" mesh="CapL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="CapR_0" type="mesh" mesh="CapR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GArmLidL_0" type="mesh" mesh="GArmLidL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GArmLidR_0" type="mesh" mesh="GArmLidR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GArmPinionL_0" type="mesh" mesh="GArmPinionL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GArmPinionR_0" type="mesh" mesh="GArmPinionR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GArmPlateR_0" type="mesh" mesh="GArmPlateR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GBoard_steck_0" type="mesh" mesh="GBoard_steck_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GBoard_stepdown_0" type="mesh" mesh="GBoard_stepdown_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GCncShield1_0" type="mesh" mesh="GCncShield1_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GCncShield2_0" type="mesh" mesh="GCncShield2_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_0" type="mesh" mesh="GElbowL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_1" type="mesh" mesh="GElbowL_1" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_2" type="mesh" mesh="GElbowL_2" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_3" type="mesh" mesh="GElbowL_3" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_4" type="mesh" mesh="GElbowL_4" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_5" type="mesh" mesh="GElbowL_5" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_6" type="mesh" mesh="GElbowL_6" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_7" type="mesh" mesh="GElbowL_7" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_8" type="mesh" mesh="GElbowL_8" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_9" type="mesh" mesh="GElbowL_9" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowL_10" type="mesh" mesh="GElbowL_10" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_0" type="mesh" mesh="GElbowR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_1" type="mesh" mesh="GElbowR_1" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_2" type="mesh" mesh="GElbowR_2" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_3" type="mesh" mesh="GElbowR_3" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_4" type="mesh" mesh="GElbowR_4" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_5" type="mesh" mesh="GElbowR_5" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_6" type="mesh" mesh="GElbowR_6" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_7" type="mesh" mesh="GElbowR_7" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_8" type="mesh" mesh="GElbowR_8" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_9" type="mesh" mesh="GElbowR_9" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GElbowR_10" type="mesh" mesh="GElbowR_10" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GSwitchA_0" type="mesh" mesh="GSwitchA_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GSwitchB_0" type="mesh" mesh="GSwitchB_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GSwitchKeeperA_0" type="mesh" mesh="GSwitchKeeperA_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GSwitchKeeperB_0" type="mesh" mesh="GSwitchKeeperB_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="GXT60_0" type="mesh" mesh="GXT60_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="MainGear_0" type="mesh" mesh="MainGear_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="MainMotor_0" type="mesh" mesh="MainMotor_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="PendulumFrame_0" type="mesh" mesh="PendulumFrame_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="SideMotorL_0" type="mesh" mesh="SideMotorL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <geom name="SideMotorR_0" type="mesh" mesh="SideMotorR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        <body name="swing" pos="0 0 0">
+          <joint name="swing" type="hinge" axis="0 -1 0" range="-1.570796327 1.570796327" />
+          <inertial pos="9.933425101e-08 0.04168564682 -0.03230149185" mass="0.4228659111917954" fullinertia="0.0001220994877 0.0002340845456 0.000224062878 1.110709831e-08 3.32520516e-10 -3.41766975e-06" />
+          <geom name="BatteryCase_0" type="mesh" mesh="BatteryCase_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoinRetainerL_0" type="mesh" mesh="GCoinRetainerL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoinRetainerR_0" type="mesh" mesh="GCoinRetainerR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_0" type="mesh" mesh="GCoins_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_1" type="mesh" mesh="GCoins_1" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_2" type="mesh" mesh="GCoins_2" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_3" type="mesh" mesh="GCoins_3" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_4" type="mesh" mesh="GCoins_4" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_5" type="mesh" mesh="GCoins_5" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_6" type="mesh" mesh="GCoins_6" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_7" type="mesh" mesh="GCoins_7" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_8" type="mesh" mesh="GCoins_8" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_9" type="mesh" mesh="GCoins_9" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_10" type="mesh" mesh="GCoins_10" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_11" type="mesh" mesh="GCoins_11" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_12" type="mesh" mesh="GCoins_12" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_13" type="mesh" mesh="GCoins_13" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_14" type="mesh" mesh="GCoins_14" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_15" type="mesh" mesh="GCoins_15" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_16" type="mesh" mesh="GCoins_16" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_17" type="mesh" mesh="GCoins_17" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_18" type="mesh" mesh="GCoins_18" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_19" type="mesh" mesh="GCoins_19" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_20" type="mesh" mesh="GCoins_20" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_21" type="mesh" mesh="GCoins_21" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_22" type="mesh" mesh="GCoins_22" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_23" type="mesh" mesh="GCoins_23" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_24" type="mesh" mesh="GCoins_24" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_25" type="mesh" mesh="GCoins_25" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_26" type="mesh" mesh="GCoins_26" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_27" type="mesh" mesh="GCoins_27" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_28" type="mesh" mesh="GCoins_28" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_29" type="mesh" mesh="GCoins_29" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_30" type="mesh" mesh="GCoins_30" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GCoins_31" type="mesh" mesh="GCoins_31" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="WSGearPrint_0" type="mesh" mesh="WSGearPrint_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="WSMotor_0" type="mesh" mesh="WSMotor_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+        </body>
+        <body name="shoulderR" pos="0 0 0">
+          <joint name="shoulderR" type="hinge" axis="1 0 0" range="-1.570796327 1.570796327" />
+          <inertial pos="0.08938519797 0.007783955882 -0.01319917236" mass="0.03700323530340238" fullinertia="4.836464502e-05 4.22994321e-05 3.488348761e-05 -7.565688067e-06 1.266921249e-05 7.324359504e-06" />
+          <geom name="Compact_clamp_R_0" type="mesh" mesh="Compact_clamp_R_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="Compact_pin1_R_0" type="mesh" mesh="Compact_pin1_R_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="Compact_retainer1_R_0" type="mesh" mesh="Compact_retainer1_R_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GArmGearR_0" type="mesh" mesh="GArmGearR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GArmR_0" type="mesh" mesh="GArmR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GSideExtR_0" type="mesh" mesh="GSideExtR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <body name="elbowR" pos="0.116 0.024 -0.042">
+            <joint name="elbowR" type="hinge" axis="0 0.8682431421 0.4961389384" range="0 0.872664626" />
+            <inertial pos="-0.001970279717 0.01238497437 -0.01889674954" mass="0.011296509844742984" fullinertia="2.608664878e-06 2.176225762e-06 1.250503743e-06 9.966044871e-08 -1.86278622e-07 9.174301526e-07" />
+            <geom name="Compact_clip2_R_0" type="mesh" mesh="Compact_clip2_R_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+            <geom name="Compact_pin2_R_0" type="mesh" mesh="Compact_pin2_R_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+            <geom name="GArmLinkR_0" type="mesh" mesh="GArmLinkR_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+            <geom name="elbowR_contact" type="capsule" fromto="0 0 0 0 0.01587644603 -0.02778378055" size=".004" density="0" rgba=".6 .3 .1 .3" group="3" contype="2" conaffinity="1" />
+            <body name="forearmR" pos="0 0.01587644603 -0.02778378055">
+              <joint name="forearmR" type="hinge" axis="1 0 0" range="-0.6108652382 0.6108652382" />
+              <inertial pos="-0.001081386949 0.01952626075 -0.03417095631" mass="0.004323487220665229" fullinertia="3.704811214e-06 2.803370666e-06 9.537032725e-07 -6.174481167e-08 1.080534204e-07 1.569414758e-06" />
+              <geom name="Compact_fore_R_0" type="mesh" mesh="Compact_fore_R_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+              <geom name="forearmR_contact" type="capsule" fromto="0 0 0 -0.00035 0.04465250445 -0.07814188279" size=".004" density="0" rgba=".6 .3 .1 .3" group="3" contype="2" conaffinity="1" />
+              <site name="tipR" pos="-0.00035 0.04465250445 -0.07814188279" size=".002" />
+            </body>
+          </body>
+        </body>
+        <body name="shoulderL" pos="0 0 0">
+          <joint name="shoulderL" type="hinge" axis="1 0 0" range="-1.570796327 1.570796327" />
+          <inertial pos="-0.08938519797 0.007783955882 -0.01319917236" mass="0.03700323530340238" fullinertia="4.836464502e-05 4.22994321e-05 3.488348761e-05 7.565688067e-06 -1.266921249e-05 7.324359504e-06" />
+          <geom name="Compact_clamp_L_0" type="mesh" mesh="Compact_clamp_L_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="Compact_pin1_L_0" type="mesh" mesh="Compact_pin1_L_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="Compact_retainer1_L_0" type="mesh" mesh="Compact_retainer1_L_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GArmGearL_0" type="mesh" mesh="GArmGearL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GArmL_0" type="mesh" mesh="GArmL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <geom name="GSideExtL_0" type="mesh" mesh="GSideExtL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".35 .4 .45 1" />
+          <body name="elbowL" pos="-0.116 0.024 -0.042">
+            <joint name="elbowL" type="hinge" axis="-0 -0.8682431421 -0.4961389384" range="0 0.872664626" />
+            <inertial pos="0.001970279717 0.01238497437 -0.01889674954" mass="0.011296509844742984" fullinertia="2.608664878e-06 2.176225762e-06 1.250503743e-06 -9.966044871e-08 1.86278622e-07 9.174301526e-07" />
+            <geom name="Compact_clip2_L_0" type="mesh" mesh="Compact_clip2_L_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+            <geom name="Compact_pin2_L_0" type="mesh" mesh="Compact_pin2_L_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+            <geom name="GArmLinkL_0" type="mesh" mesh="GArmLinkL_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+            <geom name="elbowL_contact" type="capsule" fromto="0 0 0 0 0.01587644603 -0.02778378055" size=".004" density="0" rgba=".6 .3 .1 .3" group="3" contype="2" conaffinity="1" />
+            <body name="forearmL" pos="0 0.01587644603 -0.02778378055">
+              <joint name="forearmL" type="hinge" axis="1 0 0" range="-0.6108652382 0.6108652382" />
+              <inertial pos="0.001081386949 0.01952626075 -0.03417095631" mass="0.0043234872206652335" fullinertia="3.704811214e-06 2.803370666e-06 9.537032725e-07 6.174481167e-08 -1.080534204e-07 1.569414758e-06" />
+              <geom name="Compact_fore_L_0" type="mesh" mesh="Compact_fore_L_0" contype="0" conaffinity="0" group="2" density="0" rgba=".85 .45 .15 1" />
+              <geom name="forearmL_contact" type="capsule" fromto="0 0 0 0.00035 0.04465250445 -0.07814188279" size=".004" density="0" rgba=".6 .3 .1 .3" group="3" contype="2" conaffinity="1" />
+              <site name="tipL" pos="0.00035 0.04465250445 -0.07814188279" size=".002" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="chassis" joint="chassis" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="swing" joint="swing" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="shoulderR" joint="shoulderR" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="elbowR" joint="elbowR" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="forearmR" joint="forearmR" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="shoulderL" joint="shoulderL" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="elbowL" joint="elbowL" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+    <motor name="forearmL" joint="forearmL" ctrllimited="true" ctrlrange="-.3 .3" forcelimited="true" forcerange="-.3 .3" />
+  </actuator>
+</mujoco>

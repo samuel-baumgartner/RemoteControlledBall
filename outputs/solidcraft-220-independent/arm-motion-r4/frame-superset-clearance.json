@@ -1,0 +1,5443 @@
+{
+  "candidate_sha256": "c5eccbce5af84f9896d11d34a5e65c26e008c98af346475d88c0d3a0f3c1724c",
+  "host": {
+    "hostname": "pop-os",
+    "user": "cybersaemi"
+  },
+  "method": "Uncut source chassis bounds the current cut-only chassis. A clear point excludes chassis collision; overlap with the uncut shape remains unresolved.",
+  "neutral_operating_inputs_deg": {
+    "SideLInput": 0,
+    "PitchLInput": 0,
+    "HandLInput": 0,
+    "SideRInput": 0,
+    "PitchRInput": 0,
+    "HandRInput": 0,
+    "ShellRoll": 0,
+    "WS": -2.1
+  },
+  "export_rejections": {},
+  "verified_export_fidelity": {
+    "InstalledPiece044": {
+      "centroid_error_mm": 3.6456819902121064e-08,
+      "volume_error_mm3": 5.344470991985872e-06
+    },
+    "InstalledPiece055": {
+      "centroid_error_mm": 2.415381885008331e-08,
+      "volume_error_mm3": 3.7035606510471553e-06
+    },
+    "InstalledPiece115": {
+      "centroid_error_mm": 0.0024502171827274935,
+      "volume_error_mm3": 2.4848741116984456
+    },
+    "InstalledPiece119": {
+      "centroid_error_mm": 2.348485144848951e-06,
+      "volume_error_mm3": 0.0037366599945016787
+    },
+    "InstalledPiece140": {
+      "centroid_error_mm": 0.02995924460368456,
+      "volume_error_mm3": -17.547629252916522
+    },
+    "InstalledPiece145": {
+      "centroid_error_mm": 5.328052294939517e-06,
+      "volume_error_mm3": 0.0007642171667612274
+    }
+  },
+  "positive_volume_threshold_mm3": 2e-06,
+  "planned_poses": 115,
+  "poses": [
+    {
+      "pose": "neutral",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "mixed two-arm",
+      "L": [
+        12,
+        34,
+        -22
+      ],
+      "R": [
+        -17,
+        46,
+        30
+      ],
+      "shell_deg": 90,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 84.0,
+        "PitchLInput": -28.558232931726863,
+        "HandLInput": -3.4,
+        "SideRInput": -119.0,
+        "PitchRInput": -75.07630522088341,
+        "HandRInput": 3.999999999999995,
+        "ShellRoll": 90,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 34.3414691567473
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "pitch fold same positive",
+      "L": [
+        0,
+        50,
+        35
+      ],
+      "R": [
+        0,
+        50,
+        35
+      ],
+      "shell_deg": 180,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": 24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": 24.5,
+        "ShellRoll": 180,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228077384
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "pitch fold opposite",
+      "L": [
+        0,
+        50,
+        35
+      ],
+      "R": [
+        0,
+        50,
+        -35
+      ],
+      "shell_deg": 270,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": 24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": -24.5,
+        "ShellRoll": 270,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228052885
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "pitch fold same negative",
+      "L": [
+        0,
+        50,
+        -35
+      ],
+      "R": [
+        0,
+        50,
+        -35
+      ],
+      "shell_deg": 0,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": -24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": -24.5,
+        "ShellRoll": 0,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228052885
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "pitch fold reverse opposite",
+      "L": [
+        0,
+        50,
+        -35
+      ],
+      "R": [
+        0,
+        50,
+        35
+      ],
+      "shell_deg": 90,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": -24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": 24.5,
+        "ShellRoll": 90,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228077384
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "shoulders opposite",
+      "L": [
+        -30,
+        25,
+        0
+      ],
+      "R": [
+        30,
+        25,
+        0
+      ],
+      "shell_deg": 45,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": -210.0,
+        "PitchLInput": -63.56425702811236,
+        "HandLInput": -29.999999999999954,
+        "SideRInput": 210.0,
+        "PitchRInput": 2.2188755020080277,
+        "HandRInput": 30.000000000000103,
+        "ShellRoll": 45,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 62.15372423150979
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "shoulders reverse opposite",
+      "L": [
+        30,
+        25,
+        0
+      ],
+      "R": [
+        -30,
+        25,
+        0
+      ],
+      "shell_deg": 135,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 210.0,
+        "PitchLInput": 2.2188755020080277,
+        "HandLInput": 30.000000000000103,
+        "SideRInput": -210.0,
+        "PitchRInput": -63.56425702811236,
+        "HandRInput": -29.999999999999954,
+        "ShellRoll": 135,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 60.74344132733025
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 15.076688375990983
+        }
+      ]
+    },
+    {
+      "pose": "isolated SideLInput +70",
+      "L": [
+        10.0,
+        8.936170212765957,
+        -14.285714285714286
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 70.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 16.44959804574482
+        }
+      ]
+    },
+    {
+      "pose": "isolated SideLInput -70",
+      "L": [
+        -10.0,
+        -8.936170212765957,
+        14.285714285714286
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": -70.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 35.7705378860572
+        }
+      ]
+    },
+    {
+      "pose": "isolated PitchLInput +30",
+      "L": [
+        0.0,
+        -24.451718494271688,
+        0.0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": 30.000000000000007,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 41.7993804461092
+        }
+      ]
+    },
+    {
+      "pose": "isolated PitchLInput -30",
+      "L": [
+        0.0,
+        24.451718494271688,
+        0.0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -30.000000000000007,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "isolated HandLInput +24.5",
+      "L": [
+        0.0,
+        0.0,
+        35.0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated HandLInput -24.5",
+      "L": [
+        0.0,
+        0.0,
+        -35.0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": -24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated SideRInput +70",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        10.0,
+        8.936170212765957,
+        -14.285714285714286
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 70.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 93.21315523153008
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated SideRInput -70",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        -10.0,
+        -8.936170212765957,
+        14.285714285714286
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": -70.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 112.53409507184246
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated PitchRInput +30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0.0,
+        -24.451718494271688,
+        0.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": 30.000000000000007,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 118.96903411799707
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated PitchRInput -30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0.0,
+        24.451718494271688,
+        0.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -30.000000000000007,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 61.77596985870513
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated HandRInput +24.5",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0.0,
+        0.0,
+        35.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "isolated HandRInput -24.5",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0.0,
+        0.0,
+        -35.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": -24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 5",
+      "L": [
+        0,
+        5,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -6.1345381526104426,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 24.323592329180187
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 10",
+      "L": [
+        0,
+        10,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -12.269076305220885,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 13.791234793874906
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 20",
+      "L": [
+        0,
+        20,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -24.53815261044177,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 30",
+      "L": [
+        0,
+        30,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -36.807228915662655,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 40",
+      "L": [
+        0,
+        40,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -49.07630522088354,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 45",
+      "L": [
+        0,
+        45,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "L physical pitch 50",
+      "L": [
+        0,
+        50,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold -35",
+      "L": [
+        0,
+        0,
+        -35
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": -24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold -30",
+      "L": [
+        0,
+        0,
+        -30
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold -20",
+      "L": [
+        0,
+        0,
+        -20
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": -14.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold -10",
+      "L": [
+        0,
+        0,
+        -10
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": -7.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold +10",
+      "L": [
+        0,
+        0,
+        10
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 7.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold +20",
+      "L": [
+        0,
+        0,
+        20
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 14.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold +30",
+      "L": [
+        0,
+        0,
+        30
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical fold +35",
+      "L": [
+        0,
+        0,
+        35
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical shoulder -30",
+      "L": [
+        -30,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": -210.0,
+        "PitchLInput": -32.89156626506019,
+        "HandLInput": -29.999999999999954,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical shoulder -20",
+      "L": [
+        -20,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": -140.0,
+        "PitchLInput": -21.92771084337336,
+        "HandLInput": -20.00000000000002,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.300003051757855
+        }
+      ]
+    },
+    {
+      "pose": "L physical shoulder -10",
+      "L": [
+        -10,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": -70.0,
+        "PitchLInput": -10.963855421686729,
+        "HandLInput": -10.00000000000001,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "L physical shoulder +10",
+      "L": [
+        10,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 70.0,
+        "PitchLInput": 10.963855421686754,
+        "HandLInput": 9.999999999999998,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30449097967266
+        }
+      ]
+    },
+    {
+      "pose": "L physical shoulder +20",
+      "L": [
+        20,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 140.0,
+        "PitchLInput": 21.927710843373458,
+        "HandLInput": 19.99999999999997,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.960427316526655
+        }
+      ]
+    },
+    {
+      "pose": "L physical shoulder +30",
+      "L": [
+        30,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 210.0,
+        "PitchLInput": 32.89156626506019,
+        "HandLInput": 30.000000000000103,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 37.26062963371036
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 5",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        5,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -6.1345381526104426,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 101.04351561875283
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 10",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        10,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -12.269076305220885,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 90.57078545594958
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 20",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        20,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -24.53815261044177,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 70.34377844184921
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        30,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -36.807228915662655,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 51.583566330462865
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 40",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        40,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -49.07630522088354,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 34.86016867366966
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 45",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        45,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -55.21084337349398,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 27.423921167775493
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical pitch 50",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        50,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 20.681717446823672
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold -35",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        -35
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": -24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold -30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        -30
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": -21.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold -20",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        -20
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": -14.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold -10",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        -10
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": -7.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold +10",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        10
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 7.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold +20",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        20
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 14.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold +30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        30
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 21.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical fold +35",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        35
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical shoulder -30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        -30,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": -210.0,
+        "PitchRInput": -32.89156626506019,
+        "HandRInput": -29.999999999999954,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical shoulder -20",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        -20,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": -140.0,
+        "PitchRInput": -21.92771084337336,
+        "HandRInput": -20.00000000000002,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.00000000000004
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical shoulder -10",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        -10,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": -70.0,
+        "PitchRInput": -10.963855421686729,
+        "HandRInput": -10.00000000000001,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical shoulder +10",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        10,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 70.0,
+        "PitchRInput": 10.963855421686754,
+        "HandRInput": 9.999999999999998,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.00132999331792
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical shoulder +20",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        20,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 140.0,
+        "PitchRInput": 21.927710843373458,
+        "HandRInput": 19.99999999999997,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 109.5035178721557
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "R physical shoulder +30",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        30,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 210.0,
+        "PitchRInput": 32.89156626506019,
+        "HandRInput": 30.000000000000103,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 110.57153487022312
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.30000305175781
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,+1 pitch 10",
+      "L": [
+        0,
+        10,
+        7.0
+      ],
+      "R": [
+        0,
+        10,
+        7.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -12.269076305220885,
+        "HandLInput": 4.8999999999999995,
+        "SideRInput": 0.0,
+        "PitchRInput": -12.269076305220885,
+        "HandRInput": 4.8999999999999995,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 90.68636729652538
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 13.906816634450692
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,-1 pitch 10",
+      "L": [
+        0,
+        10,
+        -7.0
+      ],
+      "R": [
+        0,
+        10,
+        -7.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -12.269076305220885,
+        "HandLInput": -4.8999999999999995,
+        "SideRInput": 0.0,
+        "PitchRInput": -12.269076305220885,
+        "HandRInput": -4.8999999999999995,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 90.68636729652415
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 13.906816634449484
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,-1 pitch 10",
+      "L": [
+        0,
+        10,
+        7.0
+      ],
+      "R": [
+        0,
+        10,
+        -7.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -12.269076305220885,
+        "HandLInput": 4.8999999999999995,
+        "SideRInput": 0.0,
+        "PitchRInput": -12.269076305220885,
+        "HandRInput": -4.8999999999999995,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 90.68636729652415
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 13.906816634450692
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,+1 pitch 10",
+      "L": [
+        0,
+        10,
+        -7.0
+      ],
+      "R": [
+        0,
+        10,
+        7.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -12.269076305220885,
+        "HandLInput": -4.8999999999999995,
+        "SideRInput": 0.0,
+        "PitchRInput": -12.269076305220885,
+        "HandRInput": 4.8999999999999995,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 2
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 90.68636729652538
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 13.906816634449484
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,+1 pitch 25",
+      "L": [
+        0,
+        25,
+        17.5
+      ],
+      "R": [
+        0,
+        25,
+        17.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -30.672690763052213,
+        "HandLInput": 12.25,
+        "SideRInput": 0.0,
+        "PitchRInput": -30.672690763052213,
+        "HandRInput": 12.25,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 62.468380647007706
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,-1 pitch 25",
+      "L": [
+        0,
+        25,
+        -17.5
+      ],
+      "R": [
+        0,
+        25,
+        -17.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -30.672690763052213,
+        "HandLInput": -12.25,
+        "SideRInput": 0.0,
+        "PitchRInput": -30.672690763052213,
+        "HandRInput": -12.25,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 62.468380647000465
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,-1 pitch 25",
+      "L": [
+        0,
+        25,
+        17.5
+      ],
+      "R": [
+        0,
+        25,
+        -17.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -30.672690763052213,
+        "HandLInput": 12.25,
+        "SideRInput": 0.0,
+        "PitchRInput": -30.672690763052213,
+        "HandRInput": -12.25,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 62.468380647000465
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,+1 pitch 25",
+      "L": [
+        0,
+        25,
+        -17.5
+      ],
+      "R": [
+        0,
+        25,
+        17.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -30.672690763052213,
+        "HandLInput": -12.25,
+        "SideRInput": 0.0,
+        "PitchRInput": -30.672690763052213,
+        "HandRInput": 12.25,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 62.468380647007706
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,+1 pitch 40",
+      "L": [
+        0,
+        40,
+        28.0
+      ],
+      "R": [
+        0,
+        40,
+        28.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -49.07630522088354,
+        "HandLInput": 19.599999999999998,
+        "SideRInput": 0.0,
+        "PitchRInput": -49.07630522088354,
+        "HandRInput": 19.599999999999998,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 41.402569904935284
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,-1 pitch 40",
+      "L": [
+        0,
+        40,
+        -28.0
+      ],
+      "R": [
+        0,
+        40,
+        -28.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -49.07630522088354,
+        "HandLInput": -19.599999999999998,
+        "SideRInput": 0.0,
+        "PitchRInput": -49.07630522088354,
+        "HandRInput": -19.599999999999998,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 41.402569904918344
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,-1 pitch 40",
+      "L": [
+        0,
+        40,
+        28.0
+      ],
+      "R": [
+        0,
+        40,
+        -28.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -49.07630522088354,
+        "HandLInput": 19.599999999999998,
+        "SideRInput": 0.0,
+        "PitchRInput": -49.07630522088354,
+        "HandRInput": -19.599999999999998,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 41.402569904918344
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,+1 pitch 40",
+      "L": [
+        0,
+        40,
+        -28.0
+      ],
+      "R": [
+        0,
+        40,
+        28.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -49.07630522088354,
+        "HandLInput": -19.599999999999998,
+        "SideRInput": 0.0,
+        "PitchRInput": -49.07630522088354,
+        "HandRInput": 19.599999999999998,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 41.402569904935284
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,+1 pitch 45",
+      "L": [
+        0,
+        45,
+        31.5
+      ],
+      "R": [
+        0,
+        45,
+        31.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": 22.05,
+        "SideRInput": 0.0,
+        "PitchRInput": -55.21084337349398,
+        "HandRInput": 22.05,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 36.439026849662895
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,-1 pitch 45",
+      "L": [
+        0,
+        45,
+        -31.5
+      ],
+      "R": [
+        0,
+        45,
+        -31.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -22.05,
+        "SideRInput": 0.0,
+        "PitchRInput": -55.21084337349398,
+        "HandRInput": -22.05,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 36.43902684964223
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,-1 pitch 45",
+      "L": [
+        0,
+        45,
+        31.5
+      ],
+      "R": [
+        0,
+        45,
+        -31.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": 22.05,
+        "SideRInput": 0.0,
+        "PitchRInput": -55.21084337349398,
+        "HandRInput": -22.05,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 36.43902684964223
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,+1 pitch 45",
+      "L": [
+        0,
+        45,
+        -31.5
+      ],
+      "R": [
+        0,
+        45,
+        31.5
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -22.05,
+        "SideRInput": 0.0,
+        "PitchRInput": -55.21084337349398,
+        "HandRInput": 22.05,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 36.439026849662895
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,+1 pitch 50",
+      "L": [
+        0,
+        50,
+        35.0
+      ],
+      "R": [
+        0,
+        50,
+        35.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": 24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": 24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228077384
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,-1 pitch 50",
+      "L": [
+        0,
+        50,
+        -35.0
+      ],
+      "R": [
+        0,
+        50,
+        -35.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": -24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": -24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228052885
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray +1,-1 pitch 50",
+      "L": [
+        0,
+        50,
+        35.0
+      ],
+      "R": [
+        0,
+        50,
+        -35.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": 24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": -24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228052885
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "mixed ray -1,+1 pitch 50",
+      "L": [
+        0,
+        50,
+        -35.0
+      ],
+      "R": [
+        0,
+        50,
+        35.0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -61.345381526104426,
+        "HandLInput": -24.5,
+        "SideRInput": 0.0,
+        "PitchRInput": -61.345381526104426,
+        "HandRInput": 24.5,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 32.606805228077384
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 0 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 0,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 0,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 0 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 0 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 0,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 0,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 0 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 0,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 0,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 45 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 45,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 45,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 45 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 45,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 45,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 45 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 45,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 45,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 45 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 45,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 45,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 90 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 90,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 90,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 90 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 90,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 90,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 90 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 90,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 90,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 90 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 90,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 90,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 135 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 135,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 135,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 135 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 135,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 135,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 135 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 135,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 135,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 135 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 135,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 135,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 180 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 180,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 180,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 180 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 180,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 180,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 180 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 180,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 180,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 180 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 180,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 180,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 225 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 225,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 225,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 225 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 225,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 225,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 225 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 225,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 225,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 225 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 225,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 225,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 270 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 270,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 270,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 270 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 270,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 270,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 270 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 270,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 270,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 270 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 270,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 270,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 315 / -17.73",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 315,
+      "ws_deg": -17.73,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 315,
+        "WS": -17.73
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 315 / -2.1",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 315,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 315,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 315 / +0",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 315,
+      "ws_deg": 0,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 315,
+        "WS": 0
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "roll-WS 315 / +15.09",
+      "L": [
+        0,
+        45,
+        -30
+      ],
+      "R": [
+        0,
+        48,
+        33
+      ],
+      "shell_deg": 315,
+      "ws_deg": 15.09,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -55.21084337349398,
+        "HandLInput": -21.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -58.89156626506025,
+        "HandRInput": 23.099999999999998,
+        "ShellRoll": 315,
+        "WS": 15.09
+      },
+      "counts": {
+        "separated_by_bounds": 1,
+        "no_positive_volume": 1
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece044"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 33.63055213798739
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece055"
+          ],
+          "status": "no_positive_volume",
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pose": "neutral nearby hardware and drive",
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0,
+        0
+      ],
+      "shell_deg": 0,
+      "ws_deg": -2.1,
+      "motor_inputs_deg": {
+        "SideLInput": 0.0,
+        "PitchLInput": -0.0,
+        "HandLInput": 0.0,
+        "SideRInput": 0.0,
+        "PitchRInput": -0.0,
+        "HandRInput": 0.0,
+        "ShellRoll": 0,
+        "WS": -2.1
+      },
+      "counts": {
+        "separated_by_bounds": 4
+      },
+      "pairs": [
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece115"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 98.0
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece119"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 102.99999999999999
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece140"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 21.300003051757812
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "InstalledPiece145"
+          ],
+          "status": "separated_by_bounds",
+          "gap_lower_bound_mm": 26.300003051757812
+        }
+      ]
+    }
+  ],
+  "chassis": {
+    "step_sha256": "90f35baa532975f4086f09aaaa1e228ea3f55871dfd09872f74c716db2c818f9",
+    "subtractive_feature_ids": [
+      43553,
+      43554,
+      43555,
+      43556,
+      43557,
+      43558,
+      43559,
+      43560,
+      43561,
+      43562,
+      43563,
+      43568,
+      43774,
+      43778
+    ]
+  },
+  "loaded_operands": [
+    "ConnectedTrialFrame",
+    "InstalledPiece044",
+    "InstalledPiece055",
+    "InstalledPiece115",
+    "InstalledPiece119",
+    "InstalledPiece140",
+    "InstalledPiece145"
+  ]
+}
