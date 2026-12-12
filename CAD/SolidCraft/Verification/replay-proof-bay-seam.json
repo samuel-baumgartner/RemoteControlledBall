@@ -1,0 +1,230 @@
+{
+  "checks": {
+    "Bridge plate and four pilot containment": {
+      "containment_residual_mm3": 0.0,
+      "status": "clear"
+    },
+    "Main drawer negative-X toe moving +X16 with left clips retained": {
+      "cover_mm": [
+        [
+          -0.92,
+          11.379567368939886,
+          43.4
+        ],
+        [
+          16.0,
+          14.15,
+          44.90000023492313
+        ]
+      ],
+      "fixed_max_X_mm": {
+        "HandLPart007": -0.8499999999999999,
+        "PitchLPart007": -0.8499999999999999
+      },
+      "overlap_mm3": {},
+      "reverse_same_swept_set": true,
+      "status": "clear",
+      "tested": [
+        "HandLPart007",
+        "PitchLPart007"
+      ],
+      "toe_volume_mm3": 3.4464877204016946,
+      "unchecked": []
+    }
+  },
+  "imports": {
+    "AxialBayBridge": {
+      "body": "AxialBayBridge",
+      "component": 13,
+      "format": "step",
+      "occurrence": 14,
+      "parity": {
+        "bbox": {
+          "max": [
+            10.0,
+            -61.54999999999998,
+            9.0
+          ],
+          "min": [
+            -10.0,
+            -67.0,
+            -9.0
+          ]
+        },
+        "center_of_mass_mm": [
+          3.6861176922589677e-16,
+          -64.90102213033866,
+          -1.4265710031181173e-16
+        ],
+        "closed": true,
+        "delta_volume_mm3": 6.821210263296962e-13,
+        "max_bound_delta_mm": 1.4210854715202004e-14,
+        "max_centroid_delta_mm": 4.263256414560601e-14,
+        "pass": true,
+        "volume_mm3": 1372.9705864439272
+      },
+      "reader": "solidcraft"
+    },
+    "AxialRightBayFrame": {
+      "body": "AxialRightBayFrame",
+      "component": 16,
+      "format": "step",
+      "occurrence": 17,
+      "parity": {
+        "bbox": {
+          "max": [
+            76.70000000000002,
+            51.174128254518,
+            59.1
+          ],
+          "min": [
+            -1.1266750552155648e-15,
+            -63.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          48.4131742125509,
+          -4.629193156501668,
+          -11.422385373340909
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.02038785521290265,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 6.9588962077205e-06,
+        "pass": true,
+        "volume_mm3": 68331.65901878868
+      },
+      "reader": "solidcraft"
+    },
+    "ConnectedTrialFrame": {
+      "body": "ConnectedTrialFrame",
+      "component": 22,
+      "format": "step",
+      "occurrence": 23,
+      "parity": {
+        "bbox": {
+          "max": [
+            4.1995522861474e-15,
+            40.850369249194,
+            67.269960410567
+          ],
+          "min": [
+            -76.7,
+            -66.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          -47.69322683658841,
+          -9.777569817949324,
+          -9.04975581997146
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.11401774623664096,
+        "max_bound_delta_mm": 3.979039320256561e-13,
+        "max_centroid_delta_mm": 7.496408535700994e-05,
+        "pass": true,
+        "volume_mm3": 87602.9987379065
+      },
+      "reader": "cadmpeg"
+    },
+    "HandLPart007": {
+      "body": "HandLPart007",
+      "component": 4,
+      "format": "step",
+      "occurrence": 5,
+      "parity": {
+        "bbox": {
+          "max": [
+            -0.8499999999999999,
+            20.7,
+            66.792187023105
+          ],
+          "min": [
+            -5.650000000000001,
+            6.899999999999999,
+            61.19218702310499
+          ]
+        },
+        "center_of_mass_mm": [
+          -2.3620017730800416,
+          12.15217842350717,
+          63.992187023105
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.00013227355040612565,
+        "max_bound_delta_mm": 9.999999972531981e-08,
+        "max_centroid_delta_mm": 3.892757222345722e-06,
+        "pass": true,
+        "volume_mm3": 125.36926457179703
+      },
+      "reader": "solidcraft"
+    },
+    "MainDrawer": {
+      "body": "MainDrawer",
+      "component": 10,
+      "format": "step",
+      "occurrence": 11,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.42,
+            14.150000120025409,
+            63.150000000000006
+          ],
+          "min": [
+            -0.9200000000000012,
+            -41.15,
+            10.799999999999903
+          ]
+        },
+        "center_of_mass_mm": [
+          32.85522709950279,
+          -10.865856543587304,
+          38.536479219981075
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.005804038502901676,
+        "max_bound_delta_mm": 9.999999406318238e-08,
+        "max_centroid_delta_mm": 1.1011405987915168e-05,
+        "pass": true,
+        "volume_mm3": 13911.072079025282
+      },
+      "reader": "cadmpeg"
+    },
+    "PitchLPart007": {
+      "body": "PitchLPart007",
+      "component": 1,
+      "format": "step",
+      "occurrence": 2,
+      "parity": {
+        "bbox": {
+          "max": [
+            -0.8499999999999999,
+            -36.09999999999999,
+            35.8
+          ],
+          "min": [
+            -5.65,
+            -49.9,
+            30.2
+          ]
+        },
+        "center_of_mass_mm": [
+          -2.362001773080043,
+          -41.35217842350717,
+          33.0
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0001322735498234806,
+        "max_bound_delta_mm": 1.0000000028043132e-07,
+        "max_centroid_delta_mm": 3.892757185042228e-06,
+        "pass": true,
+        "volume_mm3": 125.36926457179696
+      },
+      "reader": "solidcraft"
+    }
+  },
+  "volume_threshold_mm3": 2e-06
+}

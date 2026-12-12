@@ -1,0 +1,1334 @@
+{
+  "source_sha256": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8",
+  "scopes": {
+    "frame": {
+      "neutral": {
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594744,
+          "bbox": {
+            "max": [
+              21.15,
+              61.5,
+              -11.85
+            ],
+            "min": [
+              -21.15,
+              19.5,
+              -62.15
+            ]
+          },
+          "center_of_mass": [
+            -2.5095629854226853e-16,
+            39.272272545806146,
+            -33.42059872932891
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.9707295432471,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.52677771093
+        },
+        "ConnectedTrialFrame": {
+          "area_mm2": 60196.62412309964,
+          "bbox": {
+            "max": [
+              4.1995522861474e-15,
+              40.850369249194,
+              67.269960410567
+            ],
+            "min": [
+              -76.7,
+              -66.0,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            -48.0276914495051,
+            -8.497667209320136,
+            -9.106268326925083
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 4413,
+          "face_types": {
+            "cone": 3,
+            "cylinder": 227,
+            "other": 1,
+            "plane": 1224,
+            "sphere": 10
+          },
+          "faces": 1465,
+          "kernel": {
+            "edges": 4524,
+            "faces": 1467,
+            "shells": 5,
+            "vertices": 3045
+          },
+          "mass_g": 109.85567266222952,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "ConnectedTrialFrame",
+          "notes": [],
+          "vertices": 2936,
+          "volume_mm3": 85159.43617227094
+        }
+      },
+      "poses": [
+        {
+          "angle_deg": 0,
+          "controls": {
+            "WS": "0 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 1618.036274,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": 33.75,
+          "controls": {
+            "WS": "33.75 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 6036.873371000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [
+                {
+                  "a": "InstalledPiece325",
+                  "area_mm2": 132.64568865485685,
+                  "b": "ConnectedTrialFrame",
+                  "bbox": {
+                    "max": [
+                      -23.72416209033404,
+                      21.17,
+                      -47.449999999999996
+                    ],
+                    "min": [
+                      -36.61379807649721,
+                      19.49999999950335,
+                      -52.591945945347746
+                    ]
+                  },
+                  "center": [
+                    -30.48329178377362,
+                    20.14630720734954,
+                    -49.82034737285484
+                  ],
+                  "volume_mm3": 55.08981514501425
+                }
+              ],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 1
+        },
+        {
+          "angle_deg": -33.75,
+          "controls": {
+            "WS": "-33.75 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 32.163046,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": 45,
+          "controls": {
+            "WS": "45 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 3487.5815279999997,
+              "near": [],
+              "nearest": {},
+              "overlaps": [
+                {
+                  "a": "InstalledPiece325",
+                  "area_mm2": 41.5922324555504,
+                  "b": "ConnectedTrialFrame",
+                  "bbox": {
+                    "max": [
+                      -22.0,
+                      20.93,
+                      -47.449999999999996
+                    ],
+                    "min": [
+                      -36.61379807649721,
+                      19.49999999950335,
+                      -52.591945945347696
+                    ]
+                  },
+                  "center": [
+                    -24.843837371662712,
+                    20.11007893782971,
+                    -50.40205486608767
+                  ],
+                  "volume_mm3": 12.491798224159062
+                }
+              ],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 1
+        },
+        {
+          "angle_deg": 90,
+          "controls": {
+            "WS": "90 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 51.409169,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": -90,
+          "controls": {
+            "WS": "-90 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 16.3993,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 0,
+              "pairs_pruned": 1,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": 0,
+          "controls": {
+            "WS": "0 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 2.504308,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 1,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        }
+      ],
+      "restored": true
+    },
+    "battery": {
+      "neutral": {
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594744,
+          "bbox": {
+            "max": [
+              21.15,
+              61.5,
+              -11.85
+            ],
+            "min": [
+              -21.15,
+              19.5,
+              -62.15
+            ]
+          },
+          "center_of_mass": [
+            -2.5095629854226853e-16,
+            39.272272545806146,
+            -33.42059872932891
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.9707295432471,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.52677771093
+        },
+        "InstalledPiece327": {
+          "area_mm2": 21549.858663168285,
+          "bbox": {
+            "max": [
+              24.8000000000038,
+              64.0,
+              7.25
+            ],
+            "min": [
+              -24.8000000000038,
+              14.6,
+              -49.50000000000001
+            ]
+          },
+          "center_of_mass": [
+            0.051382850104863646,
+            45.182819207605334,
+            -15.345904881787526
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 572,
+          "face_types": {
+            "cylinder": 30,
+            "plane": 172
+          },
+          "faces": 202,
+          "kernel": {
+            "edges": 576,
+            "faces": 202,
+            "shells": 1,
+            "vertices": 384
+          },
+          "mass_g": 43.52643925163239,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece327",
+          "notes": [],
+          "vertices": 380,
+          "volume_mm3": 33741.42577645921
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryMountScrew": {
+          "area_mm2": 96.06362016146869,
+          "bbox": {
+            "max": [
+              -31.549999999999997,
+              20.48,
+              -47.849999999999994
+            ],
+            "min": [
+              -36.25000000000001,
+              15.78,
+              -54.1
+            ]
+          },
+          "center_of_mass": [
+            -33.9,
+            18.13,
+            -51.589670220631156
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 6,
+          "face_types": {
+            "cylinder": 2,
+            "plane": 3
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 6,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 4
+          },
+          "mass_g": 0.065093230368712,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryMountScrew",
+          "notes": [],
+          "vertices": 4,
+          "volume_mm3": 50.45986850287752
+        },
+        "BatteryMountScrew001": {
+          "area_mm2": 103.19835821065514,
+          "bbox": {
+            "max": [
+              36.03,
+              19.370000000000207,
+              -46.6
+            ],
+            "min": [
+              31.77,
+              15.71,
+              -55.300000000000004
+            ]
+          },
+          "center_of_mass": [
+            33.9,
+            17.781446942999942,
+            -51.786626318438984
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "cylinder": 3,
+            "plane": 12
+          },
+          "faces": 15,
+          "kernel": {
+            "edges": 32,
+            "faces": 15,
+            "shells": 1,
+            "vertices": 22
+          },
+          "mass_g": 0.0573559697271148,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryMountScrew001",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 44.4619920365231
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -54.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -71.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -63.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledV79V78BatterySaddle": {
+          "area_mm2": 3264.196229248289,
+          "bbox": {
+            "max": [
+              39.35,
+              20.550000000000313,
+              -50.79999999999999
+            ],
+            "min": [
+              -39.35,
+              -17.35,
+              -73.50000000000001
+            ]
+          },
+          "center_of_mass": [
+            -1.3943290118567554e-14,
+            1.1749140697292284,
+            -68.9244304215743
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 150,
+          "face_types": {
+            "cylinder": 8,
+            "plane": 44
+          },
+          "faces": 52,
+          "kernel": {
+            "edges": 150,
+            "faces": 52,
+            "shells": 1,
+            "vertices": 100
+          },
+          "mass_g": 1.8722103216424586,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledV79V78BatterySaddle",
+          "notes": [],
+          "vertices": 100,
+          "volume_mm3": 1451.325830730588
+        },
+        "RightBatteryOffsetNut": {
+          "area_mm2": 101.86203650321465,
+          "bbox": {
+            "max": [
+              36.31,
+              19.045,
+              -46.45
+            ],
+            "min": [
+              31.49,
+              15.27,
+              -49.50000000000001
+            ]
+          },
+          "center_of_mass": [
+            33.9,
+            17.006261030112377,
+            -47.975
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 0.05860384326698887,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "RightBatteryOffsetNut",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 45.42933586588284
+        }
+      },
+      "poses": [
+        {
+          "angle_deg": 0,
+          "controls": {
+            "WS": "0 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 53.818928,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 4,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 199.594043,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": 33.75,
+          "controls": {
+            "WS": "33.75 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 94.926811,
+              "near": [],
+              "nearest": {},
+              "overlaps": [
+                {
+                  "a": "InstalledPiece325",
+                  "area_mm2": 5.480646569826897,
+                  "b": "BatteryMountScrew",
+                  "bbox": {
+                    "max": [
+                      -31.99065456242198,
+                      20.018970743905946,
+                      -47.849999999999994
+                    ],
+                    "min": [
+                      -34.188270706107986,
+                      19.499999999999993,
+                      -53.37169745436022
+                    ]
+                  },
+                  "center": [
+                    -33.46030567176578,
+                    19.546223957519874,
+                    -50.802180039792646
+                  ],
+                  "volume_mm3": 0.066614000872565
+                },
+                {
+                  "a": "InstalledPiece325",
+                  "area_mm2": 26.264904967228123,
+                  "b": "InstalledV79V78BatterySaddle",
+                  "bbox": {
+                    "max": [
+                      -31.349999999999994,
+                      20.55,
+                      -50.79999999999999
+                    ],
+                    "min": [
+                      -35.83947179244966,
+                      19.5,
+                      -53.79976914725613
+                    ]
+                  },
+                  "center": [
+                    -32.76900406738626,
+                    20.05749591859671,
+                    -51.82581047115401
+                  ],
+                  "volume_mm3": 6.5390915689417
+                }
+              ],
+              "pairs_checked": 2,
+              "pairs_pruned": 3,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 303.43120400000004,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 2
+        },
+        {
+          "angle_deg": -33.75,
+          "controls": {
+            "WS": "-33.75 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 99.450124,
+              "near": [],
+              "nearest": {},
+              "overlaps": [
+                {
+                  "a": "InstalledPiece325",
+                  "area_mm2": 26.264904967228034,
+                  "b": "InstalledV79V78BatterySaddle",
+                  "bbox": {
+                    "max": [
+                      35.83947179244965,
+                      20.55,
+                      -50.79999999999999
+                    ],
+                    "min": [
+                      31.349999999999994,
+                      19.499999999999996,
+                      -53.79976914725611
+                    ]
+                  },
+                  "center": [
+                    32.76900406738626,
+                    20.05749591859671,
+                    -51.825810471154
+                  ],
+                  "volume_mm3": 6.539091568941683
+                }
+              ],
+              "pairs_checked": 2,
+              "pairs_pruned": 3,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 215.53761599999999,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 1
+        },
+        {
+          "angle_deg": 45,
+          "controls": {
+            "WS": "45 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 9.826654000000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 3,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 332.959296,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": 90,
+          "controls": {
+            "WS": "90 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 4.844678,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 0,
+              "pairs_pruned": 5,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 5182.671090000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [
+                {
+                  "a": "InstalledPiece327",
+                  "area_mm2": 25.858213286995923,
+                  "b": "InstalledPiece181",
+                  "bbox": {
+                    "max": [
+                      -4.956991922362657,
+                      64.0,
+                      23.950000000000003
+                    ],
+                    "min": [
+                      -9.969250880536286,
+                      61.663416171084805,
+                      22.233703112649987
+                    ]
+                  },
+                  "center": [
+                    -7.532682789335741,
+                    63.32357636096402,
+                    23.453144816872925
+                  ],
+                  "volume_mm3": 5.837884202033735
+                }
+              ],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 1
+        },
+        {
+          "angle_deg": -90,
+          "controls": {
+            "WS": "-90 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 10.356149,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 0,
+              "pairs_pruned": 5,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 7517.46932,
+              "near": [],
+              "nearest": {},
+              "overlaps": [
+                {
+                  "a": "InstalledPiece327",
+                  "area_mm2": 31.455487804404555,
+                  "b": "InstalledPiece181",
+                  "bbox": {
+                    "max": [
+                      10.984002471063357,
+                      64.00000000000026,
+                      23.950000000000003
+                    ],
+                    "min": [
+                      5.816447645071058,
+                      61.34691645779738,
+                      21.918511331884716
+                    ]
+                  },
+                  "center": [
+                    8.449587471380948,
+                    63.23003652485387,
+                    23.36043240827486
+                  ],
+                  "volume_mm3": 8.234835863374983
+                }
+              ],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 1
+        },
+        {
+          "angle_deg": 0,
+          "controls": {
+            "WS": "0 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 2.408117,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 4,
+              "pairs_reused": 1,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 8.624243,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 1,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        }
+      ],
+      "restored": true
+    },
+    "shell": {
+      "neutral": {
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594744,
+          "bbox": {
+            "max": [
+              21.15,
+              61.5,
+              -11.85
+            ],
+            "min": [
+              -21.15,
+              19.5,
+              -62.15
+            ]
+          },
+          "center_of_mass": [
+            -2.5095629854226853e-16,
+            39.272272545806146,
+            -33.42059872932891
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.9707295432471,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.52677771093
+        },
+        "InstalledPiece327": {
+          "area_mm2": 21549.858663168285,
+          "bbox": {
+            "max": [
+              24.8000000000038,
+              64.0,
+              7.25
+            ],
+            "min": [
+              -24.8000000000038,
+              14.6,
+              -49.50000000000001
+            ]
+          },
+          "center_of_mass": [
+            0.051382850104863646,
+            45.182819207605334,
+            -15.345904881787526
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 572,
+          "face_types": {
+            "cylinder": 30,
+            "plane": 172
+          },
+          "faces": 202,
+          "kernel": {
+            "edges": 576,
+            "faces": 202,
+            "shells": 1,
+            "vertices": 384
+          },
+          "mass_g": 43.52643925163239,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece327",
+          "notes": [],
+          "vertices": 380,
+          "volume_mm3": 33741.42577645921
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103304,
+          "bbox": {
+            "max": [
+              -0.15,
+              109.99989772722518,
+              109.999897727
+            ],
+            "min": [
+              -97.128780493,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -47.06566426065207,
+            1.690394834836367e-12,
+            -8.937768224275352e-13
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978106,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347367
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570533,
+          "bbox": {
+            "max": [
+              97.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              -12.000000000000002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            42.49086106785309,
+            1.975280719280963e-12,
+            1.875000570854143e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.4503775806648,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501147
+        },
+        "InstalledPiece326": {
+          "area_mm2": 1216.6222694914143,
+          "bbox": {
+            "max": [
+              8.335941639086752,
+              74.7,
+              -24.564343644995482
+            ],
+            "min": [
+              -8.450488058090306,
+              64.49999999999997,
+              -41.424358771
+            ]
+          },
+          "center_of_mass": [
+            -5.137397451893122e-12,
+            68.81840862538357,
+            -33.02094387914956
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 470,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 64,
+            "other": 60,
+            "plane": 36
+          },
+          "faces": 161,
+          "kernel": {
+            "edges": 470,
+            "faces": 161,
+            "shells": 1,
+            "vertices": 313
+          },
+          "mass_g": 1.5114486056169643,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece326",
+          "notes": [],
+          "vertices": 313,
+          "volume_mm3": 1171.6655857495846
+        }
+      },
+      "poses": [
+        {
+          "angle_deg": 90,
+          "controls": {
+            "WS": "90 deg",
+            "ShellRoll": "315 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 599.532909,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 206.21694300000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece326": {
+              "bodies": 1,
+              "ms": 492.175289,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 1,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": -90,
+          "controls": {
+            "WS": "-90 deg",
+            "ShellRoll": "225 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 1704.550638,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 1,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 400.810034,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece326": {
+              "bodies": 1,
+              "ms": 583.652605,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 1,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        },
+        {
+          "angle_deg": 0,
+          "controls": {
+            "WS": "0 deg",
+            "ShellRoll": "0 deg"
+          },
+          "pairs": {
+            "InstalledPiece325": {
+              "bodies": 1,
+              "ms": 876.00987,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece327": {
+              "bodies": 1,
+              "ms": 268.984685,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            },
+            "InstalledPiece326": {
+              "bodies": 1,
+              "ms": 631.238905,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 2,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          "positive_overlap_count": 0
+        }
+      ],
+      "restored": true
+    }
+  }
+}

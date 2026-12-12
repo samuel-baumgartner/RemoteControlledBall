@@ -1,0 +1,193 @@
+{
+  "run": "slicer-validation-20261105T214840Z",
+  "host": "pop-os",
+  "ready": false,
+  "diagnostic_only": true,
+  "geometry_modified": false,
+  "profile_sha256": "c780435b3f854d1a8e8f05ae95565cef3125e91336559e18fb334d3e0db9ec6f",
+  "profile_provenance": "Historical V2 Original Prusa MK4S HF0.4 / Generic PETG / 0.20mm SPEED, supplied parent payload; physical printer not reconfirmed; no connection settings transferred.",
+  "slicer": "Official PrusaSlicer 2.8.1 AppImage, private extracted CLI; no desktop",
+  "fallback": "32 saved keys absent from effective 2.8.1 config; full list in config-compatibility.json. Only matching-key change binary_gcode 1->0. No exact historical-process reproduction claim.",
+  "orientation": "Exact bed STL orientation retained; XY translated to bed center 125,105; no rotation.",
+  "organic_outcome": "Frame organic has10 support components:9 smaller model-clear candidates and1 connected full-height scaffold with no whole-piece exit; BatteryCase organic has9 components,4 model-clear candidates and5 unresolved. Organic Frame REJECTED for5 critical potentially-lost-branch errors despite exit0. No organic selection or readiness claim.",
+  "slicer_exports": "All14 commands exited0 and exported7 G-code /7 3MF, but organic Frame logged5 critical potentially-lost-branch errors and is REJECTED. Five snug baseline logs and organic BatteryCase logs are clean.",
+  "support_settings": "Baseline automatic snug threshold35 retained; organic variants change support_material_style only.",
+  "toolpaths": [
+    {
+      "file": "BatteryCase_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "54ee9c66dc4c60df9acc1d872a6df128fce716aeab8b119b265e46ac3fae88dc",
+      "bytes": 5500715,
+      "stats": [
+        "filament used [cm3] = 28.26",
+        "filament used [g] = 35.88",
+        "total filament used [g] = 35.88",
+        "estimated printing time (normal mode) = 1h 26m 20s"
+      ]
+    },
+    {
+      "file": "BatteryCase_organic_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "f3d8d70b29882d12e3a4856dbc353c2586dd1308795f227aed603f4da31c19a3",
+      "bytes": 7240308,
+      "stats": [
+        "filament used [cm3] = 29.67",
+        "filament used [g] = 37.68",
+        "total filament used [g] = 37.68",
+        "estimated printing time (normal mode) = 1h 58m 29s"
+      ]
+    },
+    {
+      "file": "CapL_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "88eb492f23431e7894e1b15be9cb8bc5ccc3fea3af77c411da8fdce7f33e4b81",
+      "bytes": 1255173,
+      "stats": [
+        "filament used [cm3] = 22.04",
+        "filament used [g] = 27.99",
+        "total filament used [g] = 27.99",
+        "estimated printing time (normal mode) = 53m 51s"
+      ]
+    },
+    {
+      "file": "CapR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "cadfa0f4ca133406ffd8a3885952ea49fa1e9c94bdce8ee5e15376e2409bc537",
+      "bytes": 1248747,
+      "stats": [
+        "filament used [cm3] = 21.87",
+        "filament used [g] = 27.77",
+        "total filament used [g] = 27.77",
+        "estimated printing time (normal mode) = 53m 50s"
+      ]
+    },
+    {
+      "file": "GArmPlateR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "e00b9f11fb0a8b84245cde1bad0f92c29c2e5c5870af98a7260c2884e4e5fd6c",
+      "bytes": 1895852,
+      "stats": [
+        "filament used [cm3] = 6.65",
+        "filament used [g] = 8.45",
+        "total filament used [g] = 8.45",
+        "estimated printing time (normal mode) = 26m 35s"
+      ]
+    },
+    {
+      "file": "PendulumFrame_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "72dabe556f39384458cb53b610b9b20f9c6f4b70d65d60925adb5691c531676d",
+      "bytes": 24965025,
+      "stats": [
+        "filament used [cm3] = 276.13",
+        "filament used [g] = 350.68",
+        "total filament used [g] = 350.68",
+        "estimated printing time (normal mode) = 13h 0m 23s"
+      ]
+    },
+    {
+      "file": "PendulumFrame_organic_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+      "sha256": "4ab4bd7bf5365e0a36cf90f62e977bf757959328bf72dbca638df79abfbd9866",
+      "bytes": 51699919,
+      "stats": [
+        "filament used [cm3] = 229.94",
+        "filament used [g] = 292.03",
+        "total filament used [g] = 292.03",
+        "estimated printing time (normal mode) = 17h 47m 57s"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "file": "BatteryCase_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+      "part": "BatteryCase",
+      "support_segments": 5958,
+      "interface_segments": 1295,
+      "layers": 160,
+      "components": 13,
+      "clear_whole_components": 7,
+      "unresolved_components": 6
+    },
+    {
+      "file": "BatteryCase_organic_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+      "part": "BatteryCase",
+      "support_segments": 31440,
+      "interface_segments": 1332,
+      "layers": 223,
+      "components": 9,
+      "clear_whole_components": 4,
+      "unresolved_components": 5
+    },
+    {
+      "file": "CapL_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+      "part": "CapL",
+      "support_segments": 6564,
+      "interface_segments": 1330,
+      "layers": 77,
+      "components": 1,
+      "clear_whole_components": 0,
+      "unresolved_components": 1
+    },
+    {
+      "file": "CapL_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+      "part": "CapL",
+      "support_segments": 6564,
+      "interface_segments": 1330,
+      "layers": 77,
+      "components": 1,
+      "clear_whole_components": 0,
+      "unresolved_components": 1
+    },
+    {
+      "file": "CapR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+      "part": "CapR",
+      "support_segments": 6429,
+      "interface_segments": 1291,
+      "layers": 77,
+      "components": 1,
+      "clear_whole_components": 0,
+      "unresolved_components": 1
+    },
+    {
+      "file": "CapR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+      "part": "CapR",
+      "support_segments": 6429,
+      "interface_segments": 1291,
+      "layers": 77,
+      "components": 1,
+      "clear_whole_components": 0,
+      "unresolved_components": 1
+    },
+    {
+      "file": "GArmPlateR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+      "part": "GArmPlateR",
+      "support_segments": 1037,
+      "interface_segments": 224,
+      "layers": 41,
+      "components": 3,
+      "clear_whole_components": 0,
+      "unresolved_components": 3
+    },
+    {
+      "file": "PendulumFrame_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+      "part": "PendulumFrame",
+      "support_segments": 205427,
+      "interface_segments": 26910,
+      "layers": 666,
+      "components": 9,
+      "clear_whole_components": 6,
+      "unresolved_components": 3
+    },
+    {
+      "file": "PendulumFrame_organic_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+      "part": "PendulumFrame",
+      "support_segments": 549079,
+      "interface_segments": 26502,
+      "layers": 731,
+      "components": 10,
+      "clear_whole_components": 9,
+      "unresolved_components": 1
+    }
+  ],
+  "inherited20": "Hashes matched inherited watertight topology passes and no floating layer islands; not re-sliced, no broad recompute.",
+  "all_inputs_unchanged": true,
+  "practical_caps": "Both lower support bodies below Z22.4 exit front after terminal-layer separation. All 151 CapL / 150 CapR terminal 0.2mm fragments have continuous lateral-then-vertical exits with <=4.10mm lateral shifts; detailed routes saved. PETG break force remains normal prototype calibration.",
+  "garmplate": "All tested <=5x5mm interface fragments in nine upper slab groups have continuous straight exits. Slot-access fragmentation sequence still needs explicit assembly-side review.",
+  "remaining_need": "Establish accessible segmentation/nonaxial removal for unresolved finite deposited components, prioritizing Frame tray undersides/lid ledge/sled-rack-channel lips/cable spools, BatteryCase hook towers and GArmPlateR slot-access breakup sequence. Concrete cap removal strategy is documented separately. Whole-piece axis failures do not prove trapped pockets; no CAD relief justified yet.",
+  "physical_scope": "PETG adhesion, clip force and support breakaway need normal prototype calibration separately; these alone do not defeat geometric readiness.",
+  "artifact": "Run-only ZIP excludes deps, HOME, cache, tmp and credentials; no uploads attempted."
+}

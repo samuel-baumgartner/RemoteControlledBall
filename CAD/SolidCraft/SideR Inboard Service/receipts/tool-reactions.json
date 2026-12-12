@@ -1,0 +1,287 @@
+{
+  "cradle": {
+    "shape": {
+      "volume_mm3": 4089.280800000005,
+      "bounds_mm": [
+        4.2,
+        47.3,
+        -45.7387018289189,
+        -2.4387018289189015,
+        -58.60321371718619,
+        -44.4032137171862
+      ],
+      "valid": true,
+      "solids": 2
+    },
+    "seat_common_mm3": {
+      "SideRStator": 0.0,
+      "SideRRotor": 0.0,
+      "InstalledPiece220": 0.0,
+      "InstalledPiece218": 0.0,
+      "SideRBottomKeeper": 0.0,
+      "AxialRightBayFrame": 0.0
+    },
+    "reactions": {
+      "vertical": {
+        "shift_mm": [
+          0,
+          0,
+          0.02
+        ],
+        "common_mm3": 10.971999995934006
+      },
+      "axial_return": {
+        "shift_mm": [
+          0.02,
+          0,
+          0
+        ],
+        "common_mm3": 0.6125599999984941
+      },
+      "axial_pull": {
+        "shift_mm": [
+          -0.02,
+          0,
+          0
+        ],
+        "common_mm3": 0.6125599999990761
+      },
+      "side_y_plus": {
+        "shift_mm": [
+          0,
+          0.02,
+          0
+        ],
+        "common_mm3": 1.4699999989645312
+      },
+      "side_y_minus": {
+        "shift_mm": [
+          0,
+          -0.02,
+          0
+        ],
+        "common_mm3": 1.469999999611073
+      }
+    },
+    "wrong_clock_common_mm3": {
+      "-0.25": 12.802727152048776,
+      "0.25": 12.802727152015127
+    }
+  },
+  "cradle-front": {
+    "shape": {
+      "volume_mm3": 3558.9924000000037,
+      "bounds_mm": [
+        7.199999999999999,
+        47.3,
+        -45.7387018289189,
+        -2.4387018289189015,
+        -51.90321371718621,
+        -44.4032137171862
+      ],
+      "valid": true,
+      "solids": 1
+    },
+    "seat_common_mm3": {
+      "SideRStator": 0.0,
+      "SideRRotor": 0.0,
+      "InstalledPiece220": 0.0,
+      "InstalledPiece218": 0.0,
+      "SideRBottomKeeper": 0.0,
+      "AxialRightBayFrame": 0.0
+    },
+    "reactions": {
+      "vertical": {
+        "shift_mm": [
+          0,
+          0,
+          0.02
+        ],
+        "common_mm3": 10.734879996006985
+      },
+      "axial_return": {
+        "shift_mm": [
+          0.02,
+          0,
+          0
+        ],
+        "common_mm3": 0.0
+      },
+      "axial_pull": {
+        "shift_mm": [
+          -0.02,
+          0,
+          0
+        ],
+        "common_mm3": 0.6125599999990761
+      },
+      "side_y_plus": {
+        "shift_mm": [
+          0,
+          0.02,
+          0
+        ],
+        "common_mm3": 1.4699999989645312
+      },
+      "side_y_minus": {
+        "shift_mm": [
+          0,
+          -0.02,
+          0
+        ],
+        "common_mm3": 1.469999999611073
+      }
+    }
+  },
+  "cradle-rear": {
+    "shape": {
+      "volume_mm3": 530.2883999999996,
+      "bounds_mm": [
+        4.2,
+        7.2,
+        -40.4787018289189,
+        -7.6987018289188995,
+        -58.60321371718619,
+        -44.803213717186196
+      ],
+      "valid": true,
+      "solids": 1
+    },
+    "seat_common_mm3": {
+      "SideRStator": 0.0,
+      "SideRRotor": 0.0,
+      "InstalledPiece220": 0.0,
+      "InstalledPiece218": 0.0,
+      "SideRBottomKeeper": 0.0,
+      "AxialRightBayFrame": 0.0
+    },
+    "reactions": {
+      "vertical": {
+        "shift_mm": [
+          0,
+          0,
+          0.02
+        ],
+        "common_mm3": 0.23711999992653598
+      },
+      "axial_return": {
+        "shift_mm": [
+          0.02,
+          0,
+          0
+        ],
+        "common_mm3": 0.6125599999984941
+      },
+      "axial_pull": {
+        "shift_mm": [
+          -0.02,
+          0,
+          0
+        ],
+        "common_mm3": 0.0
+      },
+      "side_y_plus": {
+        "shift_mm": [
+          0,
+          0.02,
+          0
+        ],
+        "common_mm3": 0.0
+      },
+      "side_y_minus": {
+        "shift_mm": [
+          0,
+          -0.02,
+          0
+        ],
+        "common_mm3": 0.0
+      }
+    }
+  },
+  "fork": {
+    "shape": {
+      "volume_mm3": 341.9376173499311,
+      "bounds_mm": [
+        63.15,
+        64.65,
+        -32.0887018289189,
+        -16.0887018289189,
+        -43.7532137171862,
+        -24.7532137171862
+      ],
+      "valid": true,
+      "solids": 1
+    },
+    "seat_common_mm3": {
+      "SideRStator": 0.0,
+      "SideRRotor": 0.0,
+      "InstalledPiece220": 0.0,
+      "InstalledPiece218": 0.0,
+      "SideRBottomKeeper": 0.0,
+      "AxialRightBayFrame": 0.0
+    },
+    "reactions": {
+      "positive_thrust_at_groove_end": {
+        "shift_mm": [
+          0.2,
+          0,
+          0
+        ],
+        "common_mm3": 0.023859625010136047
+      },
+      "negative_thrust_at_groove_end": {
+        "shift_mm": [
+          -0.2,
+          0,
+          0
+        ],
+        "common_mm3": 1.4270836407426466
+      },
+      "vertical_reaction": {
+        "shift_mm": [
+          0,
+          0,
+          0.02
+        ],
+        "common_mm3": 0.3479998274784002
+      }
+    }
+  },
+  "mandrel": {
+    "shape": {
+      "volume_mm3": 508.00094758664505,
+      "bounds_mm": [
+        69.5,
+        100.0,
+        -26.40870182891,
+        -21.76870182891,
+        -29.07321371718,
+        -24.63321371717956
+      ],
+      "valid": true,
+      "solids": 1
+    },
+    "seat_common_mm3": {
+      "SideRStator": 0.0,
+      "SideRRotor": 0.0,
+      "InstalledPiece220": 0.0,
+      "InstalledPiece218": 0.0,
+      "SideRBottomKeeper": 0.0,
+      "AxialRightBayFrame": 0.0
+    },
+    "reactions": {
+      "press_down": {
+        "shift_mm": [
+          0,
+          0,
+          -0.5
+        ],
+        "common_mm3": 2.119796641995423
+      }
+    },
+    "wrong_clock_common_mm3": {
+      "-30": 0.726070075299009,
+      "30": 0.7260700753522196
+    }
+  }
+}

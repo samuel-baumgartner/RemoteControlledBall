@@ -1,0 +1,2453 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "datum": "native post-F indexed service seat",
+  "guarded_four_crossings": {
+    "solids": 4,
+    "faces": 24,
+    "edges": 48,
+    "vertices": 32,
+    "volume_mm3": 6.273942422189233,
+    "area_mm2": 164.097033580003,
+    "length_mm": 364.98365126342657,
+    "bounds_mm": [
+      [
+        -52.68,
+        -5.576158083653618,
+        -2.160681476921107
+      ],
+      [
+        -52.6,
+        24.6,
+        54.23306176347178
+      ]
+    ],
+    "file": "HandL-four-crossing-occupancy.brep"
+  },
+  "source_positive_span": {
+    "solids": 0,
+    "faces": 4,
+    "edges": 16,
+    "vertices": 16,
+    "volume_mm3": 0,
+    "area_mm2": 78.42428027736733,
+    "length_mm": 90.60591281585671,
+    "bounds_mm": [
+      [
+        -52.63999999999998,
+        -5.576158083653617,
+        -2.1606814769211073
+      ],
+      [
+        -52.63999999999998,
+        24.6,
+        54.23306176347178
+      ]
+    ],
+    "file": "HandL-original-positive-span.brep"
+  },
+  "topology_clearance_granted_in_trial": true,
+  "stock_installed_anchor_exit_and_restore": true,
+  "unqualified_fixed_transfers": [
+    "HandLPart011",
+    "InstalledPiece143",
+    "InstalledPiece200",
+    "InstalledPiece216",
+    "InstalledPiece217",
+    "InstalledPiece219",
+    "PitchLPart010",
+    "PitchLPart011",
+    "PitchLPart012",
+    "SideLStator"
+  ],
+  "trials": [
+    {
+      "variant": "stock-lower",
+      "components": [
+        "HandLPart010",
+        "HandLPart030",
+        "HandLPart019",
+        "HandLPart021",
+        "HandLPart023",
+        "HandLPart025",
+        "HandLPart027"
+      ],
+      "fixed_peers": [
+        "HandLPart012",
+        "HandLPart013",
+        "HandLPart005",
+        "HandLPart020",
+        "HandLPart024",
+        "PitchLPart021",
+        "HandLPart018",
+        "HandLPart031",
+        "HandLPart009",
+        "HandLCaptiveHub",
+        "HandLCaptiveLock",
+        "PitchLPart022",
+        "PitchLPart023",
+        "HandLAnchorScrew",
+        "HandLAnchorScrew001",
+        "HandLPart014",
+        "HandLPart015",
+        "HandLPart016",
+        "HandLPart017",
+        "HandLPart022",
+        "HandLPart026",
+        "HandLPart028",
+        "HandLPart029",
+        "frame"
+      ],
+      "stations": [
+        {
+          "translation_mm": [
+            0.0,
+            -0.25,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 6,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 4,
+              "faces": 87,
+              "edges": 237,
+              "vertices": 158,
+              "volume_mm3": 5.195747853512555,
+              "area_mm2": 125.5442526607846,
+              "length_mm": 621.8137224086214,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -7.222348648497384,
+                  -5.36511243955969
+                ],
+                [
+                  -51.05,
+                  20.527118931872067,
+                  55.82402410330869
+                ]
+              ],
+              "file": "HandL-stock-lower-01-strongest-stop.brep"
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 11,
+              "faces": 112,
+              "edges": 270,
+              "vertices": 180,
+              "volume_mm3": 3.921498654517308,
+              "area_mm2": 91.55361954826155,
+              "length_mm": 684.4594568468111,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  28.805326169898954,
+                  59.727864313251295
+                ],
+                [
+                  -51.05,
+                  39.254564577563,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "HandLPart019 | frame": {
+              "solids": 10,
+              "faces": 81,
+              "edges": 185,
+              "vertices": 124,
+              "volume_mm3": 2.1325754074578596,
+              "area_mm2": 61.93727234101355,
+              "length_mm": 316.1946028610016,
+              "bounds_mm": [
+                [
+                  -62.95000010000006,
+                  -8.082853986036683,
+                  -5.463982064392237
+                ],
+                [
+                  -50.8,
+                  -4.933999898816804,
+                  6.411220266948179
+                ]
+              ],
+              "file": "HandL-stock-lower-lower-land-first-stop.brep"
+            },
+            "HandLPart010 | HandLPart018": {
+              "solids": 4,
+              "faces": 47,
+              "edges": 117,
+              "vertices": 78,
+              "volume_mm3": 1.5532144194614765,
+              "area_mm2": 40.20309767176161,
+              "length_mm": 297.3811739081828,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  1.114444583928579,
+                  -6.184477108518919
+                ],
+                [
+                  -51.05,
+                  5.728827114627343,
+                  -1.650748767473175
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 1.5063936773962805,
+              "area_mm2": 16.355131354588337,
+              "length_mm": 69.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.0600000000000005,
+                  8.6
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  12.040000000000001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 1.5063936773962663,
+              "area_mm2": 16.355131354588273,
+              "length_mm": 69.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.0600000000000005,
+                  -12.040000000000001
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  -8.6
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ]
+          ]
+        },
+        {
+          "translation_mm": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 7,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 4,
+              "faces": 87,
+              "edges": 237,
+              "vertices": 158,
+              "volume_mm3": 18.459367033144492,
+              "area_mm2": 143.25863384186337,
+              "length_mm": 634.2755415291417,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -7.472348648497384,
+                  -5.57455469264823
+                ],
+                [
+                  -51.05,
+                  20.527118931872067,
+                  55.97681491547335
+                ]
+              ],
+              "file": "HandL-stock-lower-02-strongest-stop.brep"
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 10,
+              "faces": 118,
+              "edges": 294,
+              "vertices": 196,
+              "volume_mm3": 12.471774894075,
+              "area_mm2": 113.36297024105912,
+              "length_mm": 756.0084108929252,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  28.72234526068498,
+                  59.45012297593871
+                ],
+                [
+                  -51.05,
+                  39.25456457756301,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "HandLPart019 | frame": {
+              "solids": 12,
+              "faces": 99,
+              "edges": 228,
+              "vertices": 153,
+              "volume_mm3": 7.783704612056084,
+              "area_mm2": 88.36384272296763,
+              "length_mm": 405.20463041479036,
+              "bounds_mm": [
+                [
+                  -62.95000010000016,
+                  -8.332853986036683,
+                  -5.671648790254917
+                ],
+                [
+                  -50.8,
+                  -2.654499858884999,
+                  7.642102558242368
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart018": {
+              "solids": 6,
+              "faces": 63,
+              "edges": 153,
+              "vertices": 102,
+              "volume_mm3": 5.438160479937687,
+              "area_mm2": 54.38548888349978,
+              "length_mm": 388.4672480082474,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  0.8560117565319079,
+                  -6.2258510488196945
+                ],
+                [
+                  -51.05,
+                  6.248119275294426,
+                  -0.6329927616417403
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 3.012787354792561,
+              "area_mm2": 20.659113290006346,
+              "length_mm": 70.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.3100000000000005,
+                  8.6
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  12.040000000000001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 3.0127873547925326,
+              "area_mm2": 20.659113290006278,
+              "length_mm": 70.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.3100000000000005,
+                  -12.040000000000001
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  -8.6
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart031": {
+              "solids": 1,
+              "faces": 6,
+              "edges": 12,
+              "vertices": 8,
+              "volume_mm3": 0.011451085249152504,
+              "area_mm2": 0.9996277762042928,
+              "length_mm": 26.688334384649107,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  7.939057782168633,
+                  32.0
+                ],
+                [
+                  -51.05,
+                  8.000000000000002,
+                  32.118176539426194
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ]
+          ]
+        },
+        {
+          "translation_mm": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 13,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 7,
+              "faces": 208,
+              "edges": 582,
+              "vertices": 388,
+              "volume_mm3": 71.10928141673236,
+              "area_mm2": 255.60734667195467,
+              "length_mm": 1302.2092185999982,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -9.043878771651663,
+                  -6.701392886792806
+                ],
+                [
+                  -51.05,
+                  28.26926061791565,
+                  56.81511343238813
+                ]
+              ],
+              "file": "HandL-stock-lower-03-strongest-stop.brep"
+            },
+            "HandLPart019 | frame": {
+              "solids": 5,
+              "faces": 97,
+              "edges": 275,
+              "vertices": 184,
+              "volume_mm3": 51.02125319508666,
+              "area_mm2": 223.89330735777008,
+              "length_mm": 724.5172679935716,
+              "bounds_mm": [
+                [
+                  -62.95000010000007,
+                  -9.932079021455259,
+                  -7.939990931985001
+                ],
+                [
+                  -50.8,
+                  -2.0119999,
+                  7.9399910319850004
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 2,
+              "faces": 104,
+              "edges": 300,
+              "vertices": 200,
+              "volume_mm3": 41.65042468796577,
+              "area_mm2": 145.7266254897815,
+              "length_mm": 786.353949480429,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  32.31326880213407,
+                  58.23837519888982
+                ],
+                [
+                  -51.05,
+                  38.1661123888,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart018": {
+              "solids": 1,
+              "faces": 67,
+              "edges": 195,
+              "vertices": 130,
+              "volume_mm3": 24.106561196426277,
+              "area_mm2": 93.55029817462217,
+              "length_mm": 512.0024389076491,
+              "bounds_mm": [
+                [
+                  -54.230000000000004,
+                  0.011999999999992461,
+                  -6.2545645775630065
+                ],
+                [
+                  -51.05,
+                  6.254564577563,
+                  1.7109317345984223
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart031": {
+              "solids": 1,
+              "faces": 34,
+              "edges": 96,
+              "vertices": 64,
+              "volume_mm3": 8.772803775689969,
+              "area_mm2": 37.49960002248036,
+              "length_mm": 207.84477797407308,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  6.340795451320174,
+                  31.8094538953641
+                ],
+                [
+                  -51.05,
+                  8.800000000000004,
+                  36.52285274893709
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 8,
+              "edges": 18,
+              "vertices": 12,
+              "volume_mm3": 6.341263107382164,
+              "area_mm2": 30.299503855769423,
+              "length_mm": 83.00236054505315,
+              "bounds_mm": [
+                [
+                  -59.1100001,
+                  -3.8700001,
+                  8.5999999
+                ],
+                [
+                  -55.6699999,
+                  -2.8099999,
+                  12.0400001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 8,
+              "edges": 18,
+              "vertices": 12,
+              "volume_mm3": 6.34123635621531,
+              "area_mm2": 30.299457829933846,
+              "length_mm": 84.86983815658677,
+              "bounds_mm": [
+                [
+                  -59.1100001,
+                  -3.8700001,
+                  -12.0400001
+                ],
+                [
+                  -55.6699999,
+                  -2.8099998999999856,
+                  -8.5999999
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart024": {
+              "solids": 3,
+              "faces": 20,
+              "edges": 42,
+              "vertices": 28,
+              "volume_mm3": 1.8346140570350673,
+              "area_mm2": 17.931214694499918,
+              "length_mm": 99.17600047068959,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  2.5347637436039996,
+                  -3.8370902569242133
+                ],
+                [
+                  -51.58,
+                  4.619996845575969,
+                  -0.0053987839461534124
+                ]
+              ]
+            },
+            "HandLPart025 | frame": {
+              "solids": 2,
+              "faces": 14,
+              "edges": 30,
+              "vertices": 20,
+              "volume_mm3": 0.06885450412726837,
+              "area_mm2": 3.0882565783451814,
+              "length_mm": 35.176389452293996,
+              "bounds_mm": [
+                [
+                  -54.26,
+                  -5.576158083653618,
+                  -2.160681476921109
+                ],
+                [
+                  -51.58,
+                  -5.36163111111187,
+                  -1.6499999999999984
+                ]
+              ]
+            },
+            "HandLPart021 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 0.020092290529615732,
+              "area_mm2": 0.9086540445964584,
+              "length_mm": 8.431720626105971,
+              "bounds_mm": [
+                [
+                  -57.450000100000004,
+                  -3.6132266804861692,
+                  -8.712428005010178
+                ],
+                [
+                  -56.7783529761869,
+                  -2.8099998999999847,
+                  -8.599999899998503
+                ]
+              ]
+            },
+            "HandLPart021 | HandLPart029": {
+              "solids": 1,
+              "faces": 5,
+              "edges": 9,
+              "vertices": 6,
+              "volume_mm3": 0.02009228773354568,
+              "area_mm2": 0.9086554105329144,
+              "length_mm": 10.038173780074462,
+              "bounds_mm": [
+                [
+                  -57.450000100000025,
+                  -3.613226680490196,
+                  8.5999999
+                ],
+                [
+                  -56.77835297618689,
+                  -2.8099998999999998,
+                  8.71242800501018
+                ]
+              ]
+            },
+            "HandLPart023 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 0.0011843011050249072,
+              "area_mm2": 0.13384384035279043,
+              "length_mm": 3.9686441791368954,
+              "bounds_mm": [
+                [
+                  -58.00164702381313,
+                  -3.3054632640999975,
+                  8.652067047634535
+                ],
+                [
+                  -57.8099999,
+                  -2.8099999,
+                  8.712428005010178
+                ]
+              ]
+            },
+            "HandLPart023 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 0.0011843011042688399,
+              "area_mm2": 0.1338438402296005,
+              "length_mm": 3.968644179089188,
+              "bounds_mm": [
+                [
+                  -58.0016470238131,
+                  -3.3054632641007164,
+                  -8.71242800501018
+                ],
+                [
+                  -57.8099998999998,
+                  -2.809999899999984,
+                  -8.652067047634498
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ]
+          ]
+        }
+      ],
+      "assembly": {
+        "solids": 7,
+        "faces": 1259,
+        "edges": 3728,
+        "vertices": 2488,
+        "volume_mm3": 1479.9214451044622,
+        "area_mm2": 3673.283180989266,
+        "length_mm": 11959.483275025386,
+        "bounds_mm": [
+          [
+            -62.95000010000034,
+            -10.100000099999999,
+            -12.200000099999999
+          ],
+          [
+            -50.8,
+            40.1661123888,
+            71.158299411904
+          ]
+        ],
+        "file": "HandL-stock-lower-packet.brep"
+      },
+      "local_interval_witnesses": {
+        "HandLPart019": {
+          "frame": {
+            "same_pose_set_forward_and_inverse": true,
+            "intervals": [
+              {
+                "from_mm": 0.0,
+                "to_mm": 2.0,
+                "status": "contains an exact obstruction",
+                "at_mm": 1.0,
+                "overlap_mm3": 19.927144231134363
+              }
+            ],
+            "largest_saved_witness": {
+              "at_mm": 1.0,
+              "shape": {
+                "solids": 7,
+                "faces": 101,
+                "edges": 268,
+                "vertices": 177,
+                "volume_mm3": 19.927144231134363,
+                "area_mm2": 136.55246935952687,
+                "length_mm": 513.6482538480385,
+                "bounds_mm": [
+                  [
+                    -62.950000100000054,
+                    -8.849293582673619,
+                    -7.908883924897367
+                  ],
+                  [
+                    -50.8,
+                    -1.7022498108366362,
+                    7.908884034806075
+                  ]
+                ]
+              },
+              "file": "HandL-stock-lower-HandLPart019-radial-frame-stop.brep"
+            }
+          }
+        },
+        "HandLPart030": {
+          "frame": {
+            "same_pose_set_forward_and_inverse": true,
+            "intervals": [
+              {
+                "from_mm": 0.0,
+                "to_mm": 0.25,
+                "status": "unresolved",
+                "at_mm": 0.125,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 0.25,
+                "to_mm": 0.5,
+                "status": "unresolved",
+                "at_mm": 0.375,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 0.5,
+                "to_mm": 0.75,
+                "status": "unresolved",
+                "at_mm": 0.625,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 0.75,
+                "to_mm": 1.0,
+                "status": "unresolved",
+                "at_mm": 0.875,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.0,
+                "to_mm": 1.25,
+                "status": "unresolved",
+                "at_mm": 1.125,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.25,
+                "to_mm": 1.5,
+                "status": "unresolved",
+                "at_mm": 1.375,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.5,
+                "to_mm": 1.75,
+                "status": "unresolved",
+                "at_mm": 1.625,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.75,
+                "to_mm": 2.0,
+                "status": "unresolved",
+                "at_mm": 1.875,
+                "exact_distance_mm": 0.03999999999998849
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "variant": "both-journals",
+      "components": [
+        "HandLPart010",
+        "HandLPart030",
+        "HandLPart019",
+        "HandLPart021",
+        "HandLPart023",
+        "HandLPart025",
+        "HandLPart027",
+        "HandLPart018",
+        "HandLPart020",
+        "HandLPart022",
+        "HandLPart024",
+        "HandLPart026"
+      ],
+      "fixed_peers": [
+        "HandLPart012",
+        "HandLPart013",
+        "HandLPart005",
+        "PitchLPart021",
+        "HandLPart031",
+        "HandLPart009",
+        "HandLCaptiveHub",
+        "HandLCaptiveLock",
+        "PitchLPart022",
+        "PitchLPart023",
+        "HandLAnchorScrew",
+        "HandLAnchorScrew001",
+        "HandLPart014",
+        "HandLPart015",
+        "HandLPart016",
+        "HandLPart017",
+        "HandLPart028",
+        "HandLPart029",
+        "frame"
+      ],
+      "stations": [
+        {
+          "translation_mm": [
+            0.0,
+            -0.25,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 9,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 4,
+              "faces": 87,
+              "edges": 237,
+              "vertices": 158,
+              "volume_mm3": 5.195747853512555,
+              "area_mm2": 125.5442526607846,
+              "length_mm": 621.8137224086214,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -7.222348648497384,
+                  -5.36511243955969
+                ],
+                [
+                  -51.05,
+                  20.527118931872067,
+                  55.82402410330869
+                ]
+              ],
+              "file": "HandL-both-journals-01-strongest-stop.brep"
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 11,
+              "faces": 112,
+              "edges": 270,
+              "vertices": 180,
+              "volume_mm3": 3.921498654517308,
+              "area_mm2": 91.55361954826155,
+              "length_mm": 684.4594568468111,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  28.805326169898954,
+                  59.727864313251295
+                ],
+                [
+                  -51.05,
+                  39.254564577563,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "HandLPart024 | PitchLPart021": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 3.8442755411031166,
+              "area_mm2": 57.36676436017299,
+              "length_mm": 92.06015226278544,
+              "bounds_mm": [
+                [
+                  -54.26,
+                  0.2956000000000003,
+                  -3.4774589343369677
+                ],
+                [
+                  -51.58,
+                  3.4899999999999998,
+                  3.4774589343369677
+                ]
+              ]
+            },
+            "HandLPart026 | PitchLPart021": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 3.5860779301335217,
+              "area_mm2": 53.70645750834769,
+              "length_mm": 91.34015226278544,
+              "bounds_mm": [
+                [
+                  -57.72,
+                  0.29559999999991526,
+                  -3.47745893433698
+                ],
+                [
+                  -55.22,
+                  3.4899999999999998,
+                  3.4774589343369677
+                ]
+              ]
+            },
+            "HandLPart018 | HandLCaptiveHub": {
+              "solids": 2,
+              "faces": 15,
+              "edges": 33,
+              "vertices": 22,
+              "volume_mm3": 3.5802373819272955,
+              "area_mm2": 60.02904842460963,
+              "length_mm": 270.6333711091904,
+              "bounds_mm": [
+                [
+                  -62.950000100000004,
+                  0.057199900000001025,
+                  -6.049000017341719
+                ],
+                [
+                  -61.0999999,
+                  6.150000100000001,
+                  6.049000017341715
+                ]
+              ]
+            },
+            "HandLPart019 | frame": {
+              "solids": 10,
+              "faces": 81,
+              "edges": 185,
+              "vertices": 124,
+              "volume_mm3": 2.1325754074578596,
+              "area_mm2": 61.93727234101355,
+              "length_mm": 316.1946028610016,
+              "bounds_mm": [
+                [
+                  -62.95000010000006,
+                  -8.082853986036683,
+                  -5.463982064392237
+                ],
+                [
+                  -50.8,
+                  -4.933999898816804,
+                  6.411220266948179
+                ]
+              ],
+              "file": "HandL-both-journals-lower-land-first-stop.brep"
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 1.5063936773962805,
+              "area_mm2": 16.355131354588337,
+              "length_mm": 69.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.0600000000000005,
+                  8.6
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  12.040000000000001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 1.5063936773962663,
+              "area_mm2": 16.355131354588273,
+              "length_mm": 69.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.0600000000000005,
+                  -12.040000000000001
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  -8.6
+                ]
+              ]
+            },
+            "HandLPart018 | HandLPart031": {
+              "solids": 1,
+              "faces": 8,
+              "edges": 19,
+              "vertices": 13,
+              "volume_mm3": 1.4588704428286114,
+              "area_mm2": 26.21744810200845,
+              "length_mm": 197.97546219749844,
+              "bounds_mm": [
+                [
+                  -59.57000011348374,
+                  -1.0000000090501398e-07,
+                  -7.936063355796292
+                ],
+                [
+                  -59.409999899999995,
+                  7.690000100000002,
+                  7.93606335579629
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart018",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart018",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart018",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart020",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart022",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart022",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart026",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ]
+          ]
+        }
+      ],
+      "assembly": {
+        "solids": 12,
+        "faces": 1381,
+        "edges": 4088,
+        "vertices": 2730,
+        "volume_mm3": 2149.6427797773654,
+        "area_mm2": 5081.705996313087,
+        "length_mm": 14262.265172357986,
+        "bounds_mm": [
+          [
+            -62.95000010000034,
+            -10.100000099999999,
+            -12.200000099999999
+          ],
+          [
+            -50.8,
+            40.1661123888,
+            71.158299411904
+          ]
+        ],
+        "file": "HandL-both-journals-packet.brep"
+      }
+    },
+    {
+      "variant": "keyed-lower",
+      "components": [
+        "HandLPart010",
+        "HandLPart030",
+        "HandLPart019",
+        "HandLPart021",
+        "HandLPart023",
+        "HandLPart025",
+        "HandLPart027",
+        "keyed lower support"
+      ],
+      "fixed_peers": [
+        "HandLPart012",
+        "HandLPart013",
+        "HandLPart005",
+        "HandLPart020",
+        "HandLPart024",
+        "PitchLPart021",
+        "HandLPart018",
+        "HandLPart031",
+        "HandLPart009",
+        "HandLCaptiveHub",
+        "HandLCaptiveLock",
+        "PitchLPart022",
+        "PitchLPart023",
+        "HandLAnchorScrew",
+        "HandLAnchorScrew001",
+        "HandLPart014",
+        "HandLPart015",
+        "HandLPart016",
+        "HandLPart017",
+        "HandLPart022",
+        "HandLPart026",
+        "HandLPart028",
+        "HandLPart029",
+        "frame"
+      ],
+      "stations": [
+        {
+          "translation_mm": [
+            0.0,
+            -0.25,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 7,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 4,
+              "faces": 86,
+              "edges": 234,
+              "vertices": 156,
+              "volume_mm3": 4.306990216767818,
+              "area_mm2": 114.7690248748433,
+              "length_mm": 586.1264366968812,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -6.68453796874398,
+                  -5.36511243955969
+                ],
+                [
+                  -51.05,
+                  20.527118931872067,
+                  55.82402410330869
+                ]
+              ],
+              "file": "HandL-keyed-lower-01-strongest-stop.brep"
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 11,
+              "faces": 112,
+              "edges": 270,
+              "vertices": 180,
+              "volume_mm3": 3.921498654517308,
+              "area_mm2": 91.55361954826155,
+              "length_mm": 684.4594568468111,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  28.805326169898954,
+                  59.727864313251295
+                ],
+                [
+                  -51.05,
+                  39.254564577563,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "keyed lower support | frame": {
+              "solids": 1,
+              "faces": 11,
+              "edges": 27,
+              "vertices": 18,
+              "volume_mm3": 1.809502621347644,
+              "area_mm2": 17.52929668492791,
+              "length_mm": 61.53270699205794,
+              "bounds_mm": [
+                [
+                  -55.10000000000001,
+                  -8.450000000000001,
+                  -3.1500000000000012
+                ],
+                [
+                  -50.8,
+                  -8.2,
+                  -1.299999999999942
+                ]
+              ]
+            },
+            "HandLPart019 | frame": {
+              "solids": 7,
+              "faces": 43,
+              "edges": 89,
+              "vertices": 60,
+              "volume_mm3": 1.728204681082041,
+              "area_mm2": 50.987651021636054,
+              "length_mm": 192.3749650993435,
+              "bounds_mm": [
+                [
+                  -62.95000010000006,
+                  -8.082853986036683,
+                  -5.463982064392237
+                ],
+                [
+                  -50.8,
+                  -4.933999898816804,
+                  6.411220266948179
+                ]
+              ],
+              "file": "HandL-keyed-lower-lower-land-first-stop.brep"
+            },
+            "HandLPart010 | HandLPart018": {
+              "solids": 4,
+              "faces": 47,
+              "edges": 117,
+              "vertices": 78,
+              "volume_mm3": 1.5532144194614765,
+              "area_mm2": 40.20309767176161,
+              "length_mm": 297.3811739081828,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  1.114444583928579,
+                  -6.184477108518919
+                ],
+                [
+                  -51.05,
+                  5.728827114627343,
+                  -1.650748767473175
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 1.5063936773962805,
+              "area_mm2": 16.355131354588337,
+              "length_mm": 69.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.0600000000000005,
+                  8.6
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  12.040000000000001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 1.5063936773962663,
+              "area_mm2": 16.355131354588273,
+              "length_mm": 69.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.0600000000000005,
+                  -12.040000000000001
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  -8.6
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "keyed lower support",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ]
+          ]
+        },
+        {
+          "translation_mm": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 8,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 4,
+              "faces": 86,
+              "edges": 234,
+              "vertices": 156,
+              "volume_mm3": 16.355609396399704,
+              "area_mm2": 131.73340605592202,
+              "length_mm": 599.5882558174015,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -6.93453796874398,
+                  -5.57455469264823
+                ],
+                [
+                  -51.05,
+                  20.527118931872067,
+                  55.97681491547335
+                ]
+              ],
+              "file": "HandL-keyed-lower-02-strongest-stop.brep"
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 10,
+              "faces": 118,
+              "edges": 294,
+              "vertices": 196,
+              "volume_mm3": 12.471774894075,
+              "area_mm2": 113.36297024105912,
+              "length_mm": 756.0084108929252,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  28.72234526068498,
+                  59.45012297593871
+                ],
+                [
+                  -51.05,
+                  39.25456457756301,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "HandLPart019 | frame": {
+              "solids": 10,
+              "faces": 68,
+              "edges": 147,
+              "vertices": 99,
+              "volume_mm3": 7.041705126981707,
+              "area_mm2": 72.8259905548267,
+              "length_mm": 278.6985043055775,
+              "bounds_mm": [
+                [
+                  -62.95000010000016,
+                  -8.332853986036683,
+                  -5.671648790254917
+                ],
+                [
+                  -50.8,
+                  -2.654499858884999,
+                  7.642102558242368
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart018": {
+              "solids": 6,
+              "faces": 63,
+              "edges": 153,
+              "vertices": 102,
+              "volume_mm3": 5.438160479937687,
+              "area_mm2": 54.38548888349978,
+              "length_mm": 388.4672480082474,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  0.8560117565319079,
+                  -6.2258510488196945
+                ],
+                [
+                  -51.05,
+                  6.248119275294426,
+                  -0.6329927616417403
+                ]
+              ]
+            },
+            "keyed lower support | frame": {
+              "solids": 1,
+              "faces": 13,
+              "edges": 32,
+              "vertices": 21,
+              "volume_mm3": 3.2635429039989035,
+              "area_mm2": 20.300061818755964,
+              "length_mm": 76.68664295082971,
+              "bounds_mm": [
+                [
+                  -55.10000000000001,
+                  -8.700000000000001,
+                  -3.1500000000000012
+                ],
+                [
+                  -50.8,
+                  -8.2,
+                  -1.299999999999942
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 3.012787354792561,
+              "area_mm2": 20.659113290006346,
+              "length_mm": 70.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.3100000000000005,
+                  8.6
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  12.040000000000001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 3.0127873547925326,
+              "area_mm2": 20.659113290006278,
+              "length_mm": 70.86371096668817,
+              "bounds_mm": [
+                [
+                  -59.11,
+                  -3.3100000000000005,
+                  -12.040000000000001
+                ],
+                [
+                  -55.67,
+                  -2.81,
+                  -8.6
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart031": {
+              "solids": 1,
+              "faces": 6,
+              "edges": 12,
+              "vertices": 8,
+              "volume_mm3": 0.011451085249152504,
+              "area_mm2": 0.9996277762042928,
+              "length_mm": 26.688334384649107,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  7.939057782168633,
+                  32.0
+                ],
+                [
+                  -51.05,
+                  8.000000000000002,
+                  32.118176539426194
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "keyed lower support",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ]
+          ]
+        },
+        {
+          "translation_mm": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "source_and_inverse_same_pose": true,
+          "positive_count": 13,
+          "positives": {
+            "HandLPart010 | frame": {
+              "solids": 7,
+              "faces": 208,
+              "edges": 582,
+              "vertices": 388,
+              "volume_mm3": 68.04174071614497,
+              "area_mm2": 253.0190141262388,
+              "length_mm": 1280.7266213223386,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  -9.043878771651663,
+                  -6.701392886792806
+                ],
+                [
+                  -51.05,
+                  28.26926061791565,
+                  56.81511343238813
+                ]
+              ],
+              "file": "HandL-keyed-lower-03-strongest-stop.brep"
+            },
+            "HandLPart019 | frame": {
+              "solids": 7,
+              "faces": 99,
+              "edges": 263,
+              "vertices": 176,
+              "volume_mm3": 45.3538725126399,
+              "area_mm2": 193.53574121702616,
+              "length_mm": 635.2476139074503,
+              "bounds_mm": [
+                [
+                  -62.95000010000007,
+                  -9.932079021455259,
+                  -7.939990931985001
+                ],
+                [
+                  -50.8,
+                  -2.0119999,
+                  7.9399910319850004
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart009": {
+              "solids": 2,
+              "faces": 104,
+              "edges": 300,
+              "vertices": 200,
+              "volume_mm3": 41.65042468796577,
+              "area_mm2": 145.7266254897815,
+              "length_mm": 786.353949480429,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  32.31326880213407,
+                  58.23837519888982
+                ],
+                [
+                  -51.05,
+                  38.1661123888,
+                  70.24675160066815
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart018": {
+              "solids": 1,
+              "faces": 67,
+              "edges": 195,
+              "vertices": 130,
+              "volume_mm3": 24.106561196426277,
+              "area_mm2": 93.55029817462217,
+              "length_mm": 512.0024389076491,
+              "bounds_mm": [
+                [
+                  -54.230000000000004,
+                  0.011999999999992461,
+                  -6.2545645775630065
+                ],
+                [
+                  -51.05,
+                  6.254564577563,
+                  1.7109317345984223
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart031": {
+              "solids": 1,
+              "faces": 34,
+              "edges": 96,
+              "vertices": 64,
+              "volume_mm3": 8.772803775689969,
+              "area_mm2": 37.49960002248036,
+              "length_mm": 207.84477797407308,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  6.340795451320174,
+                  31.8094538953641
+                ],
+                [
+                  -51.05,
+                  8.800000000000004,
+                  36.52285274893709
+                ]
+              ]
+            },
+            "keyed lower support | frame": {
+              "solids": 1,
+              "faces": 24,
+              "edges": 65,
+              "vertices": 43,
+              "volume_mm3": 8.62020914729193,
+              "area_mm2": 35.32743941624902,
+              "length_mm": 137.1546348613055,
+              "bounds_mm": [
+                [
+                  -55.10000000000001,
+                  -10.200000000000001,
+                  -3.150000000000035
+                ],
+                [
+                  -50.8,
+                  -8.2,
+                  -1.299999999999942
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart029": {
+              "solids": 1,
+              "faces": 8,
+              "edges": 18,
+              "vertices": 12,
+              "volume_mm3": 6.341263107382164,
+              "area_mm2": 30.299503855769423,
+              "length_mm": 83.00236054505315,
+              "bounds_mm": [
+                [
+                  -59.1100001,
+                  -3.8700001,
+                  8.5999999
+                ],
+                [
+                  -55.6699999,
+                  -2.8099999,
+                  12.0400001
+                ]
+              ]
+            },
+            "HandLPart030 | HandLPart028": {
+              "solids": 1,
+              "faces": 8,
+              "edges": 18,
+              "vertices": 12,
+              "volume_mm3": 6.34123635621531,
+              "area_mm2": 30.299457829933846,
+              "length_mm": 84.86983815658677,
+              "bounds_mm": [
+                [
+                  -59.1100001,
+                  -3.8700001,
+                  -12.0400001
+                ],
+                [
+                  -55.6699999,
+                  -2.8099998999999856,
+                  -8.5999999
+                ]
+              ]
+            },
+            "HandLPart010 | HandLPart024": {
+              "solids": 3,
+              "faces": 20,
+              "edges": 42,
+              "vertices": 28,
+              "volume_mm3": 1.8346140570350673,
+              "area_mm2": 17.931214694499918,
+              "length_mm": 99.17600047068959,
+              "bounds_mm": [
+                [
+                  -54.23,
+                  2.5347637436039996,
+                  -3.8370902569242133
+                ],
+                [
+                  -51.58,
+                  4.619996845575969,
+                  -0.0053987839461534124
+                ]
+              ]
+            },
+            "HandLPart021 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 0.020092290529615732,
+              "area_mm2": 0.9086540445964584,
+              "length_mm": 8.431720626105971,
+              "bounds_mm": [
+                [
+                  -57.450000100000004,
+                  -3.6132266804861692,
+                  -8.712428005010178
+                ],
+                [
+                  -56.7783529761869,
+                  -2.8099998999999847,
+                  -8.599999899998503
+                ]
+              ]
+            },
+            "HandLPart021 | HandLPart029": {
+              "solids": 1,
+              "faces": 5,
+              "edges": 9,
+              "vertices": 6,
+              "volume_mm3": 0.02009228773354568,
+              "area_mm2": 0.9086554105329144,
+              "length_mm": 10.038173780074462,
+              "bounds_mm": [
+                [
+                  -57.450000100000025,
+                  -3.613226680490196,
+                  8.5999999
+                ],
+                [
+                  -56.77835297618689,
+                  -2.8099998999999998,
+                  8.71242800501018
+                ]
+              ]
+            },
+            "HandLPart023 | HandLPart029": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 0.0011843011050249072,
+              "area_mm2": 0.13384384035279043,
+              "length_mm": 3.9686441791368954,
+              "bounds_mm": [
+                [
+                  -58.00164702381313,
+                  -3.3054632640999975,
+                  8.652067047634535
+                ],
+                [
+                  -57.8099999,
+                  -2.8099999,
+                  8.712428005010178
+                ]
+              ]
+            },
+            "HandLPart023 | HandLPart028": {
+              "solids": 1,
+              "faces": 4,
+              "edges": 6,
+              "vertices": 4,
+              "volume_mm3": 0.0011843011042688399,
+              "area_mm2": 0.1338438402296005,
+              "length_mm": 3.968644179089188,
+              "bounds_mm": [
+                [
+                  -58.0016470238131,
+                  -3.3054632641007164,
+                  -8.71242800501018
+                ],
+                [
+                  -57.8099998999998,
+                  -2.809999899999984,
+                  -8.652067047634498
+                ]
+              ]
+            }
+          },
+          "unresolved": [
+            [
+              "HandLPart030",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart030",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece200",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart019",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart021",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece143",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart023",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "HandLPart027",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "keyed lower support",
+              "InstalledPiece219",
+              "unqualified CAD transfer"
+            ],
+            [
+              "keyed lower support",
+              "PitchLPart010",
+              "unqualified CAD transfer"
+            ]
+          ]
+        }
+      ],
+      "assembly": {
+        "solids": 8,
+        "faces": 1301,
+        "edges": 3851,
+        "vertices": 2570,
+        "volume_mm3": 1492.9418596926093,
+        "area_mm2": 3737.973196267543,
+        "length_mm": 12226.748386379479,
+        "bounds_mm": [
+          [
+            -62.95000010000034,
+            -13.0,
+            -12.200000099999999
+          ],
+          [
+            -50.8,
+            40.1661123888,
+            71.158299411904
+          ]
+        ],
+        "file": "HandL-keyed-lower-packet.brep"
+      },
+      "local_interval_witnesses": {
+        "HandLPart019": {
+          "frame": {
+            "same_pose_set_forward_and_inverse": true,
+            "intervals": [
+              {
+                "from_mm": 0.0,
+                "to_mm": 2.0,
+                "status": "contains an exact obstruction",
+                "at_mm": 1.0,
+                "overlap_mm3": 18.467805160122587
+              }
+            ],
+            "largest_saved_witness": {
+              "at_mm": 1.0,
+              "shape": {
+                "solids": 7,
+                "faces": 75,
+                "edges": 182,
+                "vertices": 121,
+                "volume_mm3": 18.467805160122587,
+                "area_mm2": 112.46837598790084,
+                "length_mm": 390.1219162949815,
+                "bounds_mm": [
+                  [
+                    -62.950000100000054,
+                    -8.849293582673619,
+                    -7.908883924897367
+                  ],
+                  [
+                    -50.8,
+                    -1.7022498108366362,
+                    7.908884034806075
+                  ]
+                ]
+              },
+              "file": "HandL-keyed-lower-HandLPart019-radial-frame-stop.brep"
+            }
+          }
+        },
+        "HandLPart030": {
+          "frame": {
+            "same_pose_set_forward_and_inverse": true,
+            "intervals": [
+              {
+                "from_mm": 0.0,
+                "to_mm": 0.25,
+                "status": "unresolved",
+                "at_mm": 0.125,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 0.25,
+                "to_mm": 0.5,
+                "status": "unresolved",
+                "at_mm": 0.375,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 0.5,
+                "to_mm": 0.75,
+                "status": "unresolved",
+                "at_mm": 0.625,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 0.75,
+                "to_mm": 1.0,
+                "status": "unresolved",
+                "at_mm": 0.875,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.0,
+                "to_mm": 1.25,
+                "status": "unresolved",
+                "at_mm": 1.125,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.25,
+                "to_mm": 1.5,
+                "status": "unresolved",
+                "at_mm": 1.375,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.5,
+                "to_mm": 1.75,
+                "status": "unresolved",
+                "at_mm": 1.625,
+                "exact_distance_mm": 0.03999999999998849
+              },
+              {
+                "from_mm": 1.75,
+                "to_mm": 2.0,
+                "status": "unresolved",
+                "at_mm": 1.875,
+                "exact_distance_mm": 0.03999999999998849
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "qualified_complete_release": false,
+  "release_order_proposed": [
+    "seat existing bench support",
+    "withdraw revised anchor +Y30",
+    "free shaft/tool obstructions on their supports",
+    "open the four frame crossings",
+    "retain lower seat, journals and indexed belt on a common carrier",
+    "translate packet on the chosen leg and reverse"
+  ],
+  "support_and_preceding_tool_access_certified": false,
+  "keyed_support": {
+    "candidate": 4,
+    "nominal_transverse_key_gap_mm": 0.05,
+    "source_land": {
+      "solids": 1,
+      "faces": 33,
+      "edges": 96,
+      "vertices": 64,
+      "volume_mm3": 10.147746145793521,
+      "area_mm2": 48.975826137477014,
+      "length_mm": 196.14434505588054,
+      "bounds_mm": [
+        [
+          -55.10000000000001,
+          -8.200000000000001,
+          -3.150000000000035
+        ],
+        [
+          -50.8,
+          -4.99999999999998,
+          -1.299999999999942
+        ]
+      ]
+    },
+    "land_missing_mm3": 0,
+    "retained_frame_slot_cut_mm3": 5.6984385269679105,
+    "seat_contacts": {
+      "HandLPart010": {
+        "solids": 1,
+        "faces": 5,
+        "edges": 9,
+        "vertices": 6,
+        "volume_mm3": 0.003402650657683937,
+        "area_mm2": 0.30452082084065246,
+        "length_mm": 6.495362748230811,
+        "bounds_mm": [
+          [
+            -51.9,
+            -6.657060871144446,
+            -2.7903104558523544
+          ],
+          [
+            -51.05,
+            -6.6,
+            -2.649999999999995
+          ]
+        ],
+        "file": "HandL-key-HandLPart010-seated-common.brep"
+      }
+    },
+    "support": {
+      "solids": 1,
+      "faces": 42,
+      "edges": 123,
+      "vertices": 82,
+      "volume_mm3": 13.02041458814717,
+      "area_mm2": 64.69001527827803,
+      "length_mm": 267.265111354096,
+      "bounds_mm": [
+        [
+          -55.10000000000001,
+          -13.0,
+          -3.2
+        ],
+        [
+          -50.8,
+          -4.99999999999998,
+          -1.299999999999942
+        ]
+      ],
+      "file": "HandL-keyed-lower-support-trial.brep"
+    },
+    "slot": {
+      "solids": 1,
+      "faces": 6,
+      "edges": 12,
+      "vertices": 8,
+      "volume_mm3": 6.316374999999952,
+      "area_mm2": 31.91499999999984,
+      "length_mm": 81.99999999999993,
+      "bounds_mm": [
+        [
+          -51.949999999999996,
+          -15.0,
+          -3.25
+        ],
+        [
+          -50.800000000000004,
+          -6.550000000000001,
+          -2.6
+        ]
+      ],
+      "file": "HandL-key-slot-cutting-envelope.brep"
+    },
+    "source_reaction_probes": [
+      {
+        "translation_mm": [
+          0,
+          -0.03,
+          0
+        ],
+        "source_mm3": 0.08638307644651658,
+        "trial_mm3": 0.08638307644651658
+      },
+      {
+        "translation_mm": [
+          0,
+          0.03,
+          0
+        ],
+        "source_mm3": 6.517300007655232e-05,
+        "trial_mm3": 6.517300007655232e-05
+      },
+      {
+        "translation_mm": [
+          0,
+          0,
+          -0.03
+        ],
+        "source_mm3": 0.030014787632002694,
+        "trial_mm3": 0.030014787632002694
+      },
+      {
+        "translation_mm": [
+          0,
+          0,
+          0.03
+        ],
+        "source_mm3": 0.004175815166135624,
+        "trial_mm3": 0.004175815166135624
+      }
+    ],
+    "key_shear_probes": {
+      "negative X": {
+        "overlap_mm3": 0.14699855170807108,
+        "witness_bounds_mm": [
+          [
+            -55.18000000000001,
+            -13.0,
+            -3.2
+          ],
+          [
+            -51.949999999999996,
+            -6.6,
+            -1.2999999999999998
+          ]
+        ]
+      },
+      "positive X": {
+        "overlap_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "negative Z": {
+        "overlap_mm3": 0.6604398697560473,
+        "witness_bounds_mm": [
+          [
+            -55.10000000000001,
+            -13.0,
+            -3.2800000000000002
+          ],
+          [
+            -50.8,
+            -4.99999999999998,
+            -3.1499999999999724
+          ]
+        ]
+      },
+      "positive Z": {
+        "overlap_mm3": 0.15120000000000086,
+        "witness_bounds_mm": [
+          [
+            -51.9,
+            -13.0,
+            -2.6
+          ],
+          [
+            -50.85,
+            -8.2,
+            -2.57
+          ]
+        ]
+      }
+    },
+    "added_screws": 0,
+    "captive_bench_retention_established": false,
+    "installed_support_to_remaining_frame": {
+      "overlap_mm3": 0,
+      "gap_mm": 0.0
+    }
+  }
+}

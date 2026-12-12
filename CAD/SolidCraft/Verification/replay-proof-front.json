@@ -1,0 +1,536 @@
+{
+  "checks": {
+    "Upper bearing cap +Z65": {
+      "axis_exclusions": 74,
+      "members_checked": [
+        "AxialRightBayFrame",
+        "HandRPart010",
+        "HandRPart031",
+        "MainDrawer",
+        "MainFrontCirclip",
+        "MainHubBush",
+        "MainPinion",
+        "MainThrustRing",
+        "MainThrustRing001",
+        "PitchRPart010"
+      ],
+      "missing": [],
+      "proof": "contained prismatic silhouette sweep by axial slabs",
+      "reversible": false,
+      "slices": [
+        {
+          "containment_remainder_mm3": 0.0,
+          "coverage": [
+            {
+              "overlap_mm3": {},
+              "status": "clear",
+              "tested": [
+                "AxialRightBayFrame",
+                "HandRPart010",
+                "HandRPart031",
+                "MainDrawer",
+                "MainFrontCirclip",
+                "MainHubBush",
+                "MainPinion",
+                "MainThrustRing",
+                "MainThrustRing001",
+                "PitchRPart010"
+              ],
+              "unchecked": []
+            }
+          ],
+          "interval_mm": [
+            36.23770483143634,
+            37.58770483143634
+          ],
+          "swept_axis_interval_mm": [
+            36.23770483143634,
+            102.58770483143634
+          ]
+        },
+        {
+          "containment_remainder_mm3": 0.0,
+          "coverage": [
+            {
+              "overlap_mm3": {
+                "MainFrontCirclip": 0.9112277194029637,
+                "MainHubBush": 6.285366688915058,
+                "MainPinion": 0.3078089399402164,
+                "MainThrustRing": 0.6799297580824879,
+                "MainThrustRing001": 0.005781191451039933
+              },
+              "status": "overlap",
+              "tested": [
+                "AxialRightBayFrame",
+                "HandRPart010",
+                "HandRPart031",
+                "MainDrawer",
+                "MainFrontCirclip",
+                "MainHubBush",
+                "MainPinion",
+                "MainThrustRing",
+                "MainThrustRing001",
+                "PitchRPart010"
+              ],
+              "unchecked": []
+            }
+          ],
+          "interval_mm": [
+            37.58770483143634,
+            41.43770483143634
+          ],
+          "swept_axis_interval_mm": [
+            37.58770483143634,
+            106.43770483143635
+          ]
+        },
+        {
+          "containment_remainder_mm3": 0.0,
+          "coverage": [
+            {
+              "overlap_mm3": {
+                "MainFrontCirclip": 7.530312855418444,
+                "MainHubBush": 100.88587408839494,
+                "MainPinion": 152.93702404332342,
+                "MainThrustRing": 12.208211782115324,
+                "MainThrustRing001": 12.589718400306491
+              },
+              "status": "overlap",
+              "tested": [
+                "AxialRightBayFrame",
+                "HandRPart010",
+                "HandRPart031",
+                "MainDrawer",
+                "MainFrontCirclip",
+                "MainHubBush",
+                "MainPinion",
+                "MainThrustRing",
+                "MainThrustRing001",
+                "PitchRPart010"
+              ],
+              "unchecked": []
+            }
+          ],
+          "interval_mm": [
+            41.43770483143634,
+            49.587704831436
+          ],
+          "swept_axis_interval_mm": [
+            41.43770483143634,
+            114.587704831436
+          ]
+        }
+      ],
+      "source_bounds_mm": [
+        [
+          54.12,
+          -29.66,
+          36.23770483143634
+        ],
+        [
+          59.42,
+          -2.1499999999997588,
+          49.58770483143634
+        ]
+      ],
+      "status": "open",
+      "stroke_mm": [
+        0,
+        0,
+        65
+      ],
+      "sweep_bounds_mm": [
+        [
+          54.12,
+          -29.66,
+          36.23770483143634
+        ],
+        [
+          59.42,
+          -2.1499999999997588,
+          114.58770483143634
+        ]
+      ]
+    }
+  },
+  "imports": {
+    "AxialRightBayFrame": {
+      "body": "AxialRightBayFrame",
+      "component": 49,
+      "format": "step",
+      "occurrence": 50,
+      "parity": {
+        "bbox": {
+          "max": [
+            76.70000000000002,
+            51.174128254518,
+            59.1
+          ],
+          "min": [
+            -1.1266750552155648e-15,
+            -63.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          48.4131742125509,
+          -4.629193156501668,
+          -11.422385373340909
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.02038785521290265,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 6.9588962077205e-06,
+        "pass": true,
+        "volume_mm3": 68331.65901878868
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart010": {
+      "body": "HandRPart010",
+      "component": 46,
+      "format": "step",
+      "occurrence": 47,
+      "parity": {
+        "bbox": {
+          "max": [
+            54.23,
+            40.1661123888,
+            71.158299411904
+          ],
+          "min": [
+            51.05,
+            -7.1661123888,
+            -7.1661123888
+          ]
+        },
+        "center_of_mass_mm": [
+          52.64,
+          16.500000000000032,
+          31.996093511552434
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.1027623258996755e-11,
+        "max_bound_delta_mm": 3.268496584496461e-13,
+        "max_centroid_delta_mm": 1.3784529073745944e-12,
+        "pass": true,
+        "volume_mm3": 605.243243865534
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart031": {
+      "body": "HandRPart031",
+      "component": 40,
+      "format": "step",
+      "occurrence": 41,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.57000000000006,
+            57.400000000000006,
+            78.992187023105
+          ],
+          "min": [
+            2.0999999999999996,
+            -16.15,
+            -12.2
+          ]
+        },
+        "center_of_mass_mm": [
+          39.751079832779055,
+          16.675622893392315,
+          52.41927827962446
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0005564809225688805,
+        "max_bound_delta_mm": 9.99999993922529e-08,
+        "max_centroid_delta_mm": 2.2269415254072555e-06,
+        "pass": true,
+        "volume_mm3": 6754.001960367356
+      },
+      "reader": "solidcraft"
+    },
+    "MainBenchBearingCap": {
+      "body": "MainBenchBearingCap",
+      "component": 16,
+      "format": "step",
+      "occurrence": 17,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.42,
+            -2.1499999999938595,
+            49.587704831436
+          ],
+          "min": [
+            54.11999999999999,
+            -29.66,
+            36.23770483143634
+          ]
+        },
+        "center_of_mass_mm": [
+          56.75901643079883,
+          -15.015248467006652,
+          43.788343056242695
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.00268609383203966,
+        "max_bound_delta_mm": 1.0000034222912291e-07,
+        "max_centroid_delta_mm": 1.3973081339102578e-05,
+        "pass": true,
+        "volume_mm3": 572.791327280832
+      },
+      "reader": "cadmpeg",
+      "v96_base_parity": {
+        "bbox": {
+          "max": [
+            59.42,
+            14.150000311568574,
+            63.150000000000006
+          ],
+          "min": [
+            -0.9200006260937427,
+            -41.15,
+            10.7999994
+          ]
+        },
+        "center_of_mass_mm": [
+          32.79776611453474,
+          -10.282552838363411,
+          38.54791479083696
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.006150779008748941,
+        "max_bound_delta_mm": 5.260937385731523e-07,
+        "max_centroid_delta_mm": 1.0618287895169942e-05,
+        "pass": true,
+        "volume_mm3": 14855.724985556542
+      }
+    },
+    "MainDrawer": {
+      "body": "MainDrawer",
+      "component": 37,
+      "format": "step",
+      "occurrence": 38,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.42,
+            14.150000120025409,
+            63.150000000000006
+          ],
+          "min": [
+            -0.9200000000000012,
+            -41.15,
+            10.799999999999903
+          ]
+        },
+        "center_of_mass_mm": [
+          32.85522709950279,
+          -10.865856543587304,
+          38.536479219981075
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.005804038502901676,
+        "max_bound_delta_mm": 9.999999406318238e-08,
+        "max_centroid_delta_mm": 1.1011405987915168e-05,
+        "pass": true,
+        "volume_mm3": 13911.072079025282
+      },
+      "reader": "cadmpeg"
+    },
+    "MainFrontCirclip": {
+      "body": "MainFrontCirclip",
+      "component": 10,
+      "format": "step",
+      "occurrence": 11,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.24000000000001,
+            -4.414738606131812,
+            46.937704831436
+          ],
+          "min": [
+            58.74999999999999,
+            -23.03080573302,
+            28.237704831435998
+          ]
+        },
+        "center_of_mass_mm": [
+          58.995,
+          -14.097224851737405,
+          37.58770483143603
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.552713678800501e-15,
+        "max_bound_delta_mm": 6.746603276042151e-12,
+        "max_centroid_delta_mm": 6.743050562363351e-12,
+        "pass": true,
+        "volume_mm3": 20.05448267054086
+      },
+      "reader": "solidcraft"
+    },
+    "MainHubBush": {
+      "body": "MainHubBush",
+      "component": 1,
+      "format": "step",
+      "occurrence": 2,
+      "parity": {
+        "bbox": {
+          "max": [
+            58.70000000000001,
+            -4.68080573302,
+            46.587704831436
+          ],
+          "min": [
+            55.7,
+            -22.68080573302,
+            28.587704831436
+          ]
+        },
+        "center_of_mass_mm": [
+          57.2,
+          -13.68080573302,
+          37.587704831436
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.979039320256561e-13,
+        "max_bound_delta_mm": 6.7483796328815515e-12,
+        "max_centroid_delta_mm": 6.744826919202751e-12,
+        "pass": true,
+        "volume_mm3": 296.29993944185236
+      },
+      "reader": "solidcraft"
+    },
+    "MainPinion": {
+      "body": "MainPinion",
+      "component": 31,
+      "format": "iges",
+      "occurrence": 32,
+      "parity": {
+        "bbox": {
+          "max": [
+            65.50000000000003,
+            8.235681396395591,
+            59.50419196039559
+          ],
+          "min": [
+            54.199999999999996,
+            -35.59729286239559,
+            15.671217702604412
+          ]
+        },
+        "center_of_mass_mm": [
+          61.94161311008623,
+          -13.68198826718324,
+          37.59095381499404
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.00013097595729050227,
+        "max_bound_delta_mm": 9.999989458719938e-08,
+        "max_centroid_delta_mm": 9.359048647183954e-09,
+        "pass": true,
+        "volume_mm3": 7957.574383153585
+      },
+      "reader": "solidcraft"
+    },
+    "MainThrustRing": {
+      "body": "MainThrustRing",
+      "component": 7,
+      "format": "step",
+      "occurrence": 8,
+      "parity": {
+        "bbox": {
+          "max": [
+            55.620000000000005,
+            -5.450805733019999,
+            45.817704831436004
+          ],
+          "min": [
+            54.97999999999999,
+            -21.91080573302,
+            29.357704831436
+          ]
+        },
+        "center_of_mass_mm": [
+          55.3,
+          -13.680805733019993,
+          37.58770483143599
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.4210854715202004e-14,
+        "max_bound_delta_mm": 6.750155989720952e-12,
+        "max_centroid_delta_mm": 6.7554850602391525e-12,
+        "pass": true,
+        "volume_mm3": 36.81846059042327
+      },
+      "reader": "solidcraft"
+    },
+    "MainThrustRing001": {
+      "body": "MainThrustRing001",
+      "component": 4,
+      "format": "step",
+      "occurrence": 5,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.480000000000004,
+            -5.450805733019999,
+            45.817704831436004
+          ],
+          "min": [
+            58.759999999999984,
+            -21.91080573302,
+            29.357704831436
+          ]
+        },
+        "center_of_mass_mm": [
+          59.12,
+          -13.680805733020009,
+          37.58770483143601
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.1316282072803006e-14,
+        "max_bound_delta_mm": 6.750155989720952e-12,
+        "max_centroid_delta_mm": 6.7412742055239505e-12,
+        "pass": true,
+        "volume_mm3": 41.4207681642261
+      },
+      "reader": "solidcraft"
+    },
+    "PitchRPart010": {
+      "body": "PitchRPart010",
+      "component": 43,
+      "format": "step",
+      "occurrence": 44,
+      "parity": {
+        "bbox": {
+          "max": [
+            54.300000000000004,
+            -15.52421160081,
+            38.456271142171
+          ],
+          "min": [
+            51.04999999999999,
+            -59.14899410688,
+            -5.209617937155
+          ]
+        },
+        "center_of_mass_mm": [
+          52.675,
+          -37.337546644330814,
+          16.62405492250633
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.456079866737127e-11,
+        "max_bound_delta_mm": 9.000800105241069e-12,
+        "max_centroid_delta_mm": 4.32720526077901e-12,
+        "pass": true,
+        "volume_mm3": 4310.326112498879
+      },
+      "reader": "solidcraft"
+    }
+  },
+  "volume_threshold_mm3": 2e-06
+}

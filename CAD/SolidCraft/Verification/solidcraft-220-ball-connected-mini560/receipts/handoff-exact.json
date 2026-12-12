@@ -1,0 +1,306 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "recipe_sha256": "86724a13c56906657c7e76cf1bff0212bbce9b88880113449b4dc8a09fed96ab",
+  "native_readback_sha256": "42b5130f00e39b9bcdc1270f43518d70305aa92b9e431ddd1e3372e2dfbb0929",
+  "prepared_shell": {
+    "max": [
+      230.128780493,
+      109.999897727,
+      109.99989772702192
+    ],
+    "min": [
+      120.99999999999999,
+      -109.999897727,
+      -109.999897727
+    ]
+  },
+  "guarded_diameter_mm": 3.7,
+  "radius_mm": 8,
+  "lanes": {
+    "A": {
+      "cut_mm": 161.99936985717022,
+      "land": "IN−",
+      "fixed_prefix_names": [
+        "Converter A section 01",
+        "Converter A section 02"
+      ],
+      "fixed_prefix_mm": 13.680151521454823,
+      "section_03_start_mm": [
+        -52.65431408727204,
+        43.820182543596616,
+        -62.71992917253387
+      ],
+      "section_03_tangent": [
+        -0.43527920973128414,
+        0.2183381953589245,
+        0.8734188239459445
+      ],
+      "jacket_01_seam_mm": [
+        -31.15,
+        64.05,
+        39.5
+      ],
+      "jacket_01_tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "jacket_exit_mm": [
+        -17.34,
+        62.65,
+        40.0
+      ],
+      "pad_terminal_tangent": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "actual_native_terminal_caps_mm": {
+        "section 02 end": [
+          -52.65431408727204,
+          43.820182543596616,
+          -62.71992917253387
+        ],
+        "jacket 01 start": [
+          -31.15,
+          64.05,
+          39.5
+        ],
+        "jacket 05 end": [
+          -17.34,
+          62.65,
+          40.0
+        ],
+        "pad exit 01 start": [
+          -17.34,
+          62.65,
+          40.0
+        ],
+        "pad exit 03 end": [
+          -14.94,
+          62.65,
+          37.6
+        ]
+      },
+      "flex_common_checks": {
+        "03": {
+          "symmetric_difference_mm3": 7.105427357601002e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "04": {
+          "symmetric_difference_mm3": 2.1316282072803006e-14,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "05": {
+          "symmetric_difference_mm3": 5.684341886080802e-14,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "06": {
+          "symmetric_difference_mm3": 3.552713678800501e-14,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "07": {
+          "symmetric_difference_mm3": 8.526512829121202e-13,
+          "bounds_delta_mm": 1.7763568394002505e-14
+        },
+        "08": {
+          "symmetric_difference_mm3": 1.1368683772161603e-13,
+          "bounds_delta_mm": 1.0000000116860974e-07
+        },
+        "09": {
+          "symmetric_difference_mm3": 1.1368683772161603e-12,
+          "bounds_delta_mm": 1.4210854715202004e-14
+        },
+        "10": {
+          "symmetric_difference_mm3": 8.526512829121202e-14,
+          "bounds_delta_mm": 1.0658141036401503e-14
+        },
+        "11": {
+          "symmetric_difference_mm3": 4.973799150320701e-13,
+          "bounds_delta_mm": 1.0658141036401503e-14
+        },
+        "12": {
+          "symmetric_difference_mm3": 1.9895196601282805e-13,
+          "bounds_delta_mm": 1.4210854715202004e-14
+        },
+        "13": {
+          "symmetric_difference_mm3": 2.842170943040401e-14,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "14": {
+          "symmetric_difference_mm3": 7.815970093361102e-14,
+          "bounds_delta_mm": 1.0000002248489182e-07
+        },
+        "15": {
+          "symmetric_difference_mm3": 1.2789769243681803e-13,
+          "bounds_delta_mm": 1.4210854715202004e-14
+        }
+      },
+      "jacket_common_checks": {
+        "Mini560 A jacket 01": {
+          "symmetric_difference_mm3": 1.4210854715202004e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "Mini560 A jacket 02": {
+          "symmetric_difference_mm3": 2.1316282072803006e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "Mini560 A jacket 03": {
+          "symmetric_difference_mm3": 1.4210854715202004e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "Mini560 A jacket 04": {
+          "symmetric_difference_mm3": 0.0,
+          "bounds_delta_mm": 1.0000000116860974e-07
+        },
+        "Mini560 A jacket 05": {
+          "symmetric_difference_mm3": 1.7763568394002505e-15,
+          "bounds_delta_mm": 0.0
+        }
+      }
+    },
+    "B": {
+      "cut_mm": 161.83154143441237,
+      "land": "IN+",
+      "fixed_prefix_names": [
+        "Converter B section 01",
+        "Converter B section 02"
+      ],
+      "fixed_prefix_mm": 12.393864905498084,
+      "section_03_start_mm": [
+        -45.55579371897516,
+        43.02676593831886,
+        -63.71916163683984
+      ],
+      "section_03_tangent": [
+        -0.34191346829971253,
+        0.3751380953572017,
+        0.8616069809414454
+      ],
+      "jacket_01_seam_mm": [
+        -31.15,
+        69.15,
+        39.5
+      ],
+      "jacket_01_tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "jacket_exit_mm": [
+        -17.47,
+        71.94,
+        40.0
+      ],
+      "pad_terminal_tangent": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "actual_native_terminal_caps_mm": {
+        "section 02 end": [
+          -45.55579371897516,
+          43.02676593831886,
+          -63.71916163683984
+        ],
+        "jacket 01 start": [
+          -31.15,
+          69.15,
+          39.5
+        ],
+        "jacket 05 end": [
+          -17.47,
+          71.94,
+          40.0
+        ],
+        "pad exit 01 start": [
+          -17.47,
+          71.94,
+          40.0
+        ],
+        "pad exit 03 end": [
+          -15.07,
+          71.94,
+          37.6
+        ]
+      },
+      "flex_common_checks": {
+        "03": {
+          "symmetric_difference_mm3": 7.673861546209082e-13,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "04": {
+          "symmetric_difference_mm3": 7.815970093361102e-14,
+          "bounds_delta_mm": 2.4300561562995426e-12
+        },
+        "05": {
+          "symmetric_difference_mm3": 1.9895196601282805e-13,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "06": {
+          "symmetric_difference_mm3": 4.263256414560601e-14,
+          "bounds_delta_mm": 1.4210854715202004e-14
+        },
+        "07": {
+          "symmetric_difference_mm3": 1.0800249583553523e-12,
+          "bounds_delta_mm": 1.7763568394002505e-14
+        },
+        "08": {
+          "symmetric_difference_mm3": 1.7053025658242404e-13,
+          "bounds_delta_mm": 2.842170943040401e-14
+        },
+        "09": {
+          "symmetric_difference_mm3": 9.663381206337363e-12,
+          "bounds_delta_mm": 9.999999406318238e-08
+        },
+        "10": {
+          "symmetric_difference_mm3": 1.1368683772161603e-13,
+          "bounds_delta_mm": 2.4868995751603507e-14
+        },
+        "11": {
+          "symmetric_difference_mm3": 1.4210854715202004e-13,
+          "bounds_delta_mm": 2.842170943040401e-14
+        },
+        "12": {
+          "symmetric_difference_mm3": 1.5276668818842154e-13,
+          "bounds_delta_mm": 2.1316282072803006e-14
+        },
+        "13": {
+          "symmetric_difference_mm3": 9.947598300641403e-14,
+          "bounds_delta_mm": 1.4210854715202004e-14
+        },
+        "14": {
+          "symmetric_difference_mm3": 1.4210854715202004e-13,
+          "bounds_delta_mm": 7.105427357601002e-15
+        },
+        "15": {
+          "symmetric_difference_mm3": 1.0658141036401503e-13,
+          "bounds_delta_mm": 1.4210854715202004e-14
+        }
+      },
+      "jacket_common_checks": {
+        "Mini560 B jacket 01": {
+          "symmetric_difference_mm3": 7.105427357601002e-14,
+          "bounds_delta_mm": 3.552713678800501e-15
+        },
+        "Mini560 B jacket 02": {
+          "symmetric_difference_mm3": 2.1316282072803006e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "Mini560 B jacket 03": {
+          "symmetric_difference_mm3": 1.7763568394002505e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "Mini560 B jacket 04": {
+          "symmetric_difference_mm3": 2.1316282072803006e-14,
+          "bounds_delta_mm": 0.0
+        },
+        "Mini560 B jacket 05": {
+          "symmetric_difference_mm3": 2.220446049250313e-16,
+          "bounds_delta_mm": 0.0
+        }
+      }
+    }
+  },
+  "neutral_handoff": "The prepared analytic route occupies the installed route. The conversion at neutral is the identity in space. The tray guides stay assembled."
+}

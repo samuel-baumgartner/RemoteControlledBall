@@ -1,0 +1,216 @@
+{
+  "scope": "Exact local clamp wing and lower drawer seat cropped from the portable sealed file.",
+  "cap_crop": {
+    "area_mm2": 2.295000000000021,
+    "bbox": {
+      "max": [
+        55.0,
+        -28.75,
+        38.08770483143634
+      ],
+      "min": [
+        54.425,
+        -29.55,
+        37.58770483143634
+      ]
+    },
+    "center_of_mass": [
+      54.7125,
+      -29.15,
+      37.837704831436334
+    ],
+    "closed": true,
+    "density_g_cm3": 1.29,
+    "edges": 12,
+    "face_types": {
+      "plane": 6
+    },
+    "faces": 6,
+    "kernel": {
+      "edges": 12,
+      "faces": 6,
+      "shells": 1,
+      "vertices": 8
+    },
+    "mass_g": 0.00029670000000000174,
+    "material": "Default",
+    "measured_by": "smlib",
+    "name": "Audit native cap clamp wing",
+    "notes": [],
+    "vertices": 8,
+    "volume_mm3": 0.23000000000000134
+  },
+  "drawer_crop": {
+    "area_mm2": 1.1729999999989908,
+    "bbox": {
+      "max": [
+        55.03,
+        -28.72,
+        37.587704831436
+      ],
+      "min": [
+        54.4,
+        -29.58,
+        37.55770483143634
+      ]
+    },
+    "center_of_mass": [
+      54.714999999999996,
+      -29.15,
+      37.57270483143618
+    ],
+    "closed": true,
+    "density_g_cm3": 1.29,
+    "edges": 12,
+    "face_types": {
+      "plane": 6
+    },
+    "faces": 6,
+    "kernel": {
+      "edges": 12,
+      "faces": 6,
+      "shells": 1,
+      "vertices": 8
+    },
+    "mass_g": 2.096765999975753e-05,
+    "material": "Default",
+    "measured_by": "smlib",
+    "name": "Audit native drawer wing seat",
+    "notes": [],
+    "vertices": 8,
+    "volume_mm3": 0.016253999999812037
+  },
+  "seated": {
+    "boolean_ms": 2.612,
+    "budget_exceeded": false,
+    "budget_s": 25.0,
+    "checked": 2,
+    "count": 0,
+    "interferences": [],
+    "ms": 4.078,
+    "pairs_candidate": 1,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 1,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Audit native cap clamp wing",
+        "b": "Audit native drawer wing seat",
+        "boolean_ms": 2.612,
+        "ms": 2.619,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 1,
+    "truncated": false,
+    "unchecked": []
+  },
+  "pressed": {
+    "boolean_ms": 7.592,
+    "budget_exceeded": false,
+    "budget_s": 25.0,
+    "checked": 2,
+    "count": 1,
+    "interferences": [
+      {
+        "a": "Audit native drawer wing seat",
+        "a_part": {
+          "component": "",
+          "path": [],
+          "path_ids": []
+        },
+        "area_mm2": 0.9337499999990827,
+        "b": "Audit wing followed by -0.005 mm press",
+        "b_part": {
+          "component": "",
+          "path": [],
+          "path_ids": []
+        },
+        "bbox": {
+          "max": [
+            55.0,
+            -28.75,
+            37.587704831436
+          ],
+          "min": [
+            54.425,
+            -29.55,
+            37.58270483143634
+          ]
+        },
+        "center": [
+          54.7125,
+          -29.15,
+          37.585204831436165
+        ],
+        "volume_mm3": 0.0022999999998475702
+      }
+    ],
+    "ms": 13.028,
+    "pairs_candidate": 1,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 1,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Audit native drawer wing seat",
+        "b": "Audit wing followed by -0.005 mm press",
+        "boolean_ms": 7.592,
+        "ms": 11.003,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 1,
+    "truncated": false,
+    "unchecked": []
+  },
+  "press": {
+    "expected_mm": [
+      0,
+      0,
+      -0.005
+    ],
+    "measured_center_change_mm": [
+      0.0,
+      0.0,
+      -0.005000000000002558
+    ],
+    "max_centroid_or_bounds_error_mm": 0.0,
+    "closed": true,
+    "volume_change_mm3": 0.0
+  },
+  "binary": {
+    "sha256": "06b1498996841be650c08f1f8adfb087267ea712877b0e5e2fdb2a8e15b4ea49",
+    "imports": 136,
+    "verified_content_addressed_blobs": 137,
+    "bad_blob_refs": [],
+    "imports_without_embedded_bytes": [],
+    "linked_imports": [],
+    "cache_body_stream_bytes": 91469755,
+    "visibility": {
+      "hidden_bodies": [
+        "FixtureHandle",
+        "FixturePlatform",
+        "FixtureMandrel",
+        "NominalShellEnvelope"
+      ],
+      "hidden_occurrences": [],
+      "hidden_origin": [],
+      "hidden_sketches": [],
+      "shown_sketches": []
+    }
+  },
+  "method": {
+    "cli": "/home/oliver/.local/opt/solidcraft-rcball/v0.51.2/solidcraft-cli-0.51.2-linux-x86_64/solidcraft-cli",
+    "cli_sha256": "a2d30d0dcf23e10d7f0bf9f0cf56915ffc30317cfbbaf36ce46211747cf6603a",
+    "host": "pop-os",
+    "fresh_headless_kernel": true,
+    "output_tree_masked_in_kernel": true
+  }
+}

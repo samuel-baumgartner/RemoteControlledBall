@@ -1,0 +1,279 @@
+{
+  "version": 7,
+  "model_sha256": "ec0f8b5297ca2edc3d17030c3d99a4eeff4489beccdbbcb6006967b7ea85b6e1",
+  "generator_sha256": "d22a4cb2d494d5add2e90c57881546d7d822dd2a2b2b34c32a14aa1c5ac98ace",
+  "units": "mm",
+  "reused_existing": [
+    "ShellRightJ",
+    "ShellLeftJ"
+  ],
+  "parts": [
+    {
+      "part": "PendulumFrame",
+      "file": "PendulumFrame.stl",
+      "orientation": "X-up",
+      "support_notes": "Supports required at transverse winders/track. Both ends of the frame T rail and external surfaces remain exposed before assembly.",
+      "sha256": "5cf4dfd639c43eb6c2bb2e1ad90140804ed03c4a8d0b7ba208674164034c3f49",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "BatteryCase",
+      "file": "BatteryCase.stl",
+      "orientation": "+Y-up",
+      "support_notes": "",
+      "sha256": "664acfc56f38eacfcc18d648b58c1df094da8d80b61466b17deeb36fbe5f8c6a",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmPlateR",
+      "file": "GArmPlateR.stl",
+      "orientation": "+Y-up",
+      "support_notes": "",
+      "sha256": "4af7580e18875683f61c9657f223e7d60d68314c412e3c9ae47443e6aa038ec1",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "WSGearPrint",
+      "file": "WSGearPrint.stl",
+      "orientation": "+Y-up",
+      "support_notes": "",
+      "sha256": "9207554dd2c42ef817fe308412acd43ee9167235f17b6f5fff8c457ed36218eb",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "MainGear",
+      "file": "MainGear.stl",
+      "orientation": "outer gear face down",
+      "support_notes": "",
+      "sha256": "b0dac3a31e98627d4d023c36beafe3cf0b00a607e531a6e4f998aa29f863939f",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GSideExtR",
+      "file": "GSideExtR.stl",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Integral output-head split1.6mm is open from the bed-facing tip. Both tips start on the bed; no mid-air cone.",
+      "sha256": "15c7dae5e8ab60289b0c4bfa70bc592d3f075c84ecdf2fb407206d6bc711523a",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GSideExtL",
+      "file": "GSideExtL.stl",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Integral output-head split1.6mm is open from the bed-facing tip. Both tips start on the bed; no mid-air cone.",
+      "sha256": "eb2ec92351ef0a01fbe97cfa742f5efc49ac4433d47bf193e148fab3e62b1c65",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmR",
+      "file": "GArmR.stl",
+      "orientation": "broad outer arm face down, keyed socket opens upward",
+      "support_notes": "Existing keyed arm; exterior reinforcement rib grows from broad printed arm face.",
+      "sha256": "e6e383deab855e647784725572c2c8bf7095f0611e64f8b8313be4c6e38d55e8",
+      "part_source": "Exact unchanged arm geometry; 1e-9mm normalized BREP equality against previous validated native; reuse outer-face-down mesh",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "source_model_sha256": "8a5d56eb5d3840f063b9a0bd367bc223c593f4b579c45d13396b8011afd66a48"
+    },
+    {
+      "part": "GArmL",
+      "file": "GArmL.stl",
+      "orientation": "broad outer arm face down, keyed socket opens upward",
+      "support_notes": "Existing keyed arm; exterior reinforcement rib grows from broad printed arm face.",
+      "sha256": "9d1184bf634d714a0ea7f72e30e04162c9115b3757c6d78d7139d3074d21e48a",
+      "part_source": "Exact unchanged arm geometry; 1e-9mm normalized BREP equality against previous validated native; reuse outer-face-down mesh",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "source_model_sha256": "8a5d56eb5d3840f063b9a0bd367bc223c593f4b579c45d13396b8011afd66a48"
+    },
+    {
+      "part": "CapR",
+      "file": "CapR.stl",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Integral output-head split1.6mm is open from the bed-facing tip. Both tips start on the bed; no mid-air cone.",
+      "sha256": "e4eab2fea7f3e2d9793a0dacde25baa991260d40b5f6dedaf697c09bd596f7fe",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "CapL",
+      "file": "CapL.stl",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Integral output-head split1.6mm is open from the bed-facing tip. Both tips start on the bed; no mid-air cone.",
+      "sha256": "21806615360c97e981fe9d47f51e21ef1263461bc086fd7c06cb986474020496",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmGearR",
+      "file": "GArmGearR.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "14791a1734c3f0408035de8255f52a3619da1812fade362399378c1f3aa6b09f",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmGearL",
+      "file": "GArmGearL.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "81f54e84f6cc0172c05a43fe51b09a6ce39da2e85f4b6e98d44a53f9b8b7cde3",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmPinionR",
+      "file": "GArmPinionR.stl",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Integral output-head split1.6mm is open from the bed-facing tip. Both tips start on the bed; no mid-air cone.",
+      "sha256": "93ccdb117d0e855bc582c258dd772006c2460b0863194cb7fab54ebaf1a796da",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmPinionL",
+      "file": "GArmPinionL.stl",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Integral output-head split1.6mm is open from the bed-facing tip. Both tips start on the bed; no mid-air cone.",
+      "sha256": "490807128be8712119a08ae19863c759c3e5fa1a126f413603bf2614d8ef1b2c",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmLidR",
+      "file": "GArmLidR.stl",
+      "orientation": "-Z-up",
+      "support_notes": "",
+      "sha256": "69ca94e3ebd7ea15fd55d804e3d99421cf70e69b33a1efeaa65276bce507990a",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmLidL",
+      "file": "GArmLidL.stl",
+      "orientation": "-Z-up",
+      "support_notes": "",
+      "sha256": "2ff2f9d2ede2c014158f421cd8c0b9b14991662b7815a5ac8ad8a8fdde2c5d55",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GPoleAdapterR",
+      "file": "GPoleAdapterR.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "5fb340ff7eb431b783c9ce9ba81dd0a14024b6631188bb6be61cf2cf55ebd3c0",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GPoleAdapterL",
+      "file": "GPoleAdapterL.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "a033c18e1c0b4f8cdd90ad57401c2ebc32d939df20f18aa81164fcc1e56a7749",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmSpacerR",
+      "file": "GArmSpacerR.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "e2d800806907724ea80a39e299690da9daa8cd1a1a3b0ea24e23654f42bb706c",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GArmSpacerL",
+      "file": "GArmSpacerL.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "3629bed97397f55e7ecd16fc4fcf3a0e7cf4b195b654221e0cf0b03eaf1017b4",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GCoinRetainer0",
+      "file": "GCoinRetainer0.stl",
+      "orientation": "+Y-up",
+      "support_notes": "",
+      "sha256": "8df55bb678c272a91c24cd73e4acb648f68f27eb802670897ca1868f41f3b378",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GCoinRetainer1",
+      "file": "GCoinRetainer1.stl",
+      "orientation": "+Y-up",
+      "support_notes": "",
+      "sha256": "3fcc1a977970dc517dc6d2ec3fcc73acb7582241195948343ef50f0c26c29264",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GMainFork",
+      "file": "GMainFork.stl",
+      "orientation": "+X-up",
+      "support_notes": "",
+      "sha256": "7a03e03dccb5646f3fdfc877f0467afaf5aa69019f1c94b66d7ede5bc5ff161e",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GSwitchKeeperA",
+      "file": "GSwitchKeeperA.stl",
+      "orientation": "-Y-up",
+      "support_notes": "",
+      "sha256": "8278d8de9354ca2567c11f47bc86d433920a77aed5edc89b11a8cf6e439c6449",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GSwitchKeeperB",
+      "file": "GSwitchKeeperB.stl",
+      "orientation": "-Y-up",
+      "support_notes": "",
+      "sha256": "71d5e3e8054924a3afc2270bafa59959e00bda92ee093820fba047773c54be97",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GXT60Gate",
+      "file": "GXT60Gate.stl",
+      "orientation": "Z-up",
+      "support_notes": "",
+      "sha256": "a25eaf37a80c408b16f069c345585b814b1ec219b922097c199c8a1a64be1635",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GTrimCassette",
+      "file": "GTrimCassette.stl",
+      "orientation": "closed coin floor down,-Y up",
+      "support_notes": "Coin bore opens upward. Track channel is through-open at both X ends; remove transverse channel supports through either7.6x3.6mm end before loading coins. Exterior index leaf remains accessible.",
+      "sha256": "c405a9552ca2bd68c081ddec51d6f4a7715166576e5dcb46c92a3ee2df51a71c",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    },
+    {
+      "part": "GTrimCover",
+      "file": "GTrimCover.stl",
+      "orientation": "front disk face down,+Y up",
+      "support_notes": "Disk starts on the bed; two broad exterior hooks grow upward. Any support below hook barbs is exposed from outside with cover loose.",
+      "sha256": "5f302c8b74806cff96c062c552ceeff349100d01b2bd34054aacb45996294ff4",
+      "part_source": "exact candidate native export",
+      "bed_z": 0.0
+    }
+  ]
+}

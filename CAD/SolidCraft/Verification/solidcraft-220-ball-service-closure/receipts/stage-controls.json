@@ -1,0 +1,1681 @@
+{
+  "archive_sha256": "df6a5ed085dc9e08b197fc7a1a3fafc2ba24567ddf3846b85c9cd8bbf9c00c79",
+  "base_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "base_source_feature_count": 882,
+  "embedded_blob_count": 494,
+  "source_feature_and_motion_fingerprint": "3059aec8c8ec8bb08f49643a8d11f0e2987c52482008ea6413a4b8d6dfc6dec7",
+  "source_parameter_fingerprint": "f80d8fa6ed440eb0f2d410d495526bfc9f0dc9eb93069a7fd98d7e009ea6b081",
+  "source_configs_fingerprint": "8f0f79ef61acf2b2313b217caf97c53fe3b02615414e6f11ea0946fa3294e391",
+  "source_component_and_occurrence_fingerprint": "2766bdd8d18a771606fb581840a55ab770a713205c809ce7e03f1c6d11266e1b",
+  "33_mm_source_sha256": "7df49a488165c7e2a1fc7961e004eb256c15d30c9e746327d292670322694248",
+  "battery_centerlines_mm": {
+    "installed": {
+      "Pack A": 80.00000000000001,
+      "Pack B": 80.00000000000001
+    },
+    "park-20-escort": {
+      "Pack A": 80.0,
+      "Pack B": 80.00000000000001
+    }
+  },
+  "pinned_native_wire_bends": 24,
+  "stages": {
+    "A": {
+      "configuration": "Service",
+      "entry_settings": {
+        "SideRServiceDrop": "0",
+        "ConverterTrayLift": "0",
+        "PackEscort": "0 mm",
+        "RightShellDogleg": "0 mm",
+        "Shield1ScrewDrop": "0",
+        "PackScrewWithdraw": "0 mm",
+        "SideRKeeperParkY": "0 mm",
+        "Shield2Withdraw": "0 mm",
+        "s2_mount_release": "0 mm",
+        "SeamTwist": "0 deg",
+        "WSClampBackoff": "0 mm",
+        "PackScrewParkX": "0 mm",
+        "SideRServiceIn": "0",
+        "BridgeLower": "0 mm",
+        "ConverterMountService": "0",
+        "s2_mount_park": "0 mm",
+        "FemaleGripRetract": "35 mm",
+        "FemaleAxialUnplug": "0 mm",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "SideRPinionPark": "0 mm",
+        "ConverterTrayDogleg": "0",
+        "FemaleTilt": "0 deg",
+        "WSAxialDriverPark": "0 mm",
+        "Shield2Stow": "0 mm",
+        "SeamWithdrawal": "0 mm",
+        "Shield1Withdraw": "0 mm",
+        "SideRKeeperDrop": "0",
+        "SteckLift": "0",
+        "SideRServiceY": "0 mm",
+        "RightShellWithdrawal": "0 mm",
+        "WSPull": "0 mm",
+        "BridgeParkX": "0 mm",
+        "SideRKeeperScrewParkY": "0 mm",
+        "MaleGripRetract": "35 mm",
+        "BridgeScrewWithdraw": "0 mm",
+        "BridgeScrewParkX": "0 mm",
+        "SideRKeeperScrewDrop": "0",
+        "SteckScrewDrop": "0"
+      },
+      "ordered_steps": [
+        {
+          "label": "left keyed release on stand",
+          "settings": {
+            "SeamTwist": "-22 deg",
+            "SeamWithdrawal": "12.2 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece291"
+          ]
+        },
+        {
+          "label": "left intermediate stand",
+          "settings": {
+            "SeamWithdrawal": "75 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece291"
+          ]
+        },
+        {
+          "label": "left staged pull",
+          "settings": {
+            "SeamWithdrawal": "120.85 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece291"
+          ]
+        },
+        {
+          "label": "right approach",
+          "settings": {
+            "RightShellWithdrawal": "8 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece292"
+          ]
+        },
+        {
+          "label": "right dogleg entry",
+          "settings": {
+            "RightShellWithdrawal": "8.8 mm",
+            "RightShellDogleg": ".4 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece292"
+          ]
+        },
+        {
+          "label": "right dogleg crossing",
+          "settings": {
+            "RightShellWithdrawal": "24.8 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece292"
+          ]
+        },
+        {
+          "label": "right dogleg exit",
+          "settings": {
+            "RightShellWithdrawal": "27 mm",
+            "RightShellDogleg": "0 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece292"
+          ]
+        },
+        {
+          "label": "right intermediate stand",
+          "settings": {
+            "RightShellWithdrawal": "73 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece292"
+          ]
+        },
+        {
+          "label": "right park",
+          "settings": {
+            "RightShellWithdrawal": "133 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece292"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "RightShellWithdrawal": "73 mm"
+        },
+        {
+          "RightShellWithdrawal": "27 mm"
+        },
+        {
+          "RightShellWithdrawal": "24.8 mm",
+          "RightShellDogleg": ".4 mm"
+        },
+        {
+          "RightShellWithdrawal": "8.8 mm"
+        },
+        {
+          "RightShellWithdrawal": "8 mm",
+          "RightShellDogleg": "0 mm"
+        },
+        {
+          "RightShellWithdrawal": "0 mm"
+        },
+        {
+          "SeamWithdrawal": "75 mm"
+        },
+        {
+          "SeamWithdrawal": "12.2 mm"
+        },
+        {
+          "SeamTwist": "0 deg",
+          "SeamWithdrawal": "0 mm"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "310b3d7bf5b1acfa5dc4b95f558e3c85a57cb0211b627d6e444e12ddabd71406",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "B": {
+      "configuration": "Service",
+      "entry_settings": {
+        "SteckScrewDrop": "0",
+        "SideRKeeperScrewParkY": "0 mm",
+        "PackEscort": "0 mm",
+        "s2_mount_release": "0 mm",
+        "SideRPinionPark": "0 mm",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "Shield1Withdraw": "0 mm",
+        "SeamTwist": "-22 deg",
+        "s2_mount_park": "0 mm",
+        "SideRServiceY": "0 mm",
+        "ConverterMountService": "0",
+        "RightShellDogleg": "0 mm",
+        "PackScrewParkX": "0 mm",
+        "WSAxialDriverPark": "0 mm",
+        "ConverterTrayLift": "0",
+        "WSPull": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "FemaleTilt": "0 deg",
+        "Shield1ScrewDrop": "0",
+        "ConverterTrayDogleg": "0",
+        "FemaleGripRetract": "35 mm",
+        "SteckLift": "0",
+        "FemaleAxialUnplug": "0 mm",
+        "WSClampBackoff": "0 mm",
+        "MaleGripRetract": "35 mm",
+        "Shield2Withdraw": "0 mm",
+        "SideRServiceIn": "0",
+        "BridgeScrewParkX": "0 mm",
+        "Shield2Stow": "0 mm",
+        "SideRKeeperScrewDrop": "0",
+        "RightShellWithdrawal": "133 mm",
+        "SideRKeeperDrop": "0",
+        "BridgeParkX": "0 mm",
+        "SideRKeeperParkY": "0 mm",
+        "PackScrewWithdraw": "0 mm",
+        "BridgeScrewWithdraw": "0 mm",
+        "BridgeLower": "0 mm",
+        "SideRServiceDrop": "0"
+      },
+      "ordered_steps": [
+        {
+          "label": "unthread shield mounts",
+          "settings": {
+            "s2_mount_release": "24 mm"
+          },
+          "moving_bodies": [
+            "CNCShield2MountScrew",
+            "CNCShield2MountScrew001"
+          ]
+        },
+        {
+          "label": "park both shield mounts",
+          "settings": {
+            "s2_mount_park": "45 mm"
+          },
+          "moving_bodies": [
+            "CNCShield2MountScrew",
+            "CNCShield2MountScrew001"
+          ]
+        },
+        {
+          "label": "lower loaded Shield 2",
+          "settings": {
+            "Shield2Withdraw": "42 mm"
+          },
+          "moving_bodies": [
+            "InstalledV79V78LowerShieldTray",
+            "CNCShield2Stock",
+            "InstalledV79V78LowerShieldKeeper",
+            "CNCShield2KeeperScrew",
+            "CNCShield2KeeperScrew001"
+          ]
+        },
+        {
+          "label": "deep stow Shield 2",
+          "settings": {
+            "Shield2Stow": "90 mm"
+          },
+          "moving_bodies": [
+            "InstalledV79V78LowerShieldTray",
+            "CNCShield2Stock",
+            "InstalledV79V78LowerShieldKeeper",
+            "CNCShield2KeeperScrew",
+            "CNCShield2KeeperScrew001"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "Shield2Stow": "0 mm"
+        },
+        {
+          "Shield2Withdraw": "0 mm"
+        },
+        {
+          "s2_mount_park": "0 mm"
+        },
+        {
+          "s2_mount_release": "0 mm"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "27290864afeba76eeb54b0893bea32ed0f3cf9ace0efd55ad15ba16914fb5ac8",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "C": {
+      "configuration": "Service",
+      "entry_settings": {
+        "SeamWithdrawal": "120.85 mm",
+        "SideRServiceIn": "0",
+        "SideRServiceY": "0 mm",
+        "RightShellWithdrawal": "133 mm",
+        "SideRPinionPark": "0 mm",
+        "SideRKeeperDrop": "0",
+        "BridgeParkX": "0 mm",
+        "WSAxialDriverPark": "0 mm",
+        "s2_mount_park": "45 mm",
+        "RightShellDogleg": "0 mm",
+        "BridgeLower": "0 mm",
+        "SideRKeeperScrewDrop": "0",
+        "PackScrewWithdraw": "0 mm",
+        "FemaleAxialUnplug": "0 mm",
+        "ConverterTrayDogleg": "0",
+        "Shield1ScrewDrop": "0",
+        "ConverterMountService": "0",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "WSPull": "0 mm",
+        "SideRServiceDrop": "0",
+        "SideRKeeperParkY": "0 mm",
+        "FemaleTilt": "0 deg",
+        "ConverterTrayLift": "0",
+        "SteckLift": "0",
+        "PackScrewParkX": "0 mm",
+        "s2_mount_release": "24 mm",
+        "WSClampBackoff": "0 mm",
+        "PackEscort": "0 mm",
+        "FemaleGripRetract": "35 mm",
+        "BridgeScrewParkX": "0 mm",
+        "SteckScrewDrop": "0",
+        "Shield2Withdraw": "42 mm",
+        "MaleGripRetract": "35 mm",
+        "BridgeScrewWithdraw": "0 mm",
+        "Shield1Withdraw": "0 mm",
+        "Shield2Stow": "90 mm",
+        "SeamTwist": "-22 deg",
+        "SideRKeeperScrewParkY": "0 mm"
+      },
+      "ordered_steps": [
+        {
+          "label": "release bridge screws",
+          "settings": {
+            "BridgeScrewWithdraw": "30 mm"
+          },
+          "moving_bodies": [
+            "OutboardBridgeScrew1",
+            "OutboardBridgeScrew2"
+          ]
+        },
+        {
+          "label": "park both bridge screws",
+          "settings": {
+            "BridgeScrewParkX": "50 mm"
+          },
+          "moving_bodies": [
+            "OutboardBridgeScrew1",
+            "OutboardBridgeScrew2"
+          ]
+        },
+        {
+          "label": "lower supported bridge",
+          "settings": {
+            "BridgeLower": "9 mm"
+          },
+          "moving_bodies": [
+            "V78XT60Keeper"
+          ]
+        },
+        {
+          "label": "park the supported bridge",
+          "settings": {
+            "BridgeParkX": "50 mm"
+          },
+          "moving_bodies": [
+            "V78XT60Keeper"
+          ]
+        },
+        {
+          "label": "seat male holder",
+          "settings": {
+            "MaleGripRetract": "0 mm"
+          },
+          "moving_bodies": [
+            "MaleEastJaw",
+            "MaleWestJaw"
+          ]
+        },
+        {
+          "label": "seat female holder",
+          "settings": {
+            "FemaleGripRetract": "0 mm"
+          },
+          "moving_bodies": [
+            "FemaleEastJaw",
+            "FemaleWestJaw"
+          ]
+        },
+        {
+          "label": "axial housing release",
+          "settings": {
+            "FemaleAxialUnplug": "5 mm"
+          },
+          "moving_bodies": [
+            "V78XT60Female"
+          ]
+        },
+        {
+          "label": "tilt after physical release gate",
+          "settings": {
+            "FemaleTilt": "-20 deg"
+          },
+          "moving_bodies": [
+            "V78XT60Female"
+          ]
+        },
+        {
+          "label": "park male holder",
+          "settings": {
+            "MaleGripRetract": "35 mm"
+          },
+          "moving_bodies": [
+            "MaleEastJaw",
+            "MaleWestJaw"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "MaleGripRetract": "0 mm"
+        },
+        {
+          "FemaleTilt": "0 deg"
+        },
+        {
+          "FemaleAxialUnplug": "0 mm"
+        },
+        {
+          "FemaleGripRetract": "35 mm"
+        },
+        {
+          "MaleGripRetract": "35 mm"
+        },
+        {
+          "BridgeParkX": "0 mm"
+        },
+        {
+          "BridgeLower": "0 mm"
+        },
+        {
+          "BridgeScrewParkX": "0 mm"
+        },
+        {
+          "BridgeScrewWithdraw": "0 mm"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "f95ffbe9793221b5826cca22c536b543fddf3c8e3489a9d38f8b4a4bd8bda76e",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "D": {
+      "configuration": "Service with tilted pack",
+      "entry_settings": {
+        "PackScrewWithdraw": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "FemaleTilt": "-20 deg",
+        "WSAxialDriverPark": "0 mm",
+        "BridgeLower": "9 mm",
+        "Shield2Withdraw": "42 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "RightShellWithdrawal": "133 mm",
+        "SteckLift": "0",
+        "SideRKeeperScrewDrop": "0",
+        "ConverterTrayDogleg": "0",
+        "FemaleGripRetract": "0 mm",
+        "Shield1ScrewDrop": "0",
+        "ConverterMountService": "0",
+        "SideRKeeperDrop": "0",
+        "SteckScrewDrop": "0",
+        "BridgeScrewParkX": "50 mm",
+        "SideRServiceY": "0 mm",
+        "Shield2Stow": "90 mm",
+        "WSClampBackoff": "0 mm",
+        "s2_mount_park": "45 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SideRPinionPark": "0 mm",
+        "SideRServiceIn": "0",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "SideRKeeperScrewParkY": "0 mm",
+        "SideRServiceDrop": "0",
+        "ConverterTrayLift": "0",
+        "RightShellDogleg": "0 mm",
+        "BridgeParkX": "50 mm",
+        "WSPull": "0 mm",
+        "PackEscort": "0 mm",
+        "SideRKeeperParkY": "0 mm",
+        "SeamTwist": "-22 deg",
+        "Shield1Withdraw": "0 mm",
+        "PackScrewParkX": "0 mm",
+        "MaleGripRetract": "35 mm"
+      },
+      "ordered_steps": [
+        {
+          "label": "release Shield 1 screws",
+          "settings": {
+            "Shield1ScrewDrop": "1"
+          },
+          "moving_bodies": [
+            "CNCShield1MountScrew",
+            "CNCShield1MountScrew001"
+          ]
+        },
+        {
+          "label": "escort Shield 1 early",
+          "settings": {
+            "Shield1Withdraw": "56 mm"
+          },
+          "moving_bodies": [
+            "CNCShield1OpenTray",
+            "CNCShield1Stock",
+            "CNCShield1Keeper",
+            "CNCShield1KeeperScrew",
+            "CNCShield1KeeperScrew001"
+          ]
+        },
+        {
+          "label": "withdraw both pack screws",
+          "settings": {
+            "PackScrewWithdraw": "25 mm"
+          },
+          "moving_bodies": [
+            "BatteryMountScrew",
+            "BatteryMountScrew001"
+          ]
+        },
+        {
+          "label": "lower extracted pack screws another 10 mm",
+          "settings": {
+            "PackScrewWithdraw": "35 mm"
+          },
+          "moving_bodies": [
+            "BatteryMountScrew",
+            "BatteryMountScrew001"
+          ]
+        },
+        {
+          "label": "park removed pack screws",
+          "settings": {
+            "PackScrewParkX": "65 mm"
+          },
+          "moving_bodies": [
+            "BatteryMountScrew",
+            "BatteryMountScrew001"
+          ]
+        },
+        {
+          "label": "escort supported pack",
+          "settings": {
+            "PackEscort": "65 mm"
+          },
+          "moving_bodies": [
+            "BatteryStock",
+            "InstalledV79V78BatterySaddle",
+            "V78XT60Female",
+            "FemaleEastJaw",
+            "FemaleWestJaw",
+            "FemaleGuideBearing",
+            "FemaleOpposedThreadSpindle",
+            "Balance_arc",
+            "Balance_plug",
+            "Balance_sleeve",
+            "Balance_straight"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "PackEscort": "0 mm"
+        },
+        {
+          "PackScrewParkX": "0 mm"
+        },
+        {
+          "PackScrewWithdraw": "25 mm"
+        },
+        {
+          "PackScrewWithdraw": "0 mm"
+        },
+        {
+          "Shield1Withdraw": "0 mm"
+        },
+        {
+          "Shield1ScrewDrop": "0"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "b896b58c8e756ac86296a848270817372273c81c20fc0fe9075bac884f197605",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "E": {
+      "configuration": "Service with tilted pack",
+      "entry_settings": {
+        "BridgeParkX": "50 mm",
+        "RightShellWithdrawal": "133 mm",
+        "SideRServiceIn": "0",
+        "SideRKeeperParkY": "0 mm",
+        "SideRServiceY": "0 mm",
+        "SteckScrewDrop": "0",
+        "Shield1ScrewDrop": "1",
+        "SeamTwist": "-22 deg",
+        "SeamWithdrawal": "120.85 mm",
+        "Shield2Withdraw": "42 mm",
+        "s2_mount_park": "45 mm",
+        "ConverterTrayDogleg": "0",
+        "FemaleTilt": "-20 deg",
+        "Shield2Stow": "90 mm",
+        "ConverterTrayLift": "0",
+        "PackScrewParkX": "65 mm",
+        "WSClampBackoff": "0 mm",
+        "SideRKeeperDrop": "0",
+        "WSAxialDriverPark": "0 mm",
+        "WSPull": "0 mm",
+        "PackEscort": "65 mm",
+        "SteckLift": "0",
+        "SideRPinionPark": "0 mm",
+        "ConverterMountService": "0",
+        "Shield1Withdraw": "56 mm",
+        "SideRKeeperScrewParkY": "0 mm",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "s2_mount_release": "24 mm",
+        "RightShellDogleg": "0 mm",
+        "BridgeScrewParkX": "50 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "FemaleGripRetract": "0 mm",
+        "MaleGripRetract": "35 mm",
+        "BridgeLower": "9 mm",
+        "SideRServiceDrop": "0",
+        "PackScrewWithdraw": "35 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SideRKeeperScrewDrop": "0"
+      },
+      "ordered_steps": [
+        {
+          "label": "release keeper screws",
+          "settings": {
+            "SideRKeeperScrewDrop": "1"
+          },
+          "moving_bodies": [
+            "SideRBottomKeeperM3_1",
+            "SideRBottomKeeperM3_2"
+          ]
+        },
+        {
+          "label": "lower keeper screws further",
+          "settings": {
+            "SideRKeeperScrewExtraZ": "35 mm"
+          },
+          "moving_bodies": [
+            "SideRBottomKeeperM3_1",
+            "SideRBottomKeeperM3_2"
+          ]
+        },
+        {
+          "label": "park keeper screws",
+          "settings": {
+            "SideRKeeperScrewParkY": "135 mm"
+          },
+          "moving_bodies": [
+            "SideRBottomKeeperM3_1",
+            "SideRBottomKeeperM3_2"
+          ]
+        },
+        {
+          "label": "lower supported keeper",
+          "settings": {
+            "SideRKeeperDrop": "1"
+          },
+          "moving_bodies": [
+            "SideRBottomKeeper"
+          ]
+        },
+        {
+          "label": "park keeper",
+          "settings": {
+            "SideRKeeperParkY": "65 mm"
+          },
+          "moving_bodies": [
+            "SideRBottomKeeper"
+          ]
+        },
+        {
+          "label": "park D-indexed pinion",
+          "settings": {
+            "SideRPinionPark": "8.2 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece220"
+          ]
+        },
+        {
+          "label": "retract supported motor",
+          "settings": {
+            "SideRServiceIn": "1"
+          },
+          "moving_bodies": [
+            "SideRStator",
+            "SideRRotor"
+          ]
+        },
+        {
+          "label": "first supported drop",
+          "settings": {
+            "SideRServiceDrop": "55/120"
+          },
+          "moving_bodies": [
+            "SideRStator",
+            "SideRRotor",
+            "InstalledPiece220"
+          ]
+        },
+        {
+          "label": "bypass battery",
+          "settings": {
+            "SideRServiceY": "24 mm"
+          },
+          "moving_bodies": [
+            "SideRStator",
+            "SideRRotor",
+            "InstalledPiece220"
+          ]
+        },
+        {
+          "label": "terminal supported drop",
+          "settings": {
+            "SideRServiceDrop": "1"
+          },
+          "moving_bodies": [
+            "SideRStator",
+            "SideRRotor",
+            "InstalledPiece220"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "SideRServiceDrop": "55/120"
+        },
+        {
+          "SideRServiceY": "0 mm"
+        },
+        {
+          "SideRServiceDrop": "0"
+        },
+        {
+          "SideRServiceIn": "0"
+        },
+        {
+          "SideRPinionPark": "0 mm"
+        },
+        {
+          "SideRKeeperParkY": "0 mm"
+        },
+        {
+          "SideRKeeperDrop": "0"
+        },
+        {
+          "SideRKeeperScrewParkY": "0 mm"
+        },
+        {
+          "SideRKeeperScrewExtraZ": "0 mm"
+        },
+        {
+          "SideRKeeperScrewDrop": "0"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "c3be94fc5ffb7c42ff48af5c55950c598dc921f486f3b83e105f6339f5e98482",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "F": {
+      "configuration": "Service with tilted pack",
+      "entry_settings": {
+        "ConverterTrayLift": "0",
+        "PackScrewWithdraw": "35 mm",
+        "SteckScrewDrop": "0",
+        "SideRKeeperScrewDrop": "1",
+        "Shield2Withdraw": "42 mm",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewParkX": "50 mm",
+        "BridgeParkX": "50 mm",
+        "SideRKeeperParkY": "65 mm",
+        "PackScrewParkX": "65 mm",
+        "WSAxialDriverPark": "0 mm",
+        "SteckLift": "0",
+        "FemaleAxialUnplug": "5 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "Shield1Withdraw": "56 mm",
+        "s2_mount_release": "24 mm",
+        "FemaleGripRetract": "0 mm",
+        "FemaleTilt": "-20 deg",
+        "MaleGripRetract": "35 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "s2_mount_park": "45 mm",
+        "ConverterTrayDogleg": "0",
+        "Shield2Stow": "90 mm",
+        "SideRKeeperDrop": "1",
+        "ConverterMountService": "0",
+        "SeamTwist": "-22 deg",
+        "SideRServiceIn": "1",
+        "PackEscort": "65 mm",
+        "SideRServiceDrop": "1",
+        "SideRServiceY": "24 mm",
+        "Shield1ScrewDrop": "1",
+        "RightShellWithdrawal": "133 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "WSPull": "0 mm",
+        "BridgeLower": "9 mm",
+        "WSClampBackoff": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "RightShellDogleg": "0 mm"
+      },
+      "ordered_steps": [
+        {
+          "label": "remove Steck tray mounts",
+          "settings": {
+            "SteckScrewDrop": "1"
+          },
+          "moving_bodies": [
+            "SteckMountScrew",
+            "SteckMountScrew001"
+          ]
+        },
+        {
+          "label": "raise the supported Steck packet",
+          "settings": {
+            "SteckLift": "1"
+          },
+          "moving_bodies": [
+            "SteckOpenTray",
+            "SteckStock",
+            "SteckKeeper",
+            "SteckKeeperScrew",
+            "SteckKeeperScrew001"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "SteckLift": "0"
+        },
+        {
+          "SteckScrewDrop": "0"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "a86b6bdc50da47e0c737936a1371ff120c9bfb9311cb87d79315789e565f8419",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "G": {
+      "configuration": "Service with tilted pack",
+      "entry_settings": {
+        "PackScrewParkX": "65 mm",
+        "SideRServiceIn": "1",
+        "BridgeParkX": "50 mm",
+        "s2_mount_park": "45 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperParkY": "65 mm",
+        "SteckLift": "1",
+        "RightShellWithdrawal": "133 mm",
+        "ConverterTrayDogleg": "0",
+        "Shield1ScrewDrop": "1",
+        "BridgeLower": "9 mm",
+        "Shield1Withdraw": "56 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SteckScrewDrop": "1",
+        "Shield2Stow": "90 mm",
+        "Shield2Withdraw": "42 mm",
+        "ConverterTrayLift": "0",
+        "WSAxialDriverPark": "0 mm",
+        "SideRServiceY": "24 mm",
+        "PackEscort": "65 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewParkX": "50 mm",
+        "ConverterMountService": "0",
+        "WSPull": "0 mm",
+        "FemaleGripRetract": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "SideRKeeperDrop": "1",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "WSClampBackoff": "0 mm",
+        "FemaleTilt": "-20 deg",
+        "PackScrewWithdraw": "35 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "MaleGripRetract": "35 mm",
+        "RightShellDogleg": "0 mm",
+        "SeamTwist": "-22 deg",
+        "SideRServiceDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Mini560MountLeftCenter": "0",
+        "Mini560MountLeftPark": "0",
+        "Mini560MountRightCenter": "0",
+        "Mini560MountRightPark": "0",
+        "Mini560ForkOffsetY": "155 mm",
+        "Mini560ForkOffsetZ": "5 mm",
+        "Mini560ForkScrewOffsetY": "205 mm"
+      },
+      "ordered_steps": [
+        {
+          "label": "unthread mounts upward",
+          "settings": {
+            "ConverterMountService": "1"
+          },
+          "moving_bodies": [
+            "StepdownMountScrew",
+            "StepdownMountScrew001"
+          ]
+        },
+        {
+          "label": "center left removed mount",
+          "settings": {
+            "Mini560MountLeftCenter": "1"
+          },
+          "moving_bodies": [
+            "StepdownMountScrew"
+          ]
+        },
+        {
+          "label": "park left removed mount",
+          "settings": {
+            "Mini560MountLeftPark": "1"
+          },
+          "moving_bodies": [
+            "StepdownMountScrew"
+          ]
+        },
+        {
+          "label": "center right removed mount",
+          "settings": {
+            "Mini560MountRightCenter": "1"
+          },
+          "moving_bodies": [
+            "StepdownMountScrew001"
+          ]
+        },
+        {
+          "label": "park right removed mount",
+          "settings": {
+            "Mini560MountRightPark": "1"
+          },
+          "moving_bodies": [
+            "StepdownMountScrew001"
+          ]
+        },
+        {
+          "label": "conditional G wire release gate (representation)",
+          "settings": {
+            "Mini560ServiceSeparated": "1"
+          },
+          "moving_bodies": []
+        },
+        {
+          "label": "lift supported tray and wire ends",
+          "settings": {
+            "ConverterTrayLift": ".075"
+          },
+          "moving_bodies": [
+            "StepdownOpenTray",
+            "StepdownKeeper",
+            "StepdownKeeperScrew",
+            "StepdownKeeperScrew001",
+            "StepdownStock",
+            "Mini560 provisional component envelope",
+            "Mini560 A jacket 01",
+            "Mini560 A jacket 02",
+            "Mini560 A jacket 03",
+            "Mini560 A jacket 04",
+            "Mini560 A jacket 05",
+            "Mini560 A pad exit 01",
+            "Mini560 A pad exit 02",
+            "Mini560 A pad exit 03",
+            "Mini560 B jacket 01",
+            "Mini560 B jacket 02",
+            "Mini560 B jacket 03",
+            "Mini560 B jacket 04",
+            "Mini560 B jacket 05",
+            "Mini560 B pad exit 01",
+            "Mini560 B pad exit 02",
+            "Mini560 B pad exit 03"
+          ]
+        },
+        {
+          "label": "clear mounting register",
+          "settings": {
+            "ConverterTrayDogleg": "1"
+          },
+          "moving_bodies": [
+            "StepdownOpenTray",
+            "StepdownKeeper",
+            "StepdownKeeperScrew",
+            "StepdownKeeperScrew001",
+            "StepdownStock",
+            "Mini560 provisional component envelope",
+            "Mini560 A jacket 01",
+            "Mini560 A jacket 02",
+            "Mini560 A jacket 03",
+            "Mini560 A jacket 04",
+            "Mini560 A jacket 05",
+            "Mini560 A pad exit 01",
+            "Mini560 A pad exit 02",
+            "Mini560 A pad exit 03",
+            "Mini560 B jacket 01",
+            "Mini560 B jacket 02",
+            "Mini560 B jacket 03",
+            "Mini560 B jacket 04",
+            "Mini560 B jacket 05",
+            "Mini560 B pad exit 01",
+            "Mini560 B pad exit 02",
+            "Mini560 B pad exit 03"
+          ]
+        },
+        {
+          "label": "carry to exposed service support",
+          "settings": {
+            "ConverterTrayLift": "1"
+          },
+          "moving_bodies": [
+            "StepdownOpenTray",
+            "StepdownKeeper",
+            "StepdownKeeperScrew",
+            "StepdownKeeperScrew001",
+            "StepdownStock",
+            "Mini560 provisional component envelope",
+            "Mini560 A jacket 01",
+            "Mini560 A jacket 02",
+            "Mini560 A jacket 03",
+            "Mini560 A jacket 04",
+            "Mini560 A jacket 05",
+            "Mini560 A pad exit 01",
+            "Mini560 A pad exit 02",
+            "Mini560 A pad exit 03",
+            "Mini560 B jacket 01",
+            "Mini560 B jacket 02",
+            "Mini560 B jacket 03",
+            "Mini560 B jacket 04",
+            "Mini560 B jacket 05",
+            "Mini560 B pad exit 01",
+            "Mini560 B pad exit 02",
+            "Mini560 B pad exit 03"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "ConverterTrayLift": ".075"
+        },
+        {
+          "ConverterTrayDogleg": "0"
+        },
+        {
+          "ConverterTrayLift": "0"
+        },
+        {
+          "Mini560ServiceSeparated": "0"
+        },
+        {
+          "Mini560MountRightPark": "0"
+        },
+        {
+          "Mini560MountRightCenter": "0"
+        },
+        {
+          "Mini560MountLeftPark": "0"
+        },
+        {
+          "Mini560MountLeftCenter": "0"
+        },
+        {
+          "ConverterMountService": "0"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "4335c3a5750f2898e139d6b3dcd60c537ac997c39529957ca961719097a46676",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "H": {
+      "configuration": "Service with tilted pack",
+      "entry_settings": {
+        "PackScrewParkX": "65 mm",
+        "SideRServiceIn": "1",
+        "BridgeParkX": "50 mm",
+        "s2_mount_park": "45 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperParkY": "65 mm",
+        "SteckLift": "1",
+        "RightShellWithdrawal": "133 mm",
+        "ConverterTrayDogleg": "1",
+        "Shield1ScrewDrop": "1",
+        "BridgeLower": "9 mm",
+        "Shield1Withdraw": "56 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SteckScrewDrop": "1",
+        "Shield2Stow": "90 mm",
+        "Shield2Withdraw": "42 mm",
+        "ConverterTrayLift": "1",
+        "WSAxialDriverPark": "260 mm",
+        "SideRServiceY": "24 mm",
+        "PackEscort": "65 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewParkX": "50 mm",
+        "ConverterMountService": "1",
+        "WSPull": "110 mm",
+        "FemaleGripRetract": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "SideRKeeperDrop": "1",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "WSClampBackoff": "3.6 mm",
+        "FemaleTilt": "-20 deg",
+        "PackScrewWithdraw": "35 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "MaleGripRetract": "35 mm",
+        "RightShellDogleg": "0 mm",
+        "SeamTwist": "-22 deg",
+        "SideRServiceDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Mini560MountLeftCenter": "1",
+        "Mini560MountLeftPark": "1",
+        "Mini560MountRightCenter": "1",
+        "Mini560MountRightPark": "1",
+        "Mini560ForkOffsetY": "0 mm",
+        "Mini560ForkOffsetZ": "0 mm",
+        "Mini560ForkScrewOffsetY": "0 mm",
+        "Mini560ServiceSeparated": "1"
+      },
+      "ordered_steps": [
+        {
+          "label": "fork approach at +Z5",
+          "settings": {
+            "Mini560ForkOffsetY": "0 mm"
+          },
+          "moving_bodies": [
+            "WSServiceFork"
+          ]
+        },
+        {
+          "label": "fork to pickup datum",
+          "settings": {
+            "Mini560ForkOffsetZ": "0 mm"
+          },
+          "moving_bodies": [
+            "WSServiceFork"
+          ]
+        },
+        {
+          "label": "fork screws through pickup tunnels",
+          "settings": {
+            "Mini560ForkScrewOffsetY": "0 mm"
+          },
+          "moving_bodies": [
+            "WSForkScrew1",
+            "WSForkScrew2"
+          ]
+        },
+        {
+          "label": "WS clamp backoff",
+          "settings": {
+            "WSClampBackoff": "3.6 mm"
+          },
+          "moving_bodies": [
+            "WSAxialClamp"
+          ]
+        },
+        {
+          "label": "WS driver park",
+          "settings": {
+            "WSAxialDriverPark": "260 mm"
+          },
+          "moving_bodies": [
+            "WSAxialDriver solid 1",
+            "WSAxialDriver solid 2",
+            "WSAxialDriver solid 3"
+          ]
+        },
+        {
+          "label": "withdraw supported WS packet",
+          "settings": {
+            "WSPull": "110 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece181",
+            "InstalledPiece327",
+            "WSServiceFork"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "WSPull": "110 mm"
+        },
+        {
+          "WSAxialDriverPark": "260 mm"
+        },
+        {
+          "WSClampBackoff": "3.6 mm"
+        },
+        {
+          "Mini560ForkScrewOffsetY": "0 mm"
+        },
+        {
+          "Mini560ForkOffsetZ": "0 mm"
+        },
+        {
+          "Mini560ForkOffsetY": "0 mm"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "48efa67c0cf7180d628df798bcb838ee789317400fa3c6d7b4074de8cd7d417a",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    },
+    "bay": {
+      "configuration": "Service with tilted pack",
+      "entry_settings": {
+        "PackScrewParkX": "65 mm",
+        "SideRServiceIn": "1",
+        "BridgeParkX": "50 mm",
+        "s2_mount_park": "45 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperParkY": "65 mm",
+        "SteckLift": "1",
+        "RightShellWithdrawal": "133 mm",
+        "ConverterTrayDogleg": "1",
+        "Shield1ScrewDrop": "1",
+        "BridgeLower": "9 mm",
+        "Shield1Withdraw": "56 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SteckScrewDrop": "1",
+        "Shield2Stow": "90 mm",
+        "Shield2Withdraw": "42 mm",
+        "ConverterTrayLift": "1",
+        "WSAxialDriverPark": "260 mm",
+        "SideRServiceY": "24 mm",
+        "PackEscort": "65 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewParkX": "50 mm",
+        "ConverterMountService": "1",
+        "WSPull": "110 mm",
+        "FemaleGripRetract": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "SideRKeeperDrop": "1",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "WSClampBackoff": "3.6 mm",
+        "FemaleTilt": "-20 deg",
+        "PackScrewWithdraw": "35 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "MaleGripRetract": "35 mm",
+        "RightShellDogleg": "0 mm",
+        "SeamTwist": "-22 deg",
+        "SideRServiceDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Mini560MountLeftCenter": "1",
+        "Mini560MountLeftPark": "1",
+        "Mini560MountRightCenter": "1",
+        "Mini560MountRightPark": "1",
+        "Mini560ForkOffsetY": "0 mm",
+        "Mini560ForkOffsetZ": "0 mm",
+        "Mini560ForkScrewOffsetY": "0 mm",
+        "Mini560ServiceSeparated": "1"
+      },
+      "ordered_steps": [
+        {
+          "label": "outside indexed arm parks",
+          "settings": {
+            "RightBayArmEscort": "220 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece004",
+            "InstalledPiece115"
+          ]
+        },
+        {
+          "label": "SideR packet to its external bench",
+          "settings": {
+            "SideRBenchEscort": "110 mm",
+            "SideRPinionDetached": "1"
+          },
+          "moving_bodies": [
+            "SideRStator",
+            "SideRRotor",
+            "InstalledPiece220"
+          ]
+        },
+        {
+          "label": "cohesive pack +X40",
+          "settings": {
+            "RightBayPackClearX": "40 mm"
+          },
+          "moving_bodies": [
+            "BatteryStock",
+            "Pack A section 01 | tilted route",
+            "V78XT60Female"
+          ]
+        },
+        {
+          "label": "cohesive pack +Y100",
+          "settings": {
+            "RightBayPackClearY": "100 mm"
+          },
+          "moving_bodies": [
+            "BatteryStock",
+            "Pack B section 11 | tilted route",
+            "V78XT60Female"
+          ]
+        },
+        {
+          "label": "stocked Shield 1 -Y220 and two extracted pack screws moved farther",
+          "settings": {
+            "RightBayShield1ClearY": "220 mm",
+            "RightBayShield1MountParkX": "50 mm",
+            "PackScrewParkX": "80 mm"
+          },
+          "moving_bodies": [
+            "CNCShield1OpenTray",
+            "CNCShield1Stock",
+            "CNCShield1MountScrew",
+            "CNCShield1MountScrew001",
+            "BatteryMountScrew001"
+          ]
+        },
+        {
+          "label": "SideR keeper below its screws and onward",
+          "settings": {
+            "RightBayKeeperExtraDrop": "22 mm",
+            "SideRKeeperParkY": "110 mm"
+          },
+          "moving_bodies": [
+            "SideRBottomKeeper"
+          ]
+        },
+        {
+          "label": "retract right key screw",
+          "settings": {
+            "RightCouplingBackoff": ".27 mm"
+          },
+          "moving_bodies": [
+            "ShoulderRCouplingScrew"
+          ]
+        },
+        {
+          "label": "right key out",
+          "settings": {
+            "RightKeyOut": "52 mm"
+          },
+          "moving_bodies": [
+            "ShoulderRCouplingKey"
+          ]
+        },
+        {
+          "label": "right Pitch released",
+          "settings": {
+            "RightPitchBackoff": ".65 mm",
+            "RightPitchOut": "170 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece160",
+            "PitchRPart022"
+          ]
+        },
+        {
+          "label": "right Hand released",
+          "settings": {
+            "RightHandLockBackoff": ".38 mm",
+            "RightHandOut": "165 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece012",
+            "HandRCaptiveLock"
+          ]
+        },
+        {
+          "label": "stub and captive bearing out",
+          "settings": {
+            "StubSeparation": "10.2 mm",
+            "StubDrop": "120 mm",
+            "StubBench": "330 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece001",
+            "InstalledPiece067",
+            "ShoulderRCouplingScrew"
+          ]
+        },
+        {
+          "label": "both CapR mounting screws parked",
+          "settings": {
+            "ShoulderScrewsOut": "12 mm",
+            "ShoulderScrewsDrop": "120 mm",
+            "RightBayCapScrewParkY": "285 mm"
+          },
+          "moving_bodies": [
+            "CapRServiceScrewLower",
+            "CapRServiceScrewUpper"
+          ]
+        },
+        {
+          "label": "CapR parked",
+          "settings": {
+            "ShoulderCapSeparation": "24 mm",
+            "ShoulderCapDrop": "120 mm",
+            "ShoulderCapBench": "-210 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece226"
+          ]
+        },
+        {
+          "label": "gear parked",
+          "settings": {
+            "ShoulderGearSeparation": "14 mm",
+            "ShoulderGearDrop": "120 mm",
+            "RightBayGearParkY": "110 mm"
+          },
+          "moving_bodies": [
+            "InstalledPiece224"
+          ]
+        },
+        {
+          "label": "platform supported below",
+          "settings": {
+            "RightBayPlatformIndexX": "8 mm",
+            "RightBayPlatformStandOff": "16 mm"
+          },
+          "moving_bodies": [
+            "FixturePlatform"
+          ]
+        },
+        {
+          "label": "platform seated",
+          "settings": {
+            "RightBayPlatformStandOff": "0 mm"
+          },
+          "moving_bodies": [
+            "FixturePlatform"
+          ]
+        },
+        {
+          "label": "four bridge screws extracted",
+          "settings": {
+            "BridgeScrewsWithdraw": "48 mm"
+          },
+          "moving_bodies": [
+            "AxialBayBridgeScrew1",
+            "AxialBayBridgeScrew2",
+            "AxialBayBridgeScrew3",
+            "AxialBayBridgeScrew4"
+          ]
+        },
+        {
+          "label": "bridge supported at left park",
+          "settings": {
+            "BridgeWithdraw": "30 mm",
+            "RightBayBridgeClearX": "45 mm"
+          },
+          "moving_bodies": [
+            "AxialBayBridge"
+          ]
+        },
+        {
+          "label": "handle at approach",
+          "settings": {
+            "RightBayHandleStandOff": "8 mm"
+          },
+          "moving_bodies": [
+            "FixtureHandle"
+          ]
+        },
+        {
+          "label": "handle seat",
+          "settings": {
+            "RightBayHandleStandOff": "0 mm"
+          },
+          "moving_bodies": [
+            "FixtureHandle"
+          ]
+        },
+        {
+          "label": "two right screws dogleg starts",
+          "settings": {
+            "RightBayHandleScrewSpread": ".65 mm"
+          },
+          "moving_bodies": [
+            "AxialBayBridgeScrew3",
+            "AxialBayBridgeScrew4"
+          ]
+        },
+        {
+          "label": "right screws past the handle grip",
+          "settings": {
+            "RightBayHandleScrewsSet": "32 mm"
+          },
+          "moving_bodies": [
+            "AxialBayBridgeScrew3",
+            "AxialBayBridgeScrew4"
+          ]
+        },
+        {
+          "label": "right screws resume original axis",
+          "settings": {
+            "RightBayHandleScrewSpread": "0 mm"
+          },
+          "moving_bodies": [
+            "AxialBayBridgeScrew3",
+            "AxialBayBridgeScrew4"
+          ]
+        },
+        {
+          "label": "right screws back in seats",
+          "settings": {
+            "RightBayHandleScrewsSet": "48 mm"
+          },
+          "moving_bodies": [
+            "AxialBayBridgeScrew3",
+            "AxialBayBridgeScrew4"
+          ]
+        },
+        {
+          "label": "loaded bay release +X16",
+          "settings": {
+            "BaySeparation": "16 mm"
+          },
+          "moving_bodies": [
+            "AxialRightBayFrame",
+            "HandRUpperJaw",
+            "HandRUpperJawM12_1",
+            "HandRUpperJawM12_2",
+            "FixturePlatform",
+            "FixtureHandle"
+          ]
+        },
+        {
+          "label": "loaded bay drop -Z100",
+          "settings": {
+            "BayDrop": "100 mm"
+          },
+          "moving_bodies": [
+            "AxialRightBayFrame",
+            "HandRUpperJaw",
+            "HandRUpperJawM12_1",
+            "HandRUpperJawM12_2",
+            "FixturePlatform",
+            "FixtureHandle"
+          ]
+        },
+        {
+          "label": "loaded bay escort -Y180",
+          "settings": {
+            "BayEscort": "180 mm"
+          },
+          "moving_bodies": [
+            "AxialRightBayFrame",
+            "HandRUpperJaw",
+            "HandRUpperJawM12_1",
+            "HandRUpperJawM12_2",
+            "FixturePlatform",
+            "FixtureHandle"
+          ]
+        }
+      ],
+      "expected_inverse_settings": [
+        {
+          "BayEscort": "0 mm"
+        },
+        {
+          "BayDrop": "0 mm"
+        },
+        {
+          "BaySeparation": "0 mm"
+        },
+        {
+          "RightBayHandleScrewsSet": "32 mm"
+        },
+        {
+          "RightBayHandleScrewSpread": ".65 mm"
+        },
+        {
+          "RightBayHandleScrewsSet": "0 mm"
+        },
+        {
+          "RightBayHandleScrewSpread": "0 mm"
+        },
+        {
+          "RightBayHandleStandOff": "8 mm"
+        },
+        {
+          "RightBayHandleStandOff": "0 mm"
+        },
+        {
+          "BridgeWithdraw": "0 mm",
+          "RightBayBridgeClearX": "0 mm"
+        },
+        {
+          "BridgeScrewsWithdraw": "0 mm"
+        },
+        {
+          "RightBayPlatformStandOff": "16 mm"
+        },
+        {
+          "RightBayPlatformIndexX": "0 mm",
+          "RightBayPlatformStandOff": "0 mm"
+        },
+        {
+          "ShoulderGearSeparation": "0 mm",
+          "ShoulderGearDrop": "0 mm",
+          "RightBayGearParkY": "0 mm"
+        },
+        {
+          "ShoulderCapSeparation": "0 mm",
+          "ShoulderCapDrop": "0 mm",
+          "ShoulderCapBench": "0 mm"
+        },
+        {
+          "ShoulderScrewsOut": "0 mm",
+          "ShoulderScrewsDrop": "0 mm",
+          "RightBayCapScrewParkY": "0 mm"
+        },
+        {
+          "StubSeparation": "0 mm",
+          "StubDrop": "0 mm",
+          "StubBench": "0 mm"
+        },
+        {
+          "RightHandLockBackoff": "0 mm",
+          "RightHandOut": "0 mm"
+        },
+        {
+          "RightPitchBackoff": "0 mm",
+          "RightPitchOut": "0 mm"
+        },
+        {
+          "RightKeyOut": "0 mm"
+        },
+        {
+          "RightCouplingBackoff": "0 mm"
+        },
+        {
+          "RightBayKeeperExtraDrop": "0 mm",
+          "SideRKeeperParkY": "65 mm"
+        },
+        {
+          "RightBayShield1ClearY": "0 mm",
+          "RightBayShield1MountParkX": "0 mm",
+          "PackScrewParkX": "65 mm"
+        },
+        {
+          "RightBayPackClearY": "0 mm"
+        },
+        {
+          "RightBayPackClearX": "0 mm"
+        },
+        {
+          "SideRBenchEscort": "0 mm",
+          "SideRPinionDetached": "0"
+        },
+        {
+          "RightBayArmEscort": "0 mm"
+        }
+      ],
+      "sealed_native_return": true,
+      "source_receipt_sha256": "659eb60184876239976c73ad6052d8fe90d20f125324be2813b752ec1e044535",
+      "binding": "Complete source placement recipes and dependencies are unchanged. The anchor move is zero or suppressed. Static local hardware edits remove material only and cannot reduce existing rigid-body clearances."
+    }
+  },
+  "complete_source_traversal_and_reverse_receipt_sha256": "edddb5c751acae2496eb9dd946f660bcfdbee965ac727fc81d1d5adea7c8de1f",
+  "other_bindings": {
+    "left-hand-occt": "c99bb62543ce806411d52980ba7b1fdb84fb04eeb568a45985f88d4068e2bdd8",
+    "left-anchor-escort": "15846a0239778c438bf8ef35e0333904dd4237dbd8151f931240f976da0102a3",
+    "mini560-connected-repark": "25a74901a16863729afc25da397d27a56679ded47a01975d635f5eb57276df3d",
+    "ws-housing-pocket-trial": "74718ad02e2b6c4feec601e9b0c215793d9424c5addf6d250b6456a8ee49f7a2",
+    "whole-traversal-33-mm": "edddb5c751acae2496eb9dd946f660bcfdbee965ac727fc81d1d5adea7c8de1f",
+    "selected-service-positive-controls": "2525aafdd42cc103d311dffc9551d73ad997128e5c5644f1736bed392d25589f"
+  }
+}

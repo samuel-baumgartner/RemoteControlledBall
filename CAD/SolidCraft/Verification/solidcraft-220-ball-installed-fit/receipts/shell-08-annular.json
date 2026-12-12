@@ -1,0 +1,413 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "results": [
+    {
+      "pair_id": "218:1251",
+      "pair": [
+        "InstalledPiece226",
+        "InstalledPiece292"
+      ],
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            73.87500000000026,
+            77.7500000000003
+          ],
+          "guarded_r_mm": [
+            5.476,
+            54.9144374362294
+          ],
+          "shell_band_volume_mm3": 182.38580952287703,
+          "shell_band_vertices": 5,
+          "kind": "annulus_crossing"
+        },
+        {
+          "x_mm": [
+            77.7500000000003,
+            81.62500000000034
+          ],
+          "guarded_r_mm": [
+            5.476,
+            52.97590998425258
+          ],
+          "shell_band_volume_mm3": 2873.3405044684732,
+          "shell_band_vertices": 5,
+          "kind": "annulus_crossing"
+        }
+      ],
+      "exact_stations": [
+        {
+          "ShellRoll_deg": 124.055148863,
+          "x_mm": [
+            73.87500000000026,
+            77.7500000000003
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              73.82500000000026,
+              -32.8,
+              -53.85000000000018
+            ],
+            [
+              77.80000000000034,
+              32.8,
+              48.542166723603785
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996161
+        },
+        {
+          "ShellRoll_deg": 136.055148863,
+          "x_mm": [
+            73.87500000000026,
+            77.7500000000003
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              73.82500000000026,
+              -32.8,
+              -53.85000000000018
+            ],
+            [
+              77.80000000000034,
+              32.8,
+              48.542166723603785
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996189
+        },
+        {
+          "ShellRoll_deg": 148.055148863,
+          "x_mm": [
+            73.87500000000026,
+            77.7500000000003
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              73.82500000000026,
+              -32.8,
+              -53.85000000000018
+            ],
+            [
+              77.80000000000034,
+              32.8,
+              48.542166723603785
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996266
+        },
+        {
+          "ShellRoll_deg": 6.610439173,
+          "x_mm": [
+            77.7500000000003,
+            81.62500000000034
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              77.7000000000003,
+              -32.8,
+              -51.98445388179178
+            ],
+            [
+              81.67500000000034,
+              32.8,
+              46.80599876270611
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996309
+        },
+        {
+          "ShellRoll_deg": 342.610439173,
+          "x_mm": [
+            77.7500000000003,
+            81.62500000000034
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              77.7000000000003,
+              -32.8,
+              -51.98445388179178
+            ],
+            [
+              81.67500000000034,
+              32.8,
+              46.80599876270611
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996374
+        },
+        {
+          "ShellRoll_deg": 354.610439173,
+          "x_mm": [
+            77.7500000000003,
+            81.62500000000034
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              77.7000000000003,
+              -32.8,
+              -51.98445388179178
+            ],
+            [
+              81.67500000000034,
+              32.8,
+              46.80599876270611
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996416
+        }
+      ],
+      "kind": "open_shell"
+    },
+    {
+      "pair_id": "1251:1461",
+      "pair": [
+        "InstalledPiece292",
+        "WSAxialDriver solid 3"
+      ],
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -7.6,
+            -5.699999999999999
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.29258115262078
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -5.699999999999999,
+            -3.8
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.34155206707797
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -3.8,
+            -1.9
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.37092837148114
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -1.9,
+            0.0
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.38071943273454
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            0.0,
+            1.9
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.38071943273454
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            1.9,
+            3.8
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.37092837148114
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            3.8,
+            5.699999999999999
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.34155206707797
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            5.699999999999999,
+            7.6
+          ],
+          "guarded_r_mm": [
+            144.176,
+            184.29258115262078
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "1251:1485",
+      "pair": [
+        "InstalledPiece292",
+        "WSServiceFork"
+      ],
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -15.299999999999999,
+            -10.2
+          ],
+          "guarded_r_mm": [
+            212.0360150900683,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -10.2,
+            -5.1
+          ],
+          "guarded_r_mm": [
+            212.0360150900683,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -5.1,
+            0.0
+          ],
+          "guarded_r_mm": [
+            212.6351601601022,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            0.0,
+            5.1
+          ],
+          "guarded_r_mm": [
+            212.6351601601022,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            5.1,
+            10.2
+          ],
+          "guarded_r_mm": [
+            212.0360150900683,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            10.2,
+            15.299999999999999
+          ],
+          "guarded_r_mm": [
+            212.0360150900683,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            15.299999999999999,
+            20.4
+          ],
+          "guarded_r_mm": [
+            221.30155207205516,
+            255.33753273964936
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    }
+  ]
+}

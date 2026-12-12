@@ -1,0 +1,32 @@
+{
+  "native_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+  "meshes": [
+    {
+      "name": "fine",
+      "shape_valid": true,
+      "shape_solids": 1,
+      "volume_delta": 0.0,
+      "bounds_delta": 0.0,
+      "file": "PendulumFrame_fine.stl",
+      "sha256": "3c96ccbffe048f288863964cf221457f54340b9ca66e3ff0560cd8824d42dde6",
+      "facets": 32425
+    },
+    {
+      "name": "refined",
+      "shape_valid": true,
+      "shape_solids": 1,
+      "volume_delta": 0.024641222262289375,
+      "bounds_delta": 1.4210854715202004e-14,
+      "file": "PendulumFrame_refined.stl",
+      "sha256": "8137edb14bdbfd0d96f1dbe7260512c92151185fd9c9ec88bf9420d6c66d6f89",
+      "facets": 19025
+    }
+  ],
+  "roof": {
+    "null": false,
+    "valid": true,
+    "volume": 1374.3840000000027,
+    "solids": 2,
+    "bounds": "BoundBox (-19.8, 18, -14.35, 19.8, 57, -7.5)"
+  }
+}

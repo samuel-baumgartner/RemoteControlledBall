@@ -1,0 +1,604 @@
+{
+  "model_sha256": "0337da49d821ab83b5c6c33e4e965890b01fd46d6945dc65c48b95235ee51a55",
+  "generator_sha256": "1c1b9e0f17a3ff5db00f8c78fa86d7b3b1086d75b61348221b0a6fc4dd6cd371",
+  "scope": "Reviewed support locations in actual bed orientations; corridor checks bound geometric access. Printed strength, adhesion, bridge quality and real support removal require physical test. No unsupported floating tip is claimed to print itself.",
+  "layer_audits": {
+    "currentFrame": "20261101T014328-05ddcd674683",
+    "currentFrame_durable": "parent_print_20261101T014328",
+    "current29_aggregate": "parent_print_kit_v4.json",
+    "unchanged28": "Exact mesh SHA equality with v3 root011432 layer/topology audits"
+  },
+  "access_audit": {
+    "job": "20261101T014211-fe8e66a40055",
+    "ready": true,
+    "report": "v7_screwfree_access.json"
+  },
+  "parts": {
+    "PendulumFrame": {
+      "orientation": "x-up",
+      "supports_required": true,
+      "locations": [
+        "Main motor roof and transverse snap-lip support",
+        "Direct upper PCB posts/top bridges",
+        "External open-peg platforms/head necks",
+        "Open main-key receiver axial cheeks",
+        "Exposed side-lid pad counterface ledges"
+      ],
+      "removal_access": "Remove all supports before motors, boards and cradle. Detailed15-region source map and individual open removal routes follow. Main receiver slots are open along bothYends; exact1.7x7.2mm blade corridors clear the final frame. The peg neck grooves are external,1.8mm tall and0.7mm deep, accessible radially with a sub1mm flat pick after removing straps.",
+      "closed_captive_support": false,
+      "limitations": "Does not assert this complex frame is support-free; slicer-generated supports must remain reachable from these open faces.",
+      "flagged_islands": 15,
+      "flagged_overhang_layers": 132
+    },
+    "BatteryCase": {
+      "orientation": "back face down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 8,
+      "locations": [
+        "Closed coin floors above full rear loading bores",
+        "WS fork front bridge",
+        "Sun axial installation relief in the inward WS fork arc"
+      ],
+      "removal_access": "Coin-floor supports withdraw straight\u2212Y through19mm proved corridors in19.75mm bores, before coins/covers. Fork supports are exposed from front/below through10.4mm open U-mouth and side bridge openings before motor insertion. The new R26.8mm main-Y relief opens the inward fork arc for axial fixed-sun installation (gear tipR26.5mm); it removes material and creates no closed roof. Exact9-sample sun insertion proved0 in targeted010126; final full audit repeats it.",
+      "measured_coin_corridor_common_mm3": 0.0,
+      "closed_captive_support": false
+    },
+    "CapR": {
+      "orientation": "outer axial face down",
+      "supports_required": true,
+      "flagged_islands": 2,
+      "flagged_overhang_layers": 3,
+      "removal_access": "Supports are beneath exposed broad cap face and external catch roots. Notches open radially10mm wide and2.3mm axially; no closed screw holes or captive ring. Remove supports while cap is loose.",
+      "release_tool_diameter_mm": 2.0,
+      "closed_captive_support": false
+    },
+    "GArmLidR": {
+      "orientation": "outer flange down",
+      "supports_required": true,
+      "flagged_overhang_layers": 43,
+      "removal_access": "Open fork roof supports withdraw through the full9.6mm mouth. The12mm leaf undersides are fully exposed at the outerYedge (right\u2212Y,left+Y); their shallow0.8mm gap under the flange is open along the entire12mm edge and bothXends. Use a thin0.5mm flat pick before assembly; no closed spring chamber.",
+      "closed_captive_support": false,
+      "leaf_length_mm": 12.0,
+      "leaf_thickness_mm": 0.8,
+      "tip_deflection_mm": 1.3,
+      "cantilever_surface_strain_estimate": 0.010833333333333335,
+      "limitations": "Printed flexible fit, support breakaway and cycling remain untested physical tasks."
+    },
+    "GSideExtR": {
+      "orientation": "tip down,\u2212Xup",
+      "supports_required": true,
+      "flagged_overhang_layers": 4,
+      "removal_access": "Only exposed external bearing/hex shoulders require support. Blind D socket opens upward; its tapered floor grows upward into the open bore and has no support roof.",
+      "closed_captive_support": false
+    },
+    "CapL": {
+      "orientation": "outer axial face down",
+      "supports_required": true,
+      "flagged_islands": 2,
+      "flagged_overhang_layers": 3,
+      "removal_access": "Supports are beneath exposed broad cap face and external catch roots. Notches open radially10mm wide and2.3mm axially; no closed screw holes or captive ring. Remove supports while cap is loose.",
+      "release_tool_diameter_mm": 2.0,
+      "closed_captive_support": false
+    },
+    "GArmLidL": {
+      "orientation": "outer flange down",
+      "supports_required": true,
+      "flagged_overhang_layers": 13,
+      "removal_access": "Open fork roof supports withdraw through the full9.6mm mouth. The12mm leaf undersides are fully exposed at the outerYedge (right\u2212Y,left+Y); their shallow0.8mm gap under the flange is open along the entire12mm edge and bothXends. Use a thin0.5mm flat pick before assembly; no closed spring chamber.",
+      "closed_captive_support": false,
+      "leaf_length_mm": 12.0,
+      "leaf_thickness_mm": 0.8,
+      "tip_deflection_mm": 1.3,
+      "cantilever_surface_strain_estimate": 0.010833333333333335,
+      "limitations": "Printed flexible fit, support breakaway and cycling remain untested physical tasks."
+    },
+    "GSideExtL": {
+      "orientation": "tip down,\u2212Xup",
+      "supports_required": true,
+      "flagged_overhang_layers": 4,
+      "removal_access": "Only exposed external bearing/hex shoulders require support. Blind D socket opens upward; its tapered floor grows upward into the open bore and has no support roof.",
+      "closed_captive_support": false
+    },
+    "GCoinRetainer0": {
+      "orientation": "disk down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 1,
+      "location": "0.4mm inward reach of the exterior finger ridge",
+      "removal_access": "Use a calibrated short bridge or tiny removable support under each exposed finger hook. Fingers are8.2mm long with an open cup-size center; no buried roof. Remove all support before snapping over cup.",
+      "closed_captive_support": false,
+      "limitations": "Bridge success and snap flex are material/printer dependent."
+    },
+    "GCoinRetainer1": {
+      "orientation": "disk down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 1,
+      "location": "0.4mm inward reach of the exterior finger ridge",
+      "removal_access": "Use a calibrated short bridge or tiny removable support under each exposed finger hook. Fingers are8.2mm long with an open cup-size center; no buried roof. Remove all support before snapping over cup.",
+      "closed_captive_support": false,
+      "limitations": "Bridge success and snap flex are material/printer dependent."
+    },
+    "WSGearPrint": {
+      "orientation": "inboard gear face down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 1,
+      "location": "Round-to-D bore transition near inboard face",
+      "removal_access": "Short bridge at the5.2mm open shaft bore. Any generated support withdraws through the inboard round mouth before placing on the motor; D bore continues through whole hub. The external waist return ramp grows45degrees from existing core.",
+      "closed_captive_support": false
+    },
+    "GArmPlateR": {
+      "orientation": "back gear face down,+Yup",
+      "supports_required": true,
+      "location": "Existing split-snap ridge at front of the through D bore",
+      "removal_access": "Support below the ridge withdraws straight\u2212Y through the full rearDopening, without passing through the smaller front ridge throat. Printed slit remains open. The complete-kit job verifies the rearD-shaped extraction corridor stops before and clears the ridge.",
+      "closed_captive_support": false
+    },
+    "MainGear": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmPinionR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmPinionL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmGearR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmGearL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmKeeperR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmKeeperL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GWinderKeeperR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GWinderKeeperL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GWinderKeeperMain": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GMainFork": {
+      "orientation": "flat axial face down,+Xup",
+      "supports_required": false,
+      "flagged_islands": 0,
+      "flagged_overhang_layers": 0,
+      "release": "One exposed upper17mm by1.4mm leaf,0.9release parameter;~1.327mm free-tip displacement. Release with a1.3mm diameter probe through the3.2mm open window, then withdraw+Y.",
+      "cantilever_surface_strain_estimate": 0.009642857142857139,
+      "limitations": "Estimate is geometry/design screening, not a material or fatigue validation."
+    }
+  },
+  "frame_island_removal_map": [
+    {
+      "index": 0,
+      "layer": 37,
+      "assembly_bounds_xyz_mm": [
+        -67.09999999874847,
+        -66.89999999874848,
+        -48.50584411621094,
+        -33.85584259033203,
+        -45.310018676848465,
+        6.0
+      ],
+      "print_z_mm": 7.500000000000001,
+      "print_area_mm2": 211.3068336062413,
+      "source_contacts": [
+        {
+          "feature": "GArmSaddle",
+          "common_mm3": 150.33837038173255
+        }
+      ],
+      "feature_description": "Left side-motor saddle leading wall/floor",
+      "source_feature": "GArmSaddle",
+      "support_required": true,
+      "removal_route": "Keep left motor/cap/lid off. Remove broad-face support from the outboard\u2212X side and through the full top hatch; the low\u2212Y edge and lower saddle are externally open.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 1,
+      "layer": 38,
+      "assembly_bounds_xyz_mm": [
+        -66.89999999874847,
+        -66.69999999874848,
+        3.6786813898511515,
+        5.821318770259966,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 7.700000000000001,
+      "print_area_mm2": 1.4998478009887612,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.28046864023345847
+        }
+      ],
+      "feature_description": "Left first open-peg retaining head",
+      "source_feature": "GCableRibs",
+      "support_required": true,
+      "removal_route": "The external1.8mm-high neck is only0.7mm deep. Pick radially fromY sides with a0.5\u20130.8mm blade before fitting the strap; no closed annular cavity.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 2,
+      "layer": 38,
+      "assembly_bounds_xyz_mm": [
+        -66.89999999874847,
+        -66.69999999874848,
+        25.678681628269732,
+        27.821318371730268,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 7.700000000000001,
+      "print_area_mm2": 1.4998473551244802,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.2804685946700428
+        }
+      ],
+      "feature_description": "Left second open-peg retaining head",
+      "source_feature": "GCableRibs",
+      "support_required": true,
+      "removal_route": "Same open radial neck route; pegs are22mm apart, leaving bothYapproaches exposed.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 3,
+      "layer": 187,
+      "assembly_bounds_xyz_mm": [
+        -37.09999999874847,
+        -36.89999999874847,
+        24.146676600273736,
+        56.639251708984375,
+        26.018898366260924,
+        67.88735961914062
+      ],
+      "print_z_mm": 37.50000000000001,
+      "print_area_mm2": 413.48576341332205,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 133.44001372712623
+        },
+        {
+          "feature": "GPCBBridges",
+          "common_mm3": 0.4095952331501638
+        },
+        {
+          "feature": "StepdownStand",
+          "common_mm3": 133.44001372712623
+        }
+      ],
+      "feature_description": "Step-down board stand leading wall and direct PCB-bridge junction",
+      "source_feature": "StepdownStand / GPCBBridges",
+      "support_required": true,
+      "removal_route": "Keep step-down board and cradle absent. This broad stand region spansY24..56,Z26..68 and needs a real support. Remove support through the open component/loading face toward+Y, then from the free\u2212Xside; the high+Y end extends beyond the round motor holders and is not a sealed chamber. It replaces the old separately floating left switch-head start in the print order.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 4,
+      "layer": 199,
+      "assembly_bounds_xyz_mm": [
+        -34.699999998748474,
+        -34.49999999874847,
+        29.13279914855957,
+        36.27457809448242,
+        66.4680404663086,
+        73.60981750488281
+      ],
+      "print_z_mm": 39.900000000000006,
+      "print_area_mm2": 21.340003655668063,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 3.3629993408349814
+        },
+        {
+          "feature": "StepdownStand",
+          "common_mm3": 3.3629993408349814
+        }
+      ],
+      "feature_description": "Step-down board upper guide/rest",
+      "source_feature": "StepdownStand",
+      "support_required": true,
+      "removal_route": "Leave board off. The free outer\u2212X face and board-loading opening expose the small corner rest; pull support toward the board opening/+Y edge.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 5,
+      "layer": 260,
+      "assembly_bounds_xyz_mm": [
+        -22.49999999874847,
+        -22.29999999874847,
+        -52.79999923706055,
+        -51.599998474121094,
+        -19.950000762939453,
+        -16.450000762939453
+      ],
+      "print_z_mm": 52.10000000000001,
+      "print_area_mm2": 4.200002670288086,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 0.840000350952044
+        }
+      ],
+      "feature_description": "ESP mount corner rest inside Steckboard stand",
+      "source_feature": "GElectronicsTrays / esp_mount",
+      "support_required": true,
+      "removal_route": "The support lies below a small corner rest. Remove from the open component-facing side before inserting the ESP/Steckboard; the source deliberately leaves room beside its buttons instead of a closed gusset cavity.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 6,
+      "layer": 284,
+      "assembly_bounds_xyz_mm": [
+        -17.699999998748467,
+        -17.499999998748464,
+        -53.04999923706055,
+        -51.599998474121094,
+        40.0,
+        40.549997138987955
+      ],
+      "print_z_mm": 56.90000000000001,
+      "print_area_mm2": 0.7974962711470509,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 0.07974962811280129
+        },
+        {
+          "feature": "SteckStand",
+          "common_mm3": 0.07974962811280129
+        }
+      ],
+      "feature_description": "Steckboard stand upper free rest",
+      "source_feature": "SteckStand",
+      "support_required": true,
+      "removal_route": "Remove support through the open board-loading face with the board absent; this is a free column lip, not an enclosed socket.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 7,
+      "layer": 291,
+      "assembly_bounds_xyz_mm": [
+        -16.29999999874847,
+        -16.099999998748466,
+        -34.79999923706055,
+        -31.0,
+        29.84999787236834,
+        65.30000305175781
+      ],
+      "print_z_mm": 58.30000000000001,
+      "print_area_mm2": 131.20936418670993,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 26.235378331605766
+        },
+        {
+          "feature": "CNCStand",
+          "common_mm3": 26.235378331605766
+        }
+      ],
+      "feature_description": "CNC stand outer\u2212Y wall/snap rail",
+      "source_feature": "CNCStand",
+      "support_required": true,
+      "removal_route": "The whole\u2212Y face is exposed with main motor and CNC board absent. Pull support outward\u2212Y under the long wall; no rear cover encloses it.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 8,
+      "layer": 292,
+      "assembly_bounds_xyz_mm": [
+        -16.099999998748466,
+        -15.899999998748465,
+        -58.52872183523194,
+        -57.47127816476806,
+        58.29999923706055,
+        59.0
+      ],
+      "print_z_mm": 58.500000000000014,
+      "print_area_mm2": 0.7402113760902137,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.09948167413525615
+        }
+      ],
+      "feature_description": "Main winder first exposed retaining head",
+      "source_feature": "GCableRibs",
+      "support_required": true,
+      "removal_route": "Pick the shallow external neck radially towardY sides; both posts are exposed on the narrow external platform, strap removed.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 9,
+      "layer": 292,
+      "assembly_bounds_xyz_mm": [
+        -16.099999998748466,
+        -15.899999998748465,
+        -48.52872183523194,
+        -47.47127816476806,
+        58.29999923706055,
+        59.0
+      ],
+      "print_z_mm": 58.500000000000014,
+      "print_area_mm2": 0.7402113760902137,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.09948167413525615
+        }
+      ],
+      "feature_description": "Main winder second exposed retaining head",
+      "source_feature": "GCableRibs",
+      "support_required": true,
+      "removal_route": "Same shallow external neck route;10mm post separation leaves clear ends for a thin pick.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 10,
+      "layer": 445,
+      "assembly_bounds_xyz_mm": [
+        14.50000000125153,
+        14.70000000125153,
+        2.6500000953674316,
+        14.25,
+        -84.94090888283682,
+        -83.94999694824219
+      ],
+      "print_z_mm": 89.10000000000001,
+      "print_area_mm2": 11.494578346797041,
+      "source_contacts": [
+        {
+          "feature": "GSledBlock",
+          "common_mm3": 2.2989156693594035
+        },
+        {
+          "feature": "GMainLatchHooks",
+          "common_mm3": 2.185545198050945
+        }
+      ],
+      "feature_description": "Battery bay entry snap finger",
+      "source_feature": "GSledBlock / GMainLatchHooks",
+      "support_required": true,
+      "removal_route": "Leave battery out. Remove support from the open battery entry and lower\u2212Z edge; the free latch atX14.4..15.5 has no cover or captive internal pin.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 11,
+      "layer": 477,
+      "assembly_bounds_xyz_mm": [
+        20.900000001251534,
+        21.100000001251537,
+        20.0,
+        33.0,
+        23.950000762939453,
+        34.95000076293945
+      ],
+      "print_z_mm": 95.50000000000001,
+      "print_area_mm2": 142.99999999999994,
+      "source_contacts": [
+        {
+          "feature": "GMainLatchHooks",
+          "common_mm3": 21.449998691238108
+        }
+      ],
+      "feature_description": "Right weight-shift switch-head block",
+      "source_feature": "GMainLatchHooks",
+      "support_required": true,
+      "removal_route": "With cradle/boards off, pull support from the free outer face toward+Y beyondY33. The existing motor hatches also expose the surrounding bay.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 12,
+      "layer": 597,
+      "assembly_bounds_xyz_mm": [
+        44.900000001251534,
+        45.10000000125154,
+        -49.70584487915039,
+        -49.20584487915039,
+        5.0,
+        8.199999809265137
+      ],
+      "print_z_mm": 119.50000000000001,
+      "print_area_mm2": 1.5874998569488525,
+      "source_contacts": [
+        {
+          "feature": "GArmSaddle",
+          "common_mm3": 0.3199994999872568
+        }
+      ],
+      "feature_description": "Right exposed outer hatch-pad strip beside the new catch",
+      "source_feature": "GArmSaddle",
+      "support_required": true,
+      "removal_route": "This0.5mm-wide outer pad strip is open on\u2212Y along the full ledge. Pull support outward\u2212Y before fitting the lid; the localized catch ledge joins it at the laterXsection.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 13,
+      "layer": 678,
+      "assembly_bounds_xyz_mm": [
+        61.10000000125154,
+        61.30000000125154,
+        3.67868236850282,
+        5.8213177916099905,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 135.70000000000002,
+      "print_area_mm2": 1.4998464308761175,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.2804685002198112
+        }
+      ],
+      "feature_description": "Right first open-peg retaining head",
+      "source_feature": "GCableRibs",
+      "support_required": true,
+      "removal_route": "Remove from the external shallow neck radially inY, using a thin pick; no strap is installed during support removal.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    },
+    {
+      "index": 14,
+      "layer": 678,
+      "assembly_bounds_xyz_mm": [
+        61.10000000125154,
+        61.30000000125154,
+        25.6786826069214,
+        27.8213173930786,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 135.70000000000002,
+      "print_area_mm2": 1.4998459850106542,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.2804684546560395
+        }
+      ],
+      "feature_description": "Right second open-peg retaining head",
+      "source_feature": "GCableRibs",
+      "support_required": true,
+      "removal_route": "Same external radial neck route;22mm post separation keeps the approach open.",
+      "closed_captive_support": false,
+      "physical_removal_tested": false
+    }
+  ],
+  "status": "complete geometric support/access/layer review; physical print/support removal remains untested",
+  "source_map_provenance": "20261101T014550-f208d2bb5c10; actual final15layerregions mapped into final0337 BREP with prescribed print rotation/bedshift74.5mm; all6replica bounds exact. Independent tessellation differs in facet details; audited actualmeshSHA unchanged.",
+  "frame_mesh_sha256": "038143d1de107bbf02204020e26ea70d2b0ac568ee578961264b7916bf5c98a4"
+}

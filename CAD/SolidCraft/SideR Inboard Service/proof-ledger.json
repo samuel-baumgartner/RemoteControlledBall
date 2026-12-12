@@ -1,0 +1,785 @@
+{
+  "classification": "Combined V5 inboard SideR candidate. Continuous nominal E service and reverse established with the shoulder and output stacks seated.",
+  "native_model_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "v4_baseline": {
+    "review_sha256": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8",
+    "verify": "Exact delivery manifest passes. Original runner fails on four files superseded by the independently verified W/S seal.",
+    "expected_original_runner_output": "receipts/v4-verify-expected.txt",
+    "manifest": "v4-baseline.sha256",
+    "original_stage_E_controls": "receipts/v4-side-e-witness.json"
+  },
+  "route_selection": {
+    "early_loaded_bay": "Failed at +X1 mm against one supported keeper, then reproduces the 201.771 mm³ lobe contact by +X8.2 mm even with the keeper staged.",
+    "parallel_and_pitch": "−X5.4 mm preserves the lobe and straight stator-only travel. The intact rotor hits the original ledge at −Z1 mm. Both tilt senses hit original stock in tested post-release poses.",
+    "axial_split": "Shaft-only +X clears the OEM housing surrogate after the pinion leaves. Inboard shaft-only at −X0.1 already enters the case by 1.963495 mm³. An accessible stock motor split, retention and loaded reaction have no hardware evidence.",
+    "reroute": "Keep shoulders seated, use the indexed −X8.2 mm stock pinion disengagement, and carry the pinion with the intact SideR packet. The connected stepped web bridges its wider shaft/fork corridor. The original stator-side lobe stays intact.",
+    "samples": [
+      "receipts/probe-bay.json",
+      "receipts/probe-case.json",
+      "receipts/first-0-1-2-9.json",
+      "receipts/first-4-5-6.json",
+      "receipts/probe-separate.json"
+    ]
+  },
+  "A_to_H": {
+    "A": "V4 screwless shells with original parking; added web clears the V2 continuous seam keep-out.",
+    "B": "V4 Shield 2 + stock hardware travels −Z42 then −Z90 on support, unchanged native stage.",
+    "C": "V4 exact detachable geometry and pinched-wire escrow. Electrical release of both actual contacts remains open before −20° tilt.",
+    "D": "V4 −Y56/−Z56 Shield 1 and −Z65 pack/saddle/female/sleeves/80 mm leads. Added web clears the Shield 1 sweep. V5 turns around the parked battery.",
+    "E": "Complete nominal rigid E and reverse against the staged saved V5 bodies, including the keeper, both original screws, socket driver, fork, both case cradle sections and optional bench escort.",
+    "F": "−Y11 installed Steck offset and +Z55 rigid lift retained. Fresh saved V5 landmark sequence after staged E.",
+    "G": "Conditional +Y60 board and +Z6/+Y2.2/+Z74 tray after physical guide and populated termination release.",
+    "H": "Conditional +Y3.6 mm clamp and +Y110 mm WS service. The retained V4 running W/S interference at +33.75 degrees is 55.089815 mm³ against ConnectedTrialFrame, 6.539092 against the saddle and 0.066614 against BatteryMountScrew. Mixed-drive integration remains open.",
+    "downstream_reopened_conditionally": {
+      "F-v5-steck": {
+        "landmarks": 9,
+        "tested_body_members": [
+          "SteckOpenTray",
+          "SteckStock",
+          "SteckKeeper",
+          "SteckKeeperScrew",
+          "SteckKeeperScrew001",
+          "SideRStator",
+          "SideRRotor",
+          "AxialRightBayFrame",
+          "HandRPart",
+          "HandRPart002",
+          "HandRPart031",
+          "StepdownOpenTray",
+          "Converter A section 12"
+        ],
+        "all_evaluated_pairs_clear": true,
+        "restored": true,
+        "receipt": "receipts/F-v5-steck.json"
+      },
+      "G-v5-converter": {
+        "landmarks": 9,
+        "tested_body_members": [
+          "StepdownKeeper",
+          "StepdownKeeperScrew",
+          "StepdownKeeperScrew001",
+          "StepdownOpenTray",
+          "SideRStator",
+          "SideRRotor",
+          "AxialRightBayFrame",
+          "HandRPart002",
+          "InstalledPiece181",
+          "Converter A section 15",
+          "Converter B section 15",
+          "SteckOpenTray"
+        ],
+        "all_evaluated_pairs_clear": true,
+        "restored": true,
+        "receipt": "receipts/G-v5-converter.json"
+      },
+      "H-v5-WS": {
+        "landmarks": 9,
+        "tested_body_members": [
+          "IndexedMotorShaft004",
+          "InstalledPiece181",
+          "InstalledPiece325",
+          "InstalledPiece326",
+          "InstalledPiece327",
+          "WSAxialClamp",
+          "WSBenchKeeperScrew1",
+          "WSBenchKeeperScrew2",
+          "WSBenchMotorKeeper",
+          "WSBenchPlanetEndCollar",
+          "WSBenchPlanetEndScrew",
+          "WSForkScrew1",
+          "WSForkScrew2",
+          "WSServiceFork",
+          "WSServiceSpindle",
+          "SideRStator",
+          "SideRRotor",
+          "AxialRightBayFrame",
+          "StepdownOpenTray",
+          "SteckOpenTray",
+          "V78XT60MountedDock",
+          "Converter A section 13",
+          "Converter B section 13"
+        ],
+        "all_evaluated_pairs_clear": true,
+        "restored": true,
+        "receipt": "receipts/H-v5-WS.json"
+      }
+    }
+  },
+  "registered_stock": {
+    "native_eight_signed_laws_unchanged": {
+      "ShellRoll": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "ShellRoll",
+        "unit": "deg"
+      },
+      "WS": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "WS",
+        "unit": "deg"
+      },
+      "SideLInput": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "SideLInput",
+        "unit": "deg"
+      },
+      "SideRInput": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "SideRInput",
+        "unit": "deg"
+      },
+      "PitchLInput": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "PitchLInput",
+        "unit": "deg"
+      },
+      "PitchRInput": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "PitchRInput",
+        "unit": "deg"
+      },
+      "HandLInput": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "HandLInput",
+        "unit": "deg"
+      },
+      "HandRInput": {
+        "expr": "0 deg",
+        "model": false,
+        "name": "HandRInput",
+        "unit": "deg"
+      }
+    },
+    "Pitch_R1_R2_L1_L2": "Exact embedded imports, drive/service timeline IDs and ancestors equal the four-pair certified mesh map. The new stepped positive-Y leg has conservative continuous radial gaps to PitchRPart010 and PitchRPart011, and the other web portions stay axially outside the gear bands.",
+    "Pitch_gear_fingerprints": {
+      "PitchLPart009": {
+        "embedded_blob_sha256": "0befe22ad649b358223051cf8e9950df329ade9c74eb1a796693b0afc652862b",
+        "body_feature": 413,
+        "timeline_ids": [
+          1488,
+          1522
+        ]
+      },
+      "PitchLPart010": {
+        "embedded_blob_sha256": "431a2a8f964e71f0b1cc7516be16fa3cf5f706bb6b8db643aa3fa85330907e57",
+        "body_feature": 1314,
+        "timeline_ids": [
+          1490,
+          1522
+        ]
+      },
+      "PitchLPart011": {
+        "embedded_blob_sha256": "970b2e1a09e0276f7547ca5048f7519bb219fcdd63577a67226c45fae306789b",
+        "body_feature": 1317,
+        "timeline_ids": [
+          1490,
+          1522
+        ]
+      },
+      "PitchLPart012": {
+        "embedded_blob_sha256": "4fe133bc57de5be693ee560e8e634c09b1efe80236ad969a71eb1626f7f1ce0b",
+        "body_feature": 1320,
+        "timeline_ids": [
+          1500
+        ]
+      },
+      "PitchRPart009": {
+        "embedded_blob_sha256": "91bd63b3928f5b72c9cb3fe719b4951a3e230c460672428a0cde44c139bc798d",
+        "body_feature": 416,
+        "timeline_ids": [
+          1636,
+          1661
+        ]
+      },
+      "PitchRPart010": {
+        "embedded_blob_sha256": "68dfe9c2cb1f6915c7d4d4f1cd086f8ae468fa32f7e9213dffd5652e4fa908f5",
+        "body_feature": 1353,
+        "timeline_ids": [
+          1639,
+          1670
+        ]
+      },
+      "PitchRPart011": {
+        "embedded_blob_sha256": "cc674e035193d31106b2b0f1c852f1751a3af1586bf5df5c2056be4faa0240f1",
+        "body_feature": 1356,
+        "timeline_ids": [
+          1640,
+          1670
+        ]
+      },
+      "PitchRPart012": {
+        "embedded_blob_sha256": "23268aeb6e627fe1791c3bb9ed4d3765766fbd3c28d0e8d3c2ba976eb0c0fc2c",
+        "body_feature": 275,
+        "timeline_ids": [
+          1501,
+          1532,
+          1673
+        ]
+      }
+    },
+    "detached_bench": "All 93 merged bay-local bench body legs have an axial, Cartesian or cylindrical separation bound to the new web. The pinion remains world-stationary during bay motion when the independently stowed hold is active. The independent shoulder/jaw preparation remains an operator gate to loaded bay transfer.",
+    "same_frame_753_relief": "Native feature 290 identity and evaluated body retained. W/S sealing separately stacks on the actual V4 753 BREP.",
+    "physical": "Printed and metal minimum sections, fit and wearing load, cradle strength, tip capture, tool accessibility on hardware, operator supports, connector release and guide-to-pad route remain open.",
+    "independent_signed_readbacks": {
+      "Main": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 1.0658141036401503e-14,
+        "receipt": "receipts/proof-drive-Main.json"
+      },
+      "WS": {
+        "signed_cases": 3,
+        "centroid_max_error_mm": 8.640380930393384e-15,
+        "receipt": "receipts/proof-drive-WS.json"
+      },
+      "SideL": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 4.944310570023346e-14,
+        "receipt": "receipts/proof-drive-SideL.json"
+      },
+      "SideR": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 5.1750093065530236e-14,
+        "receipt": "receipts/proof-drive-SideR.json"
+      },
+      "PitchL": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 3.8263897345803626e-14,
+        "receipt": "receipts/proof-drive-PitchL.json"
+      },
+      "PitchR": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 2.929642751054232e-14,
+        "receipt": "receipts/proof-drive-PitchR.json"
+      },
+      "HandL": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 1.7404671430534633e-14,
+        "receipt": "receipts/proof-drive-HandL.json"
+      },
+      "HandR": {
+        "signed_cases": 2,
+        "centroid_max_error_mm": 1.464821375527116e-14,
+        "receipt": "receipts/proof-drive-HandR.json"
+      }
+    },
+    "loaded_bay_native_landmarks": {
+      "count": 8,
+      "scoped_only": true,
+      "receipt": "receipts/inboard-loaded-bay-native.json"
+    }
+  },
+  "portable_stacking": {
+    "stacked_V4_753": {
+      "relief_mm3": 77.36630086125686,
+      "added_before_drill_mm3": 43.88703719023033,
+      "blind_drill_mm3": 16.60421712748939,
+      "final": {
+        "volume_mm3": 85109.56152267374,
+        "bounds_mm": [
+          [
+            -76.70000000000002,
+            -66.00000000000003,
+            -77.0
+          ],
+          [
+            1.1080033713647185e-13,
+            40.85036924919431,
+            67.26996041056664
+          ]
+        ],
+        "solids": 1,
+        "edges": 4553,
+        "faces": 1476,
+        "valid": true,
+        "tolerance_mm": 0.000175016994802,
+        "centroid_mm": [
+          -48.039882953009624,
+          -8.51526359272476,
+          -9.082329035637443
+        ]
+      }
+    },
+    "W_S_packaged_manifest": "ws-seal.sha256",
+    "basis": "V5 adds stock only in the positive-X right frame. W/S frame 753 and the added saddle pad lie in negative X. The same sealed W/S applied to the actual V4 753 battery-relieved world BREP produces one valid left frame solid."
+  },
+  "inputs_sha256": "06cbf33205bb9fc9a77dcedc9da99a5de34eff853e51d7ce723d43529dcd42e4",
+  "receipts": {
+    "receipts/F-v5-steck.json": "d76831587e3ebe70b25c1c8320e0c414c13da01b56f6956f2afda9ee1a87ad9f",
+    "receipts/G-v5-converter.json": "ff07ac22f82b11068d3391f2c3db6859ff37e3c66b3fa120433d1756c09a0ebb",
+    "receipts/H-v5-WS.json": "2e42b890ba085f1cc6d8258b30cee688bf51f70670fef246bbd6e43189aa0244",
+    "receipts/annotation-binding.json": "04bc3dec6a9cfa64d7dc1babd6f915df1ec1030d23447e177d9a3274064434ae",
+    "receipts/battery-exit-occt.json": "ecb3eb184719c41026d3996e14c083fc11d38e4e92659a00874680d7e0b68dc6",
+    "receipts/bypass-landed.json": "d1d9f86ea9fa8a8cdfb8b90eb9ab766a3b162747c4d2bfb109b6b0881c0db4d7",
+    "receipts/checkpoint-parse.json": "3592d8bed867246672bb417d768f15e1f19b5f0df38fd4582edaaf10a6550439",
+    "receipts/delivery-verification.json": "bc65367edb2b429b1fca18fe894519fd4972ec05b196f2343bcbd7c1a77fb32f",
+    "receipts/downstream-V5-delta-bounds.json": "9239196677da6e61550fa1ed76d2d949c0cfc4c739c10527f8e40cf064939b08",
+    "receipts/edit-reopen-restore.json": "97c616dbb6662fc045f5b2d76192436494de31e94922a62032b064e0627be725",
+    "receipts/feature-ids.json": "e6102e1706ec7e68557072fd62caf693917a3ec399c223a34c262aacf53e0a42",
+    "receipts/first-0-1-2-9.json": "da2c09cc41ebb1d44612a14f612f508f369d87585eddfc126712fa2eb55e62eb",
+    "receipts/first-4-5-6.json": "270f11ba7338e352075a4e4acde091c431bf05bf8adf246f831eb6f9811960c8",
+    "receipts/first-7-8.json": "22ac7b6324fe91dd37472d22248fa3712a00dda0ad3d75269712d7fc61c97772",
+    "receipts/inboard-F-v5-steck.json": "88bf9f76d9f33489612306b84ce1e2ec47efc255ca3688a2f822de10007d2263",
+    "receipts/inboard-G-v5-converter.json": "e8698fa61edabb31026747ee44386440f9a6e5e13dbafcb58568264f5d0c4f1c",
+    "receipts/inboard-H-v5-WS.json": "5866d2d6e7af0886a82d2cbd3b2bc2cb79cd07878723a301f8abf296edb6f91e",
+    "receipts/inboard-frame.json": "9bca60b4e1d4fee21e5300d255bb46f75771bb7aa74903fe1fd53b8b5d5096de",
+    "receipts/inboard-keeper-staging.json": "4e6ec748d63dc6295401a7856c5a272e7cc000a7ec5593a1d1a46d1396956c15",
+    "receipts/inboard-loaded-bay-native.json": "f60e8d6a785efe502b434d12ee85f985dd6c21b099f96eafceff655870e00b1d",
+    "receipts/inboard-native-feature-ids.json": "5f52f10209b5da1cbfec01cd75368942e9c8e8fd184931ba48cd9d6879523fa8",
+    "receipts/inboard-native-readback.json": "e24602ca8a7409b6d6f8be601af58fbc019f0b1fdeeb97acc010075550493058",
+    "receipts/inboard-qualification.json": "7d1a2d46891bcc0ff029118b04b4027d32468294cc7c753f9653f30e7eb83f89",
+    "receipts/inboard-service.json": "879737b8a491571ec7304f8e8b8381f3f30bafa20a6965364313ea7ea8f8038b",
+    "receipts/inboard-stock-tools.json": "2041e7122f8ae60cf8ef11cb2032fd9962104d411dda1fd5306d61675ae8db01",
+    "receipts/keeper-one-piece-cradle-positive.json": "c3f73cacbf9ad8190bf7a2de642b6889a32182ea590708a875bab9d6e1c80c27",
+    "receipts/keeper-staging.json": "8258545acb2f770cf99534dc0dfae5d20851f3bc80e0fdbc2b3c55ad5300fb0f",
+    "receipts/motor-peer-selection.json": "d49e7e4ec6b0300ba84c22dc94cb45684cd08bcea5d1294b8096fb568bdc8238",
+    "receipts/motor-sweep.json": "7283f7ac7e8d97dde1858966304a51fbabbf118fc023d6852358665809e1e0c6",
+    "receipts/outboard-peer-selection.json": "8d75151b2afe9a59271cbfc03c4470a530df4df5fe61648237611394cdc1ac55",
+    "receipts/outer-web-probe.json": "69cee6ff1a2bceedca98b58b339c8f467d60282005c9fd4266feadf8845d0f8d",
+    "receipts/pinion-staging.json": "e904f23d2773794d3f7b75c41b24860ef6f6300ca1ea68e7a653914c7401f3b7",
+    "receipts/probe-bay.json": "e610fdb24c9d73df63bdd39d6dc42875b06d06fc75642ca3f3c31b330b52c709",
+    "receipts/probe-case.json": "655dbbef9900fdacd9a9703df11627c09554fca0d2abae4cc84e0b86f51ac92c",
+    "receipts/probe-gear.json": "67604d9b735d4ec695c65afe379e5393713672d80f347fe781784c87baef59a9",
+    "receipts/probe-outboard.json": "029d8d2828d447237758d4e2bb701c190e312d812c14289c65d7d4bf9ffc14ac",
+    "receipts/probe-separate.json": "6f6946fd946f4862a3e581b795a519d1e52a3c88548b3c1d876fa5f5deaed3da",
+    "receipts/proof-drive-HandL.json": "9fff0022122c1755abf572ff0ea8cf8e769aa6c363465007d1c543f3bf503a93",
+    "receipts/proof-drive-HandR.json": "6f968f8a71dfe8c7e6c828ecd0d6d8fd513575e9d43a5f655c99c31a6508515a",
+    "receipts/proof-drive-Main.json": "9acb0b5f93b07802cd9fc8ae946adde29f09ec8f4f6ad49fe309efcc4dfb3f1d",
+    "receipts/proof-drive-PitchL.json": "1a7a2e6d11c38f98c66f128003e557a6d9db5b9142bfd5a38ef9808e7308e9c3",
+    "receipts/proof-drive-PitchR.json": "55151c880060a72a84eca8406a683f2df4b748ec417f67ff865479b28feed94b",
+    "receipts/proof-drive-SideL.json": "b0bfadabcc7f4b16cfc9167579d3f3390dbb3155e533cf3b4d03ff7be9df54a1",
+    "receipts/proof-drive-SideR.json": "cf91c1aaa935a471f90452a6d706031cabdf9cb66dfab581bd50d012f6fb39b4",
+    "receipts/proof-drive-WS.json": "d39e7830be436a0ad64dcd9b9145e2d930d9cc19b652ceaa21d88c55d7c84897",
+    "receipts/qualification.json": "72ae24262278afb72635e6178e0fcee9c6179b88c6c32d06759c29831657e23b",
+    "receipts/rejected-straight-right-upright.json": "b275f08bf9084f0a55ba7cc4808fdb909eba3a199321fb564ee69058ad821568",
+    "receipts/shoulder-prep.json": "29db9001b711407de535aa3aa041f4a322240a169021be525e1be027103500be",
+    "receipts/standalone.json": "51e2b28f8e1cd4b5a98b5861c070da0aa12b689187589e4a9e45cdb1b80acb47",
+    "receipts/stock-tools.json": "39cbe8b920ca0c9fb31ab7a3b4c3437a722e08f8f4fba42a96d18131c132a0a6",
+    "receipts/tool-reactions.json": "fdad772aa7b8192da218ce1655929b4e05fb855070f758f10eaaeb8cfd38b5c4",
+    "receipts/trial-readback.json": "3b9b3e7b03d599752f70582f98240f42c7f5e53c839ad52485c08f5555fc9f17",
+    "receipts/upper-web-probe.json": "e56ff78941ecd3671a50598cf5477d3159b4042a845c8408512c08d7393cbac3",
+    "receipts/v4-side-e-witness.json": "6c85034f340caf8dcbf4a244759ca056b733f71cc41321dc0605afbf0accabe3",
+    "receipts/v4-stage-e-native.json": "0449aa0cdb6d4f44fb08a0f9026a06a05f7803ae5f4224e971354073d04ff250",
+    "receipts/v4-verify-expected.txt": "9acdec92a8ca009b50e154fa529ce6ea615fa4e99a53f96ae038c79eac0043c2",
+    "receipts/ws-stack.json": "f3b55767a0cdfbd2a1fea4c5d7e64d0a31542e2802475cfaf42dde79c036a43b"
+  },
+  "outboard_alternative_diagnostic": {
+    "archive": "65edb697e5fada7203a1faef04e4a89144dd50954c5df1b4c825eed115edcf14",
+    "relative_motor_subroute": {
+      "pinion_and_tools": 8,
+      "keeper_and_tools": 10,
+      "intact_motor_and_cradle": 12,
+      "coverage": "Actual V4/V5 stage D scoped exports, exact shaft and printed solids, conservative box and boundary sweep checks. Both directions use the same swept configuration set.",
+      "stock_socket_driver_receipt": "receipts/stock-tools.json",
+      "straight_drop_failure": {
+        "BatteryStock": {
+          "status": "blocked",
+          "fraction": 0.35,
+          "translation_mm": [
+            0.0,
+            0.0,
+            -22.75
+          ],
+          "exact_common_mm3": 2382.2654813105946,
+          "cover_common_mm3": 7493.0814887868655
+        },
+        "InstalledV79V78BatterySaddle": {
+          "status": "blocked",
+          "fraction": 0.5,
+          "translation_mm": [
+            0.0,
+            0.0,
+            -32.5
+          ],
+          "exact_common_mm3": 23.03459941311697,
+          "cover_common_mm3": 327.879857215528
+        }
+      },
+      "native_edited_scope_saved_reopened_and_restored": true,
+      "complete_combined_forward_and_reverse": false
+    },
+    "blocked_shoulder_preparation": {
+      "stage": "E0 right Hand upper jaw must leave before the right concentric shafts can be escorted.",
+      "exact_failure_witnesses": {
+        "remove both screws": {
+          "HandRUpperJawM12_1": {
+            "AxialRightBayFrame": {
+              "status": "blocked",
+              "fraction": 0.5,
+              "translation_mm": [
+                1.45,
+                0.0,
+                0.0
+              ],
+              "exact_common_mm3": 0.14589556283270955,
+              "cover_common_mm3": 4.238640000000018
+            }
+          },
+          "HandRUpperJawM12_2": {
+            "AxialRightBayFrame": {
+              "status": "blocked",
+              "fraction": 0.5,
+              "translation_mm": [
+                1.45,
+                0.0,
+                0.0
+              ],
+              "exact_common_mm3": 0.14589556283270944,
+              "cover_common_mm3": 4.238640000000017
+            }
+          }
+        },
+        "park both screws": {
+          "HandRUpperJawM12_1": {
+            "AxialRightBayFrame": {
+              "status": "blocked",
+              "fraction": 0,
+              "translation_mm": [
+                0,
+                0,
+                0
+              ],
+              "exact_common_mm3": 1.8531438249436276,
+              "cover_common_mm3": 16.830920925284932
+            }
+          },
+          "HandRUpperJawM12_2": {
+            "AxialRightBayFrame": {
+              "status": "blocked",
+              "fraction": 0,
+              "translation_mm": [
+                0,
+                0,
+                0
+              ],
+              "exact_common_mm3": 1.853143824943625,
+              "cover_common_mm3": 16.83092092528494
+            }
+          }
+        },
+        "release jaw axially": {
+          "HandRUpperJaw": {
+            "HandRCaptiveHub": {
+              "status": "blocked",
+              "fraction": 0.2,
+              "translation_mm": [
+                0.06,
+                0.0,
+                0.0
+              ],
+              "exact_common_mm3": 0.0797814659857489,
+              "cover_common_mm3": 10.27717237769753
+            },
+            "HandRPart018": {
+              "status": "blocked",
+              "fraction": 0,
+              "translation_mm": [
+                0.0,
+                0,
+                0
+              ],
+              "exact_common_mm3": 0.003399014012616855,
+              "cover_common_mm3": 2.0139035102482965
+            }
+          }
+        },
+        "escort jaw sideways": {
+          "HandRUpperJaw": {
+            "HandRCaptiveHub": {
+              "status": "blocked",
+              "fraction": 0,
+              "translation_mm": [
+                0,
+                0,
+                0
+              ],
+              "exact_common_mm3": 1.994536649642701,
+              "cover_common_mm3": 7.195279579456059
+            }
+          }
+        }
+      },
+      "cap_screws_park": "Installed lower screw at +X12/−Z120 contacts CapR by 2.121417 mm³ at its −Z114 mm lowering pose. An extra +Y55 mm screw park clears the nominal screw trajectory in the tested scope.",
+      "cap_and_rotor": {
+        "cap_axial_vs_retained_rotor_mm3": 0.0,
+        "gear_axial_vs_retained_rotor_mm3": 0.0
+      },
+      "file": "receipts/shoulder-prep.json"
+    },
+    "geometry": {
+      "valid_single_solid": {
+        "volume_mm3": 40688.52660309583,
+        "bounds_mm": [
+          0.0,
+          76.7,
+          -87.25,
+          30.000000000000327,
+          -77.0,
+          61.088033539360346
+        ],
+        "valid": true,
+        "solids": 1
+      },
+      "removed_mm3": 232.51898246368236,
+      "added_mm3": 819.4629780094286,
+      "root_overlaps_mm3": [
+        53.71340453706077,
+        57.4236174535102
+      ],
+      "member_sections_mm2": {
+        "negative-Y upright": 17.99999999999642,
+        "positive-Y upright": 17.99999999999642,
+        "crossbar": 32.39999999999357
+      },
+      "native_portable_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "affected_embedded_source_id": {
+        "frame": 281,
+        "frame_component": 279,
+        "keeper_relief": 1677,
+        "service_in": 1683,
+        "service_drop": 1684
+      },
+      "positive_register_regions": {
+        "four bridge pilots and receiver joint": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "lower right platform foot reference": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "upper Main registers and loaded beds": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "right outer shoulder face and cap rails": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "original stator interrupted lobe witness": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "left and right pole interface reserve": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "V3 keeper tool volume": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        },
+        "battery right receiver": {
+          "removed_mm3": 0.0,
+          "added_mm3": 0.0
+        }
+      },
+      "original_lobe_retained_witness_mm3": 201.7709999999571,
+      "new_fasteners_on_robot": 0,
+      "physical_strength_retention": "open"
+    }
+  },
+  "frame": {
+    "valid_single_solid": {
+      "volume_mm3": 40492.464502736824,
+      "bounds_mm": [
+        0.0,
+        76.7,
+        -87.25,
+        30.000000000000327,
+        -77.0,
+        61.088033539360346
+      ],
+      "valid": true,
+      "solids": 1
+    },
+    "removed_mm3": 430.2871048133078,
+    "added_mm3": 821.168999999999,
+    "root_overlaps_mm3": [
+      83.63399999999999,
+      198.73499999999981
+    ],
+    "member_sections_mm2": {
+      "negative_Y_upright": 20.249999999995868,
+      "positive_Y_upright": 8.084999999998413,
+      "upper_crossbar": 24.74999999999504
+    },
+    "native_portable_difference_mm3": [
+      0.0,
+      0.0
+    ],
+    "protected_regions": {
+      "four bridge pilot receivers and X=0 split": [
+        0.0,
+        0.0
+      ],
+      "right bay platform foot": [
+        0.0,
+        0.0
+      ],
+      "Main registers, upper beds and Hand drive": [
+        0.0,
+        0.0
+      ],
+      "right shoulder seats and end cap rails": [
+        0.0,
+        0.0
+      ],
+      "original lobe retained": [
+        0.0,
+        0.0
+      ],
+      "native pole register stock": [
+        0.0,
+        0.0
+      ],
+      "original keeper and both drivers": [
+        0.0,
+        0.0
+      ],
+      "right battery receiver": [
+        0.0,
+        0.0
+      ],
+      "right Hand nested seat": [
+        0.0,
+        0.0
+      ]
+    },
+    "new_fasteners_on_robot": 0,
+    "root_strength_and_printed_loads": "physical gate"
+  },
+  "continuous_primary_service": {
+    "staged_world_placement_operands": 145,
+    "full_bound_legs_including_operator_tool_covers": 26,
+    "same_forward_and_reverse_configuration_sets": true,
+    "relative_inboard_pinion_unmesh": {
+      "source_receipt": "right_SideR_pinion.pinion_inward",
+      "max_common_mm3": {
+        "InstalledPiece226": 0.0,
+        "InstalledPiece224": 0.0
+      },
+      "forward_reverse_world_strokes": [
+        -8.2,
+        -0.0,
+        -0.0
+      ],
+      "world_operand_fidelity": {
+        "InstalledPiece220": {
+          "bounds_mm": 8.892442338037654e-12,
+          "volume_mm3": 7.041762728476897e-10,
+          "centroid_mm": 9.348535194204226e-12,
+          "rounded_vertex_symmetric_difference_count": 0
+        },
+        "InstalledPiece224": {
+          "bounds_mm": 1.4210854715202004e-14,
+          "volume_mm3": 3.805325832217932e-09,
+          "centroid_mm": 5.332707124526766e-12,
+          "rounded_vertex_symmetric_difference_count": 0
+        }
+      },
+      "scope": "The old pinion/gear pair follows the same relative indexed -X8.2 mm stroke. The installed gear stays fixed.",
+      "world_X_gap_at_pinon_park_mm": 0.2
+    },
+    "model_service_edit_reopen_restore": true,
+    "original_keeper_screws_and_cradle_checks": "receipts/inboard-keeper-staging.json",
+    "original_keeper_access": "receipts/inboard-stock-tools.json",
+    "first_inboard_upright_rejected": "receipts/rejected-straight-right-upright.json",
+    "drives_held_at_their_indexes": true
+  },
+  "downstream_reopened_conditionally": {
+    "F-v5-steck": {
+      "landmarks": 9,
+      "tested_body_members": [
+        "SteckOpenTray",
+        "SteckStock",
+        "SteckKeeper",
+        "SteckKeeperScrew",
+        "SteckKeeperScrew001",
+        "SideRStator",
+        "SideRRotor",
+        "AxialRightBayFrame",
+        "HandRPart",
+        "HandRPart002",
+        "HandRPart031",
+        "StepdownOpenTray",
+        "Converter A section 12"
+      ],
+      "all_evaluated_pairs_clear": true,
+      "restored": true,
+      "receipt": "receipts/inboard-F-v5-steck.json"
+    },
+    "G-v5-converter": {
+      "landmarks": 9,
+      "tested_body_members": [
+        "StepdownKeeper",
+        "StepdownKeeperScrew",
+        "StepdownKeeperScrew001",
+        "StepdownOpenTray",
+        "SideRStator",
+        "SideRRotor",
+        "AxialRightBayFrame",
+        "HandRPart002",
+        "InstalledPiece181",
+        "Converter A section 15",
+        "Converter B section 15",
+        "SteckOpenTray"
+      ],
+      "all_evaluated_pairs_clear": true,
+      "restored": true,
+      "receipt": "receipts/inboard-G-v5-converter.json"
+    },
+    "H-v5-WS": {
+      "landmarks": 9,
+      "tested_body_members": [
+        "IndexedMotorShaft004",
+        "InstalledPiece181",
+        "InstalledPiece325",
+        "InstalledPiece326",
+        "InstalledPiece327",
+        "WSAxialClamp",
+        "WSBenchKeeperScrew1",
+        "WSBenchKeeperScrew2",
+        "WSBenchMotorKeeper",
+        "WSBenchPlanetEndCollar",
+        "WSBenchPlanetEndScrew",
+        "WSForkScrew1",
+        "WSForkScrew2",
+        "WSServiceFork",
+        "WSServiceSpindle",
+        "SideRStator",
+        "SideRRotor",
+        "AxialRightBayFrame",
+        "StepdownOpenTray",
+        "SteckOpenTray",
+        "V78XT60MountedDock",
+        "Converter A section 13",
+        "Converter B section 13"
+      ],
+      "all_evaluated_pairs_clear": true,
+      "restored": true,
+      "receipt": "receipts/inboard-H-v5-WS.json"
+    }
+  },
+  "continuous_V5_delta_vs_F_G_H": {
+    "F": {
+      "body_legs": 7,
+      "minimum_separation_mm": 54.839999999999996
+    },
+    "G": {
+      "body_legs": 15,
+      "minimum_separation_mm": 66.64999999999999
+    },
+    "H": {
+      "body_legs": 16,
+      "minimum_separation_mm": 27.54999999999999
+    }
+  }
+}

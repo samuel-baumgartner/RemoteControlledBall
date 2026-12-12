@@ -1,0 +1,344 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service",
+  "stage_entry": {
+    "SideRServiceDrop": "0",
+    "ConverterTrayLift": "0",
+    "PackEscort": "0 mm",
+    "RightShellDogleg": "0 mm",
+    "Shield1ScrewDrop": "0",
+    "PackScrewWithdraw": "0 mm",
+    "SideRKeeperParkY": "0 mm",
+    "Shield2Withdraw": "0 mm",
+    "s2_mount_release": "0 mm",
+    "SeamTwist": "0 deg",
+    "WSClampBackoff": "0 mm",
+    "PackScrewParkX": "0 mm",
+    "SideRServiceIn": "0",
+    "BridgeLower": "0 mm",
+    "ConverterMountService": "0",
+    "s2_mount_park": "0 mm",
+    "FemaleGripRetract": "35 mm",
+    "FemaleAxialUnplug": "0 mm",
+    "SideRKeeperScrewExtraZ": "0 mm",
+    "SideRPinionPark": "0 mm",
+    "ConverterTrayDogleg": "0",
+    "FemaleTilt": "0 deg",
+    "WSAxialDriverPark": "0 mm",
+    "Shield2Stow": "0 mm",
+    "SeamWithdrawal": "0 mm",
+    "Shield1Withdraw": "0 mm",
+    "SideRKeeperDrop": "0",
+    "SteckLift": "0",
+    "SideRServiceY": "0 mm",
+    "RightShellWithdrawal": "0 mm",
+    "WSPull": "0 mm",
+    "BridgeParkX": "0 mm",
+    "SideRKeeperScrewParkY": "0 mm",
+    "MaleGripRetract": "35 mm",
+    "BridgeScrewWithdraw": "0 mm",
+    "BridgeScrewParkX": "0 mm",
+    "SideRKeeperScrewDrop": "0",
+    "SteckScrewDrop": "0"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "left keyed release on stand",
+      "controls": {
+        "SeamTwist": "-22 deg",
+        "SeamWithdrawal": "12.2 mm"
+      },
+      "moving": [
+        "InstalledPiece291"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece291": [
+          -59.26566426065202,
+          1.4899151152417444e-12,
+          -1.1263937063370076e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece291": [
+          -12.199999999999946,
+          -2.004797195946225e-13,
+          -2.326168839094724e-13
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "left intermediate stand",
+      "controls": {
+        "SeamWithdrawal": "75 mm"
+      },
+      "moving": [
+        "InstalledPiece291"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece291": [
+          -122.06566426065207,
+          1.4975893770827632e-12,
+          -1.1926999730307537e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece291": [
+          -62.800000000000054,
+          7.674261841018713e-15,
+          -6.630626669374614e-14
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "left staged pull",
+      "controls": {
+        "SeamWithdrawal": "120.85 mm"
+      },
+      "moving": [
+        "InstalledPiece291"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece291": [
+          -167.9156642606521,
+          1.4333360618519403e-12,
+          -1.219928532012043e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece291": [
+          -45.85000000000004,
+          -6.425331523082284e-14,
+          -2.7228558981289243e-14
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right approach",
+      "controls": {
+        "RightShellWithdrawal": "8 mm"
+      },
+      "moving": [
+        "InstalledPiece292"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece292": [
+          50.49086106785315,
+          2.0455740843762203e-12,
+          1.887204314496138e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece292": [
+          8.000000000000064,
+          7.029336509525738e-14,
+          1.2203743641995e-14
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right dogleg entry",
+      "controls": {
+        "RightShellWithdrawal": "8.8 mm",
+        "RightShellDogleg": ".4 mm"
+      },
+      "moving": [
+        "InstalledPiece292"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece292": [
+          51.29086106785323,
+          -0.37033343063619,
+          0.15117258399651626
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece292": [
+          0.8000000000000753,
+          -0.3703334306382356,
+          0.15117258399462905
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right dogleg crossing",
+      "controls": {
+        "RightShellWithdrawal": "24.8 mm"
+      },
+      "moving": [
+        "InstalledPiece292"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece292": [
+          67.29086106785336,
+          -0.37033343063612,
+          0.1511725839965195
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece292": [
+          16.000000000000128,
+          6.999956170261612e-14,
+          3.247402347028583e-15
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right dogleg exit",
+      "controls": {
+        "RightShellWithdrawal": "27 mm",
+        "RightShellDogleg": "0 mm"
+      },
+      "moving": [
+        "InstalledPiece292"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece292": [
+          69.4908610678531,
+          1.968000559613229e-12,
+          1.9153540844702186e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece292": [
+          2.199999999999747,
+          0.370333430638088,
+          -0.15117258399460415
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right intermediate stand",
+      "controls": {
+        "RightShellWithdrawal": "73 mm"
+      },
+      "moving": [
+        "InstalledPiece292"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece292": [
+          115.49086106785305,
+          1.9168532706590883e-12,
+          1.858196914847291e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece292": [
+          45.99999999999994,
+          -5.114728895414059e-14,
+          -5.715716962292749e-14
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right park",
+      "controls": {
+        "RightShellWithdrawal": "133 mm"
+      },
+      "moving": [
+        "InstalledPiece292"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "InstalledPiece292": [
+          175.49086106785307,
+          1.93703193891271e-12,
+          1.8903496798628043e-12
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece292": [
+          60.00000000000003,
+          2.0178668253621617e-14,
+          3.215276501551319e-14
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "RightShellWithdrawal": "73 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightShellWithdrawal": "27 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightShellWithdrawal": "24.8 mm",
+        "RightShellDogleg": ".4 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightShellWithdrawal": "8.8 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightShellWithdrawal": "8 mm",
+        "RightShellDogleg": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightShellWithdrawal": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SeamWithdrawal": "75 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SeamWithdrawal": "12.2 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SeamTwist": "0 deg",
+        "SeamWithdrawal": "0 mm"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

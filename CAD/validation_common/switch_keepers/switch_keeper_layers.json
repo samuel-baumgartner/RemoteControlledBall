@@ -1,0 +1,86 @@
+{
+  "trimesh": "4.9.0",
+  "shapely": "2.1.2",
+  "parts": [
+    {
+      "file": "CAD/validation_common/switch_keepers/print_checks/GSwitchKeeperA.stl",
+      "sha256": "3208cee9e7ac9d46427cc4e0e4065bfd49478800637f2b33e74b22e8c7a32edd",
+      "layer_height_mm": 0.2,
+      "contact_tolerance_mm": 0.03,
+      "layers": 82,
+      "nonempty_layers": 82,
+      "volume_mm3": 259.9042774028364,
+      "bounds_mm": [
+        [
+          20.0,
+          24.299999237060547,
+          0.0
+        ],
+        [
+          34.0,
+          35.849998474121094,
+          16.400001525878906
+        ]
+      ],
+      "floating_islands": [],
+      "overhangs_beyond_45_degrees": [
+        {
+          "layer": 48,
+          "z_mm": 9.700000000000001,
+          "area_mm2": 0.9519869232212834,
+          "bounds_xy_mm": [
+            24.200000762939453,
+            34.70000076293945,
+            29.799999237060547,
+            34.8699984741211
+          ]
+        }
+      ],
+      "support_free_geometry_candidate": false,
+      "scope": "Sampled STL layers only; excludes adhesion, material, bridging and support-removal access."
+    },
+    {
+      "file": "CAD/validation_common/switch_keepers/print_checks/GSwitchKeeperB.stl",
+      "sha256": "1132c1dfd61166fb92b24a8567c2ef02355630e8f167cffd69b61fcf06ff9bbc",
+      "layer_height_mm": 0.2,
+      "contact_tolerance_mm": 0.03,
+      "layers": 82,
+      "nonempty_layers": 82,
+      "volume_mm3": 259.9042774028364,
+      "bounds_mm": [
+        [
+          -34.0,
+          24.299999237060547,
+          0.0
+        ],
+        [
+          -20.0,
+          35.849998474121094,
+          16.400001525878906
+        ]
+      ],
+      "floating_islands": [],
+      "overhangs_beyond_45_degrees": [
+        {
+          "layer": 48,
+          "z_mm": 9.700000000000001,
+          "area_mm2": 0.9519869232212834,
+          "bounds_xy_mm": [
+            -29.799999237060547,
+            34.70000076293945,
+            -24.200000762939453,
+            34.8699984741211
+          ]
+        }
+      ],
+      "support_free_geometry_candidate": false,
+      "scope": "Sampled STL layers only; excludes adhesion, material, bridging and support-removal access."
+    }
+  ],
+  "complete": true,
+  "checker_sha256": "89df0b33ebe3e8ea4c20ce20f9102448f087709c5cd854e33559b7f575401735",
+  "support_free_required": false,
+  "support_free_geometry_clear": false,
+  "passed": false,
+  "status": "support_review_required"
+}

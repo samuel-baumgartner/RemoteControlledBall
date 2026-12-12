@@ -1,0 +1,496 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "radial_occupation": [
+    {
+      "pair": [
+        "CNCShield1MountScrew",
+        "ConnectedTrialFrame"
+      ],
+      "source_common": "geometry/Installed-02-common.brep",
+      "source_common_sha256": "15529565fe9e54dca05bdf5f940fa4e88df3ac7b0efc58489317efb562f1640e",
+      "complete_shaft_interval_mm": [
+        -61.38,
+        -53.36
+      ],
+      "core_radius_mm": 0.13699999999999976,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "ConnectedTrialFrame",
+        "HandLAnchorScrew"
+      ],
+      "source_common": "geometry/Installed-04-common.brep",
+      "source_common_sha256": "b21f78f10bf34d92690c07532ad93e472e61a1e193e6e4c8d136e62e820f053c",
+      "complete_shaft_interval_mm": [
+        -1.12,
+        8.01
+      ],
+      "core_radius_mm": 0.15000000000000002,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "ConnectedTrialFrame",
+        "HandLAnchorScrew001"
+      ],
+      "source_common": "geometry/Installed-05-common.brep",
+      "source_common_sha256": "abc8e5651d7eae7c52c3084a6b7d93a800dd3d1fb539e1ba1aab19b607fcff7f",
+      "complete_shaft_interval_mm": [
+        -1.12,
+        8.01
+      ],
+      "core_radius_mm": 0.15000000000000002,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "ConnectedTrialFrame",
+        "PitchLAnchorScrew001"
+      ],
+      "source_common": "geometry/Installed-06-common.brep",
+      "source_common_sha256": "427b5feee85f76fe60c51b359747bb07076fbef13c03068ca7b29f823c40fa71",
+      "complete_shaft_interval_mm": [
+        12.02,
+        21.15
+      ],
+      "core_radius_mm": 0.15000000000000002,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "InstalledPiece327",
+        "WSBenchKeeperScrew1"
+      ],
+      "source_common": "geometry/Installed-10-common.brep",
+      "source_common_sha256": "499bfebae0610351186fac3d353c3c2edb44dd19f36ccf046ca72d9b345266cb",
+      "complete_shaft_interval_mm": [
+        -57.45,
+        -46.3
+      ],
+      "core_radius_mm": 0.07999999999999867,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "InstalledPiece327",
+        "WSBenchKeeperScrew2"
+      ],
+      "source_common": "geometry/Installed-11-common.brep",
+      "source_common_sha256": "f0059c4e792a1e5caf13a3fbd524f9a4dd439e4590e26af4544c5c5e25b8cd1c",
+      "complete_shaft_interval_mm": [
+        -57.45,
+        -46.3
+      ],
+      "core_radius_mm": 0.07999999999999936,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "MainBenchBearingCapScrew1",
+        "MainDrawer"
+      ],
+      "source_common": "geometry/Installed-12-common.brep",
+      "source_common_sha256": "ff24bff226c436079afdc66e4ddf1b534961fd9efadc9e4006a79e905a69bb08",
+      "complete_shaft_interval_mm": [
+        33.057704831436,
+        41.437704831436
+      ],
+      "core_radius_mm": 0.10000000000000037,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    },
+    {
+      "pair": [
+        "MainBenchBearingCapScrew2",
+        "MainDrawer"
+      ],
+      "source_common": "geometry/Installed-13-common.brep",
+      "source_common_sha256": "513b8999ab8abd3dd466d685b732cbd9cfca1bb13d1cf18b39f47a0ea58f3889",
+      "complete_shaft_interval_mm": [
+        33.057704831436,
+        41.437704831436
+      ],
+      "core_radius_mm": 0.09999999999999964,
+      "exact_core_common_mm3": 0,
+      "status": "radial-envelope-only at this probe radius; thread interface remains unqualified"
+    }
+  ],
+  "pilot_trials": [
+    {
+      "screw": "BatteryMountScrew",
+      "disposition": "scratch only",
+      "geometry_classification": "approach-side interrupted minor pilot; modeled screw tip itself is in the existing pilot",
+      "pilot_radius_mm": 1.18,
+      "existing_pilot_cylindrical_face": {
+        "radius_mm": 1.18,
+        "bounds_mm": [
+          [
+            -35.08,
+            16.240000000000002,
+            -52.5
+          ],
+          [
+            -32.72,
+            18.6,
+            -48.65
+          ]
+        ],
+        "area_mm2": 28.05753257241989
+      },
+      "tip_axial_gap_to_next_center_material_mm": 0.46000000000000085,
+      "existing_centerline_floor_z_mm": [
+        -48.65,
+        -47.35000000000001
+      ],
+      "existing_centerline_floor_thickness_mm": 1.29999999999999,
+      "axis_search_end_z_mm": -46.61,
+      "shortening_limits": {
+        "maximum_tip_to_avoid_first_axis_obstruction_z_mm": -52.8584866623264,
+        "original_pilot_start_z_mm": -52.5,
+        "engagement_in_existing_pilot_if_shortened_to_avoid_center_mm": 0.0
+      },
+      "scratch_extension_z_mm": [
+        -54.314,
+        -52.476
+      ],
+      "scratch_true_removed_mm3": 0.6514756241514524,
+      "scratch_added_mm3": 0,
+      "pilot_core_radius_mm": 1.156,
+      "baseline_pilot_core_common_mm3": 0.6286696393356135,
+      "scratch_pilot_core_common_mm3": 0,
+      "scratch_center_axis_occupancy_z_mm": [],
+      "scratch_shaft_envelope_common_mm3": 6.136844505871039,
+      "retained_engagement_interval_z_mm": [
+        -52.45,
+        -49.134
+      ],
+      "retained_radial_wall_probes": [
+        {
+          "radial_thickness_mm": 0.1,
+          "ideal_annulus_mm3": 2.56271022486872,
+          "frame_retained_mm3": 2.536678620828928,
+          "complete": false
+        },
+        {
+          "radial_thickness_mm": 0.25,
+          "ideal_annulus_mm3": 6.7974326086457015,
+          "frame_retained_mm3": 6.726082572015624,
+          "complete": false
+        },
+        {
+          "radial_thickness_mm": 0.5,
+          "ideal_annulus_mm3": 14.89705537220439,
+          "frame_retained_mm3": 14.733179924045821,
+          "complete": false
+        },
+        {
+          "radial_thickness_mm": 1.0,
+          "ideal_annulus_mm3": 35.00287136406061,
+          "frame_retained_mm3": 32.495360331775906,
+          "complete": false
+        }
+      ],
+      "nominal_underhead_support": [
+        {
+          "peer": "ConnectedTrialFrame",
+          "underhead_minimum_distance_mm": 1.339999999999975,
+          "nearest_from_and_to_mm": [
+            [
+              [
+                -32.22,
+                18.13,
+                -54.28999999999998
+              ],
+              [
+                -32.22,
+                18.13,
+                -52.95
+              ]
+            ],
+            [
+              [
+                -32.693393187488155,
+                18.130000000000006,
+                -54.29
+              ],
+              [
+                -32.693393187488155,
+                18.130000000000006,
+                -52.94999999999999
+              ]
+            ]
+          ],
+          "nominal_seat_area_mm2": 0.0,
+          "head_envelope_common_mm3": 0
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "underhead_minimum_distance_mm": 0.0,
+          "nearest_from_and_to_mm": [
+            [
+              [
+                -36.1,
+                16.707185887053416,
+                -54.28999999999998
+              ],
+              [
+                -36.1,
+                16.707185887053416,
+                -54.29
+              ]
+            ],
+            [
+              [
+                -31.700000000000003,
+                16.707185887053384,
+                -54.28999999999998
+              ],
+              [
+                -31.700000000000003,
+                16.707185887053384,
+                -54.29
+              ]
+            ],
+            [
+              [
+                -32.64048298253671,
+                18.30612464288067,
+                -54.28999999999998
+              ],
+              [
+                -32.64048298253671,
+                18.30612464288067,
+                -54.290000000000006
+              ]
+            ]
+          ],
+          "nominal_seat_area_mm2": 8.300329431445812,
+          "head_envelope_common_mm3": 0
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "underhead_minimum_distance_mm": 20.037429974924425,
+          "nearest_from_and_to_mm": [
+            [
+              [
+                -31.549999999999997,
+                17.419999999999998,
+                -54.29
+              ],
+              [
+                -26.2,
+                17.419999999999998,
+                -73.6
+              ]
+            ]
+          ],
+          "nominal_seat_area_mm2": 0.0,
+          "head_envelope_common_mm3": 0
+        }
+      ],
+      "bad_depth_control": {
+        "entry_z_mm": -52.6792433311632,
+        "pilot_core_common_mm3": 0.31231061425910966,
+        "geometry": "BatteryMountScrew-bad-depth-common.brep"
+      },
+      "scratch_removed_geometry": "BatteryMountScrew-scratch-pilot-removed.brep",
+      "hardware_gate": "Measure actual screw minor/major diameters, plain shank/runout, tap lead and drill-point overtravel, supported head seating, usable thread depth and minimum radial wall/pull-out under assembly load."
+    },
+    {
+      "screw": "CNCShield2MountScrew",
+      "disposition": "scratch only",
+      "geometry_classification": "approach-side interrupted minor pilot; modeled screw tip itself is in the existing pilot",
+      "pilot_radius_mm": 1.18,
+      "existing_pilot_cylindrical_face": {
+        "radius_mm": 1.18,
+        "bounds_mm": [
+          [
+            -24.5800001,
+            36.4499999,
+            -73.7500001
+          ],
+          [
+            -22.219999899999998,
+            38.8100001,
+            -70.09999989844893
+          ]
+        ],
+        "area_mm2": 25.68264409480975
+      },
+      "tip_axial_gap_to_next_center_material_mm": null,
+      "existing_centerline_floor_z_mm": null,
+      "existing_centerline_floor_thickness_mm": null,
+      "axis_search_end_z_mm": -68.1,
+      "shortening_limits": {
+        "maximum_tip_to_avoid_first_axis_obstruction_z_mm": -75.7,
+        "original_pilot_start_z_mm": -73.75,
+        "engagement_in_existing_pilot_if_shortened_to_avoid_center_mm": 0.0
+      },
+      "scratch_extension_z_mm": [
+        -75.804,
+        -73.726
+      ],
+      "scratch_true_removed_mm3": 4.125831727494626,
+      "scratch_added_mm3": 0,
+      "pilot_core_radius_mm": 1.156,
+      "baseline_pilot_core_common_mm3": 3.9652125446343813,
+      "scratch_pilot_core_common_mm3": 0,
+      "scratch_center_axis_occupancy_z_mm": [],
+      "scratch_shaft_envelope_common_mm3": 7.037861748409924,
+      "retained_engagement_interval_z_mm": [
+        -73.7,
+        -70.624
+      ],
+      "retained_radial_wall_probes": [
+        {
+          "radial_thickness_mm": 0.1,
+          "ideal_annulus_mm3": 2.3772305946007926,
+          "frame_retained_mm3": 2.3192682101420594,
+          "complete": false
+        },
+        {
+          "radial_thickness_mm": 0.25,
+          "ideal_annulus_mm3": 6.305459199093548,
+          "frame_retained_mm3": 6.151717508608495,
+          "complete": false
+        },
+        {
+          "radial_thickness_mm": 0.5,
+          "ideal_annulus_mm3": 13.818860773492391,
+          "frame_retained_mm3": 13.481924961394867,
+          "complete": false
+        },
+        {
+          "radial_thickness_mm": 1.0,
+          "ideal_annulus_mm3": 32.46949104820588,
+          "frame_retained_mm3": 31.374646008429686,
+          "complete": false
+        }
+      ],
+      "nominal_underhead_support": [
+        {
+          "peer": "ConnectedTrialFrame",
+          "underhead_minimum_distance_mm": 0.07999999999999563,
+          "nearest_from_and_to_mm": [
+            [
+              [
+                -23.17155947053484,
+                36.24876326268895,
+                -75.78
+              ],
+              [
+                -23.17155947053484,
+                36.24876326268895,
+                -75.7
+              ]
+            ],
+            [
+              [
+                -23.125871118049062,
+                35.97251595607197,
+                -75.78
+              ],
+              [
+                -23.125871118049062,
+                35.97251595607197,
+                -75.69999999951541
+              ]
+            ],
+            [
+              [
+                -23.128613745510226,
+                35.98909729345713,
+                -75.78
+              ],
+              [
+                -23.128613745897635,
+                35.989097293488676,
+                -75.7
+              ]
+            ]
+          ],
+          "nominal_seat_area_mm2": 0.0,
+          "head_envelope_common_mm3": 0
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "underhead_minimum_distance_mm": 16.646437549591294,
+          "nearest_from_and_to_mm": [
+            [
+              [
+                -24.391663456279666,
+                35.4994827882696,
+                -75.78
+              ],
+              [
+                -31.35,
+                20.55,
+                -73.5
+              ]
+            ]
+          ],
+          "nominal_seat_area_mm2": 0.0,
+          "head_envelope_common_mm3": 0
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "underhead_minimum_distance_mm": 0.04999999999999716,
+          "nearest_from_and_to_mm": [
+            [
+              [
+                -21.049999999999997,
+                37.63,
+                -75.78
+              ],
+              [
+                -21.049999999999997,
+                37.63,
+                -75.73
+              ]
+            ],
+            [
+              [
+                -23.58303005217,
+                39.3,
+                -75.78
+              ],
+              [
+                -23.58303005217,
+                39.3,
+                -75.73
+              ]
+            ],
+            [
+              [
+                -23.21696994782,
+                39.3,
+                -75.78
+              ],
+              [
+                -23.21696994782,
+                39.3,
+                -75.73
+              ]
+            ]
+          ],
+          "nominal_seat_area_mm2": 0.0,
+          "head_envelope_common_mm3": 0
+        }
+      ],
+      "bad_depth_control": {
+        "entry_z_mm": -74.725,
+        "pilot_core_common_mm3": 1.9185798065870117,
+        "geometry": "CNCShield2MountScrew-bad-depth-common.brep"
+      },
+      "scratch_removed_geometry": "CNCShield2MountScrew-scratch-pilot-removed.brep",
+      "hardware_gate": "Measure actual screw minor/major diameters, plain shank/runout, tap lead and drill-point overtravel, supported head seating, usable thread depth and minimum radial wall/pull-out under assembly load."
+    }
+  ]
+}

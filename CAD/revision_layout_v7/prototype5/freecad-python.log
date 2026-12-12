@@ -1,0 +1,20 @@
+Executing _v7_layout.py
+LAYOUT_REBUILD_START
+LAYOUT_REBUILD_DONE
+Collision batch: 903 pairs, 759 bounding-box rejects, 3 worker processes
+Collision progress: 784/903 complete (5.3s)
+Collision progress: 789/903 complete (10.3s)
+Collision progress: 793/903 complete (15.3s)
+Collision progress: 809/903 complete (20.3s)
+Collision progress: 818/903 complete (25.4s)
+Collision progress: 879/903 complete (30.4s)
+Collision batch finished: 903 pairs in 34.42s
+LAYOUT_HITS [{'a': 'GArmPlateR', 'b': 'PendulumFrame', 'volume': 3.3060425783746514}]
+Traceback (most recent call last):
+  File "/home/ubuntu/remote-work-results/RemoteControlledBall-3f03a665/20261102T232227-33099515d92d/run_script.FCMacro", line 10, in <module>
+    exec(compile(open('/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py').read(), '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py', 'exec'), {'__name__': '__main__', '__file__': '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py'})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py", line 93, in <module>
+    (kit/'manifest.json').write_text(json.dumps(manifest,indent=2));report.update(stage='exported',print_manifest=manifest);save_report();print('Private simplifiedV7 candidate exported; audits pending',flush=True)
+                                                                                                                            ^^^^^^^^^^^
+NameError: name 'save_report' is not defined

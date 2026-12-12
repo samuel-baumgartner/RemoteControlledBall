@@ -1,0 +1,32 @@
+{
+  "original_probe_job": "20261031T224157-51010bd16d06",
+  "probe_report": "probes/20261031T224157-51010bd16d06/v7_screwfree_coin_probe.json",
+  "old": {
+    "count": 66,
+    "unit_mass_g": 3.0,
+    "mass_g": 198.0,
+    "volume_weighted_com_mm": [
+      0.0,
+      42.606818181818184,
+      -2.909090909090907
+    ],
+    "first_moment_coin_mm": -192.0,
+    "coin_torque_coefficient_Nm": 0.0056486304
+  },
+  "new": {
+    "count": 32,
+    "unit_mass_g": 3.0,
+    "mass_g": 96.0,
+    "volume_weighted_com_mm": [
+      0.0,
+      46.1,
+      -33.0
+    ],
+    "first_moment_coin_mm": -1056.0,
+    "coin_torque_coefficient_Nm": 0.0310674672
+  },
+  "ratio": 5.5,
+  "axis": "main WS rotation Y axis through origin; positive/negative sign depends swing convention",
+  "torque": "m*g*abs(zCOM)*sin(swing), zero at neutral; coin-only, excludes other ball parts",
+  "layout_unchanged_from_probe": "Final fullmodel retains identical32coin geometry/layout; final operating batch checks their actual world motion/contacts."
+}

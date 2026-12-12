@@ -1,0 +1,101 @@
+packet-lift MainHubBush +Z65 continuous radial bands clear {}
+packet-lift MainThrustRing +Z65 continuous radial bands clear {}
+packet-lift MainThrustRing001 +Z65 continuous radial bands clear {}
+packet-lift MainFrontCirclip +Z65 continuous radial bands clear {}
+packet-lift MainPinion +Z65 continuous radial bands clear {}
+front MainBenchBearingCap (0, 0, 0) clear {}
+front MainBenchBearingCap (0, 0, -0.005) open {}
+front MainBenchBearingCapScrew1 (0, 0, -0.005) overlap {'MainBenchBearingCap': 0.025948591334718486}
+front MainBenchBearingCapScrew1 top driver clear {}
+front MainBenchBearingCapScrew1 continuous head clear {}
+front MainBenchBearingCapScrew1 smooth shank, threaded receiver excluded clear {}
+front MainBenchBearingCapScrew2 (0, 0, -0.005) overlap {'MainBenchBearingCap': 0.02601238717351118}
+front MainBenchBearingCapScrew2 top driver clear {}
+front MainBenchBearingCapScrew2 continuous head clear {}
+front MainBenchBearingCapScrew2 smooth shank, threaded receiver excluded clear {}
+front Upper bearing cap +Z65 open {}
+front MainPinion +Z65 as supported pinion packet open {}
+front MainHubBush +Z65 as supported pinion packet open {}
+front MainThrustRing +Z65 as supported pinion packet open {}
+front MainThrustRing001 +Z65 as supported pinion packet open {}
+front MainFrontCirclip +Z65 as supported pinion packet open {}
+shoulder Right Pitch shaft +X170 open {}
+shoulder Right Hand shaft +X165 open {}
+shoulder InstalledPiece001 captive packet +X10.20 open {}
+shoulder InstalledPiece001 captive packet -Z120 clear {}
+shoulder InstalledPiece001 captive packet +Y140 clear {}
+shoulder InstalledPiece067 captive packet +X10.20 clear {}
+shoulder InstalledPiece067 captive packet -Z120 clear {}
+shoulder InstalledPiece067 captive packet +Y140 clear {}
+shoulder ShoulderRCouplingScrew captive packet +X10.20 clear {}
+shoulder ShoulderRCouplingScrew captive packet -Z120 clear {}
+shoulder ShoulderRCouplingScrew captive packet +Y140 clear {}
+shoulder InstalledPiece224 (-0.5, 0, 0) overlap {'AxialRightBayFrame': 543.6006901211417}
+shoulder InstalledPiece224 (0.36, 0, 0) overlap {'InstalledPiece226': 31.731711492748957}
+shoulder InstalledPiece220 (0.05, 0, 0) overlap {'InstalledPiece224': 0.2756275522207609}
+shoulder SideR pinion -X8.20 park open {}
+shoulder CapRServiceScrewUpper out +X12 open {}
+shoulder CapRServiceScrewUpper lower -Z120 clear {}
+shoulder CapRServiceScrewLower out +X12 open {}
+shoulder CapRServiceScrewLower lower -Z120 clear {}
+shoulder CapR +X24 on rails open {}
+shoulder CapR -Z120 clear {}
+shoulder CapR -Y140 clear {}
+Traceback (most recent call last):
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 71, in residual
+    r=sc.execute("solid.combine",target="ContainmentRemainder",tools=tools,operation="cut",
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 78, in execute
+    return self.tool("execute", command=command, params=parameters, verbose=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 70, in tool
+    result = self.call("tools/call", {"name": tool_name, "arguments": parameters})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 67, in call
+    raise RuntimeError(f"SolidCraft exited during {method} ({self.proc.poll()})")
+RuntimeError: SolidCraft exited during tools/call (-9)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 242, in transit
+    residue=residual(self.sc,part,initial)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 80, in residual
+    restore(sc,ck)
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 62, in restore
+    sc.execute("edit.restore_checkpoint",checkpoint=ck)
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 78, in execute
+    return self.tool("execute", command=command, params=parameters, verbose=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 70, in tool
+    result = self.call("tools/call", {"name": tool_name, "arguments": parameters})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 59, in call
+    self.send({"jsonrpc": "2.0", "id": self.index, "method": method, "params": params})
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 55, in send
+    self.proc.stdin.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 455, in <module>
+    shoulder(data)
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 441, in shoulder
+    p.transit("Right shoulder gear +X14",GEAR,(14,0,0),without(current,GEAR),
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 262, in transit
+    restore(self.sc,ck)
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/proof.py", line 62, in restore
+    sc.execute("edit.restore_checkpoint",checkpoint=ck)
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 78, in execute
+    return self.tool("execute", command=command, params=parameters, verbose=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 70, in tool
+    result = self.call("tools/call", {"name": tool_name, "arguments": parameters})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 59, in call
+    self.send({"jsonrpc": "2.0", "id": self.index, "method": method, "params": params})
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 55, in send
+    self.proc.stdin.flush()
+BrokenPipeError: [Errno 32] Broken pipe

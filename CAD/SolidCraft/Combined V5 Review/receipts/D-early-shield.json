@@ -1,0 +1,304 @@
+{
+  "native_model_sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1",
+  "members": [
+    "CNCShield1OpenTray",
+    "CNCShield1Stock",
+    "BatteryStock",
+    "InstalledV79V78BatterySaddle",
+    "V78XT60Female",
+    "FemaleEastJaw",
+    "FemaleWestJaw",
+    "FemaleGuideBearing",
+    "FemaleOpposedThreadSpindle",
+    "SideRStator"
+  ],
+  "assumed_prerequisite_controls": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm",
+    "Shield2Withdraw": "42 mm",
+    "BridgeScrewWithdraw": "8 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Stow": "90 mm",
+    "MaleGripRetract": "35 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "FemaleTilt": "-20 deg",
+    "Shield1ScrewDrop": "1"
+  },
+  "evaluated_poses": [
+    {
+      "stage": "D Shield 1 0 mm",
+      "control_changes": {
+        "Shield1Withdraw": "0 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          -1.652626700592123e-14,
+          -41.26069305351882,
+          -59.604238851085604
+        ],
+        "CNCShield1Stock": [
+          4.689256368724343e-16,
+          -53.6456581116399,
+          -53.645658111639875
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 47.681059,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 2.8 mm",
+      "control_changes": {
+        "Shield1Withdraw": "2.8 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          3.2823685537985404e-15,
+          -44.060693053518804,
+          -62.404238851085594
+        ],
+        "CNCShield1Stock": [
+          4.719450572052271e-16,
+          -56.445658111639865,
+          -56.44565811163989
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 49.244739,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 14 mm",
+      "control_changes": {
+        "Shield1Withdraw": "14 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          -1.0671531780781063e-14,
+          -55.260693053518764,
+          -73.60423885108563
+        ],
+        "CNCShield1Stock": [
+          4.719450572052265e-16,
+          -67.64565811163989,
+          -67.64565811163988
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 242.88748299999997,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 28 mm",
+      "control_changes": {
+        "Shield1Withdraw": "28 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          4.773516080405026e-15,
+          -69.26069305351866,
+          -87.60423885108571
+        ],
+        "CNCShield1Stock": [
+          4.56544445372393e-16,
+          -81.64565811163989,
+          -81.64565811163988
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 43.044872999999995,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 16,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 56 mm",
+      "control_changes": {
+        "Shield1Withdraw": "56 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          -2.039232169421638e-14,
+          -97.26069305351862,
+          -115.60423885108571
+        ],
+        "CNCShield1Stock": [
+          4.488448460688627e-16,
+          -109.64565811163989,
+          -109.64565811163988
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 63.48400899999999,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 16,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 28 mm",
+      "control_changes": {
+        "Shield1Withdraw": "28 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          4.773516080405026e-15,
+          -69.26069305351866,
+          -87.60423885108571
+        ],
+        "CNCShield1Stock": [
+          4.56544445372393e-16,
+          -81.64565811163989,
+          -81.64565811163988
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.8583239999999999,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 16,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 14 mm",
+      "control_changes": {
+        "Shield1Withdraw": "14 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          -1.0671531780781063e-14,
+          -55.260693053518764,
+          -73.60423885108563
+        ],
+        "CNCShield1Stock": [
+          4.719450572052265e-16,
+          -67.64565811163989,
+          -67.64565811163988
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.74508,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 14,
+        "pairs_reused": 2,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 2.8 mm",
+      "control_changes": {
+        "Shield1Withdraw": "2.8 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          3.2823685537985404e-15,
+          -44.060693053518804,
+          -62.404238851085594
+        ],
+        "CNCShield1Stock": [
+          4.719450572052271e-16,
+          -56.445658111639865,
+          -56.44565811163989
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.7308340000000002,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 14,
+        "pairs_reused": 2,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D Shield 1 0 mm",
+      "control_changes": {
+        "Shield1Withdraw": "0 mm"
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          -1.652626700592123e-14,
+          -41.26069305351882,
+          -59.604238851085604
+        ],
+        "CNCShield1Stock": [
+          4.689256368724343e-16,
+          -53.6456581116399,
+          -53.645658111639875
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.824389,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 14,
+        "pairs_reused": 2,
+        "truncated": false,
+        "unchecked": []
+      }
+    }
+  ],
+  "fully_restored_neutral_pose": true
+}

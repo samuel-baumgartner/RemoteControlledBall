@@ -1,0 +1,62 @@
+{
+  "status": "INCOMPLETE_NOT_READY",
+  "run": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/support-removal-20261105T223053Z",
+  "goal_completed": false,
+  "no_trapped_cavity_proven": true,
+  "battery": {
+    "whole_routes": 11,
+    "whole_tool_approaches": 11,
+    "terminal_fragments": 32,
+    "terminal_transport_and_pick_contacts_pass": 32,
+    "cut_plane_access_fully_certified": false
+  },
+  "caps": "accepted inherited151/150 terminal fragments;not rerun",
+  "frame": {
+    "baseline_fragment_transport_and_pick_candidates": 6015,
+    "additional_exact_slab_candidates": 1367,
+    "remaining_after_bounded_search": 1694,
+    "fracture_planes_not_certified": true,
+    "closing_radius0_alone": "11components/4unresolved;rejected as solution",
+    "segmented_radius0": {
+      "components": 660,
+      "largest_nodes": 75331,
+      "largest_z": [
+        0,
+        131.2
+      ],
+      "thin_wall_actual_gap_mm": 0.744,
+      "checked_pick_diameter_mm": 1.3
+    },
+    "minimal_compensation_candidate": "2.2mm blockers/radius0 on5mm grid;measured1.544mm finite thin-wall gap;not selected as a finished package"
+  },
+  "fixed_sun": {
+    "original_1p3_pick_remaining": 188,
+    "diagonal_hemisphere_remaining": 186,
+    "needle_0p3mm_2mm_fragments_remaining": 508,
+    "flipped_fragment_candidates": 124,
+    "flipped_remaining": 124,
+    "flipped_selected": false
+  },
+  "configuration": {
+    "exact_historical_reproduction": false,
+    "missing_support_keys": [],
+    "effective_ini_sha256": "61ca5cfe767c869afd20dd504a00029b0d8b9e0dbd33cd18781ad60fb71d60ca",
+    "historical_profile_sha256": "c780435b3f854d1a8e8f05ae95565cef3125e91336559e18fb334d3e0db9ec6f",
+    "compatibility_review": "config/compatibility-review.json"
+  },
+  "frozen": {
+    "frame_stl_sha256": "e700ebbabd040ad111a676bc2b22a1cfbe0f48d9122b765434c2d5e2fa27de31",
+    "native_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123"
+  },
+  "accepted_raw_zip": {
+    "file": "accepted-raw-transfer-lzma.zip",
+    "bytes": 42930,
+    "sha256": "c89f8b0ce8c114bc62ab5150e6063d4a3afab76f19033113809c5fa9b0e71ae5"
+  },
+  "guide": "guide.txt",
+  "limitations": [
+    "This is a bounded incomplete investigation,not a finished print package.",
+    "Transport/pick contact does not certify every proposed fracture plane.",
+    "Slab/mesh evidence does not prove native BREP clearance at arbitrary tiny margins."
+  ]
+}

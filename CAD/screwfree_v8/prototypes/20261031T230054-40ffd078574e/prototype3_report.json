@@ -1,0 +1,342 @@
+{
+  "parts": {
+    "extension": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1255.2131072650611,
+      "bounds": "BoundBox (77.1, -5, -5, 113.2, 5, 5)"
+    },
+    "arm_clip": {
+      "valid": true,
+      "solids": 1,
+      "volume": 47.5401045886299,
+      "bounds": "BoundBox (110.2, -4.49991, -1.2, 111.7, 4.49991, 4.5)"
+    },
+    "released_arm_clip": {
+      "valid": true,
+      "solids": 1,
+      "volume": 47.55830220531319,
+      "bounds": "BoundBox (110.2, -4.68032, -1.2, 111.7, 4.68032, 4.5)"
+    },
+    "sun": {
+      "valid": true,
+      "solids": 1,
+      "volume": 11998.566902481132,
+      "bounds": "BoundBox (-26.4192, 64.5, -26.4459, 26.45, 72.5, 26.4459)"
+    },
+    "stub": {
+      "valid": true,
+      "solids": 1,
+      "volume": 3006.3248931657213,
+      "bounds": "BoundBox (-3.18198, 18.1, -4.5, 4.5, 76.4, 4.5)"
+    },
+    "sun_clip": {
+      "valid": true,
+      "solids": 1,
+      "volume": 63.38680611817314,
+      "bounds": "BoundBox (-4.49991, 72.8, -1.2, 4.49991, 74.8, 4.5)"
+    },
+    "released_sun_clip": {
+      "valid": true,
+      "solids": 1,
+      "volume": 63.411069607084244,
+      "bounds": "BoundBox (-4.68032, 72.8, -1.2, 4.68032, 74.8, 4.5)"
+    }
+  },
+  "fits": {
+    "extension/arm_clip": {
+      "volume": 0.0,
+      "distance": 0.10000000000000853
+    },
+    "sun/stub": {
+      "volume": 0.0,
+      "distance": 4.547473508864641e-13
+    },
+    "sun/sun_clip": {
+      "volume": 0.0,
+      "distance": 0.2999999999994287
+    },
+    "stub/sun_clip": {
+      "volume": 0.0,
+      "distance": 0.09999999999942588
+    }
+  },
+  "paths": [
+    {
+      "type": "arm_bearing_axial",
+      "d": 0,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arm_bearing_axial",
+      "d": 2,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arm_bearing_axial",
+      "d": 5,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arm_bearing_axial",
+      "d": 10,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arm_bearing_axial",
+      "d": 20,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arm_bearing_axial",
+      "d": 35,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0,
+      "d": 0,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0,
+      "d": 1,
+      "overlaps": [
+        0.08916141201427674
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0,
+      "d": 2,
+      "overlaps": [
+        0.00019276947081934718
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0,
+      "d": 4,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0,
+      "d": 8,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0.3,
+      "d": 0,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0.3,
+      "d": 1,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0.3,
+      "d": 2,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0.3,
+      "d": 4,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "arm_clip_radial",
+      "release": 0.3,
+      "d": 8,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0,
+      "d": 0,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0,
+      "d": 1,
+      "overlaps": [
+        0.11888188268570304
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0,
+      "d": 2,
+      "overlaps": [
+        0.0002570259610924716
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0,
+      "d": 4,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0,
+      "d": 8,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0.3,
+      "d": 0,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0.3,
+      "d": 1,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0.3,
+      "d": 2,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0.3,
+      "d": 4,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_clip_radial",
+      "release": 0.3,
+      "d": 8,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_axial",
+      "d": 0,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_axial",
+      "d": 1,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_axial",
+      "d": 2,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_axial",
+      "d": 4,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_axial",
+      "d": 8,
+      "overlaps": [
+        0.0
+      ]
+    },
+    {
+      "type": "sun_axial",
+      "d": 16,
+      "overlaps": [
+        0.0
+      ]
+    }
+  ],
+  "print_checks": [
+    {
+      "part": "extension",
+      "file": "print_checks/extension.stl",
+      "orientation": "axial base face on bed",
+      "supportnotes": "None; open through bore or anchored45degree ramp."
+    },
+    {
+      "part": "arm_clip",
+      "file": "print_checks/arm_clip.stl",
+      "orientation": "axial base face on bed",
+      "supportnotes": "None; open through bore or anchored45degree ramp."
+    },
+    {
+      "part": "sun",
+      "file": "print_checks/sun.stl",
+      "orientation": "axial base face on bed",
+      "supportnotes": "None; open through bore or anchored45degree ramp."
+    },
+    {
+      "part": "sun_clip",
+      "file": "print_checks/sun_clip.stl",
+      "orientation": "axial base face on bed",
+      "supportnotes": "None; open through bore or anchored45degree ramp."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "source": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/slicer-validation-20261105T214840Z/input/meshes/GArmPlateR.stl",
+  "source_sha256": "44d2cc2f737906056d27a933c9250c3b48da11935bf6336bdf40abb88e9db021",
+  "derivative": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/support-removal-20261105T223053Z/input/meshes/GArmPlateRFlipped.stl",
+  "sha256": "17e4883165f0539f207b3be7be211d4dbfad22e218b19a65d958d54b27e931d3",
+  "transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      52.89183044433594
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      14.699996948242188
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "before": {
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        52.869232177734375,
+        52.89183044433594,
+        14.699996948242188
+      ]
+    ],
+    "volume": 12072.680308956953,
+    "watertight": true,
+    "faces": 17342
+  },
+  "after": {
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        52.869232177734375,
+        52.89183044433594,
+        14.699996948242188
+      ]
+    ],
+    "volume": 12072.680308956953,
+    "watertight": true,
+    "faces": 17342
+  },
+  "print_implications": "180deg X reverses Z normal but preserves layer-plane orientation and nominal anisotropy axes. Opposite face becomes bed. Bed contact/stability and actual generated unsupported bridges must be assessed in this slice."
+}

@@ -1,0 +1,309 @@
+{
+  "ready": true,
+  "candidate_sha256": "ba322da52692a4dcab246ec55f22e1a193b80683b0cf1bba796fcbe41f52d92b",
+  "generator_sha256": "1c1b9e0f17a3ff5db00f8c78fa86d7b3b1086d75b61348221b0a6fc4dd6cd371",
+  "printed_stl_count": 29,
+  "reused_existing": [
+    "ShellRightJ",
+    "ShellLeftJ"
+  ],
+  "manifest": [
+    {
+      "name": "PendulumFrame",
+      "file": "PendulumFrame.stl",
+      "orientation": "x-up",
+      "support_notes": "Slicer supports required for transverse roofs/beam. Full open motor hatches, fork mouths and external peg platform expose support material before assembly.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.07835280025020097,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "BatteryCase",
+      "file": "BatteryCase.stl",
+      "orientation": "back face down,+Y up",
+      "support_notes": "Coin floor and front bridge supports removed through19.75mm full cup mouths and10.4mm open fork mouth before motor/coins.",
+      "bed_z": 0.0,
+      "brep_bed_z": 3.552713678800501e-15,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "WSGearPrint",
+      "file": "WSGearPrint.stl",
+      "orientation": "gear or cover disk down,+Y up",
+      "support_notes": "Accessible exterior snap ridge may need calibrated bridging.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.00016800050953236223,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "MainGear",
+      "file": "MainGear.stl",
+      "orientation": "outer gear face down,-X up",
+      "support_notes": "Waist collar ramps grow from existing core; through D bore stays open.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.00035833708855648183,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GSideExtR",
+      "file": "GSideExtR.stl",
+      "orientation": "outer/tail face down,-X up",
+      "support_notes": "Cap and extension external shoulders need exposed supports; blind extension socket opens upward. Pinion45degree return collar grows from core.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GSideExtL",
+      "file": "GSideExtL.stl",
+      "orientation": "outer/tail face down,-X up",
+      "support_notes": "Cap and extension external shoulders need exposed supports; blind extension socket opens upward. Pinion45degree return collar grows from core.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "CapR",
+      "file": "CapR.stl",
+      "orientation": "outer/tail face down,-X up",
+      "support_notes": "Cap and extension external shoulders need exposed supports; blind extension socket opens upward. Pinion45degree return collar grows from core.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "CapL",
+      "file": "CapL.stl",
+      "orientation": "outer/tail face down,-X up",
+      "support_notes": "Cap and extension external shoulders need exposed supports; blind extension socket opens upward. Pinion45degree return collar grows from core.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmGearR",
+      "file": "GArmGearR.stl",
+      "orientation": "inboard flat face down,+X up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 1.4210854715202e-14,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmGearL",
+      "file": "GArmGearL.stl",
+      "orientation": "inboard flat face down,+X up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmPinionR",
+      "file": "GArmPinionR.stl",
+      "orientation": "outer/tail face down,-X up",
+      "support_notes": "Cap and extension external shoulders need exposed supports; blind extension socket opens upward. Pinion45degree return collar grows from core.",
+      "bed_z": 0.0,
+      "brep_bed_z": -8.881784197001252e-16,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmPinionL",
+      "file": "GArmPinionL.stl",
+      "orientation": "outer/tail face down,-X up",
+      "support_notes": "Cap and extension external shoulders need exposed supports; blind extension socket opens upward. Pinion45degree return collar grows from core.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmLidR",
+      "file": "GArmLidR.stl",
+      "orientation": "outer flange down,-Z up",
+      "support_notes": "Fork roof supports removable through full open mouth before lid installation.",
+      "bed_z": 0.0,
+      "brep_bed_z": 3.552713678800501e-15,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmLidL",
+      "file": "GArmLidL.stl",
+      "orientation": "outer flange down,-Z up",
+      "support_notes": "Fork roof supports removable through full open mouth before lid installation.",
+      "bed_z": 0.0,
+      "brep_bed_z": 1.7763568394002505e-15,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GCoinRetainer0",
+      "file": "GCoinRetainer0.stl",
+      "orientation": "gear or cover disk down,+Y up",
+      "support_notes": "Accessible exterior snap ridge may need calibrated bridging.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GCoinRetainer1",
+      "file": "GCoinRetainer1.stl",
+      "orientation": "gear or cover disk down,+Y up",
+      "support_notes": "Accessible exterior snap ridge may need calibrated bridging.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmKeeperR",
+      "file": "GArmKeeperR.stl",
+      "orientation": "inboard flat face down,+X up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmKeeperL",
+      "file": "GArmKeeperL.stl",
+      "orientation": "inboard flat face down,+X up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GWinderKeeperR",
+      "file": "GWinderKeeperR.stl",
+      "orientation": "Z-up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GWinderKeeperL",
+      "file": "GWinderKeeperL.stl",
+      "orientation": "Z-up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GWinderKeeperMain",
+      "file": "GWinderKeeperMain.stl",
+      "orientation": "Z-up",
+      "support_notes": "",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GMainFork",
+      "file": "GMainFork.stl",
+      "orientation": "flat axial face down,+X up",
+      "support_notes": "Single flat key;17mm exposed release leaf, no enclosed support roof.",
+      "bed_z": 0.0,
+      "brep_bed_z": 0.0,
+      "reuse_optional": false,
+      "part_source": "exact screwfree candidate"
+    },
+    {
+      "name": "GArmR",
+      "file": "GArmR.stl",
+      "orientation": "broad outer arm face down, keyed socket opens upward",
+      "support_notes": "Existing keyed arm; exterior reinforcement rib grows from broad printed arm face.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    },
+    {
+      "name": "GArmL",
+      "file": "GArmL.stl",
+      "orientation": "broad outer arm face down, keyed socket opens upward",
+      "support_notes": "Existing keyed arm; exterior reinforcement rib grows from broad printed arm face.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    },
+    {
+      "name": "GArmSpacerR",
+      "file": "GArmSpacerR.stl",
+      "orientation": "annular flat face down, axialX up",
+      "support_notes": "Straight annulus, no roof or enclosed pocket.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    },
+    {
+      "name": "GArmSpacerL",
+      "file": "GArmSpacerL.stl",
+      "orientation": "annular flat face down, axialX up",
+      "support_notes": "Straight annulus, no roof or enclosed pocket.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    },
+    {
+      "name": "GPoleAdapterR",
+      "file": "GPoleAdapterR.stl",
+      "orientation": "wide bearing-seat flange down",
+      "support_notes": "Existing currentV2bearing adapter; straight open bearing bore.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    },
+    {
+      "name": "GPoleAdapterL",
+      "file": "GPoleAdapterL.stl",
+      "orientation": "wide bearing-seat flange down",
+      "support_notes": "Existing currentV2bearing adapter; straight open bearing bore.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    },
+    {
+      "name": "GArmPlateR",
+      "file": "GArmPlateR.stl",
+      "orientation": "back gear face down,+Yup",
+      "support_notes": "Split snap ridge may need a short bridge/support. Supports extract axially through full rearDopening before assembly, not through the smaller ridge throat.",
+      "bed_z": 0.0,
+      "mesh_bed_translation_mm": -0.0,
+      "reuse_optional": true,
+      "part_source": "unchanged validated part; print unless already physically available"
+    }
+  ],
+  "fixed_sun_support_extraction": {
+    "direction": "rear\u2212Y",
+    "d_section_radius_mm": 3.75,
+    "flat_x_mm": -2.6516504294495533,
+    "common_mm3": 0.0,
+    "scope": "Open axial corridor stops before the snap ridge; physical support grip/removal still requires a print test."
+  }
+}

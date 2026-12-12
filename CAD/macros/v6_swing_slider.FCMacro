@@ -1,0 +1,174 @@
+# -*- coding: utf-8 -*-
+"""Scrub Params.swing so the weight-shift cradle / stepper orbits the axle.
+
+Open Ball_v6.FCStd or Ball_v6_A2.FCStd, then: Macro → Macros → v6_swing_slider → Execute.
+Cancel resets swing to 0°.
+"""
+import FreeCAD as App
+import FreeCADGui as Gui
+
+try:
+    from PySide6 import QtCore, QtWidgets
+except ImportError:
+    from PySide2 import QtCore, QtWidgets
+
+# FeaturePython / heavy solids that link Params but do not need regen when only swing changes
+# (cradle/motor/pinion move via Placement expressions).
+_SKIP = (
+    "GCaseOuter", "GCaseCavity", "GCaseSnap", "CaseCut", "CaseWithSnap",
+    "GArmSweep", "ArmSweep", "PendulumTrimmed", "PendulumCutters", "PendulumFrame",
+    "GSledChannel", "GSledBlock", "GMainLatchHooks", "MainLatchHooks",
+    "GWebMain", "GWebSled", "GRack", "GPinionPass", "GCableRibs", "GCableCuts",
+    "GElectronicsTrays", "GJointCollar", "GJointLugs", "GJointBore", "GJointSweep",
+    "CapR", "CapL", "GCapClipR", "GCapClipL", "GClipGrooveR", "GClipGrooveL",
+    "GSideExtR", "GSideExtL", "GExtPocketR", "GExtPocketL", "GArmR", "GArmL",
+    "GArmPlateR", "GArmPlateL", "GStriker", "GSwitchA", "GSwitchB",
+    "GBoard_cnc", "GBoard_steck", "GBoard_stepdown", "GFree_cnc", "GFree_steck", "GFree_stepdown",
+    "GBallast", "GXT60", "GCoins", "ShellRightJ", "ShellLeftJ",
+)
+
+
+def _params(doc):
+    p = doc.getObject("Params")
+    if p is None:
+        raise RuntimeError("No Params — open Ball_v6.FCStd / Ball_v6_A2.FCStd first.")
+    return p
+
+
+def _limits(p):
+    lo = -(p.swing_max_neg.Value if hasattr(p, "swing_max_neg") else p.swing_max.Value)
+    hi = p.swing_max.Value
+    return lo, hi
+
+
+def _ensure_cradle_placement(doc):
+    """Cradle solid is at swing 0; Placement orbits it with Params.swing."""
+    bc = doc.getObject("BatteryCase")
+    if bc is None:
+        return
+    expr = "placement(vector(0 mm; 0 mm; 0 mm); rotation(vector(0; 1; 0); -Params.swing))"
+    try:
+        cur = bc.ExpressionEngine
+        has = any(k == ".Placement" or k == "Placement" for k, _ in cur)
+    except Exception:
+        has = False
+    if not has:
+        bc.setExpression(".Placement", expr)
+
+
+def _fast_recompute(doc):
+    for name in _SKIP:
+        o = doc.getObject(name)
+        if o is not None:
+            try:
+                o.purgeTouched()
+            except Exception:
+                pass
+    doc.recompute()
+    Gui.updateGui()
+
+
+class SwingSliderPanel:
+    def __init__(self, doc):
+        self.doc = doc
+        self.p = _params(doc)
+        _ensure_cradle_placement(doc)
+        lo, hi = _limits(self.p)
+
+        self.form = QtWidgets.QWidget()
+        lay = QtWidgets.QVBoxLayout(self.form)
+
+        title = QtWidgets.QLabel(
+            "Drag to orbit the weight-shift stepper around the axle.\n"
+            "Cradle, motor and pinion follow Params.swing."
+        )
+        title.setWordWrap(True)
+        lay.addWidget(title)
+
+        self.value = QtWidgets.QLabel()
+        self.value.setAlignment(QtCore.Qt.AlignCenter)
+        font = self.value.font()
+        font.setPointSize(14)
+        font.setBold(True)
+        self.value.setFont(font)
+        lay.addWidget(self.value)
+
+        self.slider = QtWidgets.QSlider(QtCore.Qt.Horizontal)
+        self.slider.setMinimum(int(round(lo * 10)))
+        self.slider.setMaximum(int(round(hi * 10)))
+        self.slider.setSingleStep(1)
+        self.slider.setPageStep(50)
+        self.slider.setValue(int(round(self.p.swing.Value * 10)))
+        self.slider.valueChanged.connect(self._on_slide)
+        lay.addWidget(self.slider)
+
+        row = QtWidgets.QHBoxLayout()
+        for label, deg in (("−max", lo), ("0°", 0.0), ("+max", hi)):
+            b = QtWidgets.QPushButton(label)
+            b.clicked.connect(lambda _=False, d=deg: self._set_deg(d))
+            row.addWidget(b)
+        lay.addLayout(row)
+
+        self._busy = False
+        self._pending = None
+        self._timer = QtCore.QTimer()
+        self._timer.setSingleShot(True)
+        self._timer.setInterval(30)
+        self._timer.timeout.connect(self._apply)
+        self._set_label(self.p.swing.Value)
+
+    def _set_label(self, deg):
+        self.value.setText(f"{deg:.1f}°")
+
+    def _on_slide(self, v):
+        self._pending = v / 10.0
+        self._set_label(self._pending)
+        self._timer.start()
+
+    def _set_deg(self, deg):
+        self.slider.blockSignals(True)
+        self.slider.setValue(int(round(deg * 10)))
+        self.slider.blockSignals(False)
+        self._pending = deg
+        self._set_label(deg)
+        self._apply()
+
+    def _apply(self):
+        if self._busy or self._pending is None:
+            return
+        self._busy = True
+        deg = self._pending
+        self._pending = None
+        try:
+            self.p.swing = deg
+            _fast_recompute(self.doc)
+        finally:
+            self._busy = False
+            if self._pending is not None:
+                self._timer.start()
+
+    def accept(self):
+        self._timer.stop()
+        if self._pending is not None:
+            self._apply()
+        Gui.Control.closeDialog()
+
+    def reject(self):
+        self._timer.stop()
+        self.p.swing = 0
+        _fast_recompute(self.doc)
+        Gui.Control.closeDialog()
+
+    def getStandardButtons(self):
+        return int(QtWidgets.QDialogButtonBox.Ok | QtWidgets.QDialogButtonBox.Cancel)
+
+
+def run():
+    doc = App.ActiveDocument
+    if doc is None:
+        raise RuntimeError("Open a FreeCAD document first.")
+    _params(doc)
+    Gui.Control.showDialog(SwingSliderPanel(doc))
+
+
+run()

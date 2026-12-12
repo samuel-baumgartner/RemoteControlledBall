@@ -1,0 +1,4115 @@
+{
+  "ready": false,
+  "model_sha256": "0337da49d821ab83b5c6c33e4e965890b01fd46d6945dc65c48b95235ee51a55",
+  "rows": [
+    {
+      "part": "GBoard_cnc",
+      "direction": "X-",
+      "distance_mm": 1.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_cnc",
+      "direction": "X-",
+      "distance_mm": 2.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_cnc",
+      "direction": "X-",
+      "distance_mm": 5.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_cnc",
+      "direction": "X-",
+      "distance_mm": 10.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_cnc",
+      "direction": "X-",
+      "distance_mm": 20.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_cnc",
+      "direction": "X-",
+      "distance_mm": 40.0,
+      "contacts": [
+        {
+          "part": "ShellLeftJ",
+          "volume": 2115.623712450597,
+          "bounds": [
+            -76.30045871421747,
+            -54.931866889811786,
+            -35.3341778858471,
+            23.824673688502777,
+            60.69999999999995,
+            70.50000000000001
+          ]
+        }
+      ]
+    },
+    {
+      "part": "GBoard_steck",
+      "direction": "Z+",
+      "distance_mm": 1.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_steck",
+      "direction": "Z+",
+      "distance_mm": 2.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_steck",
+      "direction": "Z+",
+      "distance_mm": 5.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_steck",
+      "direction": "Z+",
+      "distance_mm": 10.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_steck",
+      "direction": "Z+",
+      "distance_mm": 20.0,
+      "contacts": []
+    },
+    {
+      "part": "GBoard_steck",
+      "direction": "Z+",
+      "distance_mm": 40.0,
+      "contacts": [
+        {
+          "part": "ShellLeftJ",
+          "volume": 612.1102841302437,
+          "bounds": [
+            -55.2344416799594,
+            -18.199119818201602,
+            -75.22506288399529,
+            -38.97666047883182,
+            50.4414105671124,
+            78.05000000000001
+          ]
+        }
+      ]
+    },
+    {
+      "part": "GXT60",
+      "direction": "Z-",
+      "distance_mm": 1.0,
+      "contacts": []
+    },
+    {
+      "part": "GXT60",
+      "direction": "Z-",
+      "distance_mm": 2.0,
+      "contacts": []
+    },
+    {
+      "part": "GXT60",
+      "direction": "Z-",
+      "distance_mm": 5.0,
+      "contacts": []
+    },
+    {
+      "part": "GXT60",
+      "direction": "Z-",
+      "distance_mm": 10.0,
+      "contacts": []
+    },
+    {
+      "part": "GXT60",
+      "direction": "Z-",
+      "distance_mm": 20.0,
+      "contacts": []
+    },
+    {
+      "part": "GXT60",
+      "direction": "Z-",
+      "distance_mm": 40.0,
+      "contacts": [
+        {
+          "part": "ShellRightJ",
+          "volume": 273.981828760773,
+          "bounds": [
+            0.3999999999999986,
+            16.61044422287351,
+            -16.42397143843618,
+            -1.2302364026418984,
+            -97.40413235587081,
+            -89.65182652907859
+          ]
+        }
+      ]
+    }
+  ],
+  "pair_volumes": [
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc5.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc10.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc20.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "ShellLeftJ",
+      "volume": 2115.623712450597
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc40.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck5.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck10.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck20.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GXT60",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "ShellLeftJ",
+      "volume": 612.1102841302437
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck40.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT601.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT602.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT605.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6010.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "ShellRightJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6020.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GCoins",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmGearL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GPoleAdapterR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "SideMotorL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmSpacerR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmSpacerL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GSwitchA",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmGearR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmPinionL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "CapL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GPoleAdapterL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "MainMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GWinderKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "CapR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "SideMotorR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmPinionR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "BatteryCase",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "WSGearPrint",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "PendulumFrame",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmLidR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GSideExtL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "ShellLeftJ",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GWinderKeeperMain",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "WSMotor",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GMainFork",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmPlateR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "Battery",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmKeeperL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "PoleBearingR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "PoleBearingL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GSwitchB",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GCoinRetainer0",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GCoinRetainer1",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GWinderKeeperR",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "MainGear",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GArmLidL",
+      "volume": 0.0
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "ShellRightJ",
+      "volume": 273.981828760773
+    },
+    {
+      "a": "GXT6040.0",
+      "b": "GSideExtR",
+      "volume": 0.0
+    }
+  ]
+}

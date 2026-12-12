@@ -1,0 +1,877 @@
+{
+  "ready": true,
+  "candidate_sha256": "ec0f8b5297ca2edc3d17030c3d99a4eeff4489beccdbbcb6006967b7ea85b6e1",
+  "generator_sha256": "d22a4cb2d494d5add2e90c57881546d7d822dd2a2b2b34c32a14aa1c5ac98ace",
+  "routes": [
+    {
+      "name": "track_underside",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -110,
+        10,
+        -53.5
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 48.75,
+      "diameter_mm": 1.3,
+      "purpose": "Open\u2212X extraction below first printed male T-track section"
+    },
+    {
+      "name": "index_ledge_underside",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -110,
+        6.8,
+        -46.2
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 56.006640624999996,
+      "diameter_mm": 1.3,
+      "purpose": "Open\u2212X extraction under exposed indexing ledge"
+    },
+    {
+      "name": "cassette_T_channel",
+      "target": "GTrimCassette",
+      "start_world_mm": [
+        -64.443359375,
+        10,
+        -53.5
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 60,
+      "diameter_mm": 1.3,
+      "purpose": "Through-open7.6\u00d73.6mm T channel, bothXends accessible"
+    },
+    {
+      "name": "cassette_leaf_gap",
+      "target": "GTrimCassette",
+      "start_world_mm": [
+        -47.843359375,
+        -80,
+        -67.9
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 120,
+      "diameter_mm": 1.3,
+      "purpose": "Actual1.6mm through-open leaf/cup gap,1.3mm pick"
+    },
+    {
+      "name": "cassette_coin_bore",
+      "target": "GTrimCassette",
+      "start_world_mm": [
+        -34.443359375,
+        -80,
+        -67.9
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 96.25,
+      "diameter_mm": 1.3,
+      "purpose": "Full21.65mm mouth, supports cleaned before coin loading"
+    },
+    {
+      "name": "cover_hook_-1",
+      "target": "GTrimCover",
+      "start_world_mm": [
+        -34.443359375,
+        -12.2,
+        -67.9
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 12.0,
+      "diameter_mm": 1.3,
+      "purpose": "Loose cover exterior under-hook support accessible from open center"
+    },
+    {
+      "name": "cover_hook_1",
+      "target": "GTrimCover",
+      "start_world_mm": [
+        -34.443359375,
+        -12.2,
+        -67.9
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 12.0,
+      "diameter_mm": 1.3,
+      "purpose": "Loose cover exterior under-hook support accessible from open center"
+    },
+    {
+      "name": "extension_split_R",
+      "target": "GSideExtR",
+      "start_world_mm": [
+        140.0,
+        0,
+        0
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 38.5,
+      "diameter_mm": 1.3,
+      "purpose": "Bed-facing1.6mm split open through to near fixed root"
+    },
+    {
+      "name": "extension_split_L",
+      "target": "GSideExtL",
+      "start_world_mm": [
+        -140.0,
+        0,
+        0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 38.5,
+      "diameter_mm": 1.3,
+      "purpose": "Bed-facing1.6mm split open through to near fixed root"
+    },
+    {
+      "name": "winder_R_side1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        110,
+        15.75,
+        41.550000000000004
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 42.099999999999994,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "winder_R_end-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        64.0,
+        -100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 100.85,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_R_end1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        64.0,
+        100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 69.35,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_L_side-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -110,
+        15.75,
+        41.550000000000004
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 42.099999999999994,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "winder_L_end-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -64.0,
+        -100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 100.85,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_L_end1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -64.0,
+        100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 69.35,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_Main_side-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -110,
+        -53.0,
+        55.800000000000004
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 93.05,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "winder_Main_side1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        110,
+        -53.0,
+        55.800000000000004
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 119.15,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "cassette_index_tooth",
+      "target": "GTrimCassette",
+      "start_world_mm": [
+        -50.643359375,
+        100,
+        -46.45
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 93.4,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed detent-tooth first-layer support approached from+Y with cassette loose"
+    },
+    {
+      "name": "CNC_root",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Unchanged CNC root exposed\u2212X underside"
+    },
+    {
+      "name": "ESP_front0",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_front1",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_front2",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_front3",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_barb",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "ESP barb cleanup from open upper side"
+    }
+  ],
+  "support_rows": [
+    {
+      "a": "track_underside",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "index_ledge_underside",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "cassette_T_channel",
+      "b": "GTrimCassette",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "cassette_leaf_gap",
+      "b": "GTrimCassette",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "cassette_coin_bore",
+      "b": "GTrimCassette",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "cover_hook_-1",
+      "b": "GTrimCover",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "cover_hook_1",
+      "b": "GTrimCover",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "extension_split_R",
+      "b": "GSideExtR",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "extension_split_L",
+      "b": "GSideExtL",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_R_side1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_R_end-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_R_end1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_L_side-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_L_end-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_L_end1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_Main_side-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_Main_side1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "cassette_index_tooth",
+      "b": "GTrimCassette",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "CNC_root",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front2",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front3",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_barb",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    }
+  ],
+  "support_hits": [],
+  "board_cross_rows": [
+    {
+      "a": "GBoard_cnc0.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc0.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc0.3",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc0.3",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc4.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc4.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc8.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc8.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc16.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc16.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc32.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc32.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc64.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc64.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc80.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc80.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.3",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.3",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck4.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck4.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck8.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck8.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck16.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck16.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck32.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck32.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck64.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck64.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck80.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck80.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    }
+  ],
+  "board_cross_hits": [],
+  "frame_bed_transform": {
+    "rotation_axis": [
+      0,
+      1,
+      0
+    ],
+    "rotation_deg": -90.0,
+    "mesh_bed_shift_z_mm": 74.5,
+    "mapping": "printX=-worldZ;printY=worldY;printZ=worldX+bedshift"
+  }
+}

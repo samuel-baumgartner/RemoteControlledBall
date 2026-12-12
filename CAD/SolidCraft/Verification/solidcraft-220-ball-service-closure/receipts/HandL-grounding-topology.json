@@ -1,0 +1,188 @@
+{
+  "archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "X_mm": -52.64,
+  "inner_centerline_radius_mm": 6.74,
+  "spanning_disk_mm2": 1113.2750144302154,
+  "perimeter_mm": 186.34866897039038,
+  "length_of_perimeter_inside_native_belt_mm": 186.34866897039038,
+  "parts": {
+    "ConnectedTrialFrame": {
+      "span_cross_section_mm2": 78.4242802773673,
+      "perimeter_common_mm": 0.0,
+      "cross_sections": [
+        {
+          "area_mm2": 35.84691006570212,
+          "bounds_mm": [
+            [
+              -52.64,
+              7.388401959590686,
+              25.999999999999996
+            ],
+            [
+              -52.64,
+              19.563752669655624,
+              31.16863090031408
+            ]
+          ],
+          "center_mm": [
+            -52.64,
+            12.69798460313073,
+            27.82761968369317
+          ]
+        },
+        {
+          "area_mm2": 0.8202866784283446,
+          "bounds_mm": [
+            [
+              -52.64,
+              -1.9736204219182483,
+              7.845567055999659
+            ],
+            [
+              -52.64,
+              -1.0,
+              9.73357009020895
+            ]
+          ],
+          "center_mm": [
+            -52.64,
+            -1.322543722240686,
+            8.542943610122771
+          ]
+        },
+        {
+          "area_mm2": 0.026482501587410272,
+          "bounds_mm": [
+            [
+              -52.64,
+              -5.576158083653617,
+              -2.1606814769211073
+            ],
+            [
+              -52.64,
+              -5.361631111111871,
+              -1.6499999999999968
+            ]
+          ],
+          "center_mm": [
+            -52.64,
+            -5.468354605659897,
+            -1.8970670883932483
+          ]
+        },
+        {
+          "area_mm2": 41.73060103164943,
+          "bounds_mm": [
+            [
+              -52.64,
+              11.468128332322033,
+              33.9
+            ],
+            [
+              -52.64,
+              24.6,
+              54.23306176347178
+            ]
+          ],
+          "center_mm": [
+            -52.64000000000001,
+            20.494019927358053,
+            42.119736242150765
+          ]
+        }
+      ]
+    },
+    "HandLPart031": {
+      "span_cross_section_mm2": 0.0,
+      "perimeter_common_mm": 0.0,
+      "cross_sections": []
+    }
+  },
+  "fixed_frame_linking_curve": {
+    "method": "Exact frame intersection of every straight edge of a closed polygon",
+    "absolute_linking_number": 1,
+    "wire_length_mm": 28.0,
+    "nodes_mm": [
+      [
+        -52.14,
+        12.870000000000001,
+        27.79
+      ],
+      [
+        -52.14,
+        12.870000000000001,
+        26.79
+      ],
+      [
+        -52.14,
+        7.870000000000001,
+        26.79
+      ],
+      [
+        -50.14,
+        7.870000000000001,
+        26.79
+      ],
+      [
+        -50.14,
+        4.870000000000001,
+        26.79
+      ],
+      [
+        -53.14,
+        4.870000000000001,
+        26.79
+      ],
+      [
+        -53.14,
+        4.870000000000001,
+        27.79
+      ],
+      [
+        -53.14,
+        5.870000000000001,
+        27.79
+      ],
+      [
+        -55.14,
+        5.870000000000001,
+        27.79
+      ],
+      [
+        -55.14,
+        12.870000000000001,
+        27.79
+      ],
+      [
+        -53.14,
+        12.870000000000001,
+        27.79
+      ]
+    ],
+    "max_uncertified_edge_length_mm": 0.0,
+    "all_X_plane_crossings": [
+      {
+        "point_mm": [
+          -52.64,
+          4.870000000000001,
+          26.79
+        ],
+        "radius_mm": 7.950389572187234,
+        "inside_spanning_disk": false,
+        "direction": -1
+      },
+      {
+        "point_mm": [
+          -52.64,
+          12.870000000000001,
+          27.79
+        ],
+        "radius_mm": 1.2984799029533853,
+        "inside_spanning_disk": true,
+        "direction": 1
+      }
+    ],
+    "minimum_exact_belt_distance_mm": 0.35374480652397033
+  },
+  "interpretation": "The exact connected-chassis section curve links the native closed belt once. Removing journal halves, front lip, and moving the belt or bending it with both loops intact cannot separate them. The fixed loop must open reversibly or the closed belt must be exchanged before that closure is assembled."
+}

@@ -1,0 +1,769 @@
+{
+  "trim_mm": 0.1,
+  "trim_plane_y_mm": -6.699999999999999,
+  "new_fasteners": 0,
+  "trimmed_material": {
+    "solids": 2,
+    "faces": 12,
+    "edges": 24,
+    "vertices": 16,
+    "volume_mm3": 0.021325704341347795,
+    "area_mm2": 1.0021041493416114,
+    "length_mm": 19.7009799165229,
+    "bounds_mm": [
+      [
+        -51.9,
+        -6.700000000000002,
+        -3.2
+      ],
+      [
+        -50.85,
+        -6.599999999999993,
+        -2.6499999999999986
+      ]
+    ],
+    "file": "key-tip-removed.brep"
+  },
+  "trimmed_key": {
+    "solids": 1,
+    "faces": 42,
+    "edges": 123,
+    "vertices": 82,
+    "volume_mm3": 12.999088883805817,
+    "area_mm2": 64.60755347461897,
+    "length_mm": 265.1234271458304,
+    "bounds_mm": [
+      [
+        -55.10000000000001,
+        -13.0,
+        -3.2
+      ],
+      [
+        -50.8,
+        -4.99999999999998,
+        -1.299999999999942
+      ]
+    ],
+    "file": "trimmed-key.brep"
+  },
+  "near_reaction_land_removed_mm3": 0,
+  "old_indexed_at_seat": {
+    "status": "positive",
+    "overlap_mm3": 0.0034026506576838892,
+    "witness": {
+      "solids": 1,
+      "faces": 5,
+      "edges": 9,
+      "vertices": 6,
+      "volume_mm3": 0.0034026506576838892,
+      "area_mm2": 0.30452082084065213,
+      "length_mm": 6.495362748230859,
+      "bounds_mm": [
+        [
+          -51.9,
+          -6.6570608711444486,
+          -2.790310455852371
+        ],
+        [
+          -51.05,
+          -6.5999999999999925,
+          -2.6499999999999897
+        ]
+      ],
+      "file": "key-stock-indexed.brep"
+    }
+  },
+  "trimmed_indexed_at_seat": {
+    "status": "separated",
+    "gap_mm": 0.039775758880895844
+  },
+  "phase_geometry_source": "pinned 92T 2 mm pitch cover and native drive axes",
+  "index_belt_outside_operating_cover_mm3": 0,
+  "trimmed_key_against_all_belt_phases": {
+    "status": "separated",
+    "gap_mm": 0.03883523946877027
+  },
+  "stock_key_against_all_belt_phases": {
+    "status": "positive",
+    "overlap_mm3": 0.003545316418562259,
+    "witness": {
+      "solids": 1,
+      "faces": 5,
+      "edges": 9,
+      "vertices": 6,
+      "volume_mm3": 0.003545316418562259,
+      "area_mm2": 0.3087258484364562,
+      "length_mm": 6.513571423301675,
+      "bounds_mm": [
+        [
+          -51.9,
+          -6.658219718124087,
+          -2.7918434438228097
+        ],
+        [
+          -51.05,
+          -6.599999999999999,
+          -2.6499999999999986
+        ]
+      ],
+      "file": "stock-key-phase.brep"
+    }
+  },
+  "trimmed_key_against_frame": {
+    "status": "zero solid common",
+    "overlap_mm3": 0,
+    "gap_mm": 0.0
+  },
+  "0p08_mm_key_shear_and_axial_retention": {
+    "-X": {
+      "stock": {
+        "status": "positive",
+        "overlap_mm3": 0.14699855170807136,
+        "witness": {
+          "solids": 2,
+          "faces": 14,
+          "edges": 30,
+          "vertices": 20,
+          "volume_mm3": 0.14699855170807136,
+          "area_mm2": 7.871443305648026,
+          "length_mm": 75.57397564731657,
+          "bounds_mm": [
+            [
+              -55.18000000000001,
+              -13.0,
+              -3.2
+            ],
+            [
+              -51.949999999999996,
+              -6.6,
+              -1.2999999999999998
+            ]
+          ],
+          "file": "reaction-stock--X.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.14684855170807104,
+        "witness": {
+          "solids": 2,
+          "faces": 14,
+          "edges": 30,
+          "vertices": 20,
+          "volume_mm3": 0.14684855170807104,
+          "area_mm2": 7.855443305648027,
+          "length_mm": 74.77397564731656,
+          "bounds_mm": [
+            [
+              -55.18000000000001,
+              -13.0,
+              -3.2
+            ],
+            [
+              -51.949999999999996,
+              -6.699999999999999,
+              -1.2999999999999998
+            ]
+          ],
+          "file": "reaction-trimmed--X.brep"
+        }
+      }
+    },
+    "+X": {
+      "stock": {
+        "status": "zero solid common",
+        "overlap_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "trimmed": {
+        "status": "zero solid common",
+        "overlap_mm3": 0,
+        "gap_mm": 0.0
+      }
+    },
+    "-Y": {
+      "stock": {
+        "status": "positive",
+        "overlap_mm3": 0.5838399999999826,
+        "witness": {
+          "solids": 1,
+          "faces": 10,
+          "edges": 24,
+          "vertices": 16,
+          "volume_mm3": 0.5838399999999826,
+          "area_mm2": 15.579999999999798,
+          "length_mm": 50.480000000000565,
+          "bounds_mm": [
+            [
+              -55.1,
+              -8.280000000000001,
+              -3.1500000000000012
+            ],
+            [
+              -50.8,
+              -8.2,
+              -1.299999999999942
+            ]
+          ],
+          "file": "reaction-stock--Y.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.5838399999999822,
+        "witness": {
+          "solids": 1,
+          "faces": 10,
+          "edges": 24,
+          "vertices": 16,
+          "volume_mm3": 0.5838399999999822,
+          "area_mm2": 15.579999999999796,
+          "length_mm": 50.480000000000565,
+          "bounds_mm": [
+            [
+              -55.1,
+              -8.280000000000001,
+              -3.1500000000000012
+            ],
+            [
+              -50.8,
+              -8.2,
+              -1.299999999999942
+            ]
+          ],
+          "file": "reaction-trimmed--Y.brep"
+        }
+      }
+    },
+    "+Y": {
+      "stock": {
+        "status": "positive",
+        "overlap_mm3": 0.0015750000000000646,
+        "witness": {
+          "solids": 1,
+          "faces": 6,
+          "edges": 12,
+          "vertices": 8,
+          "volume_mm3": 0.0015750000000000646,
+          "area_mm2": 0.17100000000000273,
+          "length_mm": 9.040000000000008,
+          "bounds_mm": [
+            [
+              -51.9,
+              -6.550000000000001,
+              -3.2
+            ],
+            [
+              -50.85,
+              -6.52,
+              -3.1499999999999995
+            ]
+          ],
+          "file": "reaction-stock-+Y.brep"
+        }
+      },
+      "trimmed": {
+        "status": "zero solid common",
+        "overlap_mm3": 0,
+        "gap_mm": 0.0
+      }
+    },
+    "-Z": {
+      "stock": {
+        "status": "positive",
+        "overlap_mm3": 0.6604398697560481,
+        "witness": {
+          "solids": 2,
+          "faces": 41,
+          "edges": 111,
+          "vertices": 74,
+          "volume_mm3": 0.6604398697560481,
+          "area_mm2": 27.0015021759472,
+          "length_mm": 146.47690925591627,
+          "bounds_mm": [
+            [
+              -55.10000000000001,
+              -13.0,
+              -3.2800000000000002
+            ],
+            [
+              -50.8,
+              -4.99999999999998,
+              -3.1499999999999724
+            ]
+          ],
+          "file": "reaction-stock--Z.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.6572898697560479,
+        "witness": {
+          "solids": 2,
+          "faces": 41,
+          "edges": 111,
+          "vertices": 74,
+          "volume_mm3": 0.6572898697560479,
+          "area_mm2": 26.7855021759472,
+          "length_mm": 145.67690925591614,
+          "bounds_mm": [
+            [
+              -55.10000000000001,
+              -13.0,
+              -3.2800000000000002
+            ],
+            [
+              -50.8,
+              -4.99999999999998,
+              -3.1499999999999724
+            ]
+          ],
+          "file": "reaction-trimmed--Z.brep"
+        }
+      }
+    },
+    "+Z": {
+      "stock": {
+        "status": "positive",
+        "overlap_mm3": 0.15120000000000097,
+        "witness": {
+          "solids": 1,
+          "faces": 6,
+          "edges": 12,
+          "vertices": 8,
+          "volume_mm3": 0.15120000000000097,
+          "area_mm2": 10.430999999999974,
+          "length_mm": 47.03999999999999,
+          "bounds_mm": [
+            [
+              -51.9,
+              -13.0,
+              -2.6
+            ],
+            [
+              -50.85,
+              -8.2,
+              -2.57
+            ]
+          ],
+          "file": "reaction-stock-+Z.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.15120000000000086,
+        "witness": {
+          "solids": 1,
+          "faces": 6,
+          "edges": 12,
+          "vertices": 8,
+          "volume_mm3": 0.15120000000000086,
+          "area_mm2": 10.430999999999976,
+          "length_mm": 47.03999999999999,
+          "bounds_mm": [
+            [
+              -51.9,
+              -13.0,
+              -2.6
+            ],
+            [
+              -50.85,
+              -8.2,
+              -2.57
+            ]
+          ],
+          "file": "reaction-trimmed-+Z.brep"
+        }
+      }
+    }
+  },
+  "journal_land_reactions": {
+    "-Y": {
+      "land": {
+        "status": "positive",
+        "overlap_mm3": 0.08638307644651658,
+        "witness": {
+          "solids": 5,
+          "faces": 46,
+          "edges": 108,
+          "vertices": 72,
+          "volume_mm3": 0.08638307644651658,
+          "area_mm2": 6.902439883924501,
+          "length_mm": 132.29486023061074,
+          "bounds_mm": [
+            [
+              -55.0,
+              -7.07947515776884,
+              -3.1500000000002006
+            ],
+            [
+              -50.8,
+              -5.0,
+              -1.6499999999999013
+            ]
+          ],
+          "file": "journal-land-reaction--Y.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.08638307644651658,
+        "witness": {
+          "solids": 5,
+          "faces": 46,
+          "edges": 108,
+          "vertices": 72,
+          "volume_mm3": 0.08638307644651658,
+          "area_mm2": 6.902439883924501,
+          "length_mm": 132.29486023061074,
+          "bounds_mm": [
+            [
+              -55.0,
+              -7.07947515776884,
+              -3.1500000000002006
+            ],
+            [
+              -50.8,
+              -5.0,
+              -1.6499999999999013
+            ]
+          ],
+          "file": "journal-trimmed-reaction--Y.brep"
+        }
+      }
+    },
+    "+Y": {
+      "land": {
+        "status": "positive",
+        "overlap_mm3": 6.517300007655232e-05,
+        "witness": {
+          "solids": 2,
+          "faces": 12,
+          "edges": 24,
+          "vertices": 16,
+          "volume_mm3": 6.517300007655232e-05,
+          "area_mm2": 0.04164954852338185,
+          "length_mm": 7.346449703163152,
+          "bounds_mm": [
+            [
+              -54.3,
+              -5.432807481441341,
+              -3.113634999050409
+            ],
+            [
+              -50.96,
+              -5.0,
+              -3.0556705484117894
+            ]
+          ],
+          "file": "journal-land-reaction-+Y.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 6.517300007655232e-05,
+        "witness": {
+          "solids": 2,
+          "faces": 12,
+          "edges": 24,
+          "vertices": 16,
+          "volume_mm3": 6.517300007655232e-05,
+          "area_mm2": 0.04164954852338185,
+          "length_mm": 7.346449703163152,
+          "bounds_mm": [
+            [
+              -54.3,
+              -5.432807481441341,
+              -3.113634999050409
+            ],
+            [
+              -50.96,
+              -5.0,
+              -3.0556705484117894
+            ]
+          ],
+          "file": "journal-trimmed-reaction-+Y.brep"
+        }
+      }
+    },
+    "-Z": {
+      "land": {
+        "status": "positive",
+        "overlap_mm3": 0.030014787632002694,
+        "witness": {
+          "solids": 7,
+          "faces": 52,
+          "edges": 114,
+          "vertices": 76,
+          "volume_mm3": 0.030014787632002694,
+          "area_mm2": 6.25666987693573,
+          "length_mm": 116.98290893297417,
+          "bounds_mm": [
+            [
+              -55.0,
+              -7.056429692131851,
+              -3.150000000000035
+            ],
+            [
+              -50.8,
+              -4.999999999999973,
+              -1.649999999999908
+            ]
+          ],
+          "file": "journal-land-reaction--Z.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.030014787632002694,
+        "witness": {
+          "solids": 7,
+          "faces": 52,
+          "edges": 114,
+          "vertices": 76,
+          "volume_mm3": 0.030014787632002694,
+          "area_mm2": 6.25666987693573,
+          "length_mm": 116.98290893297415,
+          "bounds_mm": [
+            [
+              -55.0,
+              -7.056429692131851,
+              -3.150000000000035
+            ],
+            [
+              -50.8,
+              -4.999999999999973,
+              -1.649999999999908
+            ]
+          ],
+          "file": "journal-trimmed-reaction--Z.brep"
+        }
+      }
+    },
+    "+Z": {
+      "land": {
+        "status": "positive",
+        "overlap_mm3": 0.004175815166135624,
+        "witness": {
+          "solids": 1,
+          "faces": 10,
+          "edges": 24,
+          "vertices": 16,
+          "volume_mm3": 0.004175815166135624,
+          "area_mm2": 0.6000712424757075,
+          "length_mm": 35.525431745999136,
+          "bounds_mm": [
+            [
+              -54.3,
+              -5.753811824215177,
+              -2.5218814906373446
+            ],
+            [
+              -50.96,
+              -5.36163111111187,
+              -2.0999359518694045
+            ]
+          ],
+          "file": "journal-land-reaction-+Z.brep"
+        }
+      },
+      "trimmed": {
+        "status": "positive",
+        "overlap_mm3": 0.004175815166135624,
+        "witness": {
+          "solids": 1,
+          "faces": 10,
+          "edges": 24,
+          "vertices": 16,
+          "volume_mm3": 0.004175815166135624,
+          "area_mm2": 0.6000712424757075,
+          "length_mm": 35.525431745999136,
+          "bounds_mm": [
+            [
+              -54.3,
+              -5.753811824215177,
+              -2.5218814906373446
+            ],
+            [
+              -50.96,
+              -5.36163111111187,
+              -2.0999359518694045
+            ]
+          ],
+          "file": "journal-trimmed-reaction-+Z.brep"
+        }
+      }
+    }
+  },
+  "screened_belt_relief": {
+    "0p25": {
+      "stroke_mm": 0.25,
+      "cover_axial_and_radial_guard_mm": 0.02,
+      "frame_material_in_cover": {
+        "status": "positive",
+        "overlap_mm3": 5.48219919764494,
+        "witness": {
+          "solids": 4,
+          "faces": 29,
+          "edges": 63,
+          "vertices": 42,
+          "volume_mm3": 5.48219919764494,
+          "area_mm2": 117.64744586326681,
+          "length_mm": 261.7058315159321,
+          "bounds_mm": [
+            [
+              -54.25,
+              -6.709019873306123,
+              -5.392489010073497
+            ],
+            [
+              -51.02999999999999,
+              20.52711893187207,
+              55.837934363985944
+            ]
+          ],
+          "file": "phase-belt-swept-0p25-frame.brep"
+        }
+      },
+      "stationary_protected_land_in_cover": {
+        "status": "positive",
+        "overlap_mm3": 1.002024951491757,
+        "witness": {
+          "solids": 1,
+          "faces": 6,
+          "edges": 12,
+          "vertices": 8,
+          "volume_mm3": 1.002024951491757,
+          "area_mm2": 12.230618608466786,
+          "length_mm": 40.18017746856974,
+          "bounds_mm": [
+            [
+              -54.25,
+              -7.244207440715742,
+              -3.1500000000000017
+            ],
+            [
+              -51.02999999999999,
+              -6.503493948767863,
+              -1.6499999999999986
+            ]
+          ],
+          "file": "phase-belt-swept-0p25-land.brep"
+        }
+      },
+      "stationary_trimmed_key_in_cover": {
+        "status": "positive",
+        "overlap_mm3": 1.002664028223082,
+        "witness": {
+          "solids": 1,
+          "faces": 11,
+          "edges": 27,
+          "vertices": 18,
+          "volume_mm3": 1.002664028223082,
+          "area_mm2": 12.274115180363145,
+          "length_mm": 47.61504185822664,
+          "bounds_mm": [
+            [
+              -54.25,
+              -7.244207440715742,
+              -3.1684282734130904
+            ],
+            [
+              -51.02999999999999,
+              -6.503493948767863,
+              -1.6499999999999986
+            ]
+          ],
+          "file": "phase-belt-swept-0p25-key.brep"
+        }
+      },
+      "moving_key_relative_to_belt": "common rigid translation: use the seated relative pose",
+      "method": "conservative full-stroke all-phase solid; intersected material is a guarded cut budget"
+    },
+    "2p0": {
+      "stroke_mm": 2.0,
+      "cover_axial_and_radial_guard_mm": 0.02,
+      "frame_material_in_cover": {
+        "status": "positive",
+        "overlap_mm3": 102.17724377731558,
+        "witness": {
+          "solids": 7,
+          "faces": 56,
+          "edges": 126,
+          "vertices": 84,
+          "volume_mm3": 102.17724377731558,
+          "area_mm2": 286.26806759862603,
+          "length_mm": 508.19660073503803,
+          "bounds_mm": [
+            [
+              -54.25,
+              -9.067633106193576,
+              -6.755055415113437
+            ],
+            [
+              -51.029999999999994,
+              28.269260617915645,
+              56.82669092402756
+            ]
+          ],
+          "file": "phase-belt-swept-2p0-frame.brep"
+        }
+      },
+      "stationary_protected_land_in_cover": {
+        "status": "positive",
+        "overlap_mm3": 7.037123994916769,
+        "witness": {
+          "solids": 1,
+          "faces": 8,
+          "edges": 18,
+          "vertices": 12,
+          "volume_mm3": 7.037123994916769,
+          "area_mm2": 25.61323856880453,
+          "length_mm": 65.02801751541907,
+          "bounds_mm": [
+            [
+              -54.25,
+              -8.200000000000003,
+              -3.1500000000000017
+            ],
+            [
+              -51.029999999999994,
+              -6.503493948767863,
+              -1.2999999999999403
+            ]
+          ],
+          "file": "phase-belt-swept-2p0-land.brep"
+        }
+      },
+      "stationary_trimmed_key_in_cover": {
+        "status": "positive",
+        "overlap_mm3": 7.276002506880124,
+        "witness": {
+          "solids": 1,
+          "faces": 16,
+          "edges": 42,
+          "vertices": 28,
+          "volume_mm3": 7.276002506880124,
+          "area_mm2": 26.932278153693062,
+          "length_mm": 88.99331344812646,
+          "bounds_mm": [
+            [
+              -54.25,
+              -8.679740842559944,
+              -3.2000000000000015
+            ],
+            [
+              -51.029999999999994,
+              -6.503493948767863,
+              -1.2999999999999403
+            ]
+          ],
+          "file": "phase-belt-swept-2p0-key.brep"
+        }
+      },
+      "moving_key_relative_to_belt": "common rigid translation: use the seated relative pose",
+      "method": "conservative full-stroke all-phase solid; intersected material is a guarded cut budget"
+    }
+  },
+  "qualified_support_capture": false
+}

@@ -1,0 +1,2511 @@
+{
+  "ready": true,
+  "model_sha256": "8a5d56eb5d3840f063b9a0bd367bc223c593f4b579c45d13396b8011afd66a48",
+  "mesh_sha256": "3ce4f1734e3f70916f4d81fb2b76dca90a22ca7600bfec9e9ef03576ebe7a8c0",
+  "layer_report": "parent_print_20261101T023302/v7_v5_changed_layers.json",
+  "print_translation_mm": 74.49999999874848,
+  "transform_replica_sha256": "55801d420cf41b3d4f0295e83301b0521c67e9b0df5f45c744fc377600e9100b",
+  "transform_mesh_bounds_error_mm": 0.0,
+  "transform_scope": "Same exact input BREP and prescribed rigid print rotation; independent tessellation may differ, while all six final bed bounds match actual audited mesh within1e-6mm",
+  "rows": [
+    {
+      "index": 0,
+      "layer": 37,
+      "assembly_bounds_xyz_mm": [
+        -67.09999999874847,
+        -66.89999999874848,
+        -48.50584411621094,
+        -33.85584259033203,
+        -45.310018676848465,
+        6.0
+      ],
+      "print_z_mm": 7.500000000000001,
+      "print_area_mm2": 211.3068336062413,
+      "source_contacts": [
+        {
+          "feature": "GArmSaddle",
+          "common_mm3": 150.33837038173255
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "layer": 38,
+      "assembly_bounds_xyz_mm": [
+        -66.89999999874847,
+        -66.69999999874848,
+        3.6786813898511515,
+        5.821318770259966,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 7.700000000000001,
+      "print_area_mm2": 1.4998478009887612,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.28046864023345847
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "layer": 38,
+      "assembly_bounds_xyz_mm": [
+        -66.89999999874847,
+        -66.69999999874848,
+        25.678681628269732,
+        27.821318371730268,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 7.700000000000001,
+      "print_area_mm2": 1.4998473551244802,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.2804685946700428
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "layer": 187,
+      "assembly_bounds_xyz_mm": [
+        -37.09999999874847,
+        -36.89999999874847,
+        24.146676600273736,
+        56.639251708984375,
+        26.018898366260924,
+        67.88735961914062
+      ],
+      "print_z_mm": 37.50000000000001,
+      "print_area_mm2": 413.48576341332205,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 133.44001372712623
+        },
+        {
+          "feature": "GPCBBridges",
+          "common_mm3": 0.4095952331501638
+        },
+        {
+          "feature": "StepdownStand",
+          "common_mm3": 133.44001372712623
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "layer": 188,
+      "assembly_bounds_xyz_mm": [
+        -36.89999999874847,
+        -36.69999999874847,
+        21.600000381469727,
+        24.200000762939453,
+        45.099998474121094,
+        46.29999923706055
+      ],
+      "print_z_mm": 37.70000000000001,
+      "print_area_mm2": 3.120002441406541,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 0.3120002480454536
+        },
+        {
+          "feature": "CNCStand",
+          "common_mm3": 0.3120002480454536
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "layer": 199,
+      "assembly_bounds_xyz_mm": [
+        -34.699999998748474,
+        -34.49999999874847,
+        29.13279914855957,
+        36.27457809448242,
+        66.4680404663086,
+        73.60981750488281
+      ],
+      "print_z_mm": 39.900000000000006,
+      "print_area_mm2": 21.340003655668063,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 3.3629993408349814
+        },
+        {
+          "feature": "StepdownStand",
+          "common_mm3": 3.3629993408349814
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "layer": 260,
+      "assembly_bounds_xyz_mm": [
+        -22.49999999874847,
+        -22.29999999874847,
+        -52.79999923706055,
+        -51.599998474121094,
+        -19.950000762939453,
+        -16.450000762939453
+      ],
+      "print_z_mm": 52.10000000000001,
+      "print_area_mm2": 4.200002670288086,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 0.840000350952044
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "layer": 272,
+      "assembly_bounds_xyz_mm": [
+        -20.099999998748466,
+        -19.899999998748463,
+        -54.5,
+        -52.70000076293945,
+        38.25,
+        39.04999923706055
+      ],
+      "print_z_mm": 54.500000000000014,
+      "print_area_mm2": 1.439998016358004,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 0.2519996185303932
+        },
+        {
+          "feature": "GESPEntryLeaf",
+          "common_mm3": 0.2879996032716053
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "layer": 284,
+      "assembly_bounds_xyz_mm": [
+        -17.699999998748467,
+        -17.499999998748464,
+        -53.04999923706055,
+        -51.599998474121094,
+        40.0,
+        40.549997138987955
+      ],
+      "print_z_mm": 56.90000000000001,
+      "print_area_mm2": 0.7699954843847141,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 0.07974962811280129
+        },
+        {
+          "feature": "SteckStand",
+          "common_mm3": 0.07974962811280129
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "layer": 291,
+      "assembly_bounds_xyz_mm": [
+        -16.29999999874847,
+        -16.099999998748466,
+        -34.79999923706055,
+        -31.0,
+        29.84999787236834,
+        65.30000305175781
+      ],
+      "print_z_mm": 58.30000000000001,
+      "print_area_mm2": 131.20936418670993,
+      "source_contacts": [
+        {
+          "feature": "GElectronicsTrays",
+          "common_mm3": 26.235378331605766
+        },
+        {
+          "feature": "CNCStand",
+          "common_mm3": 26.235378331605766
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "layer": 292,
+      "assembly_bounds_xyz_mm": [
+        -16.099999998748466,
+        -15.899999998748465,
+        -58.52872183523194,
+        -57.47127816476806,
+        58.29999923706055,
+        59.0
+      ],
+      "print_z_mm": 58.500000000000014,
+      "print_area_mm2": 0.7402113760902137,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.09948167413525615
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "layer": 292,
+      "assembly_bounds_xyz_mm": [
+        -16.099999998748466,
+        -15.899999998748465,
+        -48.52872183523194,
+        -47.47127816476806,
+        58.29999923706055,
+        59.0
+      ],
+      "print_z_mm": 58.500000000000014,
+      "print_area_mm2": 0.7402113760902137,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.09948167413525615
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "layer": 445,
+      "assembly_bounds_xyz_mm": [
+        14.50000000125153,
+        14.70000000125153,
+        2.6500000953674316,
+        14.25,
+        -84.94090888283682,
+        -83.94999694824219
+      ],
+      "print_z_mm": 89.10000000000001,
+      "print_area_mm2": 11.494578346797041,
+      "source_contacts": [
+        {
+          "feature": "GSledBlock",
+          "common_mm3": 2.2989156693594035
+        },
+        {
+          "feature": "GMainLatchHooks",
+          "common_mm3": 2.185545198050945
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "layer": 477,
+      "assembly_bounds_xyz_mm": [
+        20.900000001251534,
+        21.100000001251537,
+        20.0,
+        31.649999618530273,
+        23.950000762939453,
+        34.95000076293945
+      ],
+      "print_z_mm": 95.50000000000001,
+      "print_area_mm2": 124.29999542236325,
+      "source_contacts": [
+        {
+          "feature": "GMainLatchHooks",
+          "common_mm3": 19.222498197723
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "layer": 597,
+      "assembly_bounds_xyz_mm": [
+        44.900000001251534,
+        45.10000000125154,
+        -49.70584487915039,
+        -49.20584487915039,
+        5.0,
+        8.199999809265137
+      ],
+      "print_z_mm": 119.50000000000001,
+      "print_area_mm2": 1.5874998569488525,
+      "source_contacts": [
+        {
+          "feature": "GArmSaddle",
+          "common_mm3": 0.3199994999872568
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "layer": 678,
+      "assembly_bounds_xyz_mm": [
+        61.10000000125154,
+        61.30000000125154,
+        3.67868236850282,
+        5.8213177916099905,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 135.70000000000002,
+      "print_area_mm2": 1.4998464308761175,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.2804685002198112
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "layer": 678,
+      "assembly_bounds_xyz_mm": [
+        61.10000000125154,
+        61.30000000125154,
+        25.6786826069214,
+        27.8213173930786,
+        44.04999923706055,
+        44.75
+      ],
+      "print_z_mm": 135.70000000000002,
+      "print_area_mm2": 1.4998459850106542,
+      "source_contacts": [
+        {
+          "feature": "GCableRibs",
+          "common_mm3": 0.2804684546560395
+        }
+      ]
+    }
+  ],
+  "pair_volumes": [
+    {
+      "a": "island0",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GArmSaddle",
+      "volume": 150.33837038173255
+    },
+    {
+      "a": "island0",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island0",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GCableRibs",
+      "volume": 0.28046864023345847
+    },
+    {
+      "a": "island1",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island1",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GCableRibs",
+      "volume": 0.2804685946700428
+    },
+    {
+      "a": "island2",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island2",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GElectronicsTrays",
+      "volume": 133.44001372712623
+    },
+    {
+      "a": "island3",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GPCBBridges",
+      "volume": 0.4095952331501638
+    },
+    {
+      "a": "island3",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island3",
+      "b": "StepdownStand",
+      "volume": 133.44001372712623
+    },
+    {
+      "a": "island4",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GElectronicsTrays",
+      "volume": 0.3120002480454536
+    },
+    {
+      "a": "island4",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "CNCStand",
+      "volume": 0.3120002480454536
+    },
+    {
+      "a": "island4",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island4",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GElectronicsTrays",
+      "volume": 3.3629993408349814
+    },
+    {
+      "a": "island5",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island5",
+      "b": "StepdownStand",
+      "volume": 3.3629993408349814
+    },
+    {
+      "a": "island6",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GElectronicsTrays",
+      "volume": 0.840000350952044
+    },
+    {
+      "a": "island6",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island6",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GElectronicsTrays",
+      "volume": 0.2519996185303932
+    },
+    {
+      "a": "island7",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "GESPEntryLeaf",
+      "volume": 0.2879996032716053
+    },
+    {
+      "a": "island7",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island7",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GElectronicsTrays",
+      "volume": 0.07974962811280129
+    },
+    {
+      "a": "island8",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island8",
+      "b": "SteckStand",
+      "volume": 0.07974962811280129
+    },
+    {
+      "a": "island8",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GElectronicsTrays",
+      "volume": 26.235378331605766
+    },
+    {
+      "a": "island9",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "CNCStand",
+      "volume": 26.235378331605766
+    },
+    {
+      "a": "island9",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island9",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GCableRibs",
+      "volume": 0.09948167413525615
+    },
+    {
+      "a": "island10",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island10",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GCableRibs",
+      "volume": 0.09948167413525615
+    },
+    {
+      "a": "island11",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island11",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GSledBlock",
+      "volume": 2.2989156693594035
+    },
+    {
+      "a": "island12",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GMainLatchHooks",
+      "volume": 2.185545198050945
+    },
+    {
+      "a": "island12",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island12",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GMainLatchHooks",
+      "volume": 19.222498197723
+    },
+    {
+      "a": "island13",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island13",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GCableRibs",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GArmSaddle",
+      "volume": 0.3199994999872568
+    },
+    {
+      "a": "island14",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island14",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GCableRibs",
+      "volume": 0.2804685002198112
+    },
+    {
+      "a": "island15",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island15",
+      "b": "StepdownStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "Spine",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "SpineFlareR",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "SpineFlareL",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "HolderCylR",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "HolderCylL",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "MainHolderBox",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GSledBlock",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GRack",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GWebMain",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GWebSled",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GElectronicsTrays",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GCableRibs",
+      "volume": 0.2804684546560395
+    },
+    {
+      "a": "island16",
+      "b": "GArmSaddle",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GMainLatchHooks",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GCapFrameMounts",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GMainLatchSupport",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GMainForkAnchors",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GPCBBridges",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GLidCounterfaces",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GCNCEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GESPEntryLeaf",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "GPCBLeftBypass",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "CNCStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "SteckStand",
+      "volume": 0.0
+    },
+    {
+      "a": "island16",
+      "b": "StepdownStand",
+      "volume": 0.0
+    }
+  ]
+}

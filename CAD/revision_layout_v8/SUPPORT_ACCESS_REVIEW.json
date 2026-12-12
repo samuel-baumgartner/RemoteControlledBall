@@ -1,0 +1,245 @@
+{
+  "ready": true,
+  "complete": true,
+  "version": 8,
+  "model_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+  "frame_islands_reviewed": 25,
+  "flagged_parts_reviewed": 14,
+  "parts": [
+    {
+      "part": "PendulumFrame",
+      "stl_sha256": "e4c20615e987c45828be736828107b98e93931794435ffa2f5e9f4243dccd3dc",
+      "floating_islands": 25,
+      "overhang_layers": 208,
+      "support_required_or_slicer_review": true,
+      "access": "X-up. Supports are needed under floating holder faces, transverse CNC rib, winding lips, main-drive surfaces, and board bridges. All 25 sampled floating regions have a newly measured 1.3 mm tool corridor on this exact native frame. Remove supports with the frame empty through open side/top/bottom mouths. The rear battery lead slot is fully open. No self-supporting claim is made."
+    },
+    {
+      "part": "BatteryCase",
+      "stl_sha256": "ce4a3644113018a394c34ef4b3704fa883d3daa4654d78c89c000f690e6558fd",
+      "floating_islands": 0,
+      "overhang_layers": 5,
+      "support_required_or_slicer_review": true,
+      "access": "Back/faceplate-down asmanifest. Supports under coin bridges and projecting motorfork/frontplate remove through full motor opening and19.75mm coin mouths before motor/coins; oldgeometry unchanged."
+    },
+    {
+      "part": "GArmPlateR",
+      "stl_sha256": "67bc2bffdf093acf051ae2b80d7a8a1a27280eb59aaf7adb97d4fb6cd097fe76",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Back face down: anchored internal taper ends in open through passage; no support."
+    },
+    {
+      "part": "WSGearPrint",
+      "stl_sha256": "d19a1fa0ba4cffd5d06a6651d4c0ad4fb0eb00c682241d78063cdfef09c10177",
+      "floating_islands": 0,
+      "overhang_layers": 1,
+      "support_required_or_slicer_review": true,
+      "access": "Small openD/waist edge: inspect slicer bridge; any local support is reached from its open through bore or outside, before shaft fitting. No blind support cavity."
+    },
+    {
+      "part": "MainGear",
+      "stl_sha256": "ec8fc3d445a0b09a54915206e0291d7e3db0333ca6192e643b909e466ff231f2",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Gear face down, hub up: waist return ramp grows from existing core. Tiny openD-transition span0.27mm, less than0.4mm bead."
+    },
+    {
+      "part": "GSideExtR",
+      "stl_sha256": "264db884a98b970c9687a9cd42783ff9a9a9f8f89465a846160ca52d5cbb73f9",
+      "floating_islands": 0,
+      "overhang_layers": 6,
+      "support_required_or_slicer_review": true,
+      "access": "Integralhead tip-down. Both split tips begin onbed; external supports under flange/shoulder remove from outside before bearings.1.6mm split remains open atfree tip; bore opens along print axis."
+    },
+    {
+      "part": "GSideExtL",
+      "stl_sha256": "5f2b8609e28fc656c3540ba54a369a876c2e152a8b4b418bb4c3358a4cdf4109",
+      "floating_islands": 0,
+      "overhang_layers": 6,
+      "support_required_or_slicer_review": true,
+      "access": "Integralhead tip-down. Both split tips begin onbed; external supports under flange/shoulder remove from outside before bearings.1.6mm split remains open atfree tip; bore opens along print axis."
+    },
+    {
+      "part": "GArmR",
+      "stl_sha256": "4f800cd60665c22b60bb41884fdf6c460a33a464bf0a43be09eefe970315b27e",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Outer flat arm face down; keyed hub and ribs grow from the plate. Inspect keyed socket; no support trapped behind retaining head."
+    },
+    {
+      "part": "GArmL",
+      "stl_sha256": "bbffe811341bff5da1712388995f8571c23ce9db11b19cc004317fdd84ffe965",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Outer flat arm face down; keyed hub and ribs grow from the plate. Inspect keyed socket; no support trapped behind retaining head."
+    },
+    {
+      "part": "CapR",
+      "stl_sha256": "027a093bd893ce1c2ead7cf50263201f48220c04820bdf24a76d5239734cd3a3",
+      "floating_islands": 0,
+      "overhang_layers": 6,
+      "support_required_or_slicer_review": true,
+      "access": "Integraloutside-release cap: local supports beneath spoke/leaf shoulders remove from completely exposed inboard/outboard faces with cap loose. Journal bore open through; no separate tinykey or roofed bayonet."
+    },
+    {
+      "part": "CapL",
+      "stl_sha256": "335451ce19099f9072a7ab08dd25db91b83625fe92b40dae31ee96f498f8b13d",
+      "floating_islands": 0,
+      "overhang_layers": 6,
+      "support_required_or_slicer_review": true,
+      "access": "Integraloutside-release cap: local supports beneath spoke/leaf shoulders remove from completely exposed inboard/outboard faces with cap loose. Journal bore open through; no separate tinykey or roofed bayonet."
+    },
+    {
+      "part": "GArmGearR",
+      "stl_sha256": "eed723e5de5c7e5a862d070f5f5f064aae9d331aa84c6e207a09754c24f186d7",
+      "floating_islands": 0,
+      "overhang_layers": 2,
+      "support_required_or_slicer_review": true,
+      "access": "Shaft-tip-down with brim; broad joining-disc supports outside gearcup, removable through entire open disc face. Short tooth/skirt transition remains exposed."
+    },
+    {
+      "part": "GArmGearL",
+      "stl_sha256": "3a4e02d35e9a1562386e3d772d40a658e5515fe4e9fe4869082138b038808f1e",
+      "floating_islands": 0,
+      "overhang_layers": 2,
+      "support_required_or_slicer_review": true,
+      "access": "Shaft-tip-down with brim; broad joining-disc supports outside gearcup, removable through entire open disc face. Short tooth/skirt transition remains exposed."
+    },
+    {
+      "part": "GArmPinionR",
+      "stl_sha256": "298642cbb87673ac0565982a3fc143fd72137065536de85bef11da0e397679e9",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Hub face down, teeth up; waist return grows from core, no support."
+    },
+    {
+      "part": "GArmPinionL",
+      "stl_sha256": "ac4f01380d9cea05406c33cfe29f2f0945193b1de9bd1dbcc0f528467a26002a",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Hub face down, teeth up; waist return grows from core, no support."
+    },
+    {
+      "part": "GArmLidR",
+      "stl_sha256": "bb1df4ce69df473d0db487d6b03c9821f4edd586153261273de098be39c0ef1c",
+      "floating_islands": 0,
+      "overhang_layers": 24,
+      "support_required_or_slicer_review": true,
+      "access": "Bed orientation supplied. Exposed motor-facing saddle and three broad standoffs need local support; clean through the whole open motor face before installing. Both release leaves and support faces are exposed on the loose lid."
+    },
+    {
+      "part": "GArmLidL",
+      "stl_sha256": "b7a68d09f8b65f7daf1c317877ad1e9c7c91a82285ceb32d1769e7bc4bf1a246",
+      "floating_islands": 0,
+      "overhang_layers": 24,
+      "support_required_or_slicer_review": true,
+      "access": "Bed orientation supplied. Exposed motor-facing saddle and three broad standoffs need local support; clean through the whole open motor face before installing. Both release leaves and support faces are exposed on the loose lid."
+    },
+    {
+      "part": "GPoleAdapterR",
+      "stl_sha256": "64ce33a0e6c97115a4b74d80e04b74cd82799ed979c3662e0ca3ba47285aafef",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Broad flange face down; through bearing bore is open. Reuses exact fittedV2 interface."
+    },
+    {
+      "part": "GPoleAdapterL",
+      "stl_sha256": "6eeb0d7f9184c5638d3f24644bbcc13d83333328eda86a80a8faebf9e3ac420a",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Broad flange face down; through bearing bore is open. Reuses exact fittedV2 interface."
+    },
+    {
+      "part": "GOutputSpacerR",
+      "stl_sha256": "9f04173b1d981367d52e0ac4366e3a909332cfcd45c26d16bb0259339171a88d",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Flat annular end on bed, through bore open; no support."
+    },
+    {
+      "part": "GOutputSpacerL",
+      "stl_sha256": "f10b29256af82ac8aa239aec488373403137a1a7734b715b7f6318aa2624f879",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Flat annular end on bed, through bore open; no support."
+    },
+    {
+      "part": "GCoinRetainerR",
+      "stl_sha256": "c570c519413ca8f15381d52bfce52c5350ae5485edd0d2fe32057ea2072afc5b",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Disk down, fingers up; barb grows45degrees from existing finger wall, no support."
+    },
+    {
+      "part": "GCoinRetainerL",
+      "stl_sha256": "aac16244a630a2d4aa0fab0625244fd1691a09b118838d0a84072be67b98950f",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Disk down, fingers up; barb grows45degrees from existing finger wall, no support."
+    },
+    {
+      "part": "GWSRetainerClip",
+      "stl_sha256": "149713cfdc012029fe2d35835a420be614a1dac6839fe7c938caedc6bca5cd42",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Flat openC profile: no support."
+    },
+    {
+      "part": "GWSMotorKeeper",
+      "stl_sha256": "1cdc1f4205e150081feb1801347b89622c87d756ae0d7b9ccc87c8194cb01804",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Broad flatYface down: every leaf/root starts on bed; no support."
+    },
+    {
+      "part": "GMainPinionFork",
+      "stl_sha256": "10cb33327dd3087ce134183f2987f606462ecfc78f30a2f448ec7e4fc07f9cfb",
+      "floating_islands": 0,
+      "overhang_layers": 0,
+      "support_required_or_slicer_review": false,
+      "access": "Flat sliding key: complete outline starts on bed; exposed17mm snap leaf, no support or blind latch pocket."
+    },
+    {
+      "part": "GSwitchKeeperA",
+      "stl_sha256": "fda58e869b21a081f69d566861aee8ae90a4e3c0a52ad11d0a604a4cbe55af08",
+      "floating_islands": 0,
+      "overhang_layers": 1,
+      "support_required_or_slicer_review": true,
+      "access": "Frontplate-down. Tiny exterior barb may need local removable support or calibrated shortbridge; entirely visible with keeper loose."
+    },
+    {
+      "part": "GSwitchKeeperB",
+      "stl_sha256": "fda58e869b21a081f69d566861aee8ae90a4e3c0a52ad11d0a604a4cbe55af08",
+      "floating_islands": 0,
+      "overhang_layers": 1,
+      "support_required_or_slicer_review": true,
+      "access": "Frontplate-down. Tiny exterior barb may need local removable support or calibrated shortbridge; entirely visible with keeper loose."
+    },
+    {
+      "part": "GXT60Gate",
+      "stl_sha256": "8113fc6325184e058905ff610b480461f3102eb5ad77602e37e8d7e011bbce73",
+      "floating_islands": 0,
+      "overhang_layers": 1,
+      "support_required_or_slicer_review": true,
+      "access": "BottomC face down; both exposed upper hanger hooks need localized exterior support, removed while gate loose before wiring."
+    }
+  ],
+  "frame_tool_corridors": "evidence/support_access.json",
+  "layer_evidence": "print_audit/layers.json",
+  "limitations": "0.2 mm geometric layer sections flag supports; these are not printer-specific slicer settings. Remove support from each loose part before assembly and inspect functional clearances."
+}

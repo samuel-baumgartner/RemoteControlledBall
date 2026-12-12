@@ -1,0 +1,36 @@
+Executing _v8_practical.py
+INTEGRAL_REBUILD_START
+WS_PLANAR_CUT motor seconds 0.57
+WS_PLANAR_CUT connector seconds 0.57
+WS_PLANAR_CUT cradle seconds 0.57
+WS_PLANAR_CUT journal seconds 0.58
+WS_PLANAR_CUT fork seconds 0.58
+WS_PLANAR_CUT pinion seconds 0.58
+WS_PLANAR_CUT shaft seconds 0.59
+WS_PLANAR_CUT cup0 seconds 0.59
+WS_PLANAR_CUT cupbridge0 seconds 0.59
+WS_PLANAR_CUT cup1 seconds 0.59
+WS_PLANAR_CUT cupbridge1 seconds 0.59
+WS_PLANAR_CUT integral_saddle seconds 0.6
+INTEGRAL_REBUILD_DONE
+BATTERY_BALANCE 0 -4.277402878533676
+WS_PLANAR_CUT motor seconds 0.7
+WS_PLANAR_CUT connector seconds 0.71
+WS_PLANAR_CUT cradle seconds 0.71
+WS_PLANAR_CUT journal seconds 0.72
+WS_PLANAR_CUT fork seconds 0.72
+WS_PLANAR_CUT pinion seconds 0.73
+WS_PLANAR_CUT shaft seconds 0.73
+WS_PLANAR_CUT cup0 seconds 0.73
+WS_PLANAR_CUT cupbridge0 seconds 0.74
+WS_PLANAR_CUT cup1 seconds 0.74
+WS_PLANAR_CUT cupbridge1 seconds 0.74
+WS_PLANAR_CUT integral_saddle seconds 0.74
+Traceback (most recent call last):
+  File "/home/ubuntu/remote-work-results/RemoteControlledBall-3f03a665/20261103T180702-d504a51a9f5a/run_script.FCMacro", line 10, in <module>
+    exec(compile(open('/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_practical.py').read(), '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_practical.py', 'exec'), {'__name__': '__main__', '__file__': '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_practical.py'})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_practical.py", line 106, in <module>
+    write();assert not report['errors'];assert all(report['retained_geometry_equivalent'].values()),report['retained_geometry_certificate'];assert all(q['valid']and(q['solids']==1 if n in PRINTED else True)for n,q in report['topology'].items())
+                   ^^^^^^^^^^^^^^^^^^^^
+AssertionError

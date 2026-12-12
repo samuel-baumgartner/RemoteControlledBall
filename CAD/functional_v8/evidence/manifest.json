@@ -1,0 +1,153 @@
+{
+  "status": "PROMOTED:fastener-retained V8 revision23a30f; screwfree successor in development",
+  "final_candidate_sha256": "23a30f3292c5b4a50958f9265bc984d02b63d9ff0e6a5065ef8a349543c7d761",
+  "checkpoint_sha256": "199e46d4fca33c8655a419fa0c519f68afdbfede933ef053cdba6133b854e79f",
+  "generator_sha256": "8aeca05f6ab77d2f30f2370addbf8a869a7dca6bac913d80dd62c687f0612e8c",
+  "collision_helper_sha256": "45ee0ace6d5c2ce55dd30e97ec2bb0603ac7390f9f22f461970195d8d0c941ff",
+  "full_audit_output_sha256": "d3c54be9700ca8266779ce1e581f832048d06dfeee9aca8e8aa7c91ce6879852",
+  "strict_gui_job": "20261031T211147-5f18fb533741",
+  "current_V2_bearing_interface_mm": [
+    8,
+    22,
+    7.5
+  ],
+  "stock_motor_shaft_projection_mm": 23.5,
+  "side_drive_teeth": [
+    105,
+    15
+  ],
+  "ws_drive_teeth": [
+    51,
+    15
+  ],
+  "main_drive_teeth": [
+    60,
+    20
+  ],
+  "dense_sweep_angles_degrees": [
+    -90,
+    -87,
+    -84,
+    -81,
+    -78,
+    -75,
+    -72,
+    -69,
+    -66,
+    -63,
+    -60,
+    -57,
+    -54,
+    -51,
+    -48,
+    -45,
+    -42,
+    -39,
+    -36,
+    -33,
+    -30,
+    -27,
+    -24,
+    -21,
+    -18,
+    -15,
+    -12,
+    -9,
+    -6,
+    -3,
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90
+  ],
+  "dense_pair_count": 6100,
+  "only_dense_contacts": "Configured0.4mm end-stop plunger depression at\u00b190; exact overlap3.33566454mm3 entirely within plunger.",
+  "prototype_checks": [
+    "Printed fit/tapping and assembly force",
+    "Snap fatigue and stiffness of partially trimmed step-down upper guide",
+    "Wire routing/flex and powered torque under real loads"
+  ],
+  "non_geometry_presentation_changes": [
+    "Unused GStriker zero-ballast dummy hidden",
+    "Persisted outside-bounds camera after view events settle",
+    "Explicit preservation of84functional+3gear proxies; original colors/expressions/placements preserved"
+  ],
+  "source_archive": "../../backups/functionality-20261031/v8_validated_sources",
+  "records": [
+    {
+      "file": "full_audit.json",
+      "job": "20261031T204937-8cdba64126ac",
+      "source_file": "v8_functional_report.json",
+      "sha256": "2f4fde1262c2d0931a2fbb193183022f12d337c9789f41a0f1b622c9f50ff5e6"
+    },
+    {
+      "file": "support_and_dense_sweep.json",
+      "job": "20261031T204940-fca9465e81c3",
+      "source_file": "v8_support_audit.json",
+      "sha256": "4dd09a4743824f4c507362076b5b51f808c6f6c09b78960061293981bab53e30"
+    },
+    {
+      "file": "pcb_restraint.json",
+      "job": "20261031T204942-1a3cda45283e",
+      "source_file": "v8_pcb_retention.json",
+      "sha256": "966961e4590d89efa798c9ef6d910f7c0b950e5fe57604a5d80df478dbd1b77b"
+    },
+    {
+      "file": "presentation.json",
+      "job": "20261031T210545-5f8e7cab0e37",
+      "source_file": "v8_presentation.json",
+      "sha256": "2442ff3c0743d3265d19727ecd8307317faf0c23f86f11b756f8565d9671ec79"
+    },
+    {
+      "file": "colored_assembly.png",
+      "job": "20261031T210545-5f8e7cab0e37",
+      "source_file": "v8_visual_reopened.png",
+      "sha256": "fc0107ca2e554855a84ba583e889f8e3040f7b24aea7f7c6903958dada9f1695"
+    },
+    {
+      "file": "colored_internals.png",
+      "job": "20261031T210545-5f8e7cab0e37",
+      "source_file": "v8_visual_internal.png",
+      "sha256": "cb85c8048ac9cc1da004a1c5243dd4c13fe9337903f7d221c8c88568b71d08f6"
+    },
+    {
+      "file": "shaft_motion.json",
+      "job": "20261031T211536-3e104a025733",
+      "source_file": "v8_shaft_audit.json",
+      "sha256": "d2ec93d9b823a37f8ff3c37906ca59ace7085805799b2bba44dd6136f853ce99"
+    }
+  ],
+  "ready_for_promotion": true,
+  "shaft_audit_job": "20261031T211536-3e104a025733",
+  "promoted": true,
+  "promoted_file": "CAD/Ball_v8.FCStd",
+  "canonical_path": "CAD/Ball_v8.FCStd",
+  "canonical_sha256": "23a30f3292c5b4a50958f9265bc984d02b63d9ff0e6a5065ef8a349543c7d761"
+}

@@ -1,0 +1,554 @@
+{
+  "native_model_sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1",
+  "members": [
+    "BatteryStock",
+    "InstalledV79V78BatterySaddle",
+    "V78XT60Female",
+    "CNCShield1OpenTray",
+    "CNCShield2Stock",
+    "V78XT60MountedDock",
+    "V78XT60Male",
+    "RightBatteryOffsetNut",
+    "SideRStator"
+  ],
+  "assumed_prerequisite_controls": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm",
+    "Shield2Withdraw": "42 mm",
+    "BridgeScrewWithdraw": "8 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Stow": "90 mm",
+    "MaleGripRetract": "35 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "FemaleTilt": "-20 deg",
+    "Shield1ScrewDrop": "1",
+    "Shield1Withdraw": "56 mm",
+    "PackScrewWithdraw": "25 mm"
+  },
+  "evaluated_poses": [
+    {
+      "stage": "D pack 0 mm",
+      "control_changes": {
+        "PackEscort": "0 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -63.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083366,
+          -0.0334447213605753,
+          -69.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -69.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 465.54284,
+        "near": [
+          {
+            "a": "V78XT60Female",
+            "b": "V78XT60MountedDock",
+            "distance_mm": 0.2002396936297214,
+            "from": [
+              -57.236193234849154,
+              2.4576971048705776,
+              -69.75632282183464
+            ],
+            "to": [
+              -57.43588080365,
+              2.472556774158,
+              -69.75632282654378
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 4,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 2 mm",
+      "control_changes": {
+        "PackEscort": "2 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -65.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083366,
+          -0.0334447213605753,
+          -71.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -71.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 101.477405,
+        "near": [
+          {
+            "a": "V78XT60Female",
+            "b": "V78XT60MountedDock",
+            "distance_mm": 0.40827069303122,
+            "from": [
+              -57.14789306475492,
+              2.3548950547360032,
+              -71.61439315576797
+            ],
+            "to": [
+              -57.43588080365,
+              2.472556774158,
+              -71.35
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 4,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 5 mm",
+      "control_changes": {
+        "PackEscort": "5 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -68.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083366,
+          -0.0334447213605753,
+          -74.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -74.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 19.595269,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 15,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 13 mm",
+      "control_changes": {
+        "PackEscort": "13 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -76.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083335,
+          -0.03344472136057974,
+          -82.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -82.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 43.521469,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 1,
+        "pairs_pruned": 17,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 32 mm",
+      "control_changes": {
+        "PackEscort": "32 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -95.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083335,
+          -0.03344472136057974,
+          -101.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -101.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 110.70282900000001,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 18,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 50 mm",
+      "control_changes": {
+        "PackEscort": "50 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -113.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083335,
+          -0.03344472136057974,
+          -119.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -119.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 21.201839,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 18,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 65 mm",
+      "control_changes": {
+        "PackEscort": "65 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -128.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083326,
+          -0.03344472136058019,
+          -134.80804251824512
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393725,
+          -134.94290056604495
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 20.724381,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 18,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 50 mm",
+      "control_changes": {
+        "PackEscort": "50 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -113.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083335,
+          -0.03344472136057974,
+          -119.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -119.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 2.051487,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 18,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 32 mm",
+      "control_changes": {
+        "PackEscort": "32 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -95.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083335,
+          -0.03344472136057974,
+          -101.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -101.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 5.150463,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 18,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 13 mm",
+      "control_changes": {
+        "PackEscort": "13 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -76.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083335,
+          -0.03344472136057974,
+          -82.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -82.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 3.886637,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 1,
+        "pairs_pruned": 17,
+        "pairs_reused": 1,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 5 mm",
+      "control_changes": {
+        "PackEscort": "5 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -68.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083366,
+          -0.0334447213605753,
+          -74.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -74.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 1.884473,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 15,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 2 mm",
+      "control_changes": {
+        "PackEscort": "2 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -65.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083366,
+          -0.0334447213605753,
+          -71.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -71.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 1.9097000000000002,
+        "near": [
+          {
+            "a": "V78XT60Female",
+            "b": "V78XT60MountedDock",
+            "distance_mm": 0.40827069303122,
+            "from": [
+              -57.14789306475492,
+              2.3548950547360032,
+              -71.61439315576797
+            ],
+            "to": [
+              -57.43588080365,
+              2.472556774158,
+              -71.35
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 4,
+        "pairs_pruned": 14,
+        "pairs_reused": 4,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "D pack 0 mm",
+      "control_changes": {
+        "PackEscort": "0 mm"
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -63.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083366,
+          -0.0334447213605753,
+          -69.80804251824513
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393707,
+          -69.94290056604497
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 3,
+        "ms": 14.202259999999999,
+        "near": [
+          {
+            "a": "V78XT60Female",
+            "b": "V78XT60MountedDock",
+            "distance_mm": 0.2002396936297214,
+            "from": [
+              -57.236193234849154,
+              2.4576971048705776,
+              -69.75632282183464
+            ],
+            "to": [
+              -57.43588080365,
+              2.472556774158,
+              -69.75632282654378
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 4,
+        "pairs_pruned": 14,
+        "pairs_reused": 4,
+        "truncated": false,
+        "unchecked": []
+      }
+    }
+  ],
+  "fully_restored_neutral_pose": true
+}

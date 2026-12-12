@@ -1,0 +1,1035 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "geometry_disposition": "One unchanged archive. All body, feature, tool, configuration, service and parameter definitions are byte-for-byte identical to the installed-fit input.",
+  "source_census_and_unchanged_gates": {
+    "path": "outputs/solidcraft-220-ball-installed-fit/proof-ledger.json",
+    "sha256": "e6872555ed226e58d183234a2fb4e96d6f40eb26cb0ed19e091c8432f976adda"
+  },
+  "pair_table_reused_by_exact_archive_parity": {
+    "path": "outputs/solidcraft-220-ball-installed-fit/pair-status.tsv.gz",
+    "sha256": "72002d055fa28851e94cd71ffa6d66c8729a52ad8de61702a9169be32eff1e23"
+  },
+  "nominal_cap_screw_thread_envelopes": {
+    "1035:1200": {
+      "archived_census": {
+        "pair_id": "1035:1200",
+        "feature_a": "1035",
+        "feature_b": "1200",
+        "name_a": "InstalledPiece140",
+        "name_b": "InstalledPiece198",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_invariant_positive_overlap",
+        "gap_floor_mm_or_overlap_mm3": "2.1794799034279175",
+        "evidence": "receipts/garm-09-exact.json",
+        "relative_commands": "",
+        "relative_domain_deg": "",
+        "old_status": "invariant_kernel_unresolved",
+        "old_both_operands_correspond": "true"
+      },
+      "disposition": "Source-allowlisted major/minor thread annulus common. Pilot floor touches the modeled tip. Usable hardware engagement still open."
+    },
+    "639:963": {
+      "archived_census": {
+        "pair_id": "639:963",
+        "feature_a": "639",
+        "feature_b": "963",
+        "name_a": "InstalledPiece002",
+        "name_b": "InstalledPiece115",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_invariant_positive_overlap",
+        "gap_floor_mm_or_overlap_mm3": "2.179479903427924",
+        "evidence": "receipts/garm-00-exact.json",
+        "relative_commands": "",
+        "relative_domain_deg": "",
+        "old_status": "invariant_kernel_unresolved",
+        "old_both_operands_correspond": "true"
+      },
+      "disposition": "Source-allowlisted major/minor thread annulus common. Pilot floor touches the modeled tip. Usable hardware engagement still open."
+    },
+    "675:1035": {
+      "archived_census": {
+        "pair_id": "675:1035",
+        "feature_a": "675",
+        "feature_b": "1035",
+        "name_a": "InstalledPiece015",
+        "name_b": "InstalledPiece140",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_invariant_positive_overlap",
+        "gap_floor_mm_or_overlap_mm3": "2.179479903427888",
+        "evidence": "receipts/garm-05-exact.json",
+        "relative_commands": "",
+        "relative_domain_deg": "",
+        "old_status": "invariant_kernel_unresolved",
+        "old_both_operands_correspond": "true"
+      },
+      "disposition": "Source-allowlisted major/minor thread annulus common. Pilot floor touches the modeled tip. Usable hardware engagement still open."
+    },
+    "963:1173": {
+      "archived_census": {
+        "pair_id": "963:1173",
+        "feature_a": "963",
+        "feature_b": "1173",
+        "name_a": "InstalledPiece115",
+        "name_b": "InstalledPiece189",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_invariant_positive_overlap",
+        "gap_floor_mm_or_overlap_mm3": "2.179479903427913",
+        "evidence": "receipts/garm-04-exact.json",
+        "relative_commands": "",
+        "relative_domain_deg": "",
+        "old_status": "invariant_kernel_unresolved",
+        "old_both_operands_correspond": "true"
+      },
+      "disposition": "Source-allowlisted major/minor thread annulus common. Pilot floor touches the modeled tip. Usable hardware engagement still open."
+    }
+  },
+  "installed_pose_collisions": {
+    "789:1035": {
+      "operand_labels": [
+        "Compact_fore_L",
+        "GArmL"
+      ],
+      "historical_census": {
+        "pair_id": "789:1035",
+        "feature_a": "789",
+        "feature_b": "1035",
+        "name_a": "InstalledPiece055",
+        "name_b": "InstalledPiece140",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "168.37747835376723",
+        "evidence": "receipts/moving-00-exact.json",
+        "relative_commands": "HandLInput,SideLInput,PitchLInput",
+        "relative_domain_deg": "HandLInput=0:252,SideLInput=0:414540,PitchLInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Left forearm crosses its GArm under elbow pitch and fold.",
+      "archived_exact_common_bounds_mm": [
+        [
+          -139.53058625638593,
+          15.941340434943235,
+          -36.991337192962895
+        ],
+        [
+          -128.59584771670637,
+          41.53960627220276,
+          -19.31742487638
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1487,
+          1513
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        -121.42011834319419,
+        115.64625850340235
+      ],
+      "archived_exact_overlap_mm3": 168.37747835376723,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        -70.82840236686329,
+        16.86507936507951
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        -69.54878767566507,
+        16.560387989831494
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.55908203125
+      ],
+      "tested_ray_first_positive_interval_t": null,
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "open": 65
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": false,
+      "receipts": [
+        "receipts/motion-789-1035.json",
+        "receipts/native-short-789-1035.json",
+        "receipts/working-travel-789-1035.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "756:963": {
+      "operand_labels": [
+        "Compact_fore_R",
+        "GArmR"
+      ],
+      "historical_census": {
+        "pair_id": "756:963",
+        "feature_a": "756",
+        "feature_b": "963",
+        "name_a": "InstalledPiece044",
+        "name_b": "InstalledPiece115",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "76.32295501975018",
+        "evidence": "receipts/moving-03-exact.json",
+        "relative_commands": "HandRInput,SideRInput,PitchRInput",
+        "relative_domain_deg": "HandRInput=0:252,SideRInput=0:414540,PitchRInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Right forearm crosses its GArm under elbow pitch and fold.",
+      "archived_exact_common_bounds_mm": [
+        [
+          118.54999987257247,
+          19.187428902805465,
+          -40.30752528018403
+        ],
+        [
+          139.553099130853,
+          53.839572240447,
+          -19.069952449738352
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1512,
+          1519
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        -110.39148960507737,
+        125.43471074380068
+      ],
+      "archived_exact_overlap_mm3": 76.32295501975018,
+      "nearest_sampled_overlap_joint_deg": [
+        -0.0,
+        -71.25,
+        -0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        -0.0,
+        -69.55078125,
+        -0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.7584635416666666
+      ],
+      "tested_ray_first_positive_interval_t": null,
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "open": 65
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": false,
+      "receipts": [
+        "receipts/motion-756-963.json",
+        "receipts/native-short-756-963.json",
+        "receipts/working-travel-756-963.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "281:756": {
+      "operand_labels": [
+        "Removable right bay | native seats, X=0 seam",
+        "Compact_fore_R"
+      ],
+      "historical_census": {
+        "pair_id": "281:756",
+        "feature_a": "281",
+        "feature_b": "756",
+        "name_a": "AxialRightBayFrame",
+        "name_b": "InstalledPiece044",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "16.176036169758603",
+        "evidence": "receipts/moving-04-exact.json",
+        "relative_commands": "HandRInput,SideRInput,PitchRInput",
+        "relative_domain_deg": "HandRInput=0:252,SideRInput=0:829080,PitchRInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Forearm crosses the closed right-bay frame in combined pose. A pitch-only approach produces a second interference region farther inboard.",
+      "archived_exact_common_bounds_mm": [
+        [
+          64.2999999,
+          -1.8032966038506284,
+          12.017312449836886
+        ],
+        [
+          69.89246619587081,
+          5.040708803785207,
+          14.5000001
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [],
+        [
+          1512,
+          1519,
+          1521
+        ]
+      ],
+      "normalized_archived_joint_deg": [
+        115.6640625,
+        123.046875,
+        14.765625
+      ],
+      "archived_exact_overlap_mm3": 16.176036169758603,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        97.5,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        91.90429687499999,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.50927734375
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.5377604166666666,
+        0.5388997395833333
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 4,
+        "open": 61
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": false,
+      "receipts": [
+        "receipts/motion-281-756.json",
+        "receipts/native-short-281-756.json",
+        "receipts/working-travel-281-756.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "759:1035": {
+      "operand_labels": [
+        "Cord_axis_p_wheel_L",
+        "GArmL"
+      ],
+      "historical_census": {
+        "pair_id": "759:1035",
+        "feature_a": "759",
+        "feature_b": "1035",
+        "name_a": "InstalledPiece045",
+        "name_b": "InstalledPiece140",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "0.649113488422008",
+        "evidence": "receipts/moving-06-exact.json",
+        "relative_commands": "SideLInput,PitchLInput",
+        "relative_domain_deg": "SideLInput=0:2820,PitchLInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Left p-axis wheel crosses the GArm as the elbow pitches.",
+      "archived_exact_common_bounds_mm": [
+        [
+          -113.4500001,
+          47.137386752170336,
+          -23.125220776340743
+        ],
+        [
+          -111.35369342525753,
+          49.4945717823366,
+          -21.182667983020202
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1486
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        130.723342591471,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 0.649113488422008,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        114.38292476753713,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        113.9573930533722,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.8656412760416666
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.8987630208333333,
+        0.9005533854166666
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 2
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": true,
+      "receipts": [
+        "receipts/motion-759-1035.json",
+        "receipts/native-short-759-1035.json",
+        "receipts/working-travel-759-1035.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "810:1035": {
+      "operand_labels": [
+        "Cord_motor_root_m_screw_L",
+        "GArmL"
+      ],
+      "historical_census": {
+        "pair_id": "810:1035",
+        "feature_a": "810",
+        "feature_b": "1035",
+        "name_a": "InstalledPiece062",
+        "name_b": "InstalledPiece140",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "20.915617061038155",
+        "evidence": "receipts/moving-06-exact.json",
+        "relative_commands": "SideLInput,PitchLInput",
+        "relative_domain_deg": "SideLInput=0:2520,PitchLInput=0:32760",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Left root capstan clamp screw crosses its GArm under relative root drive.",
+      "archived_exact_common_bounds_mm": [
+        [
+          -127.97994512488259,
+          4.836761353100136,
+          -12.373359810316686
+        ],
+        [
+          -124.6999999,
+          9.481753805066681,
+          -6.725468487508935
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1507
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        88.37970540098084,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 20.915617061038155,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        75.0,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        74.9267578125,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.41558837890625
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.41805013020833337,
+        0.41827392578125
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 8
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": true,
+      "receipts": [
+        "receipts/motion-810-1035.json",
+        "receipts/native-short-810-1035.json",
+        "receipts/working-travel-810-1035.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "879:1035": {
+      "operand_labels": [
+        "Cord_axis_p_pin_L",
+        "GArmL"
+      ],
+      "historical_census": {
+        "pair_id": "879:1035",
+        "feature_a": "879",
+        "feature_b": "1035",
+        "name_a": "InstalledPiece087",
+        "name_b": "InstalledPiece140",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "1.4257814124255326",
+        "evidence": "receipts/moving-07-exact.json",
+        "relative_commands": "SideLInput,PitchLInput",
+        "relative_domain_deg": "SideLInput=0:2820,PitchLInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Left p-axis pin crosses the GArm as the elbow pitches.",
+      "archived_exact_common_bounds_mm": [
+        [
+          -115.87321573929907,
+          40.38706123447985,
+          -23.310501097204266
+        ],
+        [
+          -113.46623437958698,
+          44.10590072692371,
+          -20.716332773193606
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1486
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        129.984301412871,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 1.4257814124255326,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        102.90423861852287,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        98.24985282574428,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.7539876302083333
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.760498046875,
+        0.7609049479166666
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 1
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": true,
+      "receipts": [
+        "receipts/motion-879-1035.json",
+        "receipts/native-short-879-1035.json",
+        "receipts/working-travel-879-1035.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "882:1035": {
+      "operand_labels": [
+        "Cord_root_extension_L",
+        "GArmL"
+      ],
+      "historical_census": {
+        "pair_id": "882:1035",
+        "feature_a": "882",
+        "feature_b": "1035",
+        "name_a": "InstalledPiece088",
+        "name_b": "InstalledPiece140",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "22.666104884666137",
+        "evidence": "receipts/moving-07-exact.json",
+        "relative_commands": "SideLInput,PitchLInput",
+        "relative_domain_deg": "SideLInput=0:2520,PitchLInput=0:32760",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Left outboard bearing capstan crosses its GArm under relative root drive.",
+      "archived_exact_common_bounds_mm": [
+        [
+          -128.00000012324784,
+          3.756975801838904,
+          -10.969548688762828
+        ],
+        [
+          -124.3999999,
+          8.480626912934166,
+          -6.165798542512549
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1507
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        88.37970540098084,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 22.666104884666137,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        69.9672667757765,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        67.74842407426262,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.0
+      ],
+      "tested_ray_first_positive_interval_t": null,
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "open": 65
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": false,
+      "receipts": [
+        "receipts/motion-882-1035.json",
+        "receipts/native-short-882-1035.json",
+        "receipts/working-travel-882-1035.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "645:963": {
+      "operand_labels": [
+        "Cord_root_extension_R",
+        "GArmR"
+      ],
+      "historical_census": {
+        "pair_id": "645:963",
+        "feature_a": "645",
+        "feature_b": "963",
+        "name_a": "InstalledPiece004",
+        "name_b": "InstalledPiece115",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "10.993737704944879",
+        "evidence": "receipts/moving-08-exact.json",
+        "relative_commands": "SideRInput,PitchRInput",
+        "relative_domain_deg": "SideRInput=0:2520,PitchRInput=0:32760",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Right outboard bearing capstan crosses its GArm under relative root drive.",
+      "archived_exact_common_bounds_mm": [
+        [
+          124.39999989287553,
+          1.7627023893479998,
+          -11.72015126093713
+        ],
+        [
+          127.8237285676824,
+          4.706441157478056,
+          -8.370382057375858
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1508
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        111.03962597875541,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 10.993737704944879,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        69.39976623672213,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        67.75061814581045,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.0
+      ],
+      "tested_ray_first_positive_interval_t": null,
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "open": 65
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": false,
+      "receipts": [
+        "receipts/motion-645-963.json",
+        "receipts/native-short-645-963.json",
+        "receipts/working-travel-645-963.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "654:963": {
+      "operand_labels": [
+        "Cord_axis_m_retainer_R",
+        "GArmR"
+      ],
+      "historical_census": {
+        "pair_id": "654:963",
+        "feature_a": "654",
+        "feature_b": "963",
+        "name_a": "InstalledPiece007",
+        "name_b": "InstalledPiece115",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "0.8707097988473367",
+        "evidence": "receipts/moving-08-exact.json",
+        "relative_commands": "SideRInput,PitchRInput",
+        "relative_domain_deg": "SideRInput=0:2820,PitchRInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Right m-axis retainer crosses fixed GArm stock as the elbow pitches.",
+      "archived_exact_common_bounds_mm": [
+        [
+          116.01927940014163,
+          -3.294769968724897,
+          -47.54242758945586
+        ],
+        [
+          117.60260536650468,
+          -0.5854463031869525,
+          -46.48839583023818
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1511
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        -134.75935828876936,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 0.8707097988473367,
+      "nearest_sampled_overlap_joint_deg": [
+        -0.0,
+        -105.0,
+        -0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        -0.0,
+        -103.16162109375,
+        -0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.57159423828125
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.57647705078125,
+        0.5767822265625
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 1
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": true,
+      "receipts": [
+        "receipts/motion-654-963.json",
+        "receipts/native-short-654-963.json",
+        "receipts/working-travel-654-963.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "744:963": {
+      "operand_labels": [
+        "Compact_pin2_R",
+        "GArmR"
+      ],
+      "historical_census": {
+        "pair_id": "744:963",
+        "feature_a": "744",
+        "feature_b": "963",
+        "name_a": "InstalledPiece039",
+        "name_b": "InstalledPiece115",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "298.35689373543",
+        "evidence": "receipts/moving-09-exact.json",
+        "relative_commands": "SideRInput,PitchRInput",
+        "relative_domain_deg": "SideRInput=0:2820,PitchRInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Right distal hinge pin crosses the GArm as the elbow pitches.",
+      "archived_exact_common_bounds_mm": [
+        [
+          121.99999989813325,
+          5.08043168796319,
+          -25.671259026964155
+        ],
+        [
+          139.59675053632103,
+          16.515340973157823,
+          -10.713334485660056
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1511
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        -155.19460093226007,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 298.35689373543,
+      "nearest_sampled_overlap_joint_deg": [
+        -0.0,
+        -112.5,
+        -0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        -0.0,
+        -112.060546875,
+        -0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.6220703125
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.6243489583333333,
+        0.6246744791666666
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 3
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": true,
+      "receipts": [
+        "receipts/motion-744-963.json",
+        "receipts/native-short-744-963.json",
+        "receipts/working-travel-744-963.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    },
+    "768:963": {
+      "operand_labels": [
+        "Compact_clip2_R",
+        "GArmR"
+      ],
+      "historical_census": {
+        "pair_id": "768:963",
+        "feature_a": "768",
+        "feature_b": "963",
+        "name_a": "InstalledPiece048",
+        "name_b": "InstalledPiece115",
+        "role_a": "installed",
+        "role_b": "installed",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "0.09309382781513506",
+        "evidence": "receipts/moving-09-exact.json",
+        "relative_commands": "SideRInput,PitchRInput",
+        "relative_domain_deg": "SideRInput=0:2820,PitchRInput=0:36660",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "cause": "Right formed distal clip crosses fixed GArm stock as the elbow pitches.",
+      "archived_exact_common_bounds_mm": [
+        [
+          130.12709263778638,
+          4.73207064543067,
+          -23.4164418682555
+        ],
+        [
+          130.6500007,
+          5.507377901430537,
+          -22.447431990245587
+        ]
+      ],
+      "relative_factor_feature_ids": [
+        [
+          1511
+        ],
+        []
+      ],
+      "normalized_archived_joint_deg": [
+        0.0,
+        -134.75935828876936,
+        0.0
+      ],
+      "archived_exact_overlap_mm3": 0.09309382781513506,
+      "nearest_sampled_overlap_joint_deg": [
+        0.0,
+        -117.91443850267319,
+        0.0
+      ],
+      "tested_ray_threshold_joint_deg": [
+        0.0,
+        -117.73897058823471,
+        0.0
+      ],
+      "tested_ray_guarded_prefix_t": [
+        0.0,
+        0.862060546875
+      ],
+      "tested_ray_first_positive_interval_t": [
+        0.8745930989583333,
+        0.87548828125
+      ],
+      "linked_positive_window_at_archived_witness": true,
+      "historical_working_travel_cells": {
+        "clear": 1
+      },
+      "historical_working_travel_positive_sample_count": 0,
+      "historical_working_travel_all_cells_clear": true,
+      "receipts": [
+        "receipts/motion-768-963.json",
+        "receipts/native-short-768-963.json",
+        "receipts/working-travel-768-963.json"
+      ],
+      "disposition": "Verified exact installed collision outside or beyond proven scope. Actual reachable limits and architecture remain open."
+    }
+  },
+  "excluded_service_fixture_controls": {
+    "1248:1458": {
+      "archived_census": {
+        "pair_id": "1248:1458",
+        "feature_a": "1248",
+        "feature_b": "1458",
+        "name_a": "InstalledPiece291",
+        "name_b": "WSAxialDriver solid 2",
+        "role_a": "installed",
+        "role_b": "service_fixture",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "6.416097672209892",
+        "evidence": "receipts/shell-06-exact.json",
+        "relative_commands": "ShellRoll",
+        "relative_domain_deg": "ShellRoll=0:360",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "disposition": "Retained positive service-fixture witness, excluded from installed material scope."
+    },
+    "1251:1458": {
+      "archived_census": {
+        "pair_id": "1251:1458",
+        "feature_a": "1251",
+        "feature_b": "1458",
+        "name_a": "InstalledPiece292",
+        "name_b": "WSAxialDriver solid 2",
+        "role_a": "installed",
+        "role_b": "service_fixture",
+        "status": "current_moving_admissible_overlap",
+        "gap_floor_mm_or_overlap_mm3": "22.060711380550938",
+        "evidence": "receipts/shell-08-exact.json",
+        "relative_commands": "ShellRoll",
+        "relative_domain_deg": "ShellRoll=0:360",
+        "old_status": "open_moving_envelope",
+        "old_both_operands_correspond": "true"
+      },
+      "disposition": "Retained positive service-fixture witness, excluded from installed material scope."
+    }
+  },
+  "cad_travel": "Inherited eight signed inputs. WS ±90 degrees. Seven other saved commands have no hard bounds in the canonical Motion metadata. Source pitch 0..50 and fold ±35 describe archived design travel, with no enforced firmware or current hard-stop evidence in checked sources.",
+  "stock_trials": "See receipts/relief-trials.json. No frame, arm, pin, clip, screw or lead is changed.",
+  "all_other_pairs": "See unmodified upstream pair table. Other mixed, invariant, shell and hardware dispositions carry forward by exact archive parity.",
+  "pilot_trials": {
+    "BatteryMountScrew": {
+      "disposition": "Scratch diameter clears the approach core. Support wall, real engagement, and seating remain open.",
+      "removed_mm3": 0.6514756241514524,
+      "retained_engagement_interval_z_mm": [
+        -52.45,
+        -49.134
+      ],
+      "bad_depth_core_mm3": 0.31231061425910966,
+      "underhead_nearest_mm": {
+        "ConnectedTrialFrame": 1.339999999999975,
+        "InstalledV79V78BatterySaddle": 0.0,
+        "InstalledV79V78LowerShieldTray": 20.037429974924425
+      },
+      "receipts": [
+        "receipts/interfaces-exact.json",
+        "receipts/pilot-trials.json"
+      ]
+    },
+    "CNCShield2MountScrew": {
+      "disposition": "Scratch diameter clears the approach core. Support wall, real engagement, and seating remain open.",
+      "removed_mm3": 4.125831727494626,
+      "retained_engagement_interval_z_mm": [
+        -73.7,
+        -70.624
+      ],
+      "bad_depth_core_mm3": 1.9185798065870117,
+      "underhead_nearest_mm": {
+        "ConnectedTrialFrame": 0.07999999999999563,
+        "InstalledV79V78BatterySaddle": 16.646437549591294,
+        "InstalledV79V78LowerShieldTray": 0.04999999999999716
+      },
+      "receipts": [
+        "receipts/interfaces-exact.json",
+        "receipts/pilot-trials.json"
+      ]
+    }
+  },
+  "explicit_unresolved_prerequisites": [
+    "HandL journal and indexed-belt teardown",
+    "Connected 33 × 18 mm Mini560 lead crossover"
+  ],
+  "unchanged_service_proofs": [
+    {
+      "path": "outputs/solidcraft-220-ball-installed-fit/receipts/service-B.json",
+      "sha256": "60249646008b4cd36f2fa11569783c9ee93db072e4bcaf19225cca7389a6a30b"
+    },
+    {
+      "path": "outputs/solidcraft-220-ball-installed-fit/receipts/service-D.json",
+      "sha256": "1cefab84251d8b483e24762698a0aa781e5a61a2ad5425148d6d7807546e1a51"
+    },
+    {
+      "path": "outputs/solidcraft-220-ball-installed-fit/receipts/service-exact.json",
+      "sha256": "dd92b6b77dccca8f47204c75570b8d2460c203c075fa5004282b54d2ef288d9a"
+    },
+    {
+      "path": "outputs/solidcraft-220-ball-installed-fit/receipts/baseline-replay-exit.json",
+      "sha256": "5e909d293d8c694a1329da5a8887467e1974d24a36f85a5f5e5a4115b43b67c1"
+    }
+  ]
+}

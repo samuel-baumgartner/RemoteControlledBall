@@ -1,0 +1,1087 @@
+{
+  "ready": true,
+  "candidate_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+  "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075",
+  "routes": [
+    {
+      "name": "extension_split_R",
+      "target": "GSideExtR",
+      "start_world_mm": [
+        140.0,
+        0,
+        0
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 38.5,
+      "diameter_mm": 1.3,
+      "purpose": "Bed-facing1.6mm split open through to near fixed root"
+    },
+    {
+      "name": "extension_split_L",
+      "target": "GSideExtL",
+      "start_world_mm": [
+        -140.0,
+        0,
+        0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 38.5,
+      "diameter_mm": 1.3,
+      "purpose": "Bed-facing1.6mm split open through to near fixed root"
+    },
+    {
+      "name": "winder_R_side1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        110,
+        15.75,
+        41.550000000000004
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 42.099999999999994,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "winder_R_end-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        64.0,
+        -100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 100.85,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_R_end1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        64.0,
+        100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 69.35,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_L_side-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -110,
+        15.75,
+        41.550000000000004
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 42.099999999999994,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "winder_L_end-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -64.0,
+        -100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 100.85,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_L_end1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -64.0,
+        100,
+        41.550000000000004
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 69.35,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed bobbin end supports open before hardware"
+    },
+    {
+      "name": "winder_Main_side-1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -110,
+        -59.0,
+        55.800000000000004
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 79.65206840109654,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "winder_Main_side1",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        110,
+        -59.0,
+        55.800000000000004
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 132.54793159890346,
+      "diameter_mm": 1.3,
+      "purpose": "Exposed stadium lip support approached horizontally below flare"
+    },
+    {
+      "name": "battery_open_mouth-10.0",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -19.64351304245546,
+        8.0,
+        -140.0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "length_mm": 129.5,
+      "diameter_mm": 1.3,
+      "purpose": "Full30.8x18.3mm pack entrance remains open from\u2212Z; all sleeve interior support cleans before pack"
+    },
+    {
+      "name": "battery_open_mouth0.0",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -9.643513042455458,
+        8.0,
+        -140.0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "length_mm": 129.5,
+      "diameter_mm": 1.3,
+      "purpose": "Full30.8x18.3mm pack entrance remains open from\u2212Z; all sleeve interior support cleans before pack"
+    },
+    {
+      "name": "battery_open_mouth10.0",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        0.35648695754454174,
+        8.0,
+        -140.0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "length_mm": 129.5,
+      "diameter_mm": 1.3,
+      "purpose": "Full30.8x18.3mm pack entrance remains open from\u2212Z; all sleeve interior support cleans before pack"
+    },
+    {
+      "name": "main_hub_through_bore",
+      "target": "MainGear",
+      "start_world_mm": [
+        90.0,
+        -30.641777724759113,
+        25.711504387461584
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "length_mm": 67.44793159890347,
+      "diameter_mm": 1.3,
+      "purpose": "Stock Dsocket is through-open from gear outerface to motor seating face; no blind shaft socket"
+    },
+    {
+      "name": "main_key_open_receiver19.711504387461584",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        40.3,
+        100.0,
+        19.711504387461584
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 90.0,
+      "diameter_mm": 1.3,
+      "purpose": "Open+Y key guide channels removable before screwfree mainkey installation"
+    },
+    {
+      "name": "main_key_open_receiver31.711504387461584",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        40.3,
+        100.0,
+        31.711504387461584
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 90.0,
+      "diameter_mm": 1.3,
+      "purpose": "Open+Y key guide channels removable before screwfree mainkey installation"
+    },
+    {
+      "name": "central_CNC_rib_minusX_face",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -120.0,
+        5.0,
+        59.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 116.7,
+      "diameter_mm": 1.3,
+      "purpose": "Open\u2212Xcleanup beneath the6x2.8mm central PCB rib, boards/cradle absent"
+    },
+    {
+      "name": "main_coil_floor_rear",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -120.0,
+        -64.0,
+        42.5
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 89.35206840109653,
+      "diameter_mm": 1.3,
+      "purpose": "Open\u2212X tree-support removal under the integral broad stadium floor before ESP/motors"
+    },
+    {
+      "name": "main_coil_floor_front",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -120.0,
+        -54.0,
+        42.5
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 89.35206840109653,
+      "diameter_mm": 1.3,
+      "purpose": "Open\u2212X tree-support removal under the integral broad stadium floor before ESP/motors"
+    },
+    {
+      "name": "main_coil_root_minusX_face",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -120.0,
+        -59.0,
+        35.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 97.00206840109654,
+      "diameter_mm": 1.3,
+      "purpose": "Exterior rear-wall coil-root underside, behind ESP catch and side hatches"
+    },
+    {
+      "name": "rear_wire_channel_-80.0",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -9.643513042455458,
+        -110.0,
+        -80.0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 122.0,
+      "diameter_mm": 6.0,
+      "purpose": "Full-height12mm rear opening accepts two3mm leads from outside\u2212Y; no connector threads throughroof"
+    },
+    {
+      "name": "rear_wire_channel_-50.0",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -9.643513042455458,
+        -110.0,
+        -50.0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 122.0,
+      "diameter_mm": 6.0,
+      "purpose": "Full-height12mm rear opening accepts two3mm leads from outside\u2212Y; no connector threads throughroof"
+    },
+    {
+      "name": "rear_wire_channel_-15.0",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -9.643513042455458,
+        -110.0,
+        -15.0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "length_mm": 122.0,
+      "diameter_mm": 6.0,
+      "purpose": "Full-height12mm rear opening accepts two3mm leads from outside\u2212Y; no connector threads throughroof"
+    },
+    {
+      "name": "shortface_lead_vertical_channel",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -9.643513042455458,
+        8.45,
+        15.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "length_mm": 105.0,
+      "diameter_mm": 6.0,
+      "purpose": "Conservative two3mm leadbundle gauge through open pack sleeve/notch before pack installation"
+    },
+    {
+      "name": "CNC_root",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Unchanged CNC root exposed\u2212X underside"
+    },
+    {
+      "name": "ESP_front0",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_front1",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_front2",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_front3",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "Exposed component-facing leaf underside below first printedXlayer"
+    },
+    {
+      "name": "ESP_barb",
+      "target": "PendulumFrame",
+      "diameter_mm": 1.3,
+      "purpose": "ESP barb underside support approached from exposed component-facing side,0.8mm below barb in actualX-up print"
+    },
+    {
+      "name": "sun_tail_exterior_support",
+      "target": "PendulumFrame",
+      "start_world_mm": [
+        -3.1,
+        110.0,
+        0.0
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length_mm": 39.3,
+      "diameter_mm": 1.3,
+      "purpose": "New transverse neck/head need supports inX-up print; their\u2212X underside is exposed along+Y before sun/key"
+    }
+  ],
+  "support_rows": [
+    {
+      "a": "extension_split_R",
+      "b": "GSideExtR",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "extension_split_L",
+      "b": "GSideExtL",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_R_side1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_R_end-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_R_end1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_L_side-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_L_end-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_L_end1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_Main_side-1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "winder_Main_side1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "battery_open_mouth-10.0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "battery_open_mouth0.0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "battery_open_mouth10.0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "main_hub_through_bore",
+      "b": "MainGear",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "main_key_open_receiver19.711504387461584",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "main_key_open_receiver31.711504387461584",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "central_CNC_rib_minusX_face",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "main_coil_floor_rear",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "main_coil_floor_front",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "main_coil_root_minusX_face",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "rear_wire_channel_-80.0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "rear_wire_channel_-50.0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "rear_wire_channel_-15.0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "shortface_lead_vertical_channel",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "CNC_root",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front0",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front1",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front2",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_front3",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "ESP_barb",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    },
+    {
+      "a": "sun_tail_exterior_support",
+      "b": "PendulumFrame",
+      "volume": 0.0,
+      "bounds": [
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308,
+        1.7976931348623157e+308,
+        -1.7976931348623157e+308
+      ]
+    }
+  ],
+  "support_hits": [],
+  "board_cross_rows": [
+    {
+      "a": "GBoard_cnc0.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc0.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc0.3",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc0.3",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc1.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc2.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc4.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc4.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc8.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc8.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc16.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc16.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc32.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc32.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc64.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc64.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc80.0",
+      "b": "GBoard_steck",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_cnc80.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.3",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck0.3",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck1.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck2.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck4.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck4.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck8.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck8.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck16.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck16.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck32.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck32.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck64.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck64.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck80.0",
+      "b": "GBoard_cnc",
+      "volume": 0.0
+    },
+    {
+      "a": "GBoard_steck80.0",
+      "b": "GBoard_stepdown",
+      "volume": 0.0
+    }
+  ],
+  "board_cross_hits": [],
+  "frame_bed_transform": {
+    "rotation_axis": [
+      0,
+      1,
+      0
+    ],
+    "rotation_deg": -90.0,
+    "mesh_bed_shift_z_mm": 74.5,
+    "mapping": "printX=-worldZ;printY=worldY;printZ=worldX+bedshift"
+  }
+}

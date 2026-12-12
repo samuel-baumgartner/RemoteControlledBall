@@ -1,0 +1,924 @@
+{
+  "model_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "mode": "Operating",
+  "names": [
+    "MainBenchBearingCapScrew2",
+    "MainFrontCirclip",
+    "MainPinion",
+    "MainRotor",
+    "MainShoulderBolt1",
+    "MainShoulderBolt2",
+    "MainThrustRing",
+    "MainThrustRing001",
+    "PitchRelayCapM1p6_22",
+    "PitchSplitRelayCap2",
+    "RightOutputCapM2_2"
+  ],
+  "home": {
+    "MainThrustRing": {
+      "area_mm2": 176.42179032911125,
+      "bbox": {
+        "max": [
+          55.620000000000005,
+          -5.450805733019999,
+          45.817704831436004
+        ],
+        "min": [
+          54.97999999999999,
+          -21.91080573302,
+          29.357704831436
+        ]
+      },
+      "center_of_mass": [
+        55.3,
+        -13.680805733019993,
+        37.58770483143599
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 6,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 2
+      },
+      "faces": 4,
+      "kernel": {
+        "edges": 6,
+        "faces": 4,
+        "shells": 1,
+        "vertices": 4
+      },
+      "mass_g": 0.04749581416164603,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainThrustRing",
+      "notes": [],
+      "vertices": 4,
+      "volume_mm3": 36.81846059042327
+    },
+    "MainThrustRing001": {
+      "area_mm2": 184.09230295211603,
+      "bbox": {
+        "max": [
+          59.480000000000004,
+          -5.450805733019999,
+          45.817704831436004
+        ],
+        "min": [
+          58.759999999999984,
+          -21.91080573302,
+          29.357704831436
+        ]
+      },
+      "center_of_mass": [
+        59.12,
+        -13.680805733020009,
+        37.58770483143601
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 6,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 2
+      },
+      "faces": 4,
+      "kernel": {
+        "edges": 6,
+        "faces": 4,
+        "shells": 1,
+        "vertices": 4
+      },
+      "mass_g": 0.053432790931851666,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainThrustRing001",
+      "notes": [],
+      "vertices": 4,
+      "volume_mm3": 41.4207681642261
+    },
+    "MainRotor": {
+      "area_mm2": 365.22203700541587,
+      "bbox": {
+        "max": [
+          65.70000000000002,
+          -11.180805733019998,
+          40.08770483143601
+        ],
+        "min": [
+          44.7,
+          -16.18080573302,
+          35.087704831436
+        ]
+      },
+      "center_of_mass": [
+        55.129961921029825,
+        -13.645643499832289,
+        37.49109738973525
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 9,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 4
+      },
+      "faces": 5,
+      "kernel": {
+        "edges": 9,
+        "faces": 5,
+        "shells": 1,
+        "vertices": 6
+      },
+      "mass_g": 0.5081828077473899,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainRotor",
+      "notes": [],
+      "vertices": 6,
+      "volume_mm3": 393.94016104448826
+    },
+    "MainFrontCirclip": {
+      "area_mm2": 135.3821087754161,
+      "bbox": {
+        "max": [
+          59.24000000000001,
+          -4.414738606131812,
+          46.937704831436
+        ],
+        "min": [
+          58.74999999999999,
+          -23.03080573302,
+          28.237704831435998
+        ]
+      },
+      "center_of_mass": [
+        58.995,
+        -14.097224851737405,
+        37.58770483143603
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 4
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 16,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 12
+      },
+      "mass_g": 0.025870282644997713,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainFrontCirclip",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 20.05448267054086
+    },
+    "MainBenchBearingCapScrew2": {
+      "area_mm2": 94.0924323224598,
+      "bbox": {
+        "max": [
+          59.36,
+          -26.22,
+          43.137704831436
+        ],
+        "min": [
+          55.99999999999999,
+          -29.58,
+          33.057704831436
+        ]
+      },
+      "center_of_mass": [
+        57.67999999999992,
+        -27.900000000000226,
+        38.89029774405361
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 24,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 10
+      },
+      "faces": 12,
+      "kernel": {
+        "edges": 24,
+        "faces": 12,
+        "shells": 1,
+        "vertices": 16
+      },
+      "mass_g": 0.05062266985185237,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainBenchBearingCapScrew2",
+      "notes": [],
+      "vertices": 16,
+      "volume_mm3": 39.24237973011812
+    },
+    "MainShoulderBolt1": {
+      "area_mm2": 223.28922907895412,
+      "bbox": {
+        "max": [
+          54.620000000000005,
+          13.03,
+          31.830000000000002
+        ],
+        "min": [
+          42.55,
+          6.97,
+          25.77
+        ]
+      },
+      "center_of_mass": [
+        50.020702608530826,
+        10.0,
+        28.8
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.2076849212860897,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainShoulderBolt1",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 160.99606301247263
+    },
+    "MainPinion": {
+      "area_mm2": 4454.314383571677,
+      "bbox": {
+        "max": [
+          65.50000000000003,
+          8.235681396395591,
+          59.50419196039559
+        ],
+        "min": [
+          54.199999999999996,
+          -35.59729286239559,
+          15.671217702604412
+        ]
+      },
+      "center_of_mass": [
+        61.94161311008623,
+        -13.68198826718324,
+        37.59095381499404
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 612,
+      "face_types": {
+        "other": 163,
+        "plane": 45
+      },
+      "faces": 208,
+      "kernel": {
+        "edges": 612,
+        "faces": 208,
+        "shells": 1,
+        "vertices": 408
+      },
+      "mass_g": 10.265270954268123,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainPinion",
+      "notes": [],
+      "vertices": 408,
+      "volume_mm3": 7957.574383153585
+    },
+    "MainShoulderBolt2": {
+      "area_mm2": 223.28922907895404,
+      "bbox": {
+        "max": [
+          54.620000000000005,
+          12.43,
+          57.18000000000001
+        ],
+        "min": [
+          42.55,
+          6.370000000000001,
+          51.12
+        ]
+      },
+      "center_of_mass": [
+        50.020702608530826,
+        9.4,
+        54.15
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.20768492128608942,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainShoulderBolt2",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 160.99606301247243
+    },
+    "RightOutputCapM2_2": {
+      "area_mm2": 86.55553980378055,
+      "bbox": {
+        "max": [
+          59.28,
+          4.750000000000001,
+          12.21
+        ],
+        "min": [
+          55.5,
+          -3.2500000000000004,
+          8.43
+        ]
+      },
+      "center_of_mass": [
+        57.39,
+        2.1025137329193684,
+        10.32
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.046046006352000686,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "RightOutputCapM2_2",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 35.69457856744239
+    },
+    "PitchSplitRelayCap2": {
+      "area_mm2": 204.47525802219064,
+      "bbox": {
+        "max": [
+          57.45,
+          -40.87,
+          7.6
+        ],
+        "min": [
+          54.54999999999998,
+          -45.93000000000001,
+          -7.6
+        ]
+      },
+      "center_of_mass": [
+        55.99341139976227,
+        -43.16007765199293,
+        -2.711438153846569e-16
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 30,
+      "face_types": {
+        "cylinder": 4,
+        "plane": 8
+      },
+      "faces": 12,
+      "kernel": {
+        "edges": 30,
+        "faces": 12,
+        "shells": 1,
+        "vertices": 20
+      },
+      "mass_g": 0.09826105439351003,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchSplitRelayCap2",
+      "notes": [],
+      "vertices": 20,
+      "volume_mm3": 76.17135999496902
+    },
+    "PitchRelayCapM1p6_22": {
+      "area_mm2": 54.57702503497123,
+      "bbox": {
+        "max": [
+          57.39,
+          -37.25,
+          7.1
+        ],
+        "min": [
+          54.69,
+          -45.00000000000001,
+          4.4
+        ]
+      },
+      "center_of_mass": [
+        56.04,
+        -42.19681295808582,
+        5.75
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.021256945052574458,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchRelayCapM1p6_22",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 16.47825197873989
+    }
+  },
+  "posed": {
+    "MainThrustRing": {
+      "area_mm2": 176.42179032911125,
+      "bbox": {
+        "max": [
+          55.620000000000005,
+          -5.450805733019999,
+          45.817704831436004
+        ],
+        "min": [
+          54.97999999999999,
+          -21.91080573302,
+          29.357704831436
+        ]
+      },
+      "center_of_mass": [
+        55.3,
+        -13.680805733019993,
+        37.58770483143599
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 6,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 2
+      },
+      "faces": 4,
+      "kernel": {
+        "edges": 6,
+        "faces": 4,
+        "shells": 1,
+        "vertices": 4
+      },
+      "mass_g": 0.04749581416164603,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainThrustRing",
+      "notes": [],
+      "vertices": 4,
+      "volume_mm3": 36.81846059042327
+    },
+    "MainThrustRing001": {
+      "area_mm2": 184.09230295211603,
+      "bbox": {
+        "max": [
+          59.480000000000004,
+          -5.450805733019999,
+          45.817704831436004
+        ],
+        "min": [
+          58.759999999999984,
+          -21.91080573302,
+          29.357704831436
+        ]
+      },
+      "center_of_mass": [
+        59.12,
+        -13.680805733020009,
+        37.58770483143601
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 6,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 2
+      },
+      "faces": 4,
+      "kernel": {
+        "edges": 6,
+        "faces": 4,
+        "shells": 1,
+        "vertices": 4
+      },
+      "mass_g": 0.053432790931851666,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainThrustRing001",
+      "notes": [],
+      "vertices": 4,
+      "volume_mm3": 41.4207681642261
+    },
+    "MainRotor": {
+      "area_mm2": 365.22203700541587,
+      "bbox": {
+        "max": [
+          65.70000000000002,
+          -11.180805733019998,
+          40.08770483143601
+        ],
+        "min": [
+          44.7,
+          -16.18080573302,
+          35.087704831436
+        ]
+      },
+      "center_of_mass": [
+        55.129961921029825,
+        -13.645643499832289,
+        37.49109738973525
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 9,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 4
+      },
+      "faces": 5,
+      "kernel": {
+        "edges": 9,
+        "faces": 5,
+        "shells": 1,
+        "vertices": 6
+      },
+      "mass_g": 0.5081828077473899,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainRotor",
+      "notes": [],
+      "vertices": 6,
+      "volume_mm3": 393.94016104448826
+    },
+    "MainFrontCirclip": {
+      "area_mm2": 135.3821087754161,
+      "bbox": {
+        "max": [
+          59.24000000000001,
+          -4.414738606131812,
+          46.937704831436
+        ],
+        "min": [
+          58.74999999999999,
+          -23.03080573302,
+          28.237704831435998
+        ]
+      },
+      "center_of_mass": [
+        58.995,
+        -14.097224851737405,
+        37.58770483143603
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 4
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 16,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 12
+      },
+      "mass_g": 0.025870282644997713,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainFrontCirclip",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 20.05448267054086
+    },
+    "MainBenchBearingCapScrew2": {
+      "area_mm2": 94.0924323224598,
+      "bbox": {
+        "max": [
+          59.36,
+          -26.22,
+          43.137704831436
+        ],
+        "min": [
+          55.99999999999999,
+          -29.58,
+          33.057704831436
+        ]
+      },
+      "center_of_mass": [
+        57.67999999999992,
+        -27.900000000000226,
+        38.89029774405361
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 24,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 10
+      },
+      "faces": 12,
+      "kernel": {
+        "edges": 24,
+        "faces": 12,
+        "shells": 1,
+        "vertices": 16
+      },
+      "mass_g": 0.05062266985185237,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainBenchBearingCapScrew2",
+      "notes": [],
+      "vertices": 16,
+      "volume_mm3": 39.24237973011812
+    },
+    "MainShoulderBolt1": {
+      "area_mm2": 223.28922907895412,
+      "bbox": {
+        "max": [
+          54.620000000000005,
+          13.03,
+          31.830000000000002
+        ],
+        "min": [
+          42.55,
+          6.97,
+          25.77
+        ]
+      },
+      "center_of_mass": [
+        50.020702608530826,
+        10.0,
+        28.8
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.2076849212860897,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainShoulderBolt1",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 160.99606301247263
+    },
+    "MainPinion": {
+      "area_mm2": 4454.314383571677,
+      "bbox": {
+        "max": [
+          65.50000000000003,
+          8.235681396395591,
+          59.50419196039559
+        ],
+        "min": [
+          54.199999999999996,
+          -35.59729286239559,
+          15.671217702604412
+        ]
+      },
+      "center_of_mass": [
+        61.94161311008623,
+        -13.68198826718324,
+        37.59095381499404
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 612,
+      "face_types": {
+        "other": 163,
+        "plane": 45
+      },
+      "faces": 208,
+      "kernel": {
+        "edges": 612,
+        "faces": 208,
+        "shells": 1,
+        "vertices": 408
+      },
+      "mass_g": 10.265270954268123,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainPinion",
+      "notes": [],
+      "vertices": 408,
+      "volume_mm3": 7957.574383153585
+    },
+    "MainShoulderBolt2": {
+      "area_mm2": 223.28922907895404,
+      "bbox": {
+        "max": [
+          54.620000000000005,
+          12.43,
+          57.18000000000001
+        ],
+        "min": [
+          42.55,
+          6.370000000000001,
+          51.12
+        ]
+      },
+      "center_of_mass": [
+        50.020702608530826,
+        9.4,
+        54.15
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.20768492128608942,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "MainShoulderBolt2",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 160.99606301247243
+    },
+    "RightOutputCapM2_2": {
+      "area_mm2": 86.55553980378055,
+      "bbox": {
+        "max": [
+          59.28,
+          4.750000000000001,
+          12.21
+        ],
+        "min": [
+          55.5,
+          -3.2500000000000004,
+          8.43
+        ]
+      },
+      "center_of_mass": [
+        57.39,
+        2.1025137329193684,
+        10.32
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.046046006352000686,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "RightOutputCapM2_2",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 35.69457856744239
+    },
+    "PitchSplitRelayCap2": {
+      "area_mm2": 204.47525802219064,
+      "bbox": {
+        "max": [
+          57.45,
+          -40.87,
+          7.6
+        ],
+        "min": [
+          54.54999999999998,
+          -45.93000000000001,
+          -7.6
+        ]
+      },
+      "center_of_mass": [
+        55.99341139976227,
+        -43.16007765199293,
+        -2.711438153846569e-16
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 30,
+      "face_types": {
+        "cylinder": 4,
+        "plane": 8
+      },
+      "faces": 12,
+      "kernel": {
+        "edges": 30,
+        "faces": 12,
+        "shells": 1,
+        "vertices": 20
+      },
+      "mass_g": 0.09826105439351003,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchSplitRelayCap2",
+      "notes": [],
+      "vertices": 20,
+      "volume_mm3": 76.17135999496902
+    },
+    "PitchRelayCapM1p6_22": {
+      "area_mm2": 54.57702503497123,
+      "bbox": {
+        "max": [
+          57.39,
+          -37.25,
+          7.1
+        ],
+        "min": [
+          54.69,
+          -45.00000000000001,
+          4.4
+        ]
+      },
+      "center_of_mass": [
+        56.04,
+        -42.19681295808582,
+        5.75
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.021256945052574458,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchRelayCapM1p6_22",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 16.47825197873989
+    }
+  },
+  "change": null
+}

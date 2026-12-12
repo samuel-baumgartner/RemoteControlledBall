@@ -1,0 +1,300 @@
+{
+  "source_sha256": "df6a5ed085dc9e08b197fc7a1a3fafc2ba24567ddf3846b85c9cd8bbf9c00c79",
+  "working_sheet_x_mm": -52.64,
+  "perimeter_length_mm": 186.34866897039032,
+  "perimeter_in_indexed_belt_mm": 186.34866897039035,
+  "guard_mm": 0.04,
+  "original_exact_span": {
+    "ConnectedTrialFrame": {
+      "solids": 0,
+      "faces": 4,
+      "edges": 16,
+      "vertices": 16,
+      "volume_mm3": 0,
+      "area_mm2": 78.42428027736733,
+      "length_mm": 90.60591281585671,
+      "bounds_mm": [
+        [
+          -52.63999999999998,
+          -5.576158083653617,
+          -2.1606814769211073
+        ],
+        [
+          -52.63999999999998,
+          24.6,
+          54.23306176347178
+        ]
+      ]
+    },
+    "HandLPart031": {
+      "solids": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "volume_mm3": 0,
+      "area_mm2": 0.0,
+      "length_mm": 0.0,
+      "bounds_mm": null
+    }
+  },
+  "guarded_occupied": {
+    "ConnectedTrialFrame": [
+      {
+        "bounds_mm": [
+          [
+            -52.68,
+            7.388401959590684,
+            25.999999999999996
+          ],
+          [
+            -52.6,
+            19.563752669655617,
+            31.16863090031408
+          ]
+        ],
+        "center_mm": [
+          -52.64000000000001,
+          12.697984603130728,
+          27.82761968369317
+        ],
+        "volume_mm3": 2.8677528052561034,
+        "solid_count": 1,
+        "valid": true
+      },
+      {
+        "bounds_mm": [
+          [
+            -52.68,
+            -1.9736204219182518,
+            7.845567055999659
+          ],
+          [
+            -52.6,
+            -1.0,
+            9.73357009020895
+          ]
+        ],
+        "center_mm": [
+          -52.64,
+          -1.3225437222406862,
+          8.542943610122768
+        ],
+        "volume_mm3": 0.06562293427426592,
+        "solid_count": 1,
+        "valid": true
+      },
+      {
+        "bounds_mm": [
+          [
+            -52.68,
+            -5.576158083653618,
+            -2.160681476921107
+          ],
+          [
+            -52.6,
+            -5.36163111111187,
+            -1.6499999999999986
+          ]
+        ],
+        "center_mm": [
+          -52.640000000000015,
+          -5.468354605659894,
+          -1.8970670883932446
+        ],
+        "volume_mm3": 0.002118600126992801,
+        "solid_count": 1,
+        "valid": true
+      },
+      {
+        "bounds_mm": [
+          [
+            -52.68,
+            11.468128332322033,
+            33.9
+          ],
+          [
+            -52.6,
+            24.6,
+            54.23306176347178
+          ]
+        ],
+        "center_mm": [
+          -52.63999999999998,
+          20.494019927358053,
+          42.11973624215076
+        ],
+        "volume_mm3": 3.3384480825318708,
+        "solid_count": 1,
+        "valid": true
+      }
+    ],
+    "HandLPart031": []
+  },
+  "fixed_remainder": {
+    "solids": 1,
+    "faces": 1484,
+    "edges": 4565,
+    "vertices": 3071,
+    "volume_mm3": 85101.38554760639,
+    "area_mm2": 60312.52437911658,
+    "length_mm": 40038.36272975295,
+    "bounds_mm": [
+      [
+        -76.70000000000002,
+        -66.00000000000003,
+        -77.0
+      ],
+      [
+        1.1080033713647185e-13,
+        40.85036924919431,
+        67.26996041056664
+      ]
+    ]
+  },
+  "uncovered_span": {
+    "solids": 0,
+    "faces": 0,
+    "edges": 0,
+    "vertices": 0,
+    "volume_mm3": 0,
+    "area_mm2": 0.0,
+    "length_mm": 0.0,
+    "bounds_mm": null
+  },
+  "installed_protected_operands": {
+    "HandLPart018": {
+      "overlap_mm3": 0,
+      "gap_mm": 2.213232035644278
+    },
+    "HandLPart019": {
+      "overlap_mm3": 0,
+      "gap_mm": 9.234066019113096e-14
+    },
+    "HandLPart020": {
+      "gap_lower_mm": 2.6400000000000006,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart021": {
+      "gap_lower_mm": 2.6400000000000006,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart022": {
+      "gap_lower_mm": 5.130000000000003,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart023": {
+      "gap_lower_mm": 5.130000000000003,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart024": {
+      "overlap_mm3": 0,
+      "gap_mm": 3.553626144993398
+    },
+    "HandLPart025": {
+      "overlap_mm3": 0,
+      "gap_mm": 1.1429097000455475
+    },
+    "HandLPart026": {
+      "gap_lower_mm": 2.539999999999999,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart027": {
+      "gap_lower_mm": 2.539999999999999,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart030": {
+      "gap_lower_mm": 2.5999999000000003,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart021": {
+      "overlap_mm3": 0,
+      "gap_mm": 2.2729097000455467
+    },
+    "PitchLPart022": {
+      "gap_lower_mm": 5.689999999999998,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart023": {
+      "gap_lower_mm": 3.030000000000001,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart012": {
+      "gap_lower_mm": 1.9500000000000028,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart009": {
+      "gap_lower_mm": 3.5045606820702204,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart010": {
+      "overlap_mm3": 0,
+      "gap_mm": 0.06855657409566335
+    },
+    "HandLPart031": {
+      "overlap_mm3": 0,
+      "gap_mm": 2.0500000000000043
+    }
+  },
+  "reopened_positive_loop_controls": {
+    "HandLFrameLinkingCurve": {
+      "sha256": "2b04c5a25c08eebacf6a4005e581e3580cf4efc14132474c4da4ee84d40c6232",
+      "curve_mm": 28.0,
+      "outside_ground_mm": 0.0,
+      "min_belt_gap_mm": 0.35374480652397033,
+      "closed": true,
+      "guard_opened_length_mm": 0.0799999999999983,
+      "replacement_opens_length_mm": 0.0799999999999983,
+      "signed_crossings": [
+        {
+          "xyz_mm": [
+            -52.64,
+            4.870000000000001,
+            26.79
+          ],
+          "on_disk": false,
+          "sign": -1
+        },
+        {
+          "xyz_mm": [
+            -52.64,
+            12.870000000000001,
+            27.79
+          ],
+          "on_disk": true,
+          "sign": 1
+        }
+      ],
+      "linking_number": 1
+    },
+    "HandLAlternateLinkAfterTrialPocket": {
+      "sha256": "fbca0e1d8d2a1cc81bfd31b339692d22d620aa26df014eaaaebc84d8d7aced6f",
+      "curve_mm": 112.0,
+      "outside_ground_mm": 0.0,
+      "min_belt_gap_mm": 0.3816310978700647,
+      "closed": true,
+      "guard_opened_length_mm": 0.0799999999999983,
+      "replacement_opens_length_mm": 0.07999999999998408,
+      "signed_crossings": [
+        {
+          "xyz_mm": [
+            -52.64,
+            4.870000000000001,
+            26.79
+          ],
+          "on_disk": false,
+          "sign": -1
+        },
+        {
+          "xyz_mm": [
+            -52.64,
+            21.87,
+            40.79
+          ],
+          "on_disk": true,
+          "sign": 1
+        }
+      ],
+      "linking_number": 1
+    }
+  }
+}

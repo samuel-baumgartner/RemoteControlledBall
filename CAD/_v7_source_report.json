@@ -1,0 +1,3272 @@
+{
+  "ready": false,
+  "status": "failed",
+  "unresolved": [
+    "Cap bosses not retained in frame.",
+    "Grub tool access blocked in stated assembly stage.",
+    "static_overlaps requires bounded, named contact review: 10 pairs.",
+    "weight_shift_overlaps requires bounded, named contact review: 4 pairs."
+  ],
+  "version": 7,
+  "source": "Ball_v7.FCStd",
+  "validation_sources": {
+    "generator_sha256": "40c67af3e38adbbb1e315e8a9f6ab73a15207d0eeeefc2c434827f67cbefa56a",
+    "builder_sha256": "3259a25fd2b8bfeee4fa90bc32c06a826e835205e86d8d59abbbf8b31bc1c3a9",
+    "collision_sha256": "fcd3e40f562c4ad946f30a0626e991fe1a438ecd0938129dd685ecaaf375d8b3"
+  },
+  "checks": {
+    "cache_geometry_parameter_invalidation": {
+      "parameter": "shaft_bore_fit",
+      "change_mm": 0.01,
+      "before_volume": 843.1122297822164,
+      "changed_volume": 841.8378073230338,
+      "changed": true,
+      "restored": true
+    },
+    "motion_architecture": {
+      "label": "Motion",
+      "motion_at_document_root": true,
+      "params_backlinks": [],
+      "params_aliases": [],
+      "dynamic_motion_links": {
+        "GWSHub": "WSHub",
+        "GWSBore": "WSBore",
+        "GWSGrub": "WSGrub"
+      },
+      "expected_dynamic_kinds": [
+        "WSBore",
+        "WSGrub",
+        "WSHub"
+      ]
+    },
+    "invalid_objects": [],
+    "frame_union_diagnostics": [
+      "GMainLatchHooks: valid sequential union",
+      "GCapFrameMounts: valid sequential union",
+      "GMainLatchSupport: valid sequential union",
+      "refinement disabled to preserve valid union topology"
+    ],
+    "object_errors": {},
+    "actual_groups": {
+      "Pendulum": [
+        "PocketR",
+        "SpineFlareR",
+        "SpineFlareL",
+        "HolderCylL",
+        "GSledChannel",
+        "ConnSlitR",
+        "PendulumBallSpace",
+        "HousingSweepL",
+        "GMainLatchCuts",
+        "MainSlot",
+        "MainHolderBox",
+        "GMainLatchHooks",
+        "PocketL",
+        "PendulumSolids",
+        "PendulumCutters",
+        "PendulumFrameCut",
+        "GBayonetSlotsL",
+        "PendulumTrimmed",
+        "GSledBlock",
+        "GWebSled",
+        "RingSweepOuter",
+        "GWebMain",
+        "HolderCylR",
+        "HousingSweepR",
+        "ConnSlitL",
+        "RingSweepInner",
+        "RingSweep",
+        "GJointSweep",
+        "GBayonetSlotsR",
+        "MainBossHole",
+        "MainUSlot",
+        "MainGearPass",
+        "GPinionPass",
+        "Spine",
+        "CapKeepR",
+        "CapBoreR",
+        "CapR",
+        "GSideExtR",
+        "GExtPocketR",
+        "AxleR",
+        "GCapLugsR",
+        "CapDiscTrimR",
+        "CapFlareR",
+        "CapBodyR",
+        "CapDiscCutR",
+        "CapTrimR",
+        "CapRecessR",
+        "CapHolesR",
+        "CapDiscR",
+        "CapKeepL",
+        "CapBodyL",
+        "CapL",
+        "GSideExtL",
+        "GExtPocketL",
+        "GCapLugsL",
+        "AxleL",
+        "CapFlareL",
+        "CapRecessL",
+        "CapHolesL",
+        "CapDiscCutL",
+        "CapDiscTrimL",
+        "CapTrimL",
+        "CapBoreL",
+        "CapDiscL",
+        "SideMotorR",
+        "SideMotorRConn",
+        "SideMotorRBoss",
+        "SideMotorRShaft",
+        "SideMotorRShaftFlat",
+        "SideMotorRShaftD",
+        "SideMotorRBody",
+        "GArmR",
+        "SideMotorLConn",
+        "SideMotorLBoss",
+        "SideMotorLShaft",
+        "SideMotorLShaftFlat",
+        "SideMotorLShaftD",
+        "SideMotorL",
+        "SideMotorLBody",
+        "GArmL",
+        "MainMotorShaft",
+        "MainMotorShaftFlat",
+        "MainMotorShaftD",
+        "MainMotorConn",
+        "MainMotorBoss",
+        "MainMotor",
+        "MainMotorBody",
+        "PinionTeeth",
+        "GearSleeve",
+        "MainGear",
+        "GMainBore",
+        "MainGearBody",
+        "PinionProfile",
+        "WSMotorBoss",
+        "WSMotorShaft",
+        "WSMotorShaftFlat",
+        "WSMotorShaftD",
+        "WSMotorConn",
+        "WSMotor",
+        "WSMotorBody",
+        "WSGearPrint",
+        "GCaseCavity",
+        "Travel1",
+        "BatteryCase",
+        "CaseCut",
+        "Travel0",
+        "GCaseOuter",
+        "GRack",
+        "Battery",
+        "GBoard_cnc",
+        "GBoard_steck",
+        "GBoard_stepdown",
+        "GFree_cnc",
+        "GFree_steck",
+        "GFree_stepdown",
+        "GSwitchA",
+        "GSwitchB",
+        "GSwitchHolderA",
+        "GSwitchHolderB",
+        "CaseWithSnap",
+        "GStriker",
+        "GElectronicsTrays",
+        "GEndstopCuts",
+        "GCableRibs",
+        "GCableCuts",
+        "GCaseSnap",
+        "PinionProfileFace",
+        "PinionProfileBL",
+        "WSGearProfileFace",
+        "WSGearProfile",
+        "WSGearBody",
+        "WSGearTeeth",
+        "GWSHub",
+        "GWSBore",
+        "WSGearProfileBL",
+        "GArmRetainerR",
+        "GArmRetainerL",
+        "GArmGearL",
+        "GArmGearR",
+        "GArmGrubL",
+        "GArmGrubR",
+        "GArmLidL",
+        "GArmLidR",
+        "GArmPinionL",
+        "GArmPinionR",
+        "GArmPlateR",
+        "GArmSpacerL",
+        "GArmSpacerR",
+        "GCapScrews",
+        "GCoins",
+        "GMainGrub",
+        "GWSGrub",
+        "GXT60",
+        "GArmSaddle",
+        "GArmDriveCut",
+        "GCoinRetainer0",
+        "GCoinRetainer1",
+        "GCoinRetainer2",
+        "GCoinRetainer3",
+        "GCoinRetainer4",
+        "GCoinRetainer5",
+        "GCapFrameMounts",
+        "GMainLatchSupport",
+        "PendulumFrame",
+        "PendulumFrameRaw"
+      ],
+      "ShellAssembly": [
+        "ShellInner",
+        "RingBlank",
+        "RingTrim",
+        "RingRim",
+        "RingProfile",
+        "RingHole",
+        "RingGear",
+        "HousingBlankR",
+        "HousingTrimR",
+        "HousingR",
+        "SeatR",
+        "PoleHoleR",
+        "HousingBlankL",
+        "HousingTrimL",
+        "HousingL",
+        "SeatL",
+        "PoleHoleL",
+        "ShellBody",
+        "ShellAll0",
+        "ShellHoles",
+        "Shell",
+        "HalfBoxR",
+        "HalfBoxL",
+        "ShellRight",
+        "ShellLeft",
+        "GJointCollar",
+        "GJointLugs",
+        "GJointBore",
+        "ShellRightJ",
+        "ShellLeftBored",
+        "ShellLeftJ",
+        "ShellOuter",
+        "BearingInnerR",
+        "PoleBearingR",
+        "BearingOuterR",
+        "BearingInnerL",
+        "PoleBearingL",
+        "BearingOuterL",
+        "RingProfileFace",
+        "RingProfileBL",
+        "GPoleAdapterL",
+        "GPoleAdapterR"
+      ]
+    },
+    "params_at_document_root": true,
+    "shell_group_membership": {
+      "GPoleAdapterR": true,
+      "GPoleAdapterL": true,
+      "PoleBearingR": true,
+      "PoleBearingL": true,
+      "ShellRightJ": true,
+      "ShellLeftJ": true
+    },
+    "internal_group_membership": {
+      "Battery": true,
+      "BatteryCase": true,
+      "CapL": true,
+      "CapR": true,
+      "GArmGearL": true,
+      "GArmGearR": true,
+      "GArmGrubL": true,
+      "GArmGrubR": true,
+      "GArmL": true,
+      "GArmLidL": true,
+      "GArmLidR": true,
+      "GArmPinionL": true,
+      "GArmPinionR": true,
+      "GArmPlateR": true,
+      "GArmR": true,
+      "GArmRetainerL": true,
+      "GArmRetainerR": true,
+      "GArmSpacerL": true,
+      "GArmSpacerR": true,
+      "GBoard_cnc": true,
+      "GBoard_steck": true,
+      "GBoard_stepdown": true,
+      "GCapScrews": true,
+      "GCoinRetainer0": true,
+      "GCoinRetainer1": true,
+      "GCoinRetainer2": true,
+      "GCoinRetainer3": true,
+      "GCoinRetainer4": true,
+      "GCoinRetainer5": true,
+      "GCoins": true,
+      "GMainGrub": true,
+      "GSideExtL": true,
+      "GSideExtR": true,
+      "GSwitchA": true,
+      "GSwitchB": true,
+      "GWSGrub": true,
+      "GXT60": true,
+      "MainGear": true,
+      "MainMotor": true,
+      "PendulumFrame": true,
+      "SideMotorL": true,
+      "SideMotorR": true,
+      "WSGearPrint": true,
+      "WSMotor": true
+    },
+    "shell_unchanged": {
+      "ShellRightJ": {
+        "volume_delta": -8.149072527885437e-10,
+        "exact_serialized_brep_equal": false,
+        "symmetric_difference": 0.0
+      },
+      "ShellLeftJ": {
+        "volume_delta": 0.0,
+        "exact_serialized_brep_equal": false,
+        "symmetric_difference": 0.0
+      }
+    },
+    "cap_fasteners": {
+      "quantity": 6,
+      "specification": "M3x10",
+      "access": "axial, before closing shell",
+      "pilot_mm": 2.5,
+      "clearance_mm": 3.4,
+      "angles_deg": [
+        90,
+        180,
+        270
+      ]
+    },
+    "missing_required_parts": [],
+    "parts": {
+      "Battery": {
+        "valid": true,
+        "solids": 1,
+        "volume": 39375.0,
+        "solid_details": [
+          {
+            "volume": 39375.0,
+            "bounds": [
+              -15.0,
+              15.0,
+              -0.3,
+              17.2,
+              -83.5,
+              -8.5
+            ]
+          }
+        ]
+      },
+      "BatteryCase": {
+        "valid": true,
+        "solids": 1,
+        "volume": 52129.61579030949,
+        "solid_details": [
+          {
+            "volume": 52129.61579030949,
+            "bounds": [
+              -46.0,
+              46.0,
+              19.499999999999986,
+              64.0,
+              -64.8,
+              35.375
+            ]
+          }
+        ]
+      },
+      "CapL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 14320.0295119513,
+        "solid_details": [
+          {
+            "volume": 14320.0295119513,
+            "bounds": [
+              -85.5,
+              -74.49999999999997,
+              -39.48279684139682,
+              32.75,
+              -39.468906418653056,
+              39.5
+            ]
+          }
+        ]
+      },
+      "CapR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 14320.029511951248,
+        "solid_details": [
+          {
+            "volume": 14320.029511951248,
+            "bounds": [
+              74.49999999999999,
+              85.5,
+              -39.48279684139682,
+              32.75,
+              -39.468906418653056,
+              39.5
+            ]
+          }
+        ]
+      },
+      "GArmGearL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 12311.359906432575,
+        "solid_details": [
+          {
+            "volume": 12311.359906432575,
+            "bounds": [
+              -97.7,
+              -67.2,
+              -30.8,
+              30.784674869692417,
+              -30.79826863700707,
+              30.79826863700707
+            ]
+          }
+        ]
+      },
+      "GArmGearR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 12311.359906432574,
+        "solid_details": [
+          {
+            "volume": 12311.359906432574,
+            "bounds": [
+              67.2,
+              97.7,
+              -30.8,
+              30.784674869692417,
+              -30.79826863700707,
+              30.79826863700707
+            ]
+          }
+        ]
+      },
+      "GArmGrubL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 35.342917352885145,
+        "solid_details": [
+          {
+            "volume": 35.342917352885145,
+            "bounds": [
+              -66.7,
+              -63.703653924610265,
+              -26.954930363244358,
+              -23.95675788218707,
+              -23.45584412271571,
+              -18.45584412271571
+            ]
+          }
+        ]
+      },
+      "GArmGrubR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 35.342917352885145,
+        "solid_details": [
+          {
+            "volume": 35.342917352885145,
+            "bounds": [
+              63.703653924610265,
+              66.7,
+              -26.954930363244358,
+              -23.95675788218707,
+              -23.45584412271571,
+              -18.45584412271571
+            ]
+          }
+        ]
+      },
+      "GArmL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 4247.335671385219,
+        "solid_details": [
+          {
+            "volume": 4247.335671385219,
+            "bounds": [
+              -110.0,
+              -100.5,
+              -8.99339562945729,
+              8.99339562945729,
+              -44.975988694097126,
+              9.0
+            ]
+          }
+        ]
+      },
+      "GArmLidL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 6189.9016713051315,
+        "solid_details": [
+          {
+            "volume": 6189.9016713051315,
+            "bounds": [
+              -61.199999999999996,
+              -16.700000000000003,
+              -49.1058441227157,
+              -1.5558441227157158,
+              -4.105844122715712,
+              10.600000000000001
+            ]
+          }
+        ]
+      },
+      "GArmLidR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 5345.300238175045,
+        "solid_details": [
+          {
+            "volume": 5345.300238175045,
+            "bounds": [
+              16.700000000000003,
+              61.199999999999996,
+              -49.35584412271571,
+              -1.5558441227157158,
+              -4.105844122715712,
+              10.600000000000001
+            ]
+          }
+        ]
+      },
+      "GArmPinionL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 843.1122297822164,
+        "solid_details": [
+          {
+            "volume": 843.1122297822164,
+            "bounds": [
+              -71.2,
+              -63.2,
+              -32.44400123061459,
+              -18.467687014816836,
+              -32.45584412271571,
+              -18.45584412271571
+            ]
+          }
+        ]
+      },
+      "GArmPinionR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 843.1122297822164,
+        "solid_details": [
+          {
+            "volume": 843.1122297822164,
+            "bounds": [
+              63.2,
+              71.2,
+              -32.44400123061459,
+              -18.467687014816836,
+              -32.45584412271571,
+              -18.45584412271571
+            ]
+          }
+        ]
+      },
+      "GArmPlateR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 11825.354940224166,
+        "solid_details": [
+          {
+            "volume": 11825.354940224166,
+            "bounds": [
+              -26.41923233877794,
+              26.4499996645063,
+              64.50000000000045,
+              70.50000000000045,
+              -26.44591549223142,
+              26.445915492231425
+            ]
+          }
+        ]
+      },
+      "GArmR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 4247.335671385219,
+        "solid_details": [
+          {
+            "volume": 4247.335671385219,
+            "bounds": [
+              100.5,
+              110.0,
+              -8.99339562945729,
+              8.99339562945729,
+              -44.975988694097126,
+              9.0
+            ]
+          }
+        ]
+      },
+      "GArmRetainerL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 168.50246356794202,
+        "solid_details": [
+          {
+            "volume": 168.50246356794202,
+            "bounds": [
+              -113.0,
+              -100.8,
+              -4.497487036786146,
+              4.497487036786146,
+              -4.489950953804189,
+              4.5
+            ]
+          }
+        ]
+      },
+      "GArmRetainerR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 168.50246356794202,
+        "solid_details": [
+          {
+            "volume": 168.50246356794202,
+            "bounds": [
+              100.8,
+              113.0,
+              -4.497487036786146,
+              4.497487036786146,
+              -4.489950953804189,
+              4.5
+            ]
+          }
+        ]
+      },
+      "GArmSpacerL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 212.81384254866333,
+        "solid_details": [
+          {
+            "volume": 212.81384254866333,
+            "bounds": [
+              -100.4,
+              -94.1,
+              -5.241117830924158,
+              5.241117830924159,
+              -5.25,
+              5.25
+            ]
+          }
+        ]
+      },
+      "GArmSpacerR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 212.81384254866333,
+        "solid_details": [
+          {
+            "volume": 212.81384254866333,
+            "bounds": [
+              94.1,
+              100.4,
+              -5.241117830924158,
+              5.241117830924159,
+              -5.25,
+              5.25
+            ]
+          }
+        ]
+      },
+      "GBoard_cnc": {
+        "valid": true,
+        "solids": 1,
+        "volume": 35043.71999999999,
+        "solid_details": [
+          {
+            "volume": 35043.71999999999,
+            "bounds": [
+              -34.5,
+              34.5,
+              -32.0,
+              22.0,
+              60.7,
+              70.5
+            ]
+          }
+        ]
+      },
+      "GBoard_steck": {
+        "valid": true,
+        "solids": 1,
+        "volume": 9395.278000000008,
+        "solid_details": [
+          {
+            "volume": 9395.278000000008,
+            "bounds": [
+              -50.5,
+              -19.5,
+              -62.900000000000006,
+              -48.3,
+              -19.949999999999992,
+              38.05000000000001
+            ]
+          }
+        ]
+      },
+      "GBoard_stepdown": {
+        "valid": true,
+        "solids": 1,
+        "volume": 15496.935999999998,
+        "solid_details": [
+          {
+            "volume": 15496.935999999998,
+            "bounds": [
+              -31.85,
+              31.85,
+              30.900566337852133,
+              56.002857069974574,
+              47.87112908632925,
+              72.9734198184517
+            ]
+          }
+        ]
+      },
+      "GCapScrews": {
+        "valid": true,
+        "solids": 6,
+        "volume": 749.2321487693226,
+        "solid_details": [
+          {
+            "volume": 124.8720247948871,
+            "bounds": [
+              68.5,
+              80.7,
+              -2.7795848474745486,
+              2.779584847474554,
+              32.7,
+              38.3
+            ]
+          },
+          {
+            "volume": 124.87202479488715,
+            "bounds": [
+              68.5,
+              80.7,
+              -38.27958484747455,
+              -32.72041515252545,
+              -2.7999999999999954,
+              2.8000000000000043
+            ]
+          },
+          {
+            "volume": 124.8720247948871,
+            "bounds": [
+              68.5,
+              80.7,
+              -2.7795848474745575,
+              2.779584847474545,
+              -38.3,
+              -32.7
+            ]
+          },
+          {
+            "volume": 124.87202479488707,
+            "bounds": [
+              -80.7,
+              -68.5,
+              -2.7795848474745486,
+              2.779584847474554,
+              32.7,
+              38.3
+            ]
+          },
+          {
+            "volume": 124.87202479488715,
+            "bounds": [
+              -80.7,
+              -68.5,
+              -38.27958484747455,
+              -32.72041515252545,
+              -2.7999999999999954,
+              2.8000000000000043
+            ]
+          },
+          {
+            "volume": 124.87202479488707,
+            "bounds": [
+              -80.7,
+              -68.5,
+              -2.7795848474745575,
+              2.779584847474545,
+              -38.3,
+              -32.7
+            ]
+          }
+        ]
+      },
+      "GCoinRetainer0": {
+        "valid": true,
+        "solids": 1,
+        "volume": 601.6835055570333,
+        "solid_details": [
+          {
+            "volume": 601.6835055570333,
+            "bounds": [
+              24.25,
+              44.782591235076914,
+              33.199999999999996,
+              42.599999999999994,
+              -37.35759123507691,
+              -14.624999999999998
+            ]
+          }
+        ]
+      },
+      "GCoinRetainer1": {
+        "valid": true,
+        "solids": 1,
+        "volume": 601.6835055570325,
+        "solid_details": [
+          {
+            "volume": 601.6835055570325,
+            "bounds": [
+              -44.782591235076914,
+              -24.25,
+              33.199999999999996,
+              42.599999999999994,
+              -37.35759123507692,
+              -14.625000000000002
+            ]
+          }
+        ]
+      },
+      "GCoinRetainer2": {
+        "valid": true,
+        "solids": 1,
+        "volume": 601.6835055570324,
+        "solid_details": [
+          {
+            "volume": 601.6835055570324,
+            "bounds": [
+              24.25,
+              44.78259123507691,
+              33.199999999999996,
+              42.599999999999994,
+              -11.357591235076914,
+              11.375
+            ]
+          }
+        ]
+      },
+      "GCoinRetainer3": {
+        "valid": true,
+        "solids": 1,
+        "volume": 601.6835055570332,
+        "solid_details": [
+          {
+            "volume": 601.6835055570332,
+            "bounds": [
+              -44.782591235076914,
+              -24.25,
+              33.199999999999996,
+              42.599999999999994,
+              -11.357591235076915,
+              11.375
+            ]
+          }
+        ]
+      },
+      "GCoinRetainer4": {
+        "valid": true,
+        "solids": 1,
+        "volume": 601.6835055570335,
+        "solid_details": [
+          {
+            "volume": 601.6835055570335,
+            "bounds": [
+              24.25,
+              44.782591235076914,
+              33.199999999999996,
+              42.599999999999994,
+              12.642408764923086,
+              35.375
+            ]
+          }
+        ]
+      },
+      "GCoinRetainer5": {
+        "valid": true,
+        "solids": 1,
+        "volume": 601.6835055570297,
+        "solid_details": [
+          {
+            "volume": 601.6835055570297,
+            "bounds": [
+              -44.782591235076914,
+              -24.25,
+              33.199999999999996,
+              42.599999999999994,
+              12.642408764923085,
+              35.375
+            ]
+          }
+        ]
+      },
+      "GCoins": {
+        "valid": true,
+        "solids": 66,
+        "volume": 27563.818132353037,
+        "solid_details": [
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              34.5,
+              35.95,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              35.95,
+              37.400000000000006,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              37.4,
+              38.85,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              38.85,
+              40.300000000000004,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              40.3,
+              41.75,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              41.75,
+              43.2,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              43.2,
+              44.650000000000006,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              44.65,
+              46.1,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              46.1,
+              47.550000000000004,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              47.55,
+              49.0,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              49.0,
+              50.45,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              50.45,
+              51.900000000000006,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              34.5,
+              35.95,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              35.95,
+              37.400000000000006,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              37.4,
+              38.85,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              38.85,
+              40.300000000000004,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              40.3,
+              41.75,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              41.75,
+              43.2,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              43.2,
+              44.650000000000006,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              44.65,
+              46.1,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              46.1,
+              47.550000000000004,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              47.55,
+              49.0,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              49.0,
+              50.45,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              50.45,
+              51.900000000000006,
+              -35.51887093975299,
+              -16.425
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              34.5,
+              35.95,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              35.95,
+              37.400000000000006,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              37.4,
+              38.85,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              38.85,
+              40.300000000000004,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              40.3,
+              41.75,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              41.75,
+              43.2,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              43.2,
+              44.650000000000006,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              44.65,
+              46.1,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              46.1,
+              47.550000000000004,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              47.55,
+              49.0,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              49.0,
+              50.45,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              50.45,
+              51.900000000000006,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              34.5,
+              35.95,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              35.95,
+              37.400000000000006,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              37.4,
+              38.85,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              38.85,
+              40.300000000000004,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              40.3,
+              41.75,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              41.75,
+              43.2,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              43.2,
+              44.650000000000006,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              44.65,
+              46.1,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              46.1,
+              47.550000000000004,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              47.55,
+              49.0,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              49.0,
+              50.45,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              50.45,
+              51.900000000000006,
+              -9.518870939752993,
+              9.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              34.5,
+              35.95,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              35.95,
+              37.400000000000006,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              37.4,
+              38.85,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              38.85,
+              40.300000000000004,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              40.3,
+              41.75,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              41.75,
+              43.2,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              43.2,
+              44.650000000000006,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              44.65,
+              46.1,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              23.864042562375488,
+              42.985957437624506,
+              46.1,
+              47.550000000000004,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              34.5,
+              35.95,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              35.95,
+              37.400000000000006,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              37.4,
+              38.85,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              38.85,
+              40.300000000000004,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              40.3,
+              41.75,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              41.75,
+              43.2,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              43.2,
+              44.650000000000006,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              44.65,
+              46.1,
+              14.481129060247007,
+              33.575
+            ]
+          },
+          {
+            "volume": 417.6336080659553,
+            "bounds": [
+              -42.985957437624506,
+              -23.864042562375488,
+              46.1,
+              47.550000000000004,
+              14.481129060247007,
+              33.575
+            ]
+          }
+        ]
+      },
+      "GMainGrub": {
+        "valid": true,
+        "solids": 1,
+        "volume": 42.41150082346221,
+        "solid_details": [
+          {
+            "volume": 42.41150082346221,
+            "bounds": [
+              38.5,
+              41.5,
+              -30.50134452483549,
+              -24.35433482781734,
+              26.282705027533904,
+              32.800748178579056
+            ]
+          }
+        ]
+      },
+      "GPoleAdapterL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1010.1791177617981,
+        "solid_details": [
+          {
+            "volume": 1010.1791177617981,
+            "bounds": [
+              -94.0,
+              -86.5,
+              -14.478734500841297,
+              14.478734500841297,
+              -14.5,
+              14.5
+            ]
+          }
+        ]
+      },
+      "GPoleAdapterR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1010.1791177617981,
+        "solid_details": [
+          {
+            "volume": 1010.1791177617981,
+            "bounds": [
+              86.5,
+              94.0,
+              -14.478734500841297,
+              14.478734500841297,
+              -14.5,
+              14.5
+            ]
+          }
+        ]
+      },
+      "GSideExtL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1164.2400452996533,
+        "solid_details": [
+          {
+            "volume": 1164.2400452996533,
+            "bounds": [
+              -110.0,
+              -77.10000000000001,
+              -4.982922465033349,
+              4.98292246503335,
+              -5.0,
+              5.0
+            ]
+          }
+        ]
+      },
+      "GSideExtR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1164.2400452996533,
+        "solid_details": [
+          {
+            "volume": 1164.2400452996533,
+            "bounds": [
+              77.10000000000001,
+              110.0,
+              -4.982922465033349,
+              4.98292246503335,
+              -5.0,
+              5.0
+            ]
+          }
+        ]
+      },
+      "GSwitchA": {
+        "valid": true,
+        "solids": 1,
+        "volume": 133.2034561394042,
+        "solid_details": [
+          {
+            "volume": 133.2034561394042,
+            "bounds": [
+              29.449999999999996,
+              36.55,
+              25.5,
+              31.5,
+              23.559999999999995,
+              31.249999999999996
+            ]
+          }
+        ]
+      },
+      "GSwitchB": {
+        "valid": true,
+        "solids": 1,
+        "volume": 133.20345613940418,
+        "solid_details": [
+          {
+            "volume": 133.20345613940418,
+            "bounds": [
+              -36.55,
+              -29.449999999999996,
+              25.5,
+              31.5,
+              23.559999999999995,
+              31.249999999999996
+            ]
+          }
+        ]
+      },
+      "GWSGrub": {
+        "valid": true,
+        "solids": 1,
+        "volume": 28.274333882308145,
+        "solid_details": [
+          {
+            "volume": 28.274333882308145,
+            "bounds": [
+              -1.5,
+              1.5,
+              70.5,
+              73.5,
+              -39.0,
+              -35.0
+            ]
+          }
+        ]
+      },
+      "GXT60": {
+        "valid": true,
+        "solids": 1,
+        "volume": 3956.4749999999995,
+        "solid_details": [
+          {
+            "volume": 3956.4749999999995,
+            "bounds": [
+              0.4000000000000014,
+              15.900000000000002,
+              -10.8,
+              -2.700000000000001,
+              -62.0,
+              -22.0
+            ]
+          }
+        ]
+      },
+      "MainGear": {
+        "valid": true,
+        "solids": 1,
+        "volume": 12057.59320441225,
+        "solid_details": [
+          {
+            "volume": 12057.59320441225,
+            "bounds": [
+              33.0,
+              65.49999999999993,
+              -52.59193114484752,
+              -8.691624304670697,
+              3.7613509673731667,
+              47.661657807549986
+            ]
+          }
+        ]
+      },
+      "MainMotor": {
+        "valid": true,
+        "solids": 1,
+        "volume": 73239.46693875531,
+        "solid_details": [
+          {
+            "volume": 73239.46693875531,
+            "bounds": [
+              -9.5,
+              53.5,
+              -60.43857564159581,
+              -0.8449798079224067,
+              -4.085293529375104,
+              55.5083023042983
+            ]
+          }
+        ]
+      },
+      "PendulumFrame": {
+        "valid": true,
+        "solids": 1,
+        "volume": 249083.16562737015,
+        "solid_details": [
+          {
+            "volume": 249083.16562737015,
+            "bounds": [
+              -74.50000000000001,
+              74.50000000000001,
+              -67.90538552146504,
+              70.1,
+              -86.9,
+              72.1956023591465
+            ]
+          }
+        ]
+      },
+      "PoleBearingL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 2474.004214701962,
+        "solid_details": [
+          {
+            "volume": 2474.004214701962,
+            "bounds": [
+              -94.0,
+              -86.5,
+              -10.995823377274466,
+              10.995823377274466,
+              -11.0,
+              10.98329668076648
+            ]
+          }
+        ]
+      },
+      "PoleBearingR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 2474.004214701962,
+        "solid_details": [
+          {
+            "volume": 2474.004214701962,
+            "bounds": [
+              86.5,
+              94.0,
+              -10.995823377274466,
+              10.995823377274466,
+              -11.0,
+              10.98329668076648
+            ]
+          }
+        ]
+      },
+      "ShellLeftJ": {
+        "valid": true,
+        "solids": 1,
+        "volume": 176153.7010291419,
+        "solid_details": [
+          {
+            "volume": 176153.7010291419,
+            "bounds": [
+              -97.12878049270464,
+              5.970153145843347e-15,
+              -97.5,
+              97.5,
+              -97.5,
+              97.5
+            ]
+          }
+        ]
+      },
+      "ShellRightJ": {
+        "valid": true,
+        "solids": 1,
+        "volume": 229737.55741951225,
+        "solid_details": [
+          {
+            "volume": 229737.55741951225,
+            "bounds": [
+              -12.0,
+              97.12878049270465,
+              -97.33504543144865,
+              97.33504543144866,
+              -97.5,
+              97.5
+            ]
+          }
+        ]
+      },
+      "SideMotorL": {
+        "valid": true,
+        "solids": 1,
+        "volume": 73239.46693875531,
+        "solid_details": [
+          {
+            "volume": 73239.46693875531,
+            "bounds": [
+              -82.2,
+              -19.200000000000003,
+              -46.60584412271571,
+              -4.305844122715712,
+              -54.60584412271571,
+              -4.305844122715712
+            ]
+          }
+        ]
+      },
+      "SideMotorR": {
+        "valid": true,
+        "solids": 1,
+        "volume": 73239.46693875533,
+        "solid_details": [
+          {
+            "volume": 73239.46693875533,
+            "bounds": [
+              19.200000000000003,
+              82.2,
+              -46.60584412271571,
+              -4.305844122715712,
+              -54.60584412271571,
+              -4.305844122715712
+            ]
+          }
+        ]
+      },
+      "WSGearPrint": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1131.6286208220722,
+        "solid_details": [
+          {
+            "volume": 1131.6286208220722,
+            "bounds": [
+              -8.45038322831535,
+              8.33594163712897,
+              64.49999999999987,
+              73.5,
+              -41.42435877117106,
+              -24.564343645555624
+            ]
+          }
+        ]
+      },
+      "WSMotor": {
+        "valid": true,
+        "solids": 1,
+        "volume": 73239.46693875531,
+        "solid_details": [
+          {
+            "volume": 73239.46693875531,
+            "bounds": [
+              -21.15000000000001,
+              21.150000000000002,
+              19.5,
+              82.5,
+              -62.15,
+              -11.849999999999998
+            ]
+          }
+        ]
+      }
+    },
+    "disconnected_printed_parts": {},
+    "color_roundtrip": true,
+    "unique_part_color_count": 16,
+    "saved_motion_relations": {
+      "GArmGearR": true,
+      "GSideExtR": true,
+      "GArmR": true,
+      "GArmRetainerR": true,
+      "GArmSpacerR": true,
+      "GArmPinionR": true,
+      "GArmGearL": true,
+      "GSideExtL": true,
+      "GArmL": true,
+      "GArmRetainerL": true,
+      "GArmSpacerL": true,
+      "GArmPinionL": true,
+      "BatteryCase": true,
+      "GCoins": true,
+      "WSMotor": true,
+      "GCoinRetainer0": true,
+      "GCoinRetainer1": true,
+      "GCoinRetainer2": true,
+      "GCoinRetainer3": true,
+      "GCoinRetainer4": true,
+      "GCoinRetainer5": true,
+      "WSMotorShaftD": true,
+      "MainGear": true,
+      "GMainGrub": true,
+      "MainMotorShaftD": true,
+      "carrier_angle": true
+    },
+    "generator_cache_counts": {
+      "GBayonetSlotsR": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GBayonetSlotsL": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCapLugsR": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCapLugsL": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GMainLatchCuts": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GMainLatchHooks": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GWebMain": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GWebSled": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSledBlock": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSledChannel": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GElectronicsTrays": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCaseOuter": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GRack": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCaseCavity": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GMainBore": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GBoard_cnc": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GBoard_steck": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GBoard_stepdown": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GFree_cnc": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GFree_steck": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GFree_stepdown": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCaseSnap": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GWSHub": {
+        "builds": 2,
+        "motion_skips": 0
+      },
+      "GWSBore": {
+        "builds": 2,
+        "motion_skips": 0
+      },
+      "GPinionPass": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GJointSweep": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSideExtR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GExtPocketR": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSideExtL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GExtPocketL": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GJointCollar": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GJointLugs": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GJointBore": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GEndstopCuts": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GStriker": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSwitchA": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSwitchB": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCableRibs": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCableCuts": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSwitchHolderA": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GSwitchHolderB": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCoins": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GXT60": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GBallast": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmPlateR": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmPlateL": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmGearR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmGearL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmPinionR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmPinionL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmSaddle": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmDriveCut": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmLidR": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GArmLidL": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GPoleAdapterR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GPoleAdapterL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GAxleClampR": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GAxleClampL": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GCapScrews": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GMainGrub": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GWSGrub": {
+        "builds": 2,
+        "motion_skips": 0
+      },
+      "GArmGrubR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmGrubL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmSpacerR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmRetainerR": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmSpacerL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GArmRetainerL": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCoinRetainer0": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCoinRetainer1": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCoinRetainer2": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCoinRetainer3": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCoinRetainer4": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCoinRetainer5": {
+        "builds": 0,
+        "motion_skips": 2
+      },
+      "GCapFrameMounts": {
+        "builds": 0,
+        "motion_skips": 0
+      },
+      "GMainLatchSupport": {
+        "builds": 0,
+        "motion_skips": 0
+      }
+    },
+    "motion_recompute_errors": [],
+    "visible_parts": [
+      "ShellAssembly",
+      "PoleBearingR",
+      "PoleBearingL",
+      "Pendulum",
+      "CapR",
+      "CapL",
+      "SideMotorR",
+      "SideMotorL",
+      "MainMotor",
+      "MainGear",
+      "WSMotor",
+      "BatteryCase",
+      "Battery",
+      "GBoard_cnc",
+      "GBoard_steck",
+      "GBoard_stepdown",
+      "WSGearPrint",
+      "GSideExtR",
+      "GSideExtL",
+      "ShellRightJ",
+      "ShellLeftJ",
+      "GArmR",
+      "GArmL",
+      "GSwitchA",
+      "GSwitchB",
+      "GCoins",
+      "GXT60",
+      "GArmPlateR",
+      "GArmGearR",
+      "GArmGearL",
+      "GArmPinionR",
+      "GArmPinionL",
+      "GArmLidR",
+      "GArmLidL",
+      "GPoleAdapterR",
+      "GPoleAdapterL",
+      "GCapScrews",
+      "GMainGrub",
+      "GWSGrub",
+      "GArmGrubR",
+      "GArmGrubL",
+      "GArmSpacerR",
+      "GArmRetainerR",
+      "GArmSpacerL",
+      "GArmRetainerL",
+      "GCoinRetainer0",
+      "GCoinRetainer1",
+      "GCoinRetainer2",
+      "GCoinRetainer3",
+      "GCoinRetainer4",
+      "GCoinRetainer5",
+      "PendulumFrame"
+    ],
+    "printed_v2_shell_unchanged": {
+      "ShellRightJ": {
+        "volume_delta": 0.0,
+        "exact_serialized_brep_equal": true,
+        "symmetric_difference": 0.0
+      },
+      "ShellLeftJ": {
+        "volume_delta": 0.0,
+        "exact_serialized_brep_equal": true,
+        "symmetric_difference": 0.0
+      }
+    },
+    "existing_v2_bearing_geometry": {
+      "PoleBearingR": {
+        "volume_delta": 0.0,
+        "exact_serialized_brep_equal": false,
+        "symmetric_difference": 0.0
+      },
+      "PoleBearingL": {
+        "volume_delta": 0.0,
+        "exact_serialized_brep_equal": true,
+        "symmetric_difference": 0.0
+      }
+    },
+    "actual_metal_contacts": [
+      {
+        "pose": "swing-72.0wssteel",
+        "gap": 1.1916163935586911e-14,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-72.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-45.0wssteel",
+        "gap": 1.1234667099445444e-14,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-45.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-12.0wssteel",
+        "gap": 2.6645352591003757e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-12.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing0.0wssteel",
+        "gap": 0.0,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing0.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing12.0wssteel",
+        "gap": 8.881784197001252e-16,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing12.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing45.0wssteel",
+        "gap": 7.105427357601002e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing45.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing72.0wssteel",
+        "gap": 3.972054645195637e-15,
+        "volume": 0.0
+      },
+      {
+        "pose": "swing72.0mainsteel",
+        "gap": 3.552713678800501e-15,
+        "volume": 0.0
+      }
+    ],
+    "actual_coupler_motor_fit": [
+      {
+        "pose": "swing-72.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-72.0maingear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-45.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-45.0maingear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-12.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing-12.0maingear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing0.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing0.0maingear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing12.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing12.0maingear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing45.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing45.0maingear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing72.0wsgear",
+        "volume": 0.0
+      },
+      {
+        "pose": "swing72.0maingear",
+        "volume": 0.0
+      }
+    ],
+    "main_fractional_mesh": [
+      {
+        "pose": "shell1.0-carrier0.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell1.0-carrier0.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell2.0-carrier0.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell2.0-carrier0.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell3.0-carrier0.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell3.0-carrier0.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell4.0-carrier2.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell4.0-carrier2.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell1.0-carrier2.0gear",
+        "volume": 0.0
+      },
+      {
+        "pose": "shell1.0-carrier2.0gear",
+        "volume": 0.0
+      }
+    ],
+    "cap_boss_material_preserved": {
+      "input_volume": 2372.0988030011395,
+      "retained_volume": 2372.1001957809294,
+      "all_retained": false
+    },
+    "static_pair_count": 1225,
+    "static_overlaps": [
+      {
+        "a": "GArmGrubL",
+        "b": "GArmPinionL",
+        "volume": 10.048239005243781,
+        "bounds": [
+          -66.7,
+          -63.69999999999969,
+          -26.955844122715714,
+          -23.95584412271571,
+          -23.305844122715712,
+          -18.45584412271571
+        ]
+      },
+      {
+        "a": "GArmGrubL",
+        "b": "SideMotorL",
+        "volume": 0.3457061950319281,
+        "bounds": [
+          -64.20000001053437,
+          -63.7,
+          -26.573878111465635,
+          -24.33781013396579,
+          -23.45584412271571,
+          -22.955844122715696
+        ]
+      },
+      {
+        "a": "GArmGrubR",
+        "b": "GArmPinionR",
+        "volume": 10.04823900435582,
+        "bounds": [
+          63.69999999999969,
+          66.7,
+          -26.955844122715714,
+          -23.95584412271571,
+          -23.305844122715712,
+          -18.45584412271571
+        ]
+      },
+      {
+        "a": "GArmGrubR",
+        "b": "SideMotorR",
+        "volume": 0.34570619529813473,
+        "bounds": [
+          63.7,
+          64.20000001053438,
+          -26.573878111465653,
+          -24.337810133965775,
+          -23.45584412271571,
+          -22.9558441227157
+        ]
+      },
+      {
+        "a": "GArmPlateR",
+        "b": "PendulumFrame",
+        "volume": 3.3060425783746483,
+        "bounds": [
+          -2.6516504294495578,
+          3.25,
+          68.85,
+          69.55,
+          -3.2186953878862163,
+          3.2186953878862163
+        ]
+      },
+      {
+        "a": "GArmRetainerL",
+        "b": "GSideExtL",
+        "volume": 19.870573533955458,
+        "bounds": [
+          -110.0,
+          -100.8,
+          -1.5,
+          1.5,
+          -1.5,
+          1.5
+        ]
+      },
+      {
+        "a": "GArmRetainerR",
+        "b": "GSideExtR",
+        "volume": 19.870573533955458,
+        "bounds": [
+          100.8,
+          110.0,
+          -1.5,
+          1.5,
+          -1.5,
+          1.5
+        ]
+      },
+      {
+        "a": "GCapScrews",
+        "b": "PendulumFrame",
+        "volume": 77.75441817634336,
+        "bounds": [
+          -74.5,
+          74.5,
+          -37.0,
+          1.5000000000000022,
+          -37.0,
+          37.0
+        ]
+      },
+      {
+        "a": "GMainGrub",
+        "b": "MainGear",
+        "volume": 12.505526354285152,
+        "bounds": [
+          38.50000000000001,
+          41.50000000000001,
+          -30.408851028611515,
+          -24.350410182588316,
+          26.394318525637583,
+          32.80404134694323
+        ]
+      },
+      {
+        "a": "GWSGrub",
+        "b": "WSGearPrint",
+        "volume": 8.142088474298193,
+        "bounds": [
+          -1.5000000000000004,
+          1.5000000000000018,
+          70.49999999999994,
+          73.5,
+          -39.0,
+          -35.15
+        ]
+      }
+    ],
+    "arm_motion_pair_count": 2408,
+    "arm_motion_overlaps": [],
+    "weight_shift_pair_count": 3432,
+    "weight_shift_overlaps": [
+      {
+        "a": "WS-90.0BatteryCase",
+        "b": "GSwitchB",
+        "volume": 3.3356645397654296,
+        "bounds": [
+          -34.65,
+          -31.35,
+          26.85,
+          30.15,
+          23.56,
+          23.950000000000014
+        ]
+      },
+      {
+        "a": "WS-45.0BatteryCase",
+        "b": "GBoard_stepdown",
+        "volume": 5.000475846352694,
+        "bounds": [
+          -11.977468534935344,
+          -1.351494290431141,
+          45.60882703332592,
+          47.20000000000001,
+          50.663578516218166,
+          51.98060690963749
+        ]
+      },
+      {
+        "a": "WS45.0BatteryCase",
+        "b": "GBoard_stepdown",
+        "volume": 5.000475846352662,
+        "bounds": [
+          1.3514942904311464,
+          11.97746853493533,
+          45.608827033325696,
+          47.2,
+          50.66357851621818,
+          51.98060690963749
+        ]
+      },
+      {
+        "a": "WS90.0BatteryCase",
+        "b": "GSwitchA",
+        "volume": 3.33566453976543,
+        "bounds": [
+          31.35,
+          34.65,
+          26.85,
+          30.15,
+          23.56,
+          23.950000000000014
+        ]
+      }
+    ],
+    "motor_top_insertion": [
+      {
+        "a": "R5.0",
+        "lift_mm": 5.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R15.0",
+        "lift_mm": 15.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R30.0",
+        "lift_mm": 30.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R45.0",
+        "lift_mm": 45.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R47.0",
+        "lift_mm": 47.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R50.0",
+        "lift_mm": 50.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R53.0",
+        "lift_mm": 53.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R55.0",
+        "lift_mm": 55.0,
+        "volume": 0.0
+      },
+      {
+        "a": "R60.0",
+        "lift_mm": 60.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L5.0",
+        "lift_mm": 5.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L15.0",
+        "lift_mm": 15.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L30.0",
+        "lift_mm": 30.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L45.0",
+        "lift_mm": 45.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L47.0",
+        "lift_mm": 47.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L50.0",
+        "lift_mm": 50.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L53.0",
+        "lift_mm": 53.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L55.0",
+        "lift_mm": 55.0,
+        "volume": 0.0
+      },
+      {
+        "a": "L60.0",
+        "lift_mm": 60.0,
+        "volume": 0.0
+      }
+    ],
+    "main_motor_insertion": {
+      "direction": [
+        0.0,
+        -0.7660444431189778,
+        0.6427876096865396
+      ],
+      "snap_lip_deflection_bound_mm": 1.5,
+      "samples": [
+        {
+          "pose": "main0.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main1.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main2.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main3.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main4.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main5.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main8.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main12.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main20.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main35.0",
+          "volume": 0.0
+        },
+        {
+          "pose": "main60.0",
+          "volume": 0.0
+        }
+      ],
+      "limitation": "The two snap lips are excluded only for the insertion envelope; printed-material flex and survival remain untested."
+    },
+    "bearing_arm_insertion_overlaps": [],
+    "extension_withdrawal_capture": [
+      {
+        "a": "withdraw-extension-R0.3",
+        "bearing": "PoleBearingR",
+        "blocked_volume": 8.48230016469227
+      },
+      {
+        "a": "withdraw-extension-R0.5",
+        "bearing": "PoleBearingR",
+        "blocked_volume": 14.137166941153978
+      },
+      {
+        "a": "withdraw-extension-R1.0",
+        "bearing": "PoleBearingR",
+        "blocked_volume": 28.274333882308056
+      },
+      {
+        "a": "withdraw-extension-L0.3",
+        "bearing": "PoleBearingL",
+        "blocked_volume": 8.48230016469227
+      },
+      {
+        "a": "withdraw-extension-L0.5",
+        "bearing": "PoleBearingL",
+        "blocked_volume": 14.137166941153978
+      },
+      {
+        "a": "withdraw-extension-L1.0",
+        "bearing": "PoleBearingL",
+        "blocked_volume": 28.274333882308056
+      }
+    ],
+    "grub_tool_access_overlaps": [
+      {
+        "tool": "side-grub-tool-R",
+        "obstacle": "MainGear",
+        "volume": 14.72891507760533
+      }
+    ]
+  },
+  "limitations": [
+    "CAD fit checks do not verify motor torque, printed plastic strength, wiring or physical hardware.",
+    "M3x5 grub screws are required for the two new side-pinion hubs; cut/tap the printed pilot for the actual screw.",
+    "Snap latch flex and fit depend on material and printer calibration."
+  ],
+  "input": {
+    "path": "/home/cybersaemi/projects/RemoteControlledBall/CAD/Ball_v7.FCStd",
+    "sha256": "53b605d4d16474ec302fc95d89216418535f2aceca65d958dc54487c4c25748f"
+  },
+  "bearing_reference": {
+    "source": "current Ball_ringgear_v2.FCStd",
+    "values": {
+      "bearing_bore": 8.0,
+      "bearing_od": 22.0,
+      "bearing_width": 7.5,
+      "bearing_seat_fit": 0.1,
+      "bearing_shaft_fit": 0.05
+    }
+  },
+  "colors": {
+    "Battery": [
+      0.2,
+      0.70196,
+      0.30196
+    ],
+    "BatteryCase": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "CapL": [
+      1.0,
+      0.78039,
+      0.45098
+    ],
+    "CapR": [
+      1.0,
+      0.78039,
+      0.45098
+    ],
+    "GArmGearL": [
+      0.90196,
+      0.10196,
+      0.10196
+    ],
+    "GArmGearR": [
+      0.90196,
+      0.10196,
+      0.10196
+    ],
+    "GArmGrubL": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GArmGrubR": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GArmL": [
+      0.6,
+      0.10196,
+      0.90196
+    ],
+    "GArmLidL": [
+      1.0,
+      0.78039,
+      0.45098
+    ],
+    "GArmLidR": [
+      1.0,
+      0.78039,
+      0.45098
+    ],
+    "GArmPinionL": [
+      0.90196,
+      0.10196,
+      0.10196
+    ],
+    "GArmPinionR": [
+      0.90196,
+      0.10196,
+      0.10196
+    ],
+    "GArmPlateR": [
+      0.6,
+      0.10196,
+      0.90196
+    ],
+    "GArmR": [
+      0.6,
+      0.10196,
+      0.90196
+    ],
+    "GArmRetainerL": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GArmRetainerR": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GArmSpacerL": [
+      0.94902,
+      0.54902,
+      0.10196
+    ],
+    "GArmSpacerR": [
+      0.94902,
+      0.54902,
+      0.10196
+    ],
+    "GBoard_cnc": [
+      0.10196,
+      0.34902,
+      0.8
+    ],
+    "GBoard_steck": [
+      0.94902,
+      0.94902,
+      0.94902
+    ],
+    "GBoard_stepdown": [
+      0.05098,
+      0.2,
+      0.45098
+    ],
+    "GCapScrews": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GCoinRetainer0": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "GCoinRetainer1": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "GCoinRetainer2": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "GCoinRetainer3": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "GCoinRetainer4": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "GCoinRetainer5": [
+      1.0,
+      0.85098,
+      0.2
+    ],
+    "GCoins": [
+      0.78431,
+      0.78431,
+      0.80392
+    ],
+    "GMainGrub": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GPoleAdapterL": [
+      1.0,
+      0.78039,
+      0.45098
+    ],
+    "GPoleAdapterR": [
+      1.0,
+      0.78039,
+      0.45098
+    ],
+    "GSideExtL": [
+      0.94902,
+      0.54902,
+      0.10196
+    ],
+    "GSideExtR": [
+      0.94902,
+      0.54902,
+      0.10196
+    ],
+    "GSwitchA": [
+      0.13725,
+      0.13725,
+      0.14902
+    ],
+    "GSwitchB": [
+      0.13725,
+      0.13725,
+      0.14902
+    ],
+    "GWSGrub": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "GXT60": [
+      1.0,
+      0.78431,
+      0.0
+    ],
+    "MainGear": [
+      0.90196,
+      0.10196,
+      0.10196
+    ],
+    "MainMotor": [
+      0.44706,
+      0.47451,
+      0.50196
+    ],
+    "PendulumFrame": [
+      0.44706,
+      0.47451,
+      0.50196
+    ],
+    "PoleBearingL": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "PoleBearingR": [
+      0.70196,
+      0.70196,
+      0.70196
+    ],
+    "ShellLeftJ": [
+      0.85098,
+      0.8,
+      0.94902
+    ],
+    "ShellRightJ": [
+      0.44706,
+      0.47451,
+      0.50196
+    ],
+    "SideMotorL": [
+      0.44706,
+      0.47451,
+      0.50196
+    ],
+    "SideMotorR": [
+      0.44706,
+      0.47451,
+      0.50196
+    ],
+    "WSGearPrint": [
+      0.85098,
+      0.6,
+      0.10196
+    ],
+    "WSMotor": [
+      0.44706,
+      0.47451,
+      0.50196
+    ]
+  },
+  "assembly_sequence": [
+    "Prepare and tap the two M3 pinion hub pilots. Keep both shell halves, output gears, caps and motor lids off.",
+    "Insert the main motor from angled front/top along local -Y before boards and gears; spread its two lips, then release them behind the flange.",
+    "Drop side motors vertically through the open frame hatches, with their pinions removed.",
+    "Slide each input pinion axially onto its D shaft and tighten an M3x5 grub screw from above onto the shaft flat.",
+    "Insert each driven gear and integral output shaft from the corresponding pole; mesh the spur teeth, then install the caps.",
+    "Snap the motor lids into the frame: the four feet capture the motor top with 0.2 mm nominal clearance.",
+    "Install the fixed electronics/battery and weight-shift cradle as the open subassembly.",
+    "Fit the existing V2 bearings in the printed-pole adapters, slide on the unchanged V2 shells and close their seam.",
+    "Slide the bearings and keyed arms onto the headless extensions; fit OD9 washers and M3x10 screws last."
+  ]
+}

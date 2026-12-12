@@ -1,0 +1,154 @@
+V8 assembly guide — 31 October 2026
+
+Status: PROMOTED revision23a30f. CAD and fresh FreeCAD verification passed.
+A screwfree successor is now in development; this guide describes the
+preserved promoted model, which still uses the fasteners listed below.
+Use the reviewed model identified in functional_v8/evidence/manifest.json.
+Print tolerances, snap fatigue, wire flex and powered hardware still need a
+physical prototype check.
+
+Reference hardware
+The already-printed shells, ring and pole seats come unchanged from the current
+Ball_ringgear_v2.FCStd. The actual bearing interface is copied from that file,
+including its 8 x 22 x 7.5 mm metal geometry, fits, and printed 24 x 5 mm seat.
+This is the user's fitted V2 interface; no catalog width substitutes for it.
+All four NEMA17 shafts retain their 23.5 mm projection. No shaft cutting or
+shorter substitute motor is required by this candidate.
+
+Drives and controls
+V8 keeps its 105:15 internal side drives, module 0.8,36 mm center distance,7:1.
+Its main 20 T pinion meshes the printed 60 T ring at 40 mm center distance.
+The side motor body starts at x=+/-6 mm; teeth remain at x=+/-66..69.2 mm.
+The side motor axes move to 228 deg to clear the battery and main motor.
+All 32 existing 10 Rp coins stay on the WS cradle in two 16-coin cups at
+x=+/-33.225, z=-33 mm, with first coin y=35.0 mm. Their original mean z
+was -34.25 mm; the shift keeps the mass below the axle while clearing the 105 T
+ring throughout the swing. The motor snap catches remain at the original
+free-face station; only their entry ramps shorten to a 1:1.2 slope to clear
+that ring. Check snap force and flex on the first print.
+The WS motor back is y=19.5 mm and battery back y=-0.3 mm; the existing 51:15 WS
+gears and 33 mm center distance stay unchanged. This keeps the stock shaft clear
+of the V2 equator collar, whose bore is smaller than the spherical shell.
+
+Use the document's Motion VarSet: arm_angle_r,arm_angle_l,swing,shell_angle,
+chassis_angle. Right/left arm angles are about global+X. The frame and fixed
+hardware belong to Pendulum; shell/bearings/adapters belong to ShellAssembly.
+Geometry dimensions stay in Params. Pose controls do not write back to Params.
+The frame now subtracts the actual complete WS swept envelope, rather than
+relying only on the old hand-written clearance notches. The step-down mount
+keeps its complete lower snap rail/closed stop and a connected upper roof/guide.
+A CAD check blocks all six ±0.8 mm board-local translations. The guide is
+partially trimmed for swing clearance; confirm its stiffness on the first print.
+The main motor's rotor follows 3*(shell_angle-chassis_angle); the side pinions
+and their rotor D flats follow 7*their output angle. The WS rotor spins as its
+cradle orbits. The battery stays fixed in its bay.
+
+Additional metal hardware represented in this candidate
+- 2 M3×6 ISO4026 flat-point grub screws: side pinion hubs; tap their 2.5 mm pilots M3.
+- 1 M3×6 ISO4026 flat-point grub screw: main pinion sleeve; tap its 2.5 mm pilot M3.
+- 1 M3×4 ISO4026 flat-point grub screw: WS pinion hub; tap its 2.5 mm pilot M3.
+- 1 M3×12 DIN7984 low-head socket screw plus OD 9/ID 3.4 × 0.8 mm washer: fixed WS sun retainer.
+- 2 M3×10 DIN7984 low-head socket screws plus OD 9/ID 3.4 × 0.8 mm washers: external arm retainers.
+- 4 M2×16 countersunk screws: cap ears into rooted posts; tap 1.6 mm pilots M2.
+DIN7984 heads match the modeled low-head envelope (OD5.6 x2.2 mm); an
+OD5.5 x2.0 mm part fits it. Do not substitute taller socket heads without
+checking their clearance.
+Threads are represented by nominal envelopes and tapping pilots, not printable
+metal helices. Reported, bounded thread/pilot overlap is intentional.
+
+Additional printed parts
+- Two reusable coin snap covers, one per 16-coin cup.
+- Two OD 10.5/ID 8.2 thrust spacers, length 6.3 mm.
+The integrated cap ears/posts, pinion hubs, hatch feet and revised cradle
+replace their corresponding V8 printed parts; they are not loose hardware.
+
+Mechanical retention
+The cap ears bolt to two frame posts outside each rotating ring. Posts lie at
+90/270 deg and radius 48.4 mm. Their narrow Y extent separates them from the entire
+WS sweep. A cap's recess captures the rotating ring disc; the plain original
+cap had no attachment that could provide this restraint.
+Three feet on the right hatch lid, four on the left, end 0.2 mm above the side
+motors. The omitted right rear foot would have been severed by the main motor
+clearance. The remaining three form a triangle and stay connected to the lid.
+The headless shaft extensions permit bearings and keyed arms to slide on.
+External arms are retained by removable screws/washers, not the former integral
+head and C clip. Each printed OD 10.5/ID 8.2 spacer fits between the bearing inner
+race and arm, with 0.1 mm clearance at each end; nominal total axial play is 0.2 mm.
+The fixed WS sun has a separate retaining screw and washer. Its D key transmits
+torque, while the screw retains the sun and the cradle on the journal.
+The coin covers catch external cup grooves with three long snap fingers.
+The inboard finger is omitted and the cover edge flattened to clear the motor
+and cradle wall. Covers move with the WS cradle. They need no glue. At swing 0,
+spread the fingers outward and lift the cover off; do not pull against coins.
+
+Assembly order to use with the validation report
+1. Tap the printed pilots and test each metal fastener outside the assembly.
+   Fit the retained side pinions to their actual shafts in the neutral tooth
+   phase; tighten their grub screws before installing the main motor/rings.
+2. Insert the side motors and retained pinions downward through the open
+   top hatches (the report samples the reverse +Z withdrawal through 80 mm),
+   with caps and output rings removed. This happens before the main motor
+   and electronics are fitted. The axial route is blocked by the rooted
+   cap-post bridges and is not the assembly route. Fit the hatch lids without
+   trapping their spring hooks or leaving a retaining foot detached.
+3. Fit the main pinion to its motor shaft and lock its grub screw. Insert that
+   motor/pinion assembly through the open radial holder slot and engage latches.
+4. Load 16 coins into each cradle cup and snap on its printed cover. Check
+   that all three fingers catch their groove and that the cover cannot slide
+   straight off without releasing them. Assemble the WS motor/cradle and
+   pinion, lock the WS grub screw, and slide
+   the cradle onto its journal. Seat the fixed sun on the D key, then fit its
+   M3×12 retaining screw/washer. Confirm free rotation before fitting wires.
+5. Fit the internal rings and caps from the open pole sides, align the meshes,
+   and fasten the cap ears. The complete caps cannot pass a closed pole hole.
+6. Seat the actual NodeMCU in its corner rests/lips and snap fingers. The
+   historical GBoard_steck name refers to that ESP board, not a breadboard to
+   be fitted in the same space. Fit the CNC and step-down boards in their rails.
+7. Fit the rotated central XT60 housing through its open+Y insertion direction;
+   its female plug still approaches from below. Route flexible wire loops
+   outside the complete cradle/gear swept volume before closing the shell.
+8. Fit bearings/adapters to the original shell seats. Slide the shell bearings
+   over the headless extensions onto their journals, then close the twist joint.
+   Fit each thrust spacer, keyed arm, and its removable washer/screw last.
+9. Turn all mechanisms gently by hand through the intended range before power.
+
+Printing
+The WS cradle prints faceplate-down (-Y up). Its coin-cup bridges require
+support; the open coin bores then run vertically. Coin covers print on their
+flat disks with fingers upward. Use PETG for the WS cradle, snap lids and these flexing covers, at least
+three perimeters in the disk, and inspect the 1.0 mm finger walls. The 0.4 mm
+release displacement corresponds to about 1.5% nominal bending strain at the
+ridge; verify the fit on the first print before installing all coins. Inspect
+the shallow external groove lips in the slicer and support them if needed.
+The frame remains x-up. Flat cap-post bridges and local XT60 side webs may need
+supports in this orientation; they are not represented as support-free wedges.
+Side pinions print most easily with the inboard hub face on the bed and the
+teeth above it. The gear-face-down alternative needs support beneath the wider
+hub. Lids print flange-down, with retaining feet growing from the flange.
+Caps print on their broad flat inboard disc/ear face, with the axle flare upward.
+Spacers print on either annular end. External arms print outer-face-down.
+Headless shaft extensions print with the inboard bore face on the bed and
+the threaded tail upward, with the axle vertical. Pole adapters print flange
+down. Print the main pinion on its gear face with the sleeve upward; print
+the WS pinion and fixed sun on their broad gear faces with the shafts vertical.
+Internal 105 T rings print inboard-face-down, output shafts upward. Their skirt
+transition and cap disc need support. Inspect sliced layers for unsupported
+islands; no floating tip/chamfer is claimed to eliminate a required support.
+
+Reproduction
+  ~/.local/bin/remote-work --project /home/cybersaemi/projects/RemoteControlledBall cad-gui CAD/_v8_rebuild_from_backup.py
+
+The shared runner uses an isolated display and private job outputs. Retrieve by
+that exact printed job ID. The report records source SHA, actual V2 bearing data,
+physical solid counts, contacts, motion, insertion and driver checks. Geometry
+and color are GUI-saved, closed and reopened. Only a report with ready=true can
+produce the final Ball_v8.FCStd; unresolved results keep a candidate filename.
+
+Validated evidence
+Full audit204937; repaired-sweep61poses/6100pairs204940; six-direction PCB
+restraint204942; actual20pose shaft/gear/grub proof211536; persistent
+geometry/colors/84Gen+3gear proxies/camera210545; independent fresh GUI
+Apply/Cancel and display/camera proof211147. All use generator8aeca05f...
+and the corrected checker45ee0ace... . Exact hashes/reports are bundled in
+functional_v8/evidence. Audited source versions are archived under
+backups/functionality-20261031/v8_validated_sources.

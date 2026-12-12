@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 512, in <module>
+    main()
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 490, in main
+    evidence = mechanical_service(sc, source, receipt)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 255, in mechanical_service
+    home = measure(sc)
+           ^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 78, in measure
+    data = sc.execute("inspect.measure", **args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 78, in execute
+    return self.tool("execute", command=command, params=parameters, verbose=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 70, in tool
+    result = self.call("tools/call", {"name": tool_name, "arguments": parameters})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 67, in call
+    raise RuntimeError(f"SolidCraft exited during {method} ({self.proc.poll()})")
+RuntimeError: SolidCraft exited during tools/call (137)

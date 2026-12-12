@@ -1,0 +1,536 @@
+{
+  "native_model_sha256": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8",
+  "stage_E_original_stator_stop": {
+    "peer": "AxialRightBayFrame",
+    "moving": "SideRStator",
+    "pose_X_mm": -6.4,
+    "volume_mm3": 201.77099999995707,
+    "bounds_mm": [
+      0.0,
+      0.53,
+      -45.23870182891,
+      -2.9387018289190006,
+      -33.00000000000001,
+      -24.0
+    ],
+    "source_STEP_sha256": {
+      "AxialRightBayFrame": "add12e7e6439e1c9ad885434f5eaac8db2d58544aadc2d0cd3392eeb7df099d1",
+      "SideRStator": "285edd9fdd14bb18a0836b9a9dd82ad77ef8d6fe477bb040ca665bb827a0cbf8",
+      "SideRRotor": "11671a8cf41ed068a78153df37772db095363d2c4c9d1a5d6594e8a1cec22cc6",
+      "InstalledPiece218": "ad75e763a0e7418cfd9f07b29c17013aa62a96b310dd337d56ba5046aac790a0",
+      "InstalledPiece220": "d14c2e384d3677da2a55e598a5d30f29838b84c718a40976a81aeabe4e1bc41f"
+    },
+    "planar_section": {
+      "world_axis": "X",
+      "world_X_mm": 0.265,
+      "section_area_mm2": 380.6999999999191,
+      "section_bounds_mm": [
+        0.265,
+        0.265,
+        -45.23870182891,
+        -2.938701828918994,
+        -33.00000000000001,
+        -24.0
+      ],
+      "edge_lengths_mm": [
+        9.000000000000007,
+        9.000000000000007,
+        42.29999999999101,
+        42.29999999999101
+      ]
+    }
+  },
+  "original_rotor_stop_minus_Z3": {
+    "volume_mm3": 45.33953119294792,
+    "bounds_mm": [
+      48.045,
+      53.65,
+      -26.564532855867995,
+      -21.612870801952006,
+      -32.25321371718,
+      -30.1
+    ]
+  },
+  "exact_mandatory_material_subtraction": {
+    "volume_mm3": 201.77099999995707,
+    "resulting_solids": [
+      {
+        "volume_mm3": 37308.35863919214,
+        "bounds_mm": [
+          0.0,
+          76.7,
+          -87.25,
+          30.000000000000327,
+          -77.0,
+          61.088033539360346
+        ]
+      },
+      {
+        "volume_mm3": 2591.4529683579503,
+        "bounds_mm": [
+          0.0,
+          9.6,
+          -63.0,
+          -45.23870182891,
+          -33.00000000000001,
+          9.200000000000003
+        ]
+      }
+    ],
+    "conclusion": "This is material occupying one required pose. Test the topology before admitting any larger subtractive corridor."
+  },
+  "rejected_local_two_window_trial": {
+    "removed_mm3": 436.19798246368356,
+    "boxes_mm": [
+      [
+        -0.1,
+        0.73,
+        -45.43870182891,
+        -2.7387018289100027,
+        -33.2,
+        -23.8
+      ],
+      [
+        47.845,
+        61.2,
+        -26.78870182891,
+        -21.38870182891,
+        -42.0,
+        -29.5
+      ]
+    ],
+    "resulting_solids": [
+      {
+        "volume_mm3": 31304.70618610972,
+        "bounds_mm": [
+          0.0,
+          76.7,
+          -21.38870182891,
+          30.000000000000327,
+          -77.0,
+          61.088033539360346
+        ]
+      },
+      {
+        "volume_mm3": 5770.179470618839,
+        "bounds_mm": [
+          2.0,
+          57.55,
+          -87.25,
+          -26.78870182891,
+          -36.3,
+          51.35
+        ]
+      },
+      {
+        "volume_mm3": 2590.4989683579506,
+        "bounds_mm": [
+          0.0,
+          9.6,
+          -63.0,
+          -45.43870182891,
+          -33.00000000000001,
+          9.200000000000003
+        ]
+      }
+    ],
+    "installed_probes": {
+      "installed_stator": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.0,
+        "trial_common_mm3": 0.0
+      },
+      "stator_positive_X_press_0.01_mm": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.0,
+        "trial_common_mm3": 0.0
+      },
+      "stator_positive_Z_press_0.01_mm": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.0,
+        "trial_common_mm3": 0.0
+      },
+      "installed_shaft": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.0,
+        "trial_common_mm3": 0.0
+      },
+      "installed_pinion": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.0,
+        "trial_common_mm3": 0.0
+      },
+      "pinion_negative_X_press_0.01_mm": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.0,
+        "trial_common_mm3": 0.0
+      },
+      "support_foot": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 0.4927500000002521,
+        "trial_common_mm3": 0.4927500000002521
+      },
+      "right_registered_stock_band": {
+        "removed_common_mm3": 0.0,
+        "original_common_mm3": 17250.261396512713,
+        "trial_common_mm3": 17250.261396512713
+      }
+    },
+    "continuous_Cartesian_covers": {
+      "SideRStator/axial": {
+        "envelope_bounds_mm": [
+          -2.0,
+          48.0,
+          -45.23870182891,
+          -2.9387018289145033,
+          -55.90321371718,
+          -5.603213717182996
+        ],
+        "stock_common_mm3": 300.2270211947765,
+        "rejected_trial_common_mm3": 98.45602119479769
+      },
+      "SideRStator/drop": {
+        "envelope_bounds_mm": [
+          -2.0,
+          40.0,
+          -45.23870182891,
+          -2.9387018289145033,
+          -175.90321371718,
+          -5.603213717182996
+        ],
+        "stock_common_mm3": 283.5850885060046,
+        "rejected_trial_common_mm3": 81.81408850602566
+      },
+      "SideRRotor/axial": {
+        "envelope_bounds_mm": [
+          40.0,
+          69.0,
+          -26.58870182891,
+          -21.58870182891,
+          -29.25321371718,
+          -24.25321371718
+        ],
+        "stock_common_mm3": 0.0,
+        "rejected_trial_common_mm3": 0.0
+      },
+      "SideRRotor/drop": {
+        "envelope_bounds_mm": [
+          40.0,
+          61.0,
+          -26.58870182891,
+          -21.58870182891,
+          -149.25321371718,
+          -24.253213717180003
+        ],
+        "stock_common_mm3": 214.8326010880624,
+        "rejected_trial_common_mm3": 0.0
+      }
+    },
+    "reason": "Disconnects the loaded backbone into separate solids. No new part or fastener was installed."
+  },
+  "forward_samples_geometry_and_reverse_same_locus": [
+    {
+      "axis_translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -2,
+        0,
+        0
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -4,
+        0,
+        0
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -5.4,
+        0,
+        0
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -6.4,
+        0,
+        0
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        0
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -0.5
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -1
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 0.992916338659695
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -3
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 45.33953119294792
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -6
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 115.487200249306
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -9
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 102.50999328321154
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -12
+      ],
+      "original_mm3": {
+        "SideRStator": 201.77099999995707,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -16
+      ],
+      "original_mm3": {
+        "SideRStator": 199.42654079168614,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -20
+      ],
+      "original_mm3": {
+        "SideRStator": 155.0960516743918,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -24
+      ],
+      "original_mm3": {
+        "SideRStator": 66.06510434245814,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -32
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -44
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -60
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -80
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    },
+    {
+      "axis_translation_mm": [
+        -8,
+        0,
+        -120
+      ],
+      "original_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      },
+      "rejected_trial_mm3": {
+        "SideRStator": 0.0,
+        "SideRRotor": 0.0
+      }
+    }
+  ],
+  "status": "BLOCKED: the keeper and case require an independently proved supported service path or a keyed structural release.",
+  "readback_origin_sha256": "e489689b14a18b7bcfbd581be0b2e58a8b7955b0d199e1ee5d49533bd6e0cba4",
+  "binding": "All involved stock, active transforms and evaluated wire laws agree at the documented poses. See scope-binding.json."
+}

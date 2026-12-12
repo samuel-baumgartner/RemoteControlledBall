@@ -1,0 +1,16 @@
+import os, sys, traceback
+sys.stdout = open('/home/ubuntu/remote-work-results/RemoteControlledBall-3f03a665/20261031T224157-51010bd16d06/freecad-python.log', 'w', buffering=1)
+sys.stderr = sys.stdout
+print('Executing _v7_screwfree_coin_probe.py', flush=True)
+sys.path.insert(0, '/app/freecad/Mod/PartDesign')
+sys.path.insert(0, os.path.join(os.environ['REMOTE_PROJECT_DIR'], 'CAD', 'generator'))
+sys.path.insert(0, '/home/cybersaemi/projects/RemoteControlledBall/CAD')
+os.chdir('/home/cybersaemi/projects/RemoteControlledBall/CAD')
+try:
+    exec(compile(open('/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_screwfree_coin_probe.py').read(), '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_screwfree_coin_probe.py', 'exec'), {'__name__': '__main__', '__file__': '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_screwfree_coin_probe.py'})
+except SystemExit as error:
+    sys.stdout.flush(); sys.stderr.flush(); os._exit(error.code if isinstance(error.code, int) else (1 if error.code else 0))
+except BaseException:
+    traceback.print_exc()
+    sys.stdout.flush(); sys.stderr.flush(); os._exit(1)
+sys.stdout.flush(); sys.stderr.flush(); os._exit(0)

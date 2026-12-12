@@ -1,0 +1,40 @@
+v5 switch in holder: A 0.000 B 0.000 mm3
+v5 switch A turned 90 deg overlaps holder 1.14 mm3 (should be > 0: only fits legs to +-y)
+v5 switch B turned 90 deg overlaps holder 1.14 mm3 (should be > 0: only fits legs to +-y)
+v5 static GSwitchHolderA: clear
+v5 static GSwitchHolderB: clear
+v5 static GSwitchA: clear
+v5 static GSwitchB: clear
+v5 swing    0: clear (arm-holder/switch min dist 9.31)
+v5 swing   30: clear (arm-holder/switch min dist 9.26)
+v5 swing   60: clear (arm-holder/switch min dist 9.26)
+v5 swing   75: clear (arm-holder/switch min dist 5.61)
+v5 swing   85: clear (arm-holder/switch min dist 1.76)
+v5 swing   88: clear (arm-holder/switch min dist 0.56)
+v5 swing   89: clear (arm-holder/switch min dist 0.08)
+v5 swing   90: armxGSwitchA=2.66 plateRxGSwitchA=0.68 (arm-holder/switch min dist 0.00)
+v5 swing  -30: clear (arm-holder/switch min dist 9.26)
+v5 swing  -60: clear (arm-holder/switch min dist 6.03)
+v5 swing  -75: clear (arm-holder/switch min dist 4.71)
+v5 swing  -85: clear (arm-holder/switch min dist 1.76)
+v5 swing  -88: clear (arm-holder/switch min dist 0.56)
+v5 swing  -89: clear (arm-holder/switch min dist 0.08)
+v5 swing  -90: armxGSwitchB=2.66 plateLxGSwitchB=0.68 (arm-holder/switch min dist 0.00)
+v31 switch in holder: A 0.000 B 0.000 mm3
+v31 switch A x rack 0.000 x frame 0.000; holder A x rack 0.000 x frame 0.000
+v31 switch A turned 90 deg overlaps holder+rack 2.99 mm3 (should be > 0)
+v31 switch B x rack 0.000 x frame 0.000; holder B x rack 0.000 x frame 0.000
+v31 switch B turned 90 deg overlaps holder+rack 2.99 mm3 (should be > 0)
+v31 static GSwitchHolderA: clear
+v31 static GSwitchHolderB: clear
+v31 static GSwitchA: clear
+v31 static GSwitchB: clear
+v31 GSwitchHolderA max radius 63.50: shell ShellRightJ inside r+0.5 over its x range 0.000 mm3
+v31 GSwitchHolderA max radius 63.50: shell ShellLeftJ inside r+0.5 over its x range 0.000 mm3
+v31 GSwitchHolderB max radius 63.50: shell ShellRightJ inside r+0.5 over its x range 0.000 mm3
+v31 GSwitchHolderB max radius 63.50: shell ShellLeftJ inside r+0.5 over its x range 0.000 mm3
+v31 shift  -28.0: BatteryCasexGSwitchB=3.42 carriage-holder dist 0.00
+v31 shift  -26.0: clear carriage-holder dist 2.00
+v31 shift    0.0: clear carriage-holder dist 28.00
+v31 shift   26.0: clear carriage-holder dist 2.00
+v31 shift   28.0: BatteryCasexGSwitchA=3.42 carriage-holder dist 0.00

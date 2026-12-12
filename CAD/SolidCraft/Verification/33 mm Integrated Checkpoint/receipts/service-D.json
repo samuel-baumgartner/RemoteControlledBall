@@ -1,0 +1,580 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service with tilted pack",
+  "stage_entry": {
+    "PackScrewWithdraw": "0 mm",
+    "SeamWithdrawal": "120.85 mm",
+    "FemaleTilt": "-20 deg",
+    "WSAxialDriverPark": "0 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Withdraw": "42 mm",
+    "s2_mount_release": "24 mm",
+    "BridgeScrewWithdraw": "30 mm",
+    "RightShellWithdrawal": "133 mm",
+    "SteckLift": "0",
+    "SideRKeeperScrewDrop": "0",
+    "ConverterTrayDogleg": "0",
+    "FemaleGripRetract": "0 mm",
+    "Shield1ScrewDrop": "0",
+    "ConverterMountService": "0",
+    "SideRKeeperDrop": "0",
+    "SteckScrewDrop": "0",
+    "BridgeScrewParkX": "50 mm",
+    "SideRServiceY": "0 mm",
+    "Shield2Stow": "90 mm",
+    "WSClampBackoff": "0 mm",
+    "s2_mount_park": "45 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "SideRPinionPark": "0 mm",
+    "SideRServiceIn": "0",
+    "SideRKeeperScrewExtraZ": "0 mm",
+    "SideRKeeperScrewParkY": "0 mm",
+    "SideRServiceDrop": "0",
+    "ConverterTrayLift": "0",
+    "RightShellDogleg": "0 mm",
+    "BridgeParkX": "50 mm",
+    "WSPull": "0 mm",
+    "PackEscort": "0 mm",
+    "SideRKeeperParkY": "0 mm",
+    "SeamTwist": "-22 deg",
+    "Shield1Withdraw": "0 mm",
+    "PackScrewParkX": "0 mm",
+    "MaleGripRetract": "35 mm"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "release Shield 1 screws",
+      "controls": {
+        "Shield1ScrewDrop": "1"
+      },
+      "moving": [
+        "CNCShield1MountScrew",
+        "CNCShield1MountScrew001"
+      ],
+      "peers": [
+        "CNCShield1OpenTray",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "CNCShield1MountScrew": [
+          -50.99999999999993,
+          -36.400000000000205,
+          -73.86327870321774
+        ],
+        "CNCShield1MountScrew001": [
+          51.00000000000007,
+          -36.400000000000205,
+          -73.86327870321773
+        ]
+      },
+      "native_changed_mm": {
+        "CNCShield1MountScrew": [
+          0.0,
+          0.0,
+          -15.000000000000007
+        ],
+        "CNCShield1MountScrew001": [
+          0.0,
+          0.0,
+          -14.999999999999993
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "CNCShield1MountScrew",
+              "CNCShield1OpenTray"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 36.537282,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "CNCShield1MountScrew001",
+              "CNCShield1OpenTray"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 9.548215,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "CNCShield1MountScrew001",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 78.77143000000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "escort Shield 1 early",
+      "controls": {
+        "Shield1Withdraw": "56 mm"
+      },
+      "moving": [
+        "CNCShield1OpenTray",
+        "CNCShield1Stock",
+        "CNCShield1Keeper",
+        "CNCShield1KeeperScrew",
+        "CNCShield1KeeperScrew001"
+      ],
+      "peers": [
+        "BatteryStock",
+        "InstalledV79V78BatterySaddle",
+        "AxialRightBayFrame",
+        "SideRStator"
+      ],
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          -2.039232169421638e-14,
+          -97.26069305351862,
+          -115.60423885108571
+        ],
+        "CNCShield1Stock": [
+          4.488448460688627e-16,
+          -109.64565811163989,
+          -109.64565811163988
+        ],
+        "CNCShield1Keeper": [
+          -1.2546228705021975e-14,
+          -128.1809601308968,
+          -88.11166797712978
+        ],
+        "CNCShield1KeeperScrew": [
+          -30.9,
+          -125.47706779443443,
+          -85.31340262303917
+        ],
+        "CNCShield1KeeperScrew001": [
+          30.9,
+          -125.47706779443443,
+          -85.31340262303917
+        ]
+      },
+      "native_changed_mm": {
+        "CNCShield1Keeper": [
+          2.215331632592189e-15,
+          -56.000000000000085,
+          -56.00000000000001
+        ],
+        "CNCShield1KeeperScrew": [
+          0.0,
+          -56.0,
+          -56.0
+        ],
+        "CNCShield1KeeperScrew001": [
+          0.0,
+          -56.0,
+          -56.0
+        ],
+        "CNCShield1OpenTray": [
+          -3.866054688295151e-15,
+          -55.9999999999998,
+          -56.00000000000011
+        ],
+        "CNCShield1Stock": [
+          -2.008079080357166e-17,
+          -55.99999999999999,
+          -56.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "withdraw both pack screws",
+      "controls": {
+        "PackScrewWithdraw": "25 mm"
+      },
+      "moving": [
+        "BatteryMountScrew",
+        "BatteryMountScrew001"
+      ],
+      "peers": [
+        "BatteryStock",
+        "InstalledV79V78BatterySaddle",
+        "AxialRightBayFrame",
+        "RightBatteryOffsetNut"
+      ],
+      "centers_mm": {
+        "BatteryMountScrew": [
+          -33.9,
+          17.419999999999998,
+          -77.84967022063115
+        ],
+        "BatteryMountScrew001": [
+          33.9,
+          17.781446942999942,
+          -76.78662631843899
+        ]
+      },
+      "native_changed_mm": {
+        "BatteryMountScrew": [
+          0.0,
+          0.0,
+          -25.0
+        ],
+        "BatteryMountScrew001": [
+          0.0,
+          0.0,
+          -25.000000000000007
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "BatteryMountScrew001",
+              "InstalledV79V78BatterySaddle"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 19.946016,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "BatteryMountScrew001",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 4.73545,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "lower extracted pack screws another 10 mm",
+      "controls": {
+        "PackScrewWithdraw": "35 mm"
+      },
+      "moving": [
+        "BatteryMountScrew",
+        "BatteryMountScrew001"
+      ],
+      "peers": [
+        "BatteryStock",
+        "InstalledV79V78BatterySaddle",
+        "AxialRightBayFrame",
+        "RightBatteryOffsetNut"
+      ],
+      "centers_mm": {
+        "BatteryMountScrew": [
+          -33.9,
+          17.419999999999998,
+          -87.84967022063115
+        ],
+        "BatteryMountScrew001": [
+          33.9,
+          17.781446942999942,
+          -86.78662631843899
+        ]
+      },
+      "native_changed_mm": {
+        "BatteryMountScrew": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "BatteryMountScrew001": [
+          0.0,
+          0.0,
+          -10.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "park removed pack screws",
+      "controls": {
+        "PackScrewParkX": "65 mm"
+      },
+      "moving": [
+        "BatteryMountScrew",
+        "BatteryMountScrew001"
+      ],
+      "peers": [
+        "CNCShield1OpenTray",
+        "InstalledV79V78LowerShieldTray",
+        "ConnectedTrialFrame",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "BatteryMountScrew": [
+          -98.89999999999999,
+          17.419999999999998,
+          -87.84967022063115
+        ],
+        "BatteryMountScrew001": [
+          98.9,
+          17.78144694299994,
+          -86.78662631843899
+        ]
+      },
+      "native_changed_mm": {
+        "BatteryMountScrew": [
+          -65.0,
+          0.0,
+          0.0
+        ],
+        "BatteryMountScrew001": [
+          65.0,
+          -3.552713678800501e-15,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "escort supported pack",
+      "controls": {
+        "PackEscort": "65 mm"
+      },
+      "moving": [
+        "BatteryStock",
+        "InstalledV79V78BatterySaddle",
+        "V78XT60Female",
+        "FemaleEastJaw",
+        "FemaleWestJaw",
+        "FemaleGuideBearing",
+        "FemaleOpposedThreadSpindle",
+        "Balance_arc",
+        "Balance_plug",
+        "Balance_sleeve",
+        "Balance_straight"
+      ],
+      "peers": [
+        "CNCShield1OpenTray",
+        "InstalledV79V78LowerShieldTray",
+        "AxialRightBayFrame",
+        "RightBatteryOffsetNut",
+        "BatteryMountScrew",
+        "BatteryMountScrew001"
+      ],
+      "centers_mm": {
+        "BatteryStock": [
+          0.0,
+          1.0150610510858574e-16,
+          -128.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          1.5184137556083326,
+          -0.03344472136058019,
+          -134.80804251824512
+        ],
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393725,
+          -134.94290056604495
+        ],
+        "FemaleEastJaw": [
+          -43.392668031976676,
+          -9.34560813450144,
+          -144.54357897094698
+        ],
+        "FemaleWestJaw": [
+          -56.56051349540668,
+          -8.480352838593188,
+          -144.85850614369883
+        ],
+        "FemaleGuideBearing": [
+          -49.9765907636923,
+          -13.006510633657285,
+          -155.947924202364
+        ],
+        "FemaleOpposedThreadSpindle": [
+          -50.411953048381,
+          -10.49734661223294,
+          -149.14306354113424
+        ],
+        "Balance_arc": [
+          -42.444579675948034,
+          -14.149090810614323,
+          -127.8792256890963
+        ],
+        "Balance_plug": [
+          -43.6,
+          -21.950697058309814,
+          -127.05924383058823
+        ],
+        "Balance_sleeve": [
+          -38.800000000000004,
+          -13.0,
+          -128.0
+        ],
+        "Balance_straight": [
+          -43.6,
+          -17.226718055309853,
+          -127.5557540311086
+        ]
+      },
+      "native_changed_mm": {
+        "BatteryStock": [
+          0.0,
+          0.0,
+          -65.0
+        ],
+        "InstalledV79V78BatterySaddle": [
+          -3.9968028886505635e-15,
+          -4.884981308350689e-15,
+          -64.99999999999999
+        ],
+        "V78XT60Female": [
+          0.0,
+          -2.220446049250313e-15,
+          -64.99999999999999
+        ],
+        "Balance_arc": [
+          0.0,
+          -1.7763568394002505e-15,
+          -65.0
+        ],
+        "Balance_plug": [
+          0.0,
+          0.0,
+          -65.0
+        ],
+        "Balance_sleeve": [
+          0.0,
+          0.0,
+          -65.0
+        ],
+        "Balance_straight": [
+          0.0,
+          0.0,
+          -65.0
+        ],
+        "FemaleEastJaw": [
+          0.0,
+          0.0,
+          -65.0
+        ],
+        "FemaleGuideBearing": [
+          0.0,
+          -1.7763568394002505e-15,
+          -65.0
+        ],
+        "FemaleOpposedThreadSpindle": [
+          0.0,
+          1.7763568394002505e-15,
+          -65.00000000000001
+        ],
+        "FemaleWestJaw": [
+          0.0,
+          -5.329070518200751e-15,
+          -65.00000000000001
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "PackEscort": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "PackScrewParkX": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "PackScrewWithdraw": "25 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "PackScrewWithdraw": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Shield1Withdraw": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Shield1ScrewDrop": "0"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

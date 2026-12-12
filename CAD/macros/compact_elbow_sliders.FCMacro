@@ -1,0 +1,428 @@
+# -*- coding: utf-8 -*-
+"""Two live sliders for the compact elbow's new joints (both sides together).
+
+Run from FreeCAD's Macro menu. The shoulder/arm-gear angle is never changed.
+Dragging changes placements only: no recompute, geometry work or collision tests.
+"""
+from pathlib import Path
+import math
+import time
+import weakref
+
+import FreeCAD as App
+import FreeCADGui as Gui
+
+try:
+    from PySide6 import QtCore, QtWidgets
+except ImportError:
+    from PySide2 import QtCore, QtWidgets
+
+
+CONTROLS = (
+    ("elbow", "Elbow", "elbow_pitch", 0, 40),
+    ("forearm", "Forearm", "elbow_fold", -35, 35),
+)
+MOVING = (
+    "GArmLink", "Compact_fore_", "Compact_idler_", "Compact_outgoing_",
+    "Compact_pin2_", "Compact_clip2_",
+)
+H1 = App.Vector(0, 24, -42)
+H2 = H1 + App.Vector(0, 24, -42) * (32 / math.hypot(24, 42))
+
+
+def about(pivot, angle, axis=None):
+    return (App.Placement(pivot, App.Rotation(axis or App.Vector(1, 0, 0), angle))
+            * App.Placement(-pivot, App.Rotation()))
+
+
+def degrees(value):
+    return float(value.Value if hasattr(value, "Value") else value)
+
+
+def compatible(doc):
+    try:
+        motion = doc.getObject("Motion") if doc else None
+        return motion is not None and all(
+            hasattr(motion, stem + "_" + side)
+            for _, _, stem, _, _ in CONTROLS for side in ("r", "l")
+        )
+    except (RuntimeError, ReferenceError):
+        return False
+
+
+def spatial(doc):
+    return compatible(doc) and getattr(doc.getObject("Motion"), "ElbowKinematics", "") == "spatial-v1"
+
+
+def control_rows(doc):
+    motion = doc.getObject("Motion")
+    for key, title, stem, lo, hi in CONTROLS:
+        if spatial(doc):
+            prefix = "Elbow" if key == "elbow" else "Forearm"
+            lo = degrees(getattr(motion, prefix + "Min"))
+            hi = degrees(getattr(motion, prefix + "Max"))
+        yield key, title, stem, lo, hi
+
+
+def component_groups(doc, side):
+    if spatial(doc):
+        motion = doc.getObject("Motion")
+        root = list(getattr(motion, "ElbowParts" + side))
+        fore = list(getattr(motion, "ForearmParts" + side))
+        if set(root) & set(fore):
+            raise RuntimeError("A joint component is assigned to both axes.")
+        return root, fore
+    return ([stem + side for stem in MOVING if stem != "Compact_fore_"],
+            ["Compact_fore_" + side])
+
+
+def driven_names(doc):
+    motion = doc.getObject("Motion")
+    return [name for side in ("R", "L")
+            for name in getattr(motion, "DriveParts" + side, ())] if spatial(doc) else []
+
+
+def moving_names(doc):
+    return ([name for side in ("R", "L") for group in component_groups(doc, side) for name in group]
+            + driven_names(doc))
+
+
+def choose_document():
+    connected = Path(__file__).resolve().parents[2] / "Ball_v8_spatial_elbows_connected.FCStd"
+    if connected.is_file():
+        for doc in App.listDocuments().values():
+            if doc.FileName == str(connected) and spatial(doc):
+                App.setActiveDocument(doc.Name)
+                return doc
+        doc = App.openDocument(str(connected))
+        if spatial(doc):
+            return doc
+    if spatial(App.ActiveDocument):
+        return App.ActiveDocument
+    for doc in App.listDocuments().values():
+        if spatial(doc):
+            App.setActiveDocument(doc.Name)
+            return doc
+    preferred = Path(__file__).resolve().parents[2] / "Ball_v8_spatial_elbows.FCStd"
+    if preferred.is_file():
+        doc = App.openDocument(str(preferred))
+        if spatial(doc):
+            return doc
+    if compatible(App.ActiveDocument):
+        return App.ActiveDocument
+    for doc in App.listDocuments().values():
+        if compatible(doc):
+            App.setActiveDocument(doc.Name)
+            return doc
+    model = Path(__file__).resolve().parents[2] / "Ball_v8_compact_elbows.FCStd"
+    if model.is_file():
+        doc = App.openDocument(str(model))
+        if compatible(doc):
+            return doc
+    raise RuntimeError("Open Ball_v8_compact_elbows.FCStd, then run this macro.")
+
+
+def show_model_view(doc):
+    """Select the model's internal 3D tab, including on a fresh FreeCAD start."""
+    if any(other.Name != doc.Name and other.Label == doc.Label
+           for other in App.listDocuments().values()):
+        # SaveAs can retain the old label. Distinguish the new view from an
+        # already-open previous revision without closing unsaved user work.
+        doc.Label = f"{doc.Label} ({doc.Name})"
+    App.setActiveDocument(doc.Name)
+    Gui.updateGui()
+    for mdi in Gui.getMainWindow().findChildren(QtWidgets.QMdiArea):
+        for window in mdi.subWindowList():
+            widget = window.widget()
+            if (widget is not None
+                    and widget.metaObject().className() == "Gui::View3DInventor"
+                    and window.windowTitle().startswith(doc.Label + " : ")):
+                mdi.setActiveSubWindow(window)
+                return
+    raise RuntimeError("Could not find the compact model's 3D view.")
+
+
+class ModelObserver:
+    def __init__(self, panel):
+        self.panel = weakref.ref(panel)
+
+    def refresh(self, *unused):
+        panel = self.panel()
+        if panel is not None and not panel._closed:
+            panel.schedule_binding_refresh()
+
+    def slotDeletedDocument(self, *unused):
+        # Never inspect the deleted C++ document or object passed by FreeCAD.
+        panel = self.panel()
+        if panel is not None and not panel._closed:
+            panel.pause("Model closed. Reopen it to use the sliders.")
+            panel.schedule_binding_refresh()
+
+    slotCreatedDocument = refresh
+    slotFinishRestoreDocument = refresh
+    slotActivateDocument = refresh
+
+    def slotDeletedObject(self, *unused):
+        self.refresh()
+
+    def slotCreatedObject(self, *unused):
+        self.refresh()
+
+
+class ElbowSliders(QtWidgets.QDockWidget):
+    def __init__(self, doc, parent):
+        super().__init__("Elbow & forearm", parent)
+        if not compatible(doc):
+            raise RuntimeError("This document has no compact elbow motion controls.")
+        self.setObjectName("BallCompactElbowSliders")
+        self.setMinimumWidth(265)
+        self.doc_name = str(doc.Name)
+        self.doc_file = str(doc.FileName)
+        self._closed = False
+        self._refresh_scheduled = False
+        self.sliders = {}
+        self.values = {}
+        self.limit_labels = {}
+        self.pending = {}
+        self.last_error = None
+        self.error_count = 0
+        self.update_count = 0
+        self.update_durations_ms = []
+        self.timer = QtCore.QTimer(self)
+        self.timer.setSingleShot(True)
+        self.timer.setInterval(33)
+        self.timer.timeout.connect(self.apply_pending)
+
+        content = QtWidgets.QWidget(self)
+        layout = QtWidgets.QVBoxLayout(content)
+        layout.setContentsMargins(16, 16, 16, 16)
+        layout.setSpacing(10)
+        self.hint = QtWidgets.QLabel("Drag to close both arms inward." if spatial(doc)
+                                    else "Drag to move both sides together.")
+        self.hint.setWordWrap(True)
+        layout.addWidget(self.hint)
+        for key, title, stem, lo, hi in control_rows(doc):
+            row = QtWidgets.QHBoxLayout()
+            row.addWidget(QtWidgets.QLabel(title))
+            value = QtWidgets.QLabel()
+            row.addStretch()
+            row.addWidget(value)
+            layout.addLayout(row)
+            slider = QtWidgets.QSlider(QtCore.Qt.Horizontal, content)
+            slider.setObjectName("compact_" + key + "_slider")
+            slider.setAccessibleName(title)
+            slider.setRange(round(lo * 10), round(hi * 10))
+            slider.setSingleStep(1)
+            slider.setPageStep(50)
+            slider.setValue(round(degrees(getattr(self.motion, stem + "_r")) * 10))
+            value.setText(f"{slider.value() / 10:.1f}°")
+            slider.valueChanged.connect(
+                lambda raw, k=key, prop=stem: self.queue_change(k, prop, raw)
+            )
+            slider.sliderReleased.connect(self.apply_pending)
+            self.sliders[key] = slider
+            self.values[key] = value
+            layout.addWidget(slider)
+            limits = QtWidgets.QHBoxLayout()
+            low_label = QtWidgets.QLabel(f"{lo:g}°")
+            limits.addWidget(low_label)
+            limits.addStretch()
+            high_label = QtWidgets.QLabel(f"{hi:g}°")
+            limits.addWidget(high_label)
+            self.limit_labels[key] = (low_label, high_label)
+            layout.addLayout(limits)
+        self.status = QtWidgets.QLabel("")
+        self.status.setWordWrap(True)
+        layout.addWidget(self.status)
+        layout.addStretch()
+        self.setWidget(content)
+        self.observer = ModelObserver(self)
+        App.addDocumentObserver(self.observer)
+
+    @property
+    def doc(self):
+        # Store names, never a long-lived FreeCAD document/feature wrapper.
+        documents = App.listDocuments()
+        current = documents.get(self.doc_name)
+        if current is not None:
+            return current if compatible(current) else None
+        candidates = [d for d in documents.values() if compatible(d)]
+        doc = next((d for d in candidates if d.FileName == self.doc_file), None)
+        if doc is None and not self.doc_file and compatible(App.ActiveDocument):
+            doc = App.ActiveDocument
+        if doc is not None:
+            self.doc_name = str(doc.Name)
+            self.doc_file = str(doc.FileName)
+        return doc
+
+    @property
+    def motion(self):
+        doc = self.doc
+        return doc.getObject("Motion") if doc is not None else None
+
+    def pause(self, message):
+        self.timer.stop()
+        self.pending.clear()
+        for slider in self.sliders.values():
+            slider.setEnabled(False)
+        self.status.setText(message)
+
+    def schedule_binding_refresh(self):
+        if self._closed or self._refresh_scheduled:
+            return
+        self._refresh_scheduled = True
+        QtCore.QTimer.singleShot(0, self.refresh_binding)
+
+    def refresh_binding(self):
+        if self._closed:
+            return
+        self._refresh_scheduled = False
+        motion = self.motion
+        if motion is None:
+            self.pause("Open the compact model to use the sliders.")
+            return
+        doc = self.doc
+        self.hint.setText("Drag to close both arms inward." if spatial(doc)
+                          else "Drag to move both sides together.")
+        for key, _, stem, lo, hi in control_rows(doc):
+            slider = self.sliders[key]
+            slider.blockSignals(True)
+            slider.setRange(round(lo * 10), round(hi * 10))
+            slider.setValue(round(degrees(getattr(motion, stem + "_r")) * 10))
+            slider.blockSignals(False)
+            self.limit_labels[key][0].setText(f"{lo:g}°")
+            self.limit_labels[key][1].setText(f"{hi:g}°")
+            slider.setEnabled(True)
+            self.values[key].setText(f"{slider.value() / 10:.1f}°")
+        self.last_error = None
+        self.status.setText("")
+
+    def queue_change(self, key, stem, raw):
+        if self._closed:
+            return
+        self.values[key].setText(f"{raw / 10:.1f}°")
+        self.pending[stem] = raw / 10
+        if not self.timer.isActive():
+            self.timer.start()
+
+    def apply_pending(self):
+        if self._closed:
+            return
+        self.timer.stop()
+        if not self.pending:
+            return
+        changes, self.pending = self.pending, {}
+        started = time.perf_counter()
+        try:
+            doc = self.doc
+            if doc is None:
+                self.pause("Open the compact model to use the sliders.")
+                return
+            motion = doc.getObject("Motion")
+            is_spatial = spatial(doc)
+            if is_spatial:
+                affected = [name for side in ("R", "L")
+                            for group in (component_groups(doc, side) if "elbow_pitch" in changes
+                                          else (component_groups(doc, side)[1],)) for name in group]
+                affected += driven_names(doc)
+            else:
+                affected = [stem + side for side in ("R", "L") for stem in
+                            (MOVING if "elbow_pitch" in changes else ("Compact_fore_", "Compact_idler_"))]
+            # Resolve every component before changing any part of the pose.
+            objects = {name: doc.getObject(name) for name in affected}
+            missing = [name for name, obj in objects.items() if obj is None]
+            if missing:
+                raise RuntimeError("Missing joint component: " + ", ".join(missing))
+            for stem, angle in changes.items():
+                for side in ("r", "l"):
+                    if degrees(getattr(motion, stem + "_" + side)) != angle:
+                        setattr(motion, stem + "_" + side, angle)
+            for side in ("R", "L"):
+                suffix = side.lower()
+                shoulder = degrees(getattr(motion, "arm_angle_" + suffix))
+                elbow = degrees(getattr(motion, "elbow_pitch_" + suffix))
+                forearm = degrees(getattr(motion, "elbow_fold_" + suffix))
+                base = about(App.Vector(), shoulder)
+                if is_spatial:
+                    link = base * about(getattr(motion, "Joint1Pivot" + side), elbow,
+                                        getattr(motion, "Joint1Axis" + side))
+                    fore = link * about(getattr(motion, "Joint2Pivot" + side), forearm,
+                                        getattr(motion, "Joint2Axis" + side))
+                    root_parts, fore_parts = component_groups(doc, side)
+                    for name in root_parts:
+                        if name in objects:
+                            objects[name].Placement = link
+                    for name in fore_parts:
+                        objects[name].Placement = fore
+                else:
+                    link = base * about(H1, elbow)
+                    frames = {"Compact_fore_": link * about(H2, forearm),
+                              "Compact_idler_": base * about(H1, elbow + forearm)}
+                    for stem in MOVING:
+                        name = stem + side
+                        if name in objects:
+                            objects[name].Placement = frames.get(stem, link)
+            # Evaluate only scalar command expressions, never the document's
+            # feature graph. This also supports a changed right-angle drive.
+            commands = {"root_drive_" + s for s in ("r", "l")} | {"fold_drive_" + s for s in ("r", "l")}
+            for _ in range(2):
+                for prop, expression in motion.ExpressionEngine:
+                    name = prop.lstrip(".")
+                    if name in commands:
+                        value = motion.evalExpression(expression)
+                        if degrees(getattr(motion, name)) != degrees(value):
+                            setattr(motion, name, value)
+            for name in driven_names(doc):
+                obj = objects[name]
+                expression = next((expression for prop, expression in obj.ExpressionEngine
+                                   if prop.lstrip(".") == "Placement"), None)
+                if expression is None:
+                    raise RuntimeError("Missing drive placement expression: " + name)
+                obj.Placement = obj.evalExpression(expression)
+            self.last_error = None
+            self.status.setText("")
+            Gui.getDocument(self.doc_name).activeView().redraw()
+            self.update_count += 1
+            self.update_durations_ms.append((time.perf_counter() - started) * 1000)
+            del self.update_durations_ms[:-240]
+        except Exception as error:
+            message = str(error)
+            self.pause(message)
+            if message != self.last_error:
+                self.last_error = message
+                self.error_count += 1
+                App.Console.PrintError(message + "\n")
+
+    def closeEvent(self, event):
+        self.apply_pending()
+        self._closed = True
+        self.timer.stop()
+        self.pending.clear()
+        App.removeDocumentObserver(self.observer)
+        super().closeEvent(event)
+
+
+def show_panel(doc=None):
+    doc = doc or choose_document()
+    window = Gui.getMainWindow()
+    previous = getattr(Gui, "_ball_compact_elbow_sliders", None)
+    if previous is not None:
+        try:
+            previous.timer.stop()
+            previous.pending.clear()
+            previous.close()
+            window.removeDockWidget(previous)
+            previous.deleteLater()
+        except (RuntimeError, ReferenceError):
+            pass  # A previously closed dock may already have lost its Qt wrapper.
+    panel = ElbowSliders(doc, window)
+    window.addDockWidget(QtCore.Qt.RightDockWidgetArea, panel)
+    Gui._ball_compact_elbow_sliders = panel
+    panel.show()
+    panel.raise_()
+    show_model_view(doc)
+    return panel
+
+
+if globals().get("__name__", "__main__") == "__main__":
+    show_panel()

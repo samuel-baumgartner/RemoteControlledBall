@@ -1,0 +1,197 @@
+{
+  "version": 7,
+  "revision": "integral",
+  "model_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+  "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075",
+  "units": "mm",
+  "printed_stl_count": 26,
+  "reused_existing": [
+    "ShellRightJ",
+    "ShellLeftJ"
+  ],
+  "parts": [
+    {
+      "part": "PendulumFrame",
+      "file": "PendulumFrame.stl",
+      "sha256": "bf4f7c109c8110f6a0b89e6802d5f22ed6b7a8b93ca887db8984fc51f60dfe59",
+      "orientation": "X-up",
+      "support_notes": "X-up. Inherited frame support routes remain open; integral XT side leaves have exposed exterior supports removed before connector installation. No separate lower gate."
+    },
+    {
+      "part": "BatteryCase",
+      "file": "BatteryCase.stl",
+      "sha256": "72ec5c7fbe91b0a2d3bbec21db1afd9c502ba610c67d13f1dd16311c537d370e",
+      "orientation": "+Y-up",
+      "support_notes": "Remove coin-floor supports rearward through two measured 19 mm clear corridors in 19.75 mm mouths before coins/covers. Remove front fork supports through the 10.4 mm lower U mouth: actual 9 mm gauge and 1.3 mm roof pick clear the saved case. The 3 mm\u00b3 change only widens four slit ends; active tongues, hooks, coin banks and supports stay unchanged."
+    },
+    {
+      "part": "GArmPlateR",
+      "file": "GArmPlateR.stl",
+      "sha256": "80eea73bef88dc48c5b49e0d52e06457ad061ad8400bb1606c2f83afd6e02301",
+      "orientation": "+Y-up",
+      "support_notes": "Straight through D bore replaces the inherited short split ridge. Any support withdraws axially through the full rear D opening; added front boss grows from existing gear face. Separate exposed key provides retention."
+    },
+    {
+      "part": "WSGearPrint",
+      "file": "WSGearPrint.stl",
+      "sha256": "9207554dd2c42ef817fe308412acd43ee9167235f17b6f5fff8c457ed36218eb",
+      "orientation": "+Y-up",
+      "support_notes": "Short bridge at the5.2mm open shaft bore. Any generated support withdraws through the inboard round mouth before placing on the motor; D bore continues through whole hub. The external waist return ramp grows45degrees from existing core."
+    },
+    {
+      "part": "MainGear",
+      "file": "MainGear.stl",
+      "sha256": "2bfe5edb8350f916c20b629caf2690a5f7ed599fcc5f7a1a779e6514851c5657",
+      "orientation": "outer gear face down",
+      "support_notes": "No islands or >45\u00b0 growth in the exact outer-gear-face-down mesh. Stock shaft D socket is through-open; a 1.3 mm axial pick clears it."
+    },
+    {
+      "part": "GSideExtR",
+      "file": "GSideExtR.stl",
+      "sha256": "15c7dae5e8ab60289b0c4bfa70bc592d3f075c84ecdf2fb407206d6bc711523a",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Tip-down; both integral head tips start on the bed, join at their common root, and the1.6mm split stays open from the exposed tip. A1.3mm axial pick traverses that split. Exterior bearing/key shoulders remain openly supported; the blind D socket opens upward with no support roof."
+    },
+    {
+      "part": "GSideExtL",
+      "file": "GSideExtL.stl",
+      "sha256": "eb2ec92351ef0a01fbe97cfa742f5efc49ac4433d47bf193e148fab3e62b1c65",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Tip-down; both integral head tips start on the bed, join at their common root, and the1.6mm split stays open from the exposed tip. A1.3mm axial pick traverses that split. Exterior bearing/key shoulders remain openly supported; the blind D socket opens upward with no support roof."
+    },
+    {
+      "part": "GArmR",
+      "file": "GArmR.stl",
+      "sha256": "f2a11ad898792564cae06cfa4e7dd80031ccc10b4016e3ab911ab1be8305ff5f",
+      "orientation": "broad outer arm face down, keyed socket opens upward",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmL",
+      "file": "GArmL.stl",
+      "sha256": "da356eaf32c5f1d4ecec7dce6f1fa0a5a7e304e2ab034b1b19695633696d5758",
+      "orientation": "broad outer arm face down, keyed socket opens upward",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "CapR",
+      "file": "CapR.stl",
+      "sha256": "e4eab2fea7f3e2d9793a0dacde25baa991260d40b5f6dedaf697c09bd596f7fe",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Supports are beneath exposed broad cap face and external catch roots. Notches open radially10mm wide and2.3mm axially; no closed screw holes or captive ring. Remove supports while cap is loose."
+    },
+    {
+      "part": "CapL",
+      "file": "CapL.stl",
+      "sha256": "21806615360c97e981fe9d47f51e21ef1263461bc086fd7c06cb986474020496",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "Supports are beneath exposed broad cap face and external catch roots. Notches open radially10mm wide and2.3mm axially; no closed screw holes or captive ring. Remove supports while cap is loose."
+    },
+    {
+      "part": "GArmGearR",
+      "file": "GArmGearR.stl",
+      "sha256": "14791a1734c3f0408035de8255f52a3619da1812fade362399378c1f3aa6b09f",
+      "orientation": "+X-up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmGearL",
+      "file": "GArmGearL.stl",
+      "sha256": "81f54e84f6cc0172c05a43fe51b09a6ce39da2e85f4b6e98d44a53f9b8b7cde3",
+      "orientation": "+X-up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmPinionR",
+      "file": "GArmPinionR.stl",
+      "sha256": "93ccdb117d0e855bc582c258dd772006c2460b0863194cb7fab54ebaf1a796da",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmPinionL",
+      "file": "GArmPinionL.stl",
+      "sha256": "490807128be8712119a08ae19863c759c3e5fa1a126f413603bf2614d8ef1b2c",
+      "orientation": "outer face/tip down,-X up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmLidR",
+      "file": "GArmLidR.stl",
+      "sha256": "d178353b70288dce2f76892e513229f36a96268916186fe4df15a2ced5f3327f",
+      "orientation": "-Z-up",
+      "support_notes": "Supports under the open retaining fork withdraw through its 9.6 mm mouth. The 12 mm leaf undersides have an exposed outer edge (right \u2212Y, left +Y) and both X ends. Use a thin 0.5 mm flat pick through the shallow 0.8 mm flange gap with the lid loose. Main-drive clearance removes material and creates no sealed support chamber."
+    },
+    {
+      "part": "GArmLidL",
+      "file": "GArmLidL.stl",
+      "sha256": "e8489b21527fa66e216311f82a0aad5ed066ff7f070217ba8ed576ed5fb0a902",
+      "orientation": "-Z-up",
+      "support_notes": "Supports under the open retaining fork withdraw through its 9.6 mm mouth. The 12 mm leaf undersides have an exposed outer edge (right \u2212Y, left +Y) and both X ends. Use a thin 0.5 mm flat pick through the shallow 0.8 mm flange gap with the lid loose. Main-drive clearance removes material and creates no sealed support chamber."
+    },
+    {
+      "part": "GPoleAdapterR",
+      "file": "GPoleAdapterR.stl",
+      "sha256": "5fb340ff7eb431b783c9ce9ba81dd0a14024b6631188bb6be61cf2cf55ebd3c0",
+      "orientation": "+X-up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GPoleAdapterL",
+      "file": "GPoleAdapterL.stl",
+      "sha256": "a033c18e1c0b4f8cdd90ad57401c2ebc32d939df20f18aa81164fcc1e56a7749",
+      "orientation": "+X-up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmSpacerR",
+      "file": "GArmSpacerR.stl",
+      "sha256": "e2d800806907724ea80a39e299690da9daa8cd1a1a3b0ea24e23654f42bb706c",
+      "orientation": "+X-up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GArmSpacerL",
+      "file": "GArmSpacerL.stl",
+      "sha256": "3629bed97397f55e7ecd16fc4fcf3a0e7cf4b195b654221e0cf0b03eaf1017b4",
+      "orientation": "+X-up",
+      "support_notes": "No floating island or >45\u00b0 growth at 0.2 mm sampling in this exact bed-oriented mesh; inspect the slicer preview and keep functional bores clear."
+    },
+    {
+      "part": "GCoinRetainer0",
+      "file": "GCoinRetainer0.stl",
+      "sha256": "8df55bb678c272a91c24cd73e4acb648f68f27eb802670897ca1868f41f3b378",
+      "orientation": "+Y-up",
+      "support_notes": "Use a calibrated short bridge or tiny removable support under each exposed finger hook. Fingers are8.2mm long with an open cup-size center; no buried roof. Remove all support before snapping over cup."
+    },
+    {
+      "part": "GCoinRetainer1",
+      "file": "GCoinRetainer1.stl",
+      "sha256": "3fcc1a977970dc517dc6d2ec3fcc73acb7582241195948343ef50f0c26c29264",
+      "orientation": "+Y-up",
+      "support_notes": "Use a calibrated short bridge or tiny removable support under each exposed finger hook. Fingers are8.2mm long with an open cup-size center; no buried roof. Remove all support before snapping over cup."
+    },
+    {
+      "part": "GSwitchKeeperA",
+      "file": "GSwitchKeeperA.stl",
+      "sha256": "8278d8de9354ca2567c11f47bc86d433920a77aed5edc89b11a8cf6e439c6449",
+      "orientation": "-Y-up",
+      "support_notes": "Use a calibrated shortbridge or tiny external support under the barb. Keeper is loose during cleanup; both long leaf faces and ridge are open. Side toes and fingers grow from the flat plate. No hidden support pocket."
+    },
+    {
+      "part": "GSwitchKeeperB",
+      "file": "GSwitchKeeperB.stl",
+      "sha256": "71d5e3e8054924a3afc2270bafa59959e00bda92ee093820fba047773c54be97",
+      "orientation": "-Y-up",
+      "support_notes": "Use a calibrated shortbridge or tiny external support under the barb. Keeper is loose during cleanup; both long leaf faces and ridge are open. Side toes and fingers grow from the flat plate. No hidden support pocket."
+    },
+    {
+      "part": "GWSRetainerClip",
+      "file": "GWSRetainerClip.stl",
+      "sha256": "84d2f7cea7ff44adf714f3b4a5ae10ab939bba3ba49b3c002c412b9fe499e524",
+      "orientation": "+Y-up",
+      "support_notes": "Flat broad-face print, open profile. Two long arms and the broad finger loop are exposed; no blind bore or captive support. Actual root-fixed arm shear preserves material through 0.3 mm tip spread."
+    }
+  ],
+  "builder_sha256": "b92b10c1a5e251af15723f0cf4ced47f9402b7cc6cd02cbe2b639ba8b9e88db0"
+}

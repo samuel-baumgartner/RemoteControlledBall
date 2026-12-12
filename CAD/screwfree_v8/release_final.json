@@ -1,0 +1,42 @@
+{
+  "ready": true,
+  "status": "validated_ready_for_parent_promotion",
+  "candidate": "stepdown_revised_candidate/Ball_v8.FCStd",
+  "candidate_sha256": "b3f0fba3e83726d51b83086822b3744c9eb7bf320f942fff9606d1c9b60939c7",
+  "generator": "../generator/ballgen8_screwfree.py",
+  "generator_sha256": "b9ae1599ee096a8d11cabf921bbdf21ebb5de74d182483f538ed388782e5a453",
+  "builder_sha256": "507b085d22e67ccfb1b04a9f15e32fb00d4e34f73e41d532566d894ea5c538c3",
+  "checker_sha256": "d6f6ffb539641bc32e28957cdc54276501c0498e729918cb5d6dc352cd706b15",
+  "printed_parts": 43,
+  "printed_stl_count": 41,
+  "restored_python_proxies": 100,
+  "mechanical_delta": "stepdown_delta_110241/delta_completion.json",
+  "mechanical_delta_sha256": "646a0e55d3e633ef0c8ff2b6ce44e014ba8f3ad888fcdc4c92d4838856364c75",
+  "new_delta_pair_count": 974,
+  "cnc_service_bounded": "cnc_bounded_release_final/cnc_bounded_release.json",
+  "cnc_service_pair_count": 648,
+  "cnc_service_sha256": "385f33b45c4b0b8b500c38e53088d6dffd2df97a6443fbb1621ad11f1a1479f8",
+  "cnc_release_travel_mm": 1.05,
+  "prior_operating_and_ordered_service": {
+    "path": "screwfree_v8/audit_completed_095939/v8_finished_exact_audit.json",
+    "sha256": "c9934bc205b9c8e2df7a015ef6ad5ced900c301be2599a646e58354ad0d9a01a",
+    "old_measurements_not_repeated": true,
+    "old_active_batches": 376,
+    "old_active_raw_pairs": 36234,
+    "source_prefix_equal": true,
+    "conditions": "All56nonFrame geometry and all placements/groups/expressions/Params/Motion invariant; dynamic source prefix unchanged. NewFrame is material subset of old. Therefore intersections of any unchanged transformed body with newFrame cannot increase. Positive captures remeasured separately; old raw numbers remain old observations."
+  },
+  "prior_ESP_Battery_paths": {
+    "sha256": "461725e0ddef957281ce7de8369831579038c101d3c9d30c6542c440398a7ca0",
+    "path": "screwfree_v8/stock_paths_readonly_102131/v8_existing_mounts_readonly.json",
+    "old_measurements_not_repeated": true,
+    "proof": "ESP uses undeformed Frame: subset certificate preserves its old clear path. Battery release ROI is disjoint from new removal cutter, so identical leaf deformation with material-removal-only stationary frame preserves old stock/tool clearances."
+  },
+  "proof_method": "All56nonFramegeometry and allmotionmetadata invariant; newFrame equals oldFrame.cut(declaredtool) by zero two-way direct symmetric difference. Earlier clearances are preserved by material removal, explicitly retained as earlier measurements. Positive captures/roots/torque/WSorbit/Stepdown entry and needed CNC service separately checked on actual final file.",
+  "print_evidence": "parent_print_revised_final.json",
+  "print_evidence_sha256": "4411b12a1cc8cbd9caa281e437818cd19d524495241959bce0c33ad87ef0212e",
+  "support_review": "support_review_revised.json",
+  "shared_gui_evidence": "../validation_common/final_integrated_ui_20261101T110246",
+  "assembly_guide": "../V8_SCREWFREE_ASSEMBLY.txt",
+  "physical_validation": "CAD geometry, assembly and manufacturing access checked; physical fit, flexibility, fatigue and powered operation untested."
+}

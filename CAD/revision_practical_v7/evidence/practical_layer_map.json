@@ -1,0 +1,673 @@
+{
+  "ready": true,
+  "complete": true,
+  "candidate_sha256": "6999c2fff0d57b6960aa6b5270bd5ec0f757b3b04989dd7804d6e70be1cccbdc",
+  "rows": [
+    {
+      "part": "PendulumFrame",
+      "index": 0,
+      "layer": 2,
+      "z_mm": 0.5000000000000001,
+      "area_mm2": 21.0,
+      "bounds_xy_mm": [
+        -44.75,
+        12.75,
+        -43.25,
+        26.75
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -74.09999999874846,
+        -73.89999999874847,
+        12.74999,
+        26.75001,
+        43.24999000000001,
+        44.75001000000002
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GCableRibs",
+          "volume_mm3": 2.1000170256373276
+        },
+        {
+          "feature": "CompleteSideCoilL",
+          "volume_mm3": 2.1000170256373276
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 1,
+      "layer": 37,
+      "z_mm": 7.500000000000001,
+      "area_mm2": 211.3068336062413,
+      "bounds_xy_mm": [
+        -6.0,
+        -48.50584411621094,
+        45.310018676848465,
+        -33.85584259033203
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -67.09999999874849,
+        -66.89999999874848,
+        -48.50585411621094,
+        -33.85583259033203,
+        -45.310028676848454,
+        6.000010000000015
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GArmSaddle",
+          "volume_mm3": 150.33850268213934
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 2,
+      "layer": 157,
+      "z_mm": 31.500000000000007,
+      "area_mm2": 15.0,
+      "bounds_xy_mm": [
+        -59.0,
+        -54.0,
+        -57.5,
+        -44.0
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -43.09999999874846,
+        -42.899999998748456,
+        -54.00001,
+        -43.99999,
+        57.499990000000004,
+        59.00001000000001
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GArmDriveCut",
+          "volume_mm3": 1.6367780602312316
+        },
+        {
+          "feature": "CompleteMainCoil",
+          "volume_mm3": 1.500013018318323
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 3,
+      "layer": 187,
+      "z_mm": 37.50000000000001,
+      "area_mm2": 20.0,
+      "bounds_xy_mm": [
+        -43.5,
+        -54.0,
+        -41.5,
+        -44.0
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -37.099999998748466,
+        -36.89999999874846,
+        -54.00001,
+        -43.99999,
+        41.499990000000004,
+        43.50001000000001
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GArmDriveCut",
+          "volume_mm3": 2.18236347250281
+        },
+        {
+          "feature": "CompleteMainCoil",
+          "volume_mm3": 2.0000040251141282
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 4,
+      "layer": 187,
+      "z_mm": 37.50000000000001,
+      "area_mm2": 413.48576341332216,
+      "bounds_xy_mm": [
+        -67.88735961914062,
+        24.146676600273736,
+        -26.018898366260924,
+        56.639251708984375
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -37.099999998748466,
+        -36.899999998748456,
+        24.146666600273736,
+        56.63926170898438,
+        26.01888836626093,
+        67.88736961914064
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GSledChannel",
+          "volume_mm3": 99.27478679963846
+        },
+        {
+          "feature": "GElectronicsTrays",
+          "volume_mm3": 133.4400371762878
+        },
+        {
+          "feature": "GExtPocketL",
+          "volume_mm3": 99.27478679963228
+        },
+        {
+          "feature": "GPCBBridges",
+          "volume_mm3": 0.4096000331502003
+        },
+        {
+          "feature": "GSmallMountCutters",
+          "volume_mm3": 4.568806154410139
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 5,
+      "layer": 188,
+      "z_mm": 37.70000000000001,
+      "area_mm2": 3.120002441406541,
+      "bounds_xy_mm": [
+        -46.29999923706055,
+        21.600000381469727,
+        -45.099998474121094,
+        24.200000762939453
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -36.89999999874846,
+        -36.69999999874846,
+        21.599990381469727,
+        24.200010762939453,
+        45.0999884741211,
+        46.30000923706056
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GElectronicsTrays",
+          "volume_mm3": 0.3120078480878613
+        },
+        {
+          "feature": "GSmallMountCutters",
+          "volume_mm3": 0.052005210938536536
+        },
+        {
+          "feature": "GCNCEntryLeaf",
+          "volume_mm3": 0.6240000024315863
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 6,
+      "layer": 199,
+      "z_mm": 39.900000000000006,
+      "area_mm2": 21.34000365566806,
+      "bounds_xy_mm": [
+        -73.60981750488281,
+        29.13279914855957,
+        -66.4680404663086,
+        36.27457809448242
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -34.69999999874846,
+        -34.49999999874846,
+        29.13278914855957,
+        36.274588094482425,
+        66.4680304663086,
+        73.60982750488283
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GElectronicsTrays",
+          "volume_mm3": 3.36300440553804
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 7,
+      "layer": 240,
+      "z_mm": 48.10000000000001,
+      "area_mm2": 3.240002975464449,
+      "bounds_xy_mm": [
+        -37.25,
+        -52.79999923706055,
+        -34.54999923706055,
+        -51.599998474121094
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -26.499999998748464,
+        -26.29999999874846,
+        -52.80000923706055,
+        -51.59998847412109,
+        34.54998923706055,
+        37.25001000000001
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GElectronicsTrays",
+          "volume_mm3": 0.6480062260021312
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 8,
+      "layer": 240,
+      "z_mm": 48.10000000000001,
+      "area_mm2": 4.200002670288086,
+      "bounds_xy_mm": [
+        16.450000762939453,
+        -52.79999923706055,
+        19.950000762939453,
+        -51.599998474121094
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -26.499999998748475,
+        -26.299999998748472,
+        -52.80000923706055,
+        -51.59998847412109,
+        -19.950010762939446,
+        -16.449990762939446
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GElectronicsTrays",
+          "volume_mm3": 0.8400080707434796
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 9,
+      "layer": 252,
+      "z_mm": 50.500000000000014,
+      "area_mm2": 1.439998016358004,
+      "bounds_xy_mm": [
+        -39.04999923706055,
+        -54.5,
+        -38.25,
+        -52.70000076293945
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -24.09999999874846,
+        -23.899999998748456,
+        -54.50001,
+        -52.69999076293945,
+        38.249990000000004,
+        39.05000923706056
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GArmDriveCut",
+          "volume_mm3": 0.2880100033455044
+        },
+        {
+          "feature": "GESPEntryLeaf",
+          "volume_mm3": 0.28800000120148034
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 10,
+      "layer": 256,
+      "z_mm": 51.30000000000001,
+      "area_mm2": 66.25539171168008,
+      "bounds_xy_mm": [
+        -35.7496223449707,
+        -1.4558441638946533,
+        -19.345050811767578,
+        6.621829986572266
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -23.299999998748465,
+        -23.09999999874846,
+        -1.4558541638946534,
+        6.621839986572265,
+        19.345040811767582,
+        35.74963234497071
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "MainHolderBox",
+          "volume_mm3": 9.801290025436952
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 11,
+      "layer": 361,
+      "z_mm": 72.30000000000001,
+      "area_mm2": 1.7739944577334588,
+      "bounds_xy_mm": [
+        -0.952393161500056,
+        76.00025035310418,
+        0.9555305641671878,
+        77.0
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        -2.2999999987484614,
+        -2.0999999987484728,
+        76.00024035310418,
+        77.00001,
+        -0.9555405641671874,
+        0.9524031615000565
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GMainLatchHooks",
+          "volume_mm3": 0.3334737777984657
+        },
+        {
+          "feature": "GJointBore",
+          "volume_mm3": 0.3815008449814688
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 12,
+      "layer": 400,
+      "z_mm": 80.10000000000001,
+      "area_mm2": 11.224731017446945,
+      "bounds_xy_mm": [
+        83.94999694824219,
+        2.6500000953674316,
+        84.91764618183953,
+        14.25
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        5.500000001251517,
+        5.700000001251506,
+        2.6499900953674316,
+        14.25001,
+        -84.91765618183953,
+        -83.94998694824218
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GMainLatchHooks",
+          "volume_mm3": 2.1315774392341957
+        },
+        {
+          "feature": "GSledBlock",
+          "volume_mm3": 2.244996474165835
+        },
+        {
+          "feature": "GSledChannel",
+          "volume_mm3": 2.244996474165835
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 13,
+      "layer": 445,
+      "z_mm": 89.10000000000001,
+      "area_mm2": 7.754518444961603,
+      "bounds_xy_mm": [
+        52.70000076293945,
+        -10.350000381469727,
+        54.08473610521213,
+        -4.75
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        14.500000001251523,
+        14.700000001251512,
+        -10.350010381469726,
+        -4.74999,
+        -54.08474610521213,
+        -52.69999076293945
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "IntegralXTLeafR",
+          "volume_mm3": 1.5411841405677256
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 14,
+      "layer": 477,
+      "z_mm": 95.50000000000001,
+      "area_mm2": 124.29999542236325,
+      "bounds_xy_mm": [
+        -34.95000076293945,
+        20.0,
+        -23.950000762939453,
+        31.649999618530273
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        20.900000001251545,
+        21.100000001251537,
+        19.99999,
+        31.650009618530273,
+        23.94999076293945,
+        34.95001076293945
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GMainLatchHooks",
+          "volume_mm3": 19.222516030959824
+        },
+        {
+          "feature": "GSledChannel",
+          "volume_mm3": 4.760168814656835
+        },
+        {
+          "feature": "GExtPocketR",
+          "volume_mm3": 4.760168814656835
+        },
+        {
+          "feature": "GSmallMountCutters",
+          "volume_mm3": 0.770021160805086
+        },
+        {
+          "feature": "GSwitchKeeperA",
+          "volume_mm3": 0.4380011542236175
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 15,
+      "layer": 597,
+      "z_mm": 119.50000000000001,
+      "area_mm2": 1.5874998569488525,
+      "bounds_xy_mm": [
+        -8.199999809265137,
+        -49.70584487915039,
+        -5.0,
+        -49.20584487915039
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        44.90000000125154,
+        45.10000000125153,
+        -49.705854879150394,
+        -49.20583487915039,
+        4.999989999999991,
+        8.200009809265126
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GArmSaddle",
+          "volume_mm3": 0.32000591588178384
+        },
+        {
+          "feature": "GArmDriveCut",
+          "volume_mm3": 0.08188324804546435
+        }
+      ]
+    },
+    {
+      "part": "PendulumFrame",
+      "index": 16,
+      "layer": 642,
+      "z_mm": 128.50000000000003,
+      "area_mm2": 21.0,
+      "bounds_xy_mm": [
+        -44.75,
+        12.75,
+        -43.25,
+        26.75
+      ],
+      "source_mapping_bounds_xyz_mm": [
+        53.90000000125156,
+        54.10000000125155,
+        12.74999,
+        26.75001,
+        43.24998999999998,
+        44.75000999999999
+      ],
+      "source_mapping_layer_half_thickness_mm": 0.1,
+      "in_plane_STL_float32_roundoff_margin_mm": 1e-05,
+      "source_mapping_tolerance_basis": "Exact sampled0.2mm layer slab; compound wrappers preserve root placements and require exact Boolean overlap rather than surface-distance shortcut",
+      "contributors": [
+        {
+          "feature": "GCableRibs",
+          "volume_mm3": 2.100017025637832
+        },
+        {
+          "feature": "CompleteSideCoilR",
+          "volume_mm3": 2.100017025637832
+        }
+      ]
+    }
+  ],
+  "print_transforms": {
+    "PendulumFrame": {
+      "mesh_sha256": "0a01c6190af9bb5e6b46f2e9c68bd4a2ddef9050bb48358a71a73c3b0c191803",
+      "rotation_quaternion": [
+        0.0,
+        0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ],
+      "print_bed_shift_z_mm": 74.49999999874848,
+      "bounds_error_mm": 0.0
+    },
+    "BatteryCase": {
+      "mesh_sha256": "9484625ad2a37f19a7c4726faf872d8710ad8e3f3d2e12f22f3c84932a9ffcac",
+      "rotation_quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "print_bed_shift_z_mm": -19.49999999999998,
+      "bounds_error_mm": 0.0
+    },
+    "GArmPlateR": {
+      "mesh_sha256": "1a7f129cfb840f19601e4e22b1df1c3d1a131a3a520c30101b9fece9ef2b77c1",
+      "rotation_quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "print_bed_shift_z_mm": -64.50000000000045,
+      "bounds_error_mm": 0.0
+    },
+    "CapR": {
+      "mesh_sha256": "1a08a07c1ad57938b8befd5ab66201d625f1a1e2ee69cc4897d538801ff35737",
+      "rotation_quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "print_bed_shift_z_mm": 85.5,
+      "bounds_error_mm": 0.0
+    },
+    "CapL": {
+      "mesh_sha256": "219e236922f9df6c3e31b477a989111f27a8da9a98459ee95f0f3c40c08808d4",
+      "rotation_quaternion": [
+        0.0,
+        0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ],
+      "print_bed_shift_z_mm": 85.5,
+      "bounds_error_mm": 0.0
+    },
+    "GArmLidR": {
+      "mesh_sha256": "4d6261a434adb111a578e9b96fab1e2a9ad9817da19d4315744ee1b8d75beb73",
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "print_bed_shift_z_mm": 10.600000000000005,
+      "bounds_error_mm": 0.0
+    },
+    "GArmLidL": {
+      "mesh_sha256": "9dc06b858a9ae4a71d214edebeba870ca2693288f345a5beb3aab2b085aa53a4",
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "print_bed_shift_z_mm": 10.600000000000007,
+      "bounds_error_mm": 0.0
+    }
+  },
+  "unmapped": []
+}

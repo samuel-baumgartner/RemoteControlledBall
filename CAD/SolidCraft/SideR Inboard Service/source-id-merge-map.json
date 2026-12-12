@@ -1,0 +1,144 @@
+{
+  "world_datum": "V4 indexed world XYZ in mm",
+  "base_V4_review_sha256": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8",
+  "combined_candidate_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "target": {
+    "name": "AxialRightBayFrame",
+    "feature": 281,
+    "component": 279,
+    "parent_transport_component": 1,
+    "apply_after_keeper_relief_feature": 1677,
+    "policy": "Preserve body identity and all existing nominal native constraints."
+  },
+  "operations": [
+    {
+      "op": "union",
+      "portable_asset": "inboard-web.step",
+      "sha256": "5a9664455b0f24982be6e9bad95b0b62ddd631c817ab0309c356aed0503e9335"
+    },
+    {
+      "op": "subtract",
+      "portable_asset": "inboard-cutter.step",
+      "sha256": "7dd0f8d3e56c89bc92388d7db33939fcfda0382081b41220c824b483fcd1c29b"
+    }
+  ],
+  "right_frame_native_feature_ids": {
+    "SideRBackboneWeb": {
+      "tool_feature": 1839,
+      "tool_component": 1837,
+      "combine_feature": 1840
+    },
+    "SideRShaftRelief": {
+      "tool_feature": 1843,
+      "tool_component": 1841,
+      "combine_feature": 1844
+    }
+  },
+  "edited_service_feature_ids": [
+    1683,
+    1684
+  ],
+  "additional_service_features": [
+    1845,
+    1846,
+    1847,
+    1848
+  ],
+  "left_frame_753": {
+    "feature": 290,
+    "component": 288,
+    "rule": "Keep V4 battery-exit relief and overlay independent W/S on current valid world geometry."
+  },
+  "left_and_right_Pitch_mesh_body_ids": {
+    "PitchLPart009": {
+      "embedded_blob_sha256": "0befe22ad649b358223051cf8e9950df329ade9c74eb1a796693b0afc652862b",
+      "body_feature": 413,
+      "timeline_ids": [
+        1488,
+        1522
+      ]
+    },
+    "PitchLPart010": {
+      "embedded_blob_sha256": "431a2a8f964e71f0b1cc7516be16fa3cf5f706bb6b8db643aa3fa85330907e57",
+      "body_feature": 1314,
+      "timeline_ids": [
+        1490,
+        1522
+      ]
+    },
+    "PitchLPart011": {
+      "embedded_blob_sha256": "970b2e1a09e0276f7547ca5048f7519bb219fcdd63577a67226c45fae306789b",
+      "body_feature": 1317,
+      "timeline_ids": [
+        1490,
+        1522
+      ]
+    },
+    "PitchLPart012": {
+      "embedded_blob_sha256": "4fe133bc57de5be693ee560e8e634c09b1efe80236ad969a71eb1626f7f1ce0b",
+      "body_feature": 1320,
+      "timeline_ids": [
+        1500
+      ]
+    },
+    "PitchRPart009": {
+      "embedded_blob_sha256": "91bd63b3928f5b72c9cb3fe719b4951a3e230c460672428a0cde44c139bc798d",
+      "body_feature": 416,
+      "timeline_ids": [
+        1636,
+        1661
+      ]
+    },
+    "PitchRPart010": {
+      "embedded_blob_sha256": "68dfe9c2cb1f6915c7d4d4f1cd086f8ae468fa32f7e9213dffd5652e4fa908f5",
+      "body_feature": 1353,
+      "timeline_ids": [
+        1639,
+        1670
+      ]
+    },
+    "PitchRPart011": {
+      "embedded_blob_sha256": "cc674e035193d31106b2b0f1c852f1751a3af1586bf5df5c2056be4faa0240f1",
+      "body_feature": 1356,
+      "timeline_ids": [
+        1640,
+        1670
+      ]
+    },
+    "PitchRPart012": {
+      "embedded_blob_sha256": "23268aeb6e627fe1791c3bb9ed4d3765766fbd3c28d0e8d3c2ba976eb0c0fc2c",
+      "body_feature": 275,
+      "timeline_ids": [
+        1501,
+        1532,
+        1673
+      ]
+    }
+  },
+  "external_service_tool_assets": {
+    "SideR-cradle-front.step": {
+      "sha256": "d970b5b38657ad1f2723f5c1bd85a79baefe11db8fde52a5de7ecef23f021976",
+      "use": "primary inboard service"
+    },
+    "SideR-cradle-rear.step": {
+      "sha256": "d9aae3be98a59017a5a8b0315e16782ee82978658f15262146dd3949e6fca44c",
+      "use": "primary inboard service"
+    },
+    "SideR-fork.step": {
+      "sha256": "90e9ca5755fb868b8331341e95c6947f38ec2f8e42d23cd4f46152dab71b9644",
+      "use": "primary inboard service"
+    },
+    "SideR-mandrel.step": {
+      "sha256": "e2de70ece66f130638259b7b7dac135858ec4382745026fe65e777c226f550bd",
+      "use": "outboard diagnostic only"
+    },
+    "SideRBottomKeeperM3_1-stock-driver.step": {
+      "sha256": "046c7325603c3e8f0e1886863c64a717f81560f01b744ec01e1ca13f42368a2b",
+      "use": "primary inboard service"
+    },
+    "SideRBottomKeeperM3_2-stock-driver.step": {
+      "sha256": "02364386afb354f195332afb9d29e718ef286a0ed33eedb7fd2eac15585023d6",
+      "use": "primary inboard service"
+    }
+  }
+}

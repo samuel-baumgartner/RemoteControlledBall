@@ -1,0 +1,97 @@
+{
+  "archive_sha256": "b6187e9cf5d5392ad7b6b228154094a855b19fcfbb9b85a4aeeb3a9a795810e2",
+  "native_file": "internal/Ø220-Ball.sc",
+  "baseline_archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "baseline_manifest_sha256": "1bce5a012c0b72ed48ed8159120c562af599e730958752c5a45fbe2df5fac15c",
+  "solidcraft_version": "0.51.2",
+  "baseline_rows": [
+    "Operating",
+    "Service",
+    "Service with tilted pack"
+  ],
+  "operating_body_count": 563,
+  "native_checkpoints": {
+    "Service G checkpoint | 00 prepared neutral": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Service G checkpoint | 01 Z1.5": [
+      0.0,
+      0.0,
+      1.5
+    ],
+    "Service G checkpoint | 02 Z3": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "Service G checkpoint | 03 Z4.5": [
+      0.0,
+      0.0,
+      4.5
+    ],
+    "Service G checkpoint | 04 Z6": [
+      0.0,
+      0.0,
+      6.0
+    ],
+    "Service G checkpoint | 05 Z6 Y1.1": [
+      0.0,
+      1.1,
+      6.0
+    ],
+    "Service G checkpoint | 06 Z6 Y2.2": [
+      0.0,
+      2.2,
+      6.0
+    ],
+    "Service G checkpoint | 07 Z8 Y2.2": [
+      0.0,
+      2.2,
+      8.0
+    ],
+    "Service G checkpoint | 08 Z10 Y2.2": [
+      0.0,
+      2.2,
+      10.0
+    ]
+  },
+  "seated_checkpoint": "Service G/H checkpoint | receiver seated",
+  "native_wire_edit_invalidates_guard": true,
+  "connected_cut_lengths_mm": {
+    "A": 161.99936985717022,
+    "B": 161.83154143441237
+  },
+  "source_pack_leads_mm": [
+    80.0,
+    80.0
+  ],
+  "guard": {
+    "baseline_archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+    "interval_count": 464,
+    "minimum_interval_lower_mm": 8.121363691438767e-06,
+    "guard_mm": 0.001,
+    "exact_station_count": 9,
+    "interval_receipt_sha256": "85b5cf0100bd65e7451f5fdfc8189bdc839dd81c464ec2abfd0c3bb7313986d4",
+    "park_receipt_sha256": "438afaac394ff4b9532ec6c59496d0aad0874540104a43c31c0a4de41ee7976d"
+  },
+  "H_native_changed_peer_sweeps": 32,
+  "H_minimum_clear_lower_mm": 0.09999999999821085,
+  "premature_fork_positive_control_mm3": 392.5987138122307,
+  "full_operating_restore_verified": true,
+  "open_physical_items": [
+    "External bench grounding, stiffness, lift, load path and retention",
+    "Clearances, print tolerance, tool and recess dimensions, and guide grip",
+    "Board key, pad polarity, solder strain, strain relief and any Mini560 output lead escort",
+    "Battery and Steck electrical service qualification and isolation",
+    "Qualified polarity-preserving disconnect for the legacy separated sequence",
+    "HandL closed-belt removal and its support, tool access and preload"
+  ],
+  "receipt_sha256": {
+    "handoff-native.json": "42b5130f00e39b9bcdc1270f43518d70305aa92b9e431ddd1e3372e2dfbb0929",
+    "handoff-exact.json": "f1116a3fe85065f3459696385b7a7d4933b9720b2218a4634d9725a642a0e09a",
+    "native-replay.json": "11ee4c803bd5fb20ea8d4d3d1a3d526b829426fefcdc89270442b8df1ee20830",
+    "exact-replay.json": "e600bf73c8987c237bd6a6213d8de66ef7b396cde5c9231bd0a4d0f5c5e53d25"
+  }
+}

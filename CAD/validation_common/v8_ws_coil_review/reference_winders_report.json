@@ -1,0 +1,4951 @@
+{
+  "ready": false,
+  "candidate_sha256": "90c1b07aaf365929edbb2b406144e145030190c8410e1e21d3c1af829558a442",
+  "generator_sha256": "4c3504278e2b70822c17d5755b11d7876261146fdb59d01b8d42517cea326e08",
+  "helper_sha256": "e5a224b53a88644817623b91b7edaad59d81b37320f7a9b1eac7f0eb7e74b740",
+  "spools": [
+    {
+      "name": "R",
+      "core_radius_mm": 3.0,
+      "flare_mm": 7.0,
+      "continuous_cap_width_mm": 20.0,
+      "flat_cap_thickness_mm": 1.5,
+      "straight_span_mm": 19.0,
+      "full_working_height_before_flare_mm": 5.0,
+      "usable_outside_band_height_mm": 4.8,
+      "working_body_missing_mm3": 0.0,
+      "missing_body_bounds": "BoundBox (1.79769e+308, 1.79769e+308, 1.79769e+308, -1.79769e+308, -1.79769e+308, -1.79769e+308)",
+      "two_wire_levels_mm": [
+        45.3,
+        47.7
+      ],
+      "wire_OD_mm": 2.0,
+      "wire_envelope_OD_mm": 2.2,
+      "whole_actual_spool_volume_mm3": 9038.104599889337,
+      "wrap_lengths_mm": [
+        65.0176968208722,
+        65.0176968208722
+      ]
+    },
+    {
+      "name": "L",
+      "core_radius_mm": 3.0,
+      "flare_mm": 7.0,
+      "continuous_cap_width_mm": 20.0,
+      "flat_cap_thickness_mm": 1.5,
+      "straight_span_mm": 19.0,
+      "full_working_height_before_flare_mm": 5.0,
+      "usable_outside_band_height_mm": 4.8,
+      "working_body_missing_mm3": 0.0,
+      "missing_body_bounds": "BoundBox (1.79769e+308, 1.79769e+308, 1.79769e+308, -1.79769e+308, -1.79769e+308, -1.79769e+308)",
+      "two_wire_levels_mm": [
+        45.3,
+        47.7
+      ],
+      "wire_OD_mm": 2.0,
+      "wire_envelope_OD_mm": 2.2,
+      "whole_actual_spool_volume_mm3": 9038.104599889337,
+      "wrap_lengths_mm": [
+        65.0176968208722,
+        65.0176968208722
+      ]
+    },
+    {
+      "name": "Main",
+      "core_radius_mm": 3.0,
+      "flare_mm": 7.0,
+      "continuous_cap_width_mm": 20.0,
+      "flat_cap_thickness_mm": 1.5,
+      "straight_span_mm": 12.0,
+      "full_working_height_before_flare_mm": 5.0,
+      "usable_outside_band_height_mm": 4.8,
+      "working_body_missing_mm3": 0.0,
+      "missing_body_bounds": "BoundBox (1.79769e+308, 1.79769e+308, 1.79769e+308, -1.79769e+308, -1.79769e+308, -1.79769e+308)",
+      "two_wire_levels_mm": [
+        39.3,
+        41.7
+      ],
+      "wire_OD_mm": 2.0,
+      "wire_envelope_OD_mm": 2.2,
+      "whole_actual_spool_volume_mm3": 4706.356469137803,
+      "wrap_lengths_mm": [
+        51.01769682087221,
+        51.01769682087221
+      ]
+    }
+  ],
+  "batches": {
+    "actual_two_2mm_oval_wraps_full_bodies_and_full_height_band_clear_all_stock": {
+      "passed": false,
+      "pair_count": 369,
+      "rows": [
+        {
+          "a": "usableCompleteOvalBandR",
+          "b": "PendulumFrame",
+          "volume": 0.22336134395060298,
+          "bounds": [
+            47.034759481769164,
+            50.17099537375861,
+            2.085099084559645,
+            4.474469972385492,
+            48.41788704868213,
+            48.900000000000006
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolR",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR1.3",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapR3.7",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "usableCompleteOvalBandL",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolL",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL1.3",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapL3.7",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "usableCompleteOvalBandMain",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualCompleteWorkingSpoolMain",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain1.3",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actualWireWrapMain3.7",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": [
+        {
+          "a": "usableCompleteOvalBandR",
+          "b": "PendulumFrame",
+          "volume": 0.22336134395060298,
+          "bounds": [
+            47.034759481769164,
+            50.17099537375861,
+            2.085099084559645,
+            4.474469972385492,
+            48.41788704868213,
+            48.900000000000006
+          ]
+        }
+      ]
+    },
+    "connected_wire_2mm_and_pick_1p3mm_open_outside_lay_in": {
+      "passed": true,
+      "pair_count": 54,
+      "rows": [
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": []
+    },
+    "wire_lay_in_reaches_actual_wrap": {
+      "passed": true,
+      "pair_count": 3,
+      "rows": [
+        {
+          "a": "openLayInR1.1",
+          "b": "actualWireWrapR1.3",
+          "volume": 3.549332448107809,
+          "bounds": [
+            49.799999699999994,
+            50.9,
+            16.149999999999984,
+            18.350000000000016,
+            44.199999999999996,
+            46.4
+          ]
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "actualWireWrapL1.3",
+          "volume": 3.549332448108095,
+          "bounds": [
+            -50.9,
+            -49.799999699999994,
+            16.149999999999984,
+            18.350000000000016,
+            44.199999999999996,
+            46.4
+          ]
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "actualWireWrapMain1.3",
+          "volume": 3.440115280812619,
+          "bounds": [
+            52.3093685796779,
+            54.6906314203221,
+            -21.54491788157893,
+            -19.909840112437788,
+            38.199999999999996,
+            40.4
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "full_continuous_WS_all_full_working_spools_and_six_actual_2mm_wraps": {
+      "passed": false,
+      "pair_count": 216,
+      "rows": [
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand4",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand5",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand6",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "BatteryCasecontinuousWoundWireBand7",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapR1.3",
+          "volume": 45.01615263439778,
+          "bounds": [
+            39.65508211842108,
+            44.8327865407407,
+            19.49,
+            32.466455179442505,
+            44.19488664190918,
+            46.402734482399346
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapR3.7",
+          "volume": 12.593607376549835,
+          "bounds": [
+            39.65508211842108,
+            42.889393502274636,
+            19.49,
+            30.66933561628347,
+            46.59960089080626,
+            48.481
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapL1.3",
+          "volume": 45.01617747551437,
+          "bounds": [
+            -44.83278654074068,
+            -39.65508211842108,
+            19.49,
+            32.4664551794425,
+            44.19488664190918,
+            46.402734482399076
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapL3.7",
+          "volume": 12.593588355847157,
+          "bounds": [
+            -42.88891242308379,
+            -39.65508211842108,
+            19.49,
+            30.668451411557992,
+            46.59722706535194,
+            48.481
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 82.16914011152954,
+          "bounds": [
+            40.1,
+            45.73689562766545,
+            19.49,
+            32.155204801494634,
+            42.99899999999995,
+            46.20094828741031
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 82.16912377427265,
+          "bounds": [
+            -45.73689562766555,
+            -40.099999999999994,
+            19.49,
+            32.15520480001251,
+            42.99899999999989,
+            46.20094828741031
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand4",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand5",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand6",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand7",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "WSGearPrintcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinscontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerRcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand1",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand2",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualWireWrapR1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualWireWrapR3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualWireWrapL1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualWireWrapL3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualWireWrapMain1.3",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualWireWrapMain3.7",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "GCoinRetainerLcontinuousWoundWireBand3",
+          "b": "actualCompleteWorkingSpoolMain",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": [
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapR1.3",
+          "volume": 45.01615263439778,
+          "bounds": [
+            39.65508211842108,
+            44.8327865407407,
+            19.49,
+            32.466455179442505,
+            44.19488664190918,
+            46.402734482399346
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapR3.7",
+          "volume": 12.593607376549835,
+          "bounds": [
+            39.65508211842108,
+            42.889393502274636,
+            19.49,
+            30.66933561628347,
+            46.59960089080626,
+            48.481
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapL1.3",
+          "volume": 45.01617747551437,
+          "bounds": [
+            -44.83278654074068,
+            -39.65508211842108,
+            19.49,
+            32.4664551794425,
+            44.19488664190918,
+            46.402734482399076
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualWireWrapL3.7",
+          "volume": 12.593588355847157,
+          "bounds": [
+            -42.88891242308379,
+            -39.65508211842108,
+            19.49,
+            30.668451411557992,
+            46.59722706535194,
+            48.481
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolR",
+          "volume": 82.16914011152954,
+          "bounds": [
+            40.1,
+            45.73689562766545,
+            19.49,
+            32.155204801494634,
+            42.99899999999995,
+            46.20094828741031
+          ]
+        },
+        {
+          "a": "WSMotorcontinuousWoundWireBand0",
+          "b": "actualCompleteWorkingSpoolL",
+          "volume": 82.16912377427265,
+          "bounds": [
+            -45.73689562766555,
+            -40.099999999999994,
+            19.49,
+            32.15520480001251,
+            42.99899999999989,
+            46.20094828741031
+          ]
+        }
+      ]
+    }
+  },
+  "containment": {
+    "BatteryCasecontinuousWoundWireBand0": {
+      "axis": "y",
+      "radii_mm": [
+        14.220963654726592,
+        24.55327176473529
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand1": {
+      "axis": "y",
+      "radii_mm": [
+        14.220963654726592,
+        22.997379762758886
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand2": {
+      "axis": "y",
+      "radii_mm": [
+        4.65,
+        55.08956719233204
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand3": {
+      "axis": "y",
+      "radii_mm": [
+        4.65,
+        55.08956719233204
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand4": {
+      "axis": "y",
+      "radii_mm": [
+        4.65,
+        55.08956719233204
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand5": {
+      "axis": "y",
+      "radii_mm": [
+        4.65,
+        58.30326969340475
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand6": {
+      "axis": "y",
+      "radii_mm": [
+        4.65,
+        62.388462013441945
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "BatteryCasecontinuousWoundWireBand7": {
+      "axis": "y",
+      "radii_mm": [
+        4.65,
+        55.08956719233204
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand0": {
+      "axis": "y",
+      "radii_mm": [
+        11.749999999999998,
+        62.775613279807644
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand1": {
+      "axis": "y",
+      "radii_mm": [
+        11.749999999999998,
+        58.233854164333536
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand2": {
+      "axis": "y",
+      "radii_mm": [
+        11.749999999999998,
+        58.233854164333536
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand3": {
+      "axis": "y",
+      "radii_mm": [
+        11.749999999999998,
+        58.233854164333536
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand4": {
+      "axis": "y",
+      "radii_mm": [
+        11.749999999999998,
+        58.233854164333536
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand5": {
+      "axis": "y",
+      "radii_mm": [
+        21.9,
+        44.09743567678227
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand6": {
+      "axis": "y",
+      "radii_mm": [
+        30.4,
+        35.599999999999994
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSMotorcontinuousWoundWireBand7": {
+      "axis": "y",
+      "radii_mm": [
+        30.4,
+        35.6
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "WSGearPrintcontinuousWoundWireBand0": {
+      "axis": "y",
+      "radii_mm": [
+        24.349999999999998,
+        41.65
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinscontinuousWoundWireBand0": {
+      "axis": "y",
+      "radii_mm": [
+        37.153416853444874,
+        56.50308993189931
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinRetainerRcontinuousWoundWireBand1": {
+      "axis": "y",
+      "radii_mm": [
+        35.35341685344487,
+        58.301408737633665
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinRetainerRcontinuousWoundWireBand2": {
+      "axis": "y",
+      "radii_mm": [
+        35.35341685344487,
+        58.301408737633665
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinRetainerRcontinuousWoundWireBand3": {
+      "axis": "y",
+      "radii_mm": [
+        37.239339174655996,
+        57.70262580820427
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinRetainerLcontinuousWoundWireBand1": {
+      "axis": "y",
+      "radii_mm": [
+        35.35341685344488,
+        58.301408737633665
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinRetainerLcontinuousWoundWireBand2": {
+      "axis": "y",
+      "radii_mm": [
+        35.35341685344488,
+        58.301408737633665
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    },
+    "GCoinRetainerLcontinuousWoundWireBand3": {
+      "axis": "y",
+      "radii_mm": [
+        37.239339174655996,
+        57.70262580820427
+      ],
+      "complete_actual_BREP_outside_mm3": 0.0,
+      "tessellation_proposal_deflection_mm": 0.025,
+      "independent_OCC_containment_tolerance_mm": 1e-08,
+      "radius_margin_mm": 0.1
+    }
+  },
+  "unresolved": [
+    {
+      "batch": "actual_two_2mm_oval_wraps_full_bodies_and_full_height_band_clear_all_stock",
+      "hit_count": 1
+    },
+    {
+      "batch": "full_continuous_WS_all_full_working_spools_and_six_actual_2mm_wraps",
+      "hit_count": 6
+    }
+  ],
+  "integral_spool_body_unions": [
+    {
+      "a": "actualCompleteWorkingSpoolR",
+      "b": "actualCompleteWorkingSpoolL",
+      "shared_Frame_material_mm3": 0.0
+    },
+    {
+      "a": "actualCompleteWorkingSpoolR",
+      "b": "actualCompleteWorkingSpoolMain",
+      "shared_Frame_material_mm3": 3.9487518087453926
+    },
+    {
+      "a": "actualCompleteWorkingSpoolL",
+      "b": "actualCompleteWorkingSpoolMain",
+      "shared_Frame_material_mm3": 0.0
+    }
+  ],
+  "integral_spool_body_union_scope": "Whole working bodies are retained. Any mutual roof/flange unions belong to the same printed Frame; the complete outside working bands and all actual wire loops must independently remain empty of Frame material.",
+  "preflight_only": true,
+  "scope": "Actual normally recomputed sequential Frame BREP plus exact saved normal-recomputed other components; no native Shape assignment or native readiness claim.",
+  "analysis_frame_brep_sha256": "d879bfc1e0b87567da7c684b85754de1fbb5371cbf0ccfb7ec0583f4ddb07118"
+}

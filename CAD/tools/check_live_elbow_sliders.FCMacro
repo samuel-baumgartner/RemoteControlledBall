@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+"""Brief placement-only check in the user's FreeCAD; preserve pose and never save."""
+from pathlib import Path
+import json
+import sys
+import traceback
+
+import FreeCAD as App
+import FreeCADGui as Gui
+
+ROOT = Path(__file__).resolve().parents[2]
+OUTPUT = ROOT / "outputs/elbow-sliders/live-spatial-verification.json"
+OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+source = ROOT / "CAD/macros/compact_elbow_sliders.FCMacro"
+namespace = {"__file__": str(source), "__name__": "ball_slider_live_check"}
+exec(compile(source.read_text(), str(source), "exec"), namespace)
+report = {"passed": False}
+original_angles, original_placements = {}, {}
+panel = None
+
+try:
+    panel = namespace["show_panel"]()
+    doc, motion = panel.doc, panel.motion
+    original_angles = {stem+side: namespace["degrees"](getattr(motion, stem+side))
+                       for stem in ("elbow_pitch_", "elbow_fold_", "root_drive_", "fold_drive_")
+                       for side in ("r", "l") if hasattr(motion, stem+side)}
+    original_placements = {name: doc.getObject(name).Placement for name in namespace["moving_names"](doc)}
+    if namespace["driven_names"](doc):
+        chassis_frame = doc.getObject("GArmR").getParentGeoFeatureGroup()
+        for name in namespace["moving_names"](doc):
+            parent = doc.getObject(name).getParentGeoFeatureGroup()
+            while parent is not None and parent.Name != chassis_frame.Name:
+                parent = parent.getParentGeoFeatureGroup()
+            assert parent is not None, "Detached chassis component: " + name
+    fixed = {name: list(doc.getObject(name).Placement.toMatrix().A)
+             for name in ("GArmR", "GArmL", "GArmGearR", "GArmGearL", "GSideExtR", "GSideExtL")}
+    maximum = panel.sliders["elbow"].maximum()
+    minimum_fore = panel.sliders["forearm"].minimum()
+    maximum_fore = panel.sliders["forearm"].maximum()
+    calls, tips, commands = [], {}, {}
+
+    def profile(frame, event, arg):
+        if event == "c_call" and getattr(arg, "__name__", "") in {"recompute", "common", "distToShape", "cut", "fuse"}:
+            calls.append(arg.__name__)
+
+    sys.setprofile(profile)
+    try:
+        for index, (elbow, forearm) in enumerate(((0, 0), (maximum//2, 0), (maximum, 0),
+                                                (maximum//2, minimum_fore), (maximum//2, maximum_fore))):
+            panel.sliders["elbow"].setValue(elbow)
+            panel.sliders["forearm"].setValue(forearm)
+            panel.apply_pending()
+            assert panel.last_error is None, panel.last_error
+            assert motion.elbow_pitch_r.Value == panel.sliders["elbow"].value()/10
+            assert motion.elbow_fold_r.Value == panel.sliders["forearm"].value()/10
+            commands[index] = {p: namespace["degrees"](getattr(motion, p))
+                               for p in original_angles if p.startswith(("root_drive_", "fold_drive_"))}
+            for name in namespace["driven_names"](doc):
+                obj = doc.getObject(name)
+                expression = next(e for p, e in obj.ExpressionEngine if p.lstrip(".") == "Placement")
+                actual = list(obj.Placement.toMatrix().A)
+                expected = list(obj.evalExpression(expression).toMatrix().A)
+                assert all(abs(a-b) < 1e-7 for a,b in zip(actual, expected)), name
+            if namespace["spatial"](doc) and index in (0, 2):
+                tips[index] = {s: doc.getObject("Compact_fore_"+s).getGlobalPlacement().multVec(
+                    getattr(motion, "TipPoint"+s)).x for s in ("R", "L")}
+    finally:
+        sys.setprofile(None)
+    assert calls == [], calls
+    assert all(list(doc.getObject(name).Placement.toMatrix().A) == matrix for name, matrix in fixed.items())
+    if tips:
+        assert tips[2]["R"] < tips[0]["R"]-10
+        assert tips[2]["L"] > tips[0]["L"]+10
+    if commands[0]:
+        for side in ("r", "l"):
+            root, fold = "root_drive_"+side, "fold_drive_"+side
+            assert abs(commands[1][root]-commands[0][root]) > 1e-5
+            assert abs(commands[1][fold]-commands[0][fold]) < 1e-7
+            assert abs(commands[3][root]-commands[1][root]) < 1e-7
+            assert abs(commands[3][fold]-commands[1][fold]) > 1e-5
+    times = panel.update_durations_ms
+    report.update(passed=True, document=doc.FileName, spatial=namespace["spatial"](doc),
+                  visible=panel.isVisible(), poses_checked=5, arm_gears_unchanged=True,
+                  forbidden_calls=calls, max_update_ms=max(times),
+                  median_update_ms=sorted(times)[len(times)//2],
+                  freecad_version=App.Version()[:3], sliders=list(panel.sliders),
+                  notifications=panel.error_count, tip_x_neutral=tips.get(0), tip_x_closed=tips.get(2),
+                  driven_part_count=len(namespace["driven_names"](doc)),
+                  independent_motor_commands=bool(commands[0]), motor_commands=commands)
+except Exception:
+    report["error"] = traceback.format_exc()
+finally:
+    sys.setprofile(None)
+    if panel is not None and original_angles:
+        try:
+            panel.timer.stop()
+            panel.pending.clear()
+            for name, value in original_angles.items():
+                setattr(panel.motion, name, value)
+            for name, placement in original_placements.items():
+                panel.doc.getObject(name).Placement = placement
+            panel.refresh_binding()
+            Gui.getDocument(panel.doc_name).activeView().redraw()
+            report["original_pose_restored"] = True
+        except Exception:
+            report["restore_error"] = traceback.format_exc()
+    OUTPUT.write_text(json.dumps(report, indent=2)+"\n")

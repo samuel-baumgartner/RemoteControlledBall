@@ -1,0 +1,52 @@
+Executing _v8_integral_audit.py
+Collision batch: 861 pairs, 723 bounding-box rejects, 2 worker processes
+Collision progress: 750/861 complete (5.4s)
+Collision progress: 754/861 complete (10.4s)
+Collision progress: 754/861 complete (15.5s)
+Collision progress: 760/861 complete (20.5s)
+Collision progress: 762/861 complete (25.5s)
+Collision progress: 777/861 complete (30.5s)
+Collision progress: 829/861 complete (35.5s)
+Collision progress: 848/861 complete (40.6s)
+Collision batch finished: 861 pairs in 41.94s
+INTEGRAL_BATCH all_current_physical_static 861 hits 0
+Collision batch: 92 pairs, 88 bounding-box rejects, 2 worker processes
+Collision batch finished: 92 pairs in 0.73s
+INTEGRAL_BATCH exposed_release_tool_approaches 92 hits 0
+Collision batch: 85 pairs, 42 bounding-box rejects, 2 worker processes
+Collision batch finished: 85 pairs in 0.98s
+INTEGRAL_BATCH actual_WS_motor_rear_bench_entry_top_released 85 hits 0
+Collision batch: 60 pairs, 46 bounding-box rejects, 2 worker processes
+Collision batch finished: 60 pairs in 0.64s
+INTEGRAL_BATCH actual_WS_pinion_first_into_empty_fork 60 hits 0
+Collision batch: 2958 pairs, 2873 bounding-box rejects, 2 worker processes
+Collision progress: 2884/2958 complete (5.3s)
+Collision progress: 2898/2958 complete (10.3s)
+Collision progress: 2911/2958 complete (15.4s)
+Collision progress: 2924/2958 complete (20.4s)
+Collision progress: 2936/2958 complete (25.4s)
+Collision progress: 2950/2958 complete (30.4s)
+Collision batch finished: 2958 pairs in 32.61s
+INTEGRAL_BATCH loaded_WS_module_onto_journal_before_sun 2958 hits 0
+Collision batch: 608 pairs, 566 bounding-box rejects, 2 worker processes
+Collision progress: 577/608 complete (5.5s)
+Collision progress: 597/608 complete (10.5s)
+Collision batch finished: 608 pairs in 14.79s
+INTEGRAL_BATCH fixed_sun_entry_after_loaded_module 608 hits 0
+Collision batch: 14 pairs, 0 bounding-box rejects, 2 worker processes
+Collision batch finished: 14 pairs in 1.94s
+INTEGRAL_BATCH WS_six_axis_torque_and_XT_six_axis_capture 14 hits 0
+Collision batch: 576 pairs, 560 bounding-box rejects, 2 worker processes
+Collision batch finished: 576 pairs in 3.65s
+INTEGRAL_BATCH whole_mated_XT60_open_track_service 576 hits 0
+Collision batch: 11 pairs, 2 bounding-box rejects, 2 worker processes
+Collision batch finished: 11 pairs in 1.49s
+INTEGRAL_BATCH female_unplug_after_integral_jaw_release 11 hits 0
+Traceback (most recent call last):
+  File "/home/ubuntu/remote-work-results/RemoteControlledBall-3f03a665/20261103T154152-81e62acbe609/run_script.FCMacro", line 10, in <module>
+    exec(compile(open('/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_integral_audit.py').read(), '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_integral_audit.py', 'exec'), {'__name__': '__main__', '__file__': '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_integral_audit.py'})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cybersaemi/projects/RemoteControlledBall/CAD/_v8_integral_audit.py", line 125, in <module>
+    expected=rotate_y(ss[n],angle);actual=world(n);delta=(expected.CenterOfMass-actual.CenterOfMass).Length;bd=max(abs(getattr(expected.BoundBox,k)-getattr(actual.BoundBox,k))for k in('XMin','XMax','YMin','YMax','ZMin','ZMax'))
+                                                          ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Part.Compound' object has no attribute 'CenterOfMass'

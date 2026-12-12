@@ -1,0 +1,5625 @@
+{
+  "checks": {
+    "AxialBayBridge (0, 0.01, 0)": {
+      "control_pass": true,
+      "missing": [],
+      "overlap_mm3": {
+        "AxialRightBayFrame": 1.4705034793059277,
+        "ConnectedTrialFrame": 1.4705034793059777
+      },
+      "status": "overlap",
+      "tested": [
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame"
+      ],
+      "translation_mm": [
+        0,
+        0.01,
+        0
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew1 driver approach": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -125,
+          -5.5
+        ],
+        "end_axis_mm": -69.5,
+        "r_mm": 3.1
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridgeScrew1",
+        "PitchLPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew1 removed head service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -85.5,
+          -5.5
+        ],
+        "end_axis_mm": -67,
+        "r_mm": 2.73
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "PitchLPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew1 removed shank service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -83.01,
+          -5.5
+        ],
+        "end_axis_mm": -56.7,
+        "r_mm": 1.5
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "AxialBayBridgeInsert1",
+        "ConnectedTrialFrame"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew2 driver approach": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -125,
+          5.5
+        ],
+        "end_axis_mm": -69.5,
+        "r_mm": 3.1
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridgeScrew2",
+        "PitchLPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew2 removed head service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -85.5,
+          5.5
+        ],
+        "end_axis_mm": -67,
+        "r_mm": 2.73
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "PitchLPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew2 removed shank service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -83.01,
+          5.5
+        ],
+        "end_axis_mm": -56.7,
+        "r_mm": 1.5
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "AxialBayBridgeInsert2",
+        "ConnectedTrialFrame",
+        "PitchLPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew3 driver approach": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -125,
+          -5.5
+        ],
+        "end_axis_mm": -69.5,
+        "r_mm": 3.1
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridgeScrew3",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew3 removed head service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -85.5,
+          -5.5
+        ],
+        "end_axis_mm": -67,
+        "r_mm": 2.73
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew3 removed shank service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -83.01,
+          -5.5
+        ],
+        "end_axis_mm": -56.7,
+        "r_mm": 1.5
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "AxialBayBridgeInsert3",
+        "AxialRightBayFrame"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew4 driver approach": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -125,
+          5.5
+        ],
+        "end_axis_mm": -69.5,
+        "r_mm": 3.1
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridgeScrew4",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew4 removed head service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -85.5,
+          5.5
+        ],
+        "end_axis_mm": -67,
+        "r_mm": 2.73
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "AxialBayBridgeScrew4 removed shank service": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -83.01,
+          5.5
+        ],
+        "end_axis_mm": -56.7,
+        "r_mm": 1.5
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialBayBridge",
+        "AxialBayBridgeInsert4",
+        "AxialRightBayFrame",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "Bridge pilot 1 -Y30 continuous cylinder": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -93.05,
+          -5.5
+        ],
+        "end_axis_mm": -61.55,
+        "r_mm": 2.25
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "ConnectedTrialFrame"
+      ],
+      "unchecked": []
+    },
+    "Bridge pilot 2 -Y30 continuous cylinder": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          -6,
+          -93.05,
+          5.5
+        ],
+        "end_axis_mm": -61.55,
+        "r_mm": 2.25
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "ConnectedTrialFrame",
+        "PitchLPart024"
+      ],
+      "unchecked": []
+    },
+    "Bridge pilot 3 -Y30 continuous cylinder": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -93.05,
+          -5.5
+        ],
+        "end_axis_mm": -61.55,
+        "r_mm": 2.25
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialRightBayFrame"
+      ],
+      "unchecked": []
+    },
+    "Bridge pilot 4 -Y30 continuous cylinder": {
+      "cover": {
+        "axis": "Y",
+        "base_mm": [
+          6,
+          -93.05,
+          5.5
+        ],
+        "end_axis_mm": -61.55,
+        "r_mm": 2.25
+      },
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "tested": [
+        "AxialRightBayFrame",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "Bridge plate -Y30 continuous envelope": {
+      "axis_exclusions": 178,
+      "missing": [],
+      "overlap_mm3": {},
+      "status": "clear",
+      "sweep_bounds_mm": [
+        [
+          -10,
+          -97,
+          -9
+        ],
+        [
+          10,
+          -63,
+          9
+        ]
+      ],
+      "tested": [
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame",
+        "PitchLPart024",
+        "PitchRPart024"
+      ],
+      "unchecked": []
+    },
+    "Four-pilot bridge -Y30": {
+      "axis_exclusions": 178,
+      "envelope_result": {
+        "overlap_mm3": {
+          "AxialRightBayFrame": 213.22300449939883,
+          "ConnectedTrialFrame": 213.22300449939894
+        },
+        "status": "overlap",
+        "tested": [
+          "AxialRightBayFrame",
+          "ConnectedTrialFrame",
+          "PitchLPart024",
+          "PitchRPart024"
+        ],
+        "unchecked": []
+      },
+      "members_checked": [
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame",
+        "PitchLPart024",
+        "PitchRPart024"
+      ],
+      "missing": [],
+      "profile_error": "SMLib boolean: operation: solidcore: SmApiBoolean: boolean::topology_intersector::p1::relate: relating the operands' entities failed: the edge from (7.525, -67, -5.5) to (6, -67, -3.975) of the B-rep is related to the edge from (7.525000000000002, -67.00000250000001, -5.500000000000021) to (6, -67.00000250000001, -3.97500000000001) and was asked for the edge from (6, -67.00000250000001, -3.97500000000001) to (7.525000000000002, -67.00000250000001, -5.500000000000021): another entity is already related to the other one",
+      "proof": "conservative swept box",
+      "reversible": false,
+      "slices": [],
+      "source_bounds_mm": [
+        [
+          -10.0,
+          -67.0,
+          -9.0
+        ],
+        [
+          10.0,
+          -61.55,
+          9.0
+        ]
+      ],
+      "status": "open",
+      "stroke_mm": [
+        0,
+        -30,
+        0
+      ],
+      "sweep_bounds_mm": [
+        [
+          -10.0,
+          -97.0,
+          -9.0
+        ],
+        [
+          10.0,
+          -61.55,
+          9.0
+        ]
+      ]
+    },
+    "Loaded bay leg 1": {
+      "fixed_count": 92,
+      "members": {
+        "AxialBayBridgeInsert3": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.7,
+              -61.37,
+              -7.8
+            ],
+            [
+              24.3,
+              -56.37,
+              -3.2
+            ]
+          ]
+        },
+        "AxialBayBridgeInsert4": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.7,
+              -61.37,
+              3.2
+            ],
+            [
+              24.3,
+              -56.37,
+              7.8
+            ]
+          ]
+        },
+        "AxialBayBridgeScrew3": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.27,
+              -69.5,
+              -8.23
+            ],
+            [
+              24.73,
+              -56.7,
+              -2.77
+            ]
+          ]
+        },
+        "AxialBayBridgeScrew4": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.27,
+              -69.5,
+              2.77
+            ],
+            [
+              24.73,
+              -56.7,
+              8.23
+            ]
+          ]
+        },
+        "AxialRightBayFrame": {
+          "axis_exclusions": 0,
+          "missing": [],
+          "overlap_mm3": {},
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              -1.78e-15,
+              -63.0,
+              -77.0
+            ],
+            [
+              92.70000000000002,
+              51.17412825451789,
+              59.1
+            ]
+          ],
+          "tested": [
+            "ConnectedTrialFrame"
+          ],
+          "unchecked": []
+        },
+        "FixtureHandle": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              0.5,
+              -99.0,
+              -9.0
+            ],
+            [
+              27.5,
+              -61.55,
+              9.0
+            ]
+          ]
+        },
+        "FixtureMandrel": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              27.8,
+              -26.4087018289189,
+              -29.0732137171862
+            ],
+            [
+              74.3,
+              -21.7687018289189,
+              -24.633213717186198
+            ]
+          ]
+        },
+        "FixturePlatform": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.0,
+              0.0,
+              -82.0
+            ],
+            [
+              56.0,
+              28.0,
+              -77.0
+            ]
+          ]
+        },
+        "HandRAnchorScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              42.5,
+              -1.12,
+              33.75
+            ],
+            [
+              63.0,
+              10.54,
+              38.25
+            ]
+          ]
+        },
+        "HandRAnchorScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.5,
+              -1.12,
+              33.75
+            ],
+            [
+              75.0,
+              10.54,
+              38.25
+            ]
+          ]
+        },
+        "HandRCaptiveHub": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.1,
+              -6.15,
+              -6.15
+            ],
+            [
+              79.57333427902276,
+              6.15,
+              6.15
+            ]
+          ]
+        },
+        "HandRCaptiveLock": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.44798952942448,
+              2.56,
+              -0.7827406808658394
+            ],
+            [
+              78.84,
+              4.02,
+              0.7827422733183624
+            ]
+          ]
+        },
+        "HandRLowerJaw": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.1,
+              -8.12,
+              -2.420000000000002
+            ],
+            [
+              78.95,
+              -3.864867397466567,
+              2.420000000000003
+            ]
+          ]
+        },
+        "HandRLowerJawM12_1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.48,
+              -7.78,
+              -2.23
+            ],
+            [
+              78.93,
+              -6.04,
+              -0.4900000000000001
+            ]
+          ]
+        },
+        "HandRLowerJawM12_2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.48,
+              -7.78,
+              0.4900000000000001
+            ],
+            [
+              78.93,
+              -6.04,
+              2.23
+            ]
+          ]
+        },
+        "HandRPart": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              27.49999999999997,
+              11.749999999999972,
+              42.74218702310457
+            ],
+            [
+              52.99999999999997,
+              54.24999999999998,
+              85.24218702310458
+            ]
+          ]
+        },
+        "HandRPart001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              12.499999999999972,
+              12.799999999999972,
+              43.79218702310457
+            ],
+            [
+              43.49999999999997,
+              53.199999999999974,
+              84.19218702310457
+            ]
+          ]
+        },
+        "HandRPart002": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              1.9999999999999716,
+              11.749999999999972,
+              42.74218702310457
+            ],
+            [
+              28.49999999999997,
+              54.24999999999998,
+              85.24218702310458
+            ]
+          ]
+        },
+        "HandRPart003": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.849999999999973,
+              25.49999999999997,
+              39.74218702310457
+            ],
+            [
+              26.649999999999974,
+              40.49999999999997,
+              43.74218702310457
+            ]
+          ]
+        },
+        "HandRPart004": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              36.99999999999997,
+              21.74999999999997,
+              52.74218702310457
+            ],
+            [
+              55.99999999999997,
+              44.24999999999997,
+              75.24218702310458
+            ]
+          ]
+        },
+        "HandRPart005": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              40.0,
+              30.45,
+              61.442187023105
+            ],
+            [
+              77.0,
+              35.55,
+              66.542187023105
+            ]
+          ]
+        },
+        "HandRPart007": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              0.8500000000000001,
+              6.9,
+              61.19218702310463
+            ],
+            [
+              21.65,
+              20.7,
+              66.79218702310463
+            ]
+          ]
+        },
+        "HandRPart008": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.4,
+              5.7,
+              62.392187023104626
+            ],
+            [
+              21.6,
+              10.3,
+              65.59218702310463
+            ]
+          ]
+        },
+        "HandRPart009": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              50.9599999999999,
+              26.745435422436685,
+              57.73762244554168
+            ],
+            [
+              70.3,
+              39.254564577563315,
+              70.24675160066832
+            ]
+          ]
+        },
+        "HandRPart010": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              51.05,
+              -7.166112388799694,
+              -7.166112388799694
+            ],
+            [
+              70.22999999999999,
+              40.1661123887997,
+              71.15829941190432
+            ]
+          ]
+        },
+        "HandRPart011": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              40.04,
+              29.2,
+              60.192187023105
+            ],
+            [
+              66.655,
+              36.8,
+              67.792187023105
+            ]
+          ]
+        },
+        "HandRPart012": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              50.68,
+              26.09,
+              57.08218702310499
+            ],
+            [
+              66.96000000000001,
+              39.91,
+              70.902187023105
+            ]
+          ]
+        },
+        "HandRPart013": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.3,
+              26.09,
+              57.08218702310499
+            ],
+            [
+              70.56,
+              39.91,
+              70.902187023105
+            ]
+          ]
+        },
+        "HandRPart014": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.57,
+              28.45,
+              59.440603720619265
+            ],
+            [
+              72.65,
+              37.55,
+              68.542187023105
+            ]
+          ]
+        },
+        "HandRPart015": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.95,
+              32.2,
+              59.702187023105
+            ],
+            [
+              72.55,
+              33.8,
+              61.802187023105
+            ]
+          ]
+        },
+        "HandRPart016": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.220000000000006,
+              -3.15,
+              -7.68
+            ],
+            [
+              79.46000000000001,
+              3.0999999999999996,
+              -5.4399999999999995
+            ]
+          ]
+        },
+        "HandRPart017": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.220000000000006,
+              -3.15,
+              5.4399999999999995
+            ],
+            [
+              79.46000000000001,
+              3.0999999999999996,
+              7.68
+            ]
+          ]
+        },
+        "HandRPart018": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              50.8,
+              0.011999999999704691,
+              -7.939990931984747
+            ],
+            [
+              78.9500000000005,
+              7.94,
+              7.939990931984747
+            ]
+          ]
+        },
+        "HandRPart019": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              50.8,
+              -7.94,
+              -7.939990931984747
+            ],
+            [
+              78.9500000000005,
+              -0.011999999999889432,
+              7.939990931984747
+            ]
+          ]
+        },
+        "HandRPart020": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.32,
+              0.006999999999997084,
+              -8.749997199999552
+            ],
+            [
+              73.45,
+              8.75,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart021": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.32,
+              -8.75,
+              -8.749997199999552
+            ],
+            [
+              73.45,
+              -0.006999999999996869,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart022": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              57.81,
+              0.006999999999997084,
+              -8.749997199999552
+            ],
+            [
+              75.28999999999999,
+              8.75,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart023": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              57.81,
+              -8.75,
+              -8.749997199999552
+            ],
+            [
+              75.28999999999999,
+              -0.006999999999996869,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart024": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              51.58,
+              0.006999999999999511,
+              -4.619994696966653
+            ],
+            [
+              70.25999999999999,
+              4.62,
+              4.619994696966653
+            ]
+          ]
+        },
+        "HandRPart025": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              51.58,
+              -4.62,
+              -4.619994696966653
+            ],
+            [
+              70.25999999999999,
+              -0.0069999999999985005,
+              4.619994696966653
+            ]
+          ]
+        },
+        "HandRPart026": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.22,
+              0.006999999999998652,
+              -5.3999954629610585
+            ],
+            [
+              73.72,
+              5.4,
+              5.3999954629610585
+            ]
+          ]
+        },
+        "HandRPart027": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.22,
+              -5.4,
+              -5.3999954629610585
+            ],
+            [
+              73.72,
+              -0.006999999999997216,
+              5.3999954629610585
+            ]
+          ]
+        },
+        "HandRPart028": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.67,
+              -3.87,
+              -12.040000000000001
+            ],
+            [
+              75.11,
+              3.72,
+              -8.6
+            ]
+          ]
+        },
+        "HandRPart029": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.67,
+              -3.87,
+              8.6
+            ],
+            [
+              75.11,
+              3.72,
+              12.040000000000001
+            ]
+          ]
+        },
+        "HandRPart030": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.28,
+              -10.1,
+              -12.2
+            ],
+            [
+              75.57,
+              3.0000001167615996e-17,
+              12.2
+            ]
+          ]
+        },
+        "HandRPart031": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.1,
+              -16.15,
+              -12.2
+            ],
+            [
+              75.57000000000001,
+              57.4,
+              78.99218702310463
+            ]
+          ]
+        },
+        "InstalledPiece218": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.499999999999968,
+              -48.7387018289189,
+              -11.603213717186197
+            ],
+            [
+              64.0,
+              -0.4387018289188873,
+              11.666475770362561
+            ]
+          ]
+        },
+        "InstalledPiece220": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              62.0,
+              -31.088701828918893,
+              -33.7532137171862
+            ],
+            [
+              90.00000000000001,
+              -17.088701828918893,
+              -19.753213717186195
+            ]
+          ]
+        },
+        "InstalledPiece221": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              29.45,
+              25.5,
+              24.549999999999997
+            ],
+            [
+              52.55,
+              31.5,
+              31.249999999999996
+            ]
+          ]
+        },
+        "InstalledPiece222": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              26.0,
+              16.5,
+              24.299999999999994
+            ],
+            [
+              56.0,
+              32.9,
+              35.849999999999994
+            ]
+          ]
+        },
+        "MainBenchBearingCap": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.12,
+              -29.66,
+              36.23770483143634
+            ],
+            [
+              75.42,
+              -2.1499999999997588,
+              49.58770483143634
+            ]
+          ]
+        },
+        "MainBenchBearingCapScrew1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.2,
+              -26.38,
+              33.05770483143634
+            ],
+            [
+              73.56,
+              -23.02,
+              43.13770483143634
+            ]
+          ]
+        },
+        "MainBenchBearingCapScrew2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.0,
+              -29.58,
+              33.05770483143634
+            ],
+            [
+              75.36,
+              -26.22,
+              43.13770483143634
+            ]
+          ]
+        },
+        "MainDrawer": {
+          "axis_exclusions": 0,
+          "missing": [],
+          "overlap_mm3": {
+            "HandLPart007": 2.5839794658008044,
+            "PitchLPart007": 1.5843794658006474
+          },
+          "status": "open",
+          "sweep_bounds_mm": [
+            [
+              -0.920000000000011,
+              -41.150000000000006,
+              10.491748261536367
+            ],
+            [
+              75.42,
+              14.500000000000002,
+              67.17655552968594
+            ]
+          ],
+          "tested": [
+            "ConnectedTrialFrame",
+            "HandLPart007",
+            "PitchLPart007"
+          ],
+          "unchecked": []
+        },
+        "MainFrontCirclip": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.75,
+              -23.030805733026746,
+              28.23770483143634
+            ],
+            [
+              75.24000000000001,
+              -4.414738606138448,
+              46.93770483143634
+            ]
+          ]
+        },
+        "MainHubBush": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.7,
+              -22.680805733026748,
+              28.58770483143634
+            ],
+            [
+              74.7,
+              -4.680805733026748,
+              46.58770483143634
+            ]
+          ]
+        },
+        "MainPinion": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.2,
+              -35.597651197831595,
+              15.670859366631438
+            ],
+            [
+              81.50035833708846,
+              8.23603973177819,
+              59.50455029624122
+            ]
+          ]
+        },
+        "MainRearKeeper": {
+          "axis_exclusions": 0,
+          "missing": [],
+          "overlap_mm3": {},
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              -0.8000000000000114,
+              -39.82291458706196,
+              23.99671799960305
+            ],
+            [
+              19.35,
+              12.461303127061967,
+              51.17869166039692
+            ]
+          ],
+          "tested": [
+            "ConnectedTrialFrame"
+          ],
+          "unchecked": []
+        },
+        "MainRearKeeperScrew": {
+          "axis_exclusions": 0,
+          "missing": [],
+          "overlap_mm3": {},
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              -0.53,
+              -38.58152084262603,
+              26.851827433181636
+            ],
+            [
+              25.0,
+              -33.32152084262602,
+              32.11182743318164
+            ]
+          ],
+          "tested": [
+            "ConnectedTrialFrame"
+          ],
+          "unchecked": []
+        },
+        "MainRearKeeperScrew001": {
+          "axis_exclusions": 0,
+          "missing": [],
+          "overlap_mm3": {},
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              -0.53,
+              5.959909382626033,
+              43.06358222681833
+            ],
+            [
+              25.0,
+              11.219909382626032,
+              48.32358222681834
+            ]
+          ],
+          "tested": [
+            "ConnectedTrialFrame"
+          ],
+          "unchecked": []
+        },
+        "MainRotor": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              44.70000000000002,
+              -16.180805733026773,
+              35.087704831436334
+            ],
+            [
+              81.70000000000002,
+              -11.180805733026771,
+              40.087704831436334
+            ]
+          ]
+        },
+        "MainShoulderBolt1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              42.55,
+              6.970000000000001,
+              25.77
+            ],
+            [
+              70.62,
+              13.03,
+              31.830000000000002
+            ]
+          ]
+        },
+        "MainShoulderBolt2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              42.55,
+              6.370000000000001,
+              51.12
+            ],
+            [
+              70.62,
+              12.43,
+              57.18
+            ]
+          ]
+        },
+        "MainStator": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.6999999999999957,
+              -40.78903069398663,
+              10.47947987047646
+            ],
+            [
+              60.70000000000001,
+              13.427419227933093,
+              67.7501078882835
+            ]
+          ]
+        },
+        "MainThrustRing": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.98,
+              -21.91080573302675,
+              29.35770483143634
+            ],
+            [
+              71.62,
+              -5.450805733026748,
+              45.817704831436345
+            ]
+          ]
+        },
+        "MainThrustRing001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.76,
+              -21.91080573302675,
+              29.35770483143634
+            ],
+            [
+              75.47999999999999,
+              -5.450805733026748,
+              45.817704831436345
+            ]
+          ]
+        },
+        "PitchRAnchorScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              32.6,
+              -39.3,
+              11.09
+            ],
+            [
+              53.199999999999996,
+              -34.7,
+              20.15
+            ]
+          ]
+        },
+        "PitchRAnchorScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              37.77685694750336,
+              -39.3,
+              10.72917799496116
+            ],
+            [
+              59.39568789335109,
+              -34.7,
+              20.385457166167726
+            ]
+          ]
+        },
+        "PitchRPart": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              27.500000000000043,
+              -83.45000000000003,
+              11.750000000000028
+            ],
+            [
+              53.00000000000004,
+              -40.950000000000024,
+              54.250000000000036
+            ]
+          ]
+        },
+        "PitchRPart001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              12.500000000000043,
+              -82.40000000000003,
+              12.80000000000003
+            ],
+            [
+              43.50000000000004,
+              -42.00000000000003,
+              53.20000000000003
+            ]
+          ]
+        },
+        "PitchRPart002": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.0000000000000426,
+              -83.45000000000003,
+              11.750000000000028
+            ],
+            [
+              28.500000000000043,
+              -40.950000000000024,
+              54.250000000000036
+            ]
+          ]
+        },
+        "PitchRPart003": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              3.850000000000044,
+              -69.70000000000003,
+              53.25000000000003
+            ],
+            [
+              26.650000000000045,
+              -54.70000000000003,
+              57.25000000000003
+            ]
+          ]
+        },
+        "PitchRPart004": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              37.00000000000004,
+              -73.45000000000003,
+              21.75000000000003
+            ],
+            [
+              56.00000000000004,
+              -50.95000000000003,
+              44.25000000000003
+            ]
+          ]
+        },
+        "PitchRPart005": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              40.0,
+              -64.75,
+              30.45
+            ],
+            [
+              77.0,
+              -59.650000000000006,
+              35.55
+            ]
+          ]
+        },
+        "PitchRPart007": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              0.8500000000000001,
+              -49.9,
+              30.2
+            ],
+            [
+              21.650000000000002,
+              -36.1,
+              35.8
+            ]
+          ]
+        },
+        "PitchRPart008": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.4,
+              -39.5,
+              31.4
+            ],
+            [
+              21.6,
+              -35.2,
+              34.6
+            ]
+          ]
+        },
+        "PitchRPart009": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              51.049999999999876,
+              -72.0873189456284,
+              23.080175046682513
+            ],
+            [
+              70.3,
+              -52.31268105437161,
+              42.91982495331749
+            ]
+          ]
+        },
+        "PitchRPart010": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              51.04999999999973,
+              -59.148994106887,
+              -5.209617937155208
+            ],
+            [
+              70.3,
+              -15.524211600819001,
+              38.45627114217121
+            ]
+          ]
+        },
+        "PitchRPart011": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.8,
+              -65.81157226854278,
+              -11.850663106812565
+            ],
+            [
+              66.75000000000102,
+              -8.872251419085487,
+              45.09574317489094
+            ]
+          ]
+        },
+        "PitchRPart012": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.8,
+              -13.734996966773922,
+              -13.73447781502838
+            ],
+            [
+              66.75000000000054,
+              13.71851659517102,
+              13.723490306486184
+            ]
+          ]
+        },
+        "PitchRPart013": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              40.04,
+              -66.0,
+              29.2
+            ],
+            [
+              67.025,
+              -58.400000000000006,
+              36.8
+            ]
+          ]
+        },
+        "PitchRPart014": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.334999999999994,
+              -66.75,
+              28.45
+            ],
+            [
+              72.69999999999999,
+              -57.650000000000006,
+              37.55
+            ]
+          ]
+        },
+        "PitchRPart015": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.834999999999994,
+              -63.0,
+              35.19
+            ],
+            [
+              72.43499999999999,
+              -61.400000000000006,
+              37.33
+            ]
+          ]
+        },
+        "PitchRPart016": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              45.15,
+              -41.336602853853094,
+              12.623326602507966
+            ],
+            [
+              64.5,
+              -33.336602853853094,
+              20.623326602507966
+            ]
+          ]
+        },
+        "PitchRPart017": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              54.55,
+              -41.336602853853094,
+              12.623326602507966
+            ],
+            [
+              73.45,
+              -33.336602853853094,
+              20.623326602507966
+            ]
+          ]
+        },
+        "PitchRPart018": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              44.63,
+              -39.826602853853004,
+              14.133326602508001
+            ],
+            [
+              73.92,
+              -34.846602853853,
+              19.113326602508003
+            ]
+          ]
+        },
+        "PitchRPart019": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              44.64,
+              -40.576602853853004,
+              13.383326602508001
+            ],
+            [
+              60.980000000000004,
+              -34.096602853853,
+              19.863326602508003
+            ]
+          ]
+        },
+        "PitchRPart020": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              57.559999999999995,
+              -40.576602853853004,
+              13.383326602508001
+            ],
+            [
+              73.9,
+              -34.096602853853,
+              19.863326602508003
+            ]
+          ]
+        },
+        "PitchRPart021": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.57,
+              -5.0,
+              -5.0
+            ],
+            [
+              76.85,
+              5.0,
+              4.999577482147867
+            ]
+          ]
+        },
+        "PitchRPart022": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.37,
+              -2.86,
+              2.0200000000000005
+            ],
+            [
+              76.72999999999999,
+              2.37,
+              4.38
+            ]
+          ]
+        },
+        "PitchRPart023": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.2,
+              -3.74,
+              -3.74
+            ],
+            [
+              65.57,
+              3.74,
+              3.74
+            ]
+          ]
+        },
+        "PitchRPart024": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              2.1,
+              -86.6,
+              -2.8391733974920377
+            ],
+            [
+              73.45,
+              -31.636602853853095,
+              48.0
+            ]
+          ]
+        },
+        "PitchRServiceInsert1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              32.68,
+              -39.22,
+              16.830000000000002
+            ],
+            [
+              53.12,
+              -34.78,
+              20.6
+            ]
+          ]
+        },
+        "PitchRServiceInsert2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              39.08829513739495,
+              -39.22,
+              16.35230617646239
+            ],
+            [
+              60.23462549025075,
+              -34.78,
+              20.988242131018108
+            ]
+          ]
+        },
+        "SwitchPlunger": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              31.349999,
+              26.849999,
+              23.559999999999995
+            ],
+            [
+              50.650001,
+              30.150001,
+              25.049999999999994
+            ]
+          ]
+        }
+      },
+      "reverse_same_swept_set": true,
+      "status": "open",
+      "stroke_mm": [
+        16,
+        0,
+        0
+      ]
+    },
+    "Loaded bay leg 2": {
+      "fixed_count": 92,
+      "members": {
+        "AxialBayBridgeInsert3": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.7,
+              -61.37,
+              -107.8
+            ],
+            [
+              24.3,
+              -56.37,
+              -3.2
+            ]
+          ]
+        },
+        "AxialBayBridgeInsert4": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.7,
+              -61.37,
+              -96.8
+            ],
+            [
+              24.3,
+              -56.37,
+              7.8
+            ]
+          ]
+        },
+        "AxialBayBridgeScrew3": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.27,
+              -69.5,
+              -108.23
+            ],
+            [
+              24.73,
+              -56.7,
+              -2.77
+            ]
+          ]
+        },
+        "AxialBayBridgeScrew4": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.27,
+              -69.5,
+              -97.23
+            ],
+            [
+              24.73,
+              -56.7,
+              8.23
+            ]
+          ]
+        },
+        "AxialRightBayFrame": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.999999999999998,
+              -63.0,
+              -177.0
+            ],
+            [
+              92.70000000000002,
+              51.17412825451789,
+              59.1
+            ]
+          ]
+        },
+        "FixtureHandle": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              16.5,
+              -99.0,
+              -109.0
+            ],
+            [
+              27.5,
+              -61.55,
+              9.0
+            ]
+          ]
+        },
+        "FixtureMandrel": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              43.8,
+              -26.4087018289189,
+              -129.0732137171862
+            ],
+            [
+              74.3,
+              -21.7687018289189,
+              -24.633213717186198
+            ]
+          ]
+        },
+        "FixturePlatform": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.0,
+              0.0,
+              -182.0
+            ],
+            [
+              56.0,
+              28.0,
+              -77.0
+            ]
+          ]
+        },
+        "HandRAnchorScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.5,
+              -1.12,
+              -66.25
+            ],
+            [
+              63.0,
+              10.54,
+              38.25
+            ]
+          ]
+        },
+        "HandRAnchorScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.5,
+              -1.12,
+              -66.25
+            ],
+            [
+              75.0,
+              10.54,
+              38.25
+            ]
+          ]
+        },
+        "HandRCaptiveHub": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.1,
+              -6.15,
+              -106.15
+            ],
+            [
+              79.57333427902276,
+              6.15,
+              6.15
+            ]
+          ]
+        },
+        "HandRCaptiveLock": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.44798952942449,
+              2.56,
+              -100.78274068086584
+            ],
+            [
+              78.84,
+              4.02,
+              0.7827422733183624
+            ]
+          ]
+        },
+        "HandRLowerJaw": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.1,
+              -8.12,
+              -102.42
+            ],
+            [
+              78.95,
+              -3.864867397466567,
+              2.420000000000003
+            ]
+          ]
+        },
+        "HandRLowerJawM12_1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              76.47999999999999,
+              -7.78,
+              -102.23
+            ],
+            [
+              78.93,
+              -6.04,
+              -0.4900000000000001
+            ]
+          ]
+        },
+        "HandRLowerJawM12_2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              76.47999999999999,
+              -7.78,
+              -99.51
+            ],
+            [
+              78.93,
+              -6.04,
+              2.23
+            ]
+          ]
+        },
+        "HandRPart": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              43.49999999999997,
+              11.749999999999972,
+              -57.25781297689543
+            ],
+            [
+              52.99999999999997,
+              54.24999999999998,
+              85.24218702310458
+            ]
+          ]
+        },
+        "HandRPart001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              28.49999999999997,
+              12.799999999999972,
+              -56.20781297689543
+            ],
+            [
+              43.49999999999997,
+              53.199999999999974,
+              84.19218702310457
+            ]
+          ]
+        },
+        "HandRPart002": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              17.99999999999997,
+              11.749999999999972,
+              -57.25781297689543
+            ],
+            [
+              28.49999999999997,
+              54.24999999999998,
+              85.24218702310458
+            ]
+          ]
+        },
+        "HandRPart003": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.849999999999973,
+              25.49999999999997,
+              -60.25781297689543
+            ],
+            [
+              26.649999999999974,
+              40.49999999999997,
+              43.74218702310457
+            ]
+          ]
+        },
+        "HandRPart004": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              52.99999999999997,
+              21.74999999999997,
+              -47.25781297689543
+            ],
+            [
+              55.99999999999997,
+              44.24999999999997,
+              75.24218702310458
+            ]
+          ]
+        },
+        "HandRPart005": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.0,
+              30.45,
+              -38.557812976895
+            ],
+            [
+              77.0,
+              35.55,
+              66.542187023105
+            ]
+          ]
+        },
+        "HandRPart007": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              16.85,
+              6.9,
+              -38.80781297689537
+            ],
+            [
+              21.65,
+              20.7,
+              66.79218702310463
+            ]
+          ]
+        },
+        "HandRPart008": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.4,
+              5.7,
+              -37.607812976895374
+            ],
+            [
+              21.6,
+              10.3,
+              65.59218702310463
+            ]
+          ]
+        },
+        "HandRPart009": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.9599999999999,
+              26.745435422436685,
+              -42.26237755445832
+            ],
+            [
+              70.3,
+              39.254564577563315,
+              70.24675160066832
+            ]
+          ]
+        },
+        "HandRPart010": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.05,
+              -7.166112388799694,
+              -107.16611238879969
+            ],
+            [
+              70.22999999999999,
+              40.1661123887997,
+              71.15829941190432
+            ]
+          ]
+        },
+        "HandRPart011": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.04,
+              29.2,
+              -39.807812976895
+            ],
+            [
+              66.655,
+              36.8,
+              67.792187023105
+            ]
+          ]
+        },
+        "HandRPart012": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.68,
+              26.09,
+              -42.91781297689501
+            ],
+            [
+              66.96000000000001,
+              39.91,
+              70.902187023105
+            ]
+          ]
+        },
+        "HandRPart013": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.3,
+              26.09,
+              -42.91781297689501
+            ],
+            [
+              70.56,
+              39.91,
+              70.902187023105
+            ]
+          ]
+        },
+        "HandRPart014": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.57,
+              28.45,
+              -40.559396279380735
+            ],
+            [
+              72.65,
+              37.55,
+              68.542187023105
+            ]
+          ]
+        },
+        "HandRPart015": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.95,
+              32.2,
+              -40.297812976895
+            ],
+            [
+              72.55,
+              33.8,
+              61.802187023105
+            ]
+          ]
+        },
+        "HandRPart016": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.22,
+              -3.15,
+              -107.68
+            ],
+            [
+              79.46000000000001,
+              3.0999999999999996,
+              -5.4399999999999995
+            ]
+          ]
+        },
+        "HandRPart017": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.22,
+              -3.15,
+              -94.56
+            ],
+            [
+              79.46000000000001,
+              3.0999999999999996,
+              7.68
+            ]
+          ]
+        },
+        "HandRPart018": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.8,
+              0.011999999999704691,
+              -107.93999093198475
+            ],
+            [
+              78.9500000000005,
+              7.94,
+              7.939990931984747
+            ]
+          ]
+        },
+        "HandRPart019": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.8,
+              -7.94,
+              -107.93999093198475
+            ],
+            [
+              78.9500000000005,
+              -0.011999999999889432,
+              7.939990931984747
+            ]
+          ]
+        },
+        "HandRPart020": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.32,
+              0.006999999999997084,
+              -108.74999719999956
+            ],
+            [
+              73.45,
+              8.75,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart021": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.32,
+              -8.75,
+              -108.74999719999956
+            ],
+            [
+              73.45,
+              -0.006999999999996869,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart022": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              73.81,
+              0.006999999999997084,
+              -108.74999719999956
+            ],
+            [
+              75.28999999999999,
+              8.75,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart023": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              73.81,
+              -8.75,
+              -108.74999719999956
+            ],
+            [
+              75.28999999999999,
+              -0.006999999999996869,
+              8.749997199999552
+            ]
+          ]
+        },
+        "HandRPart024": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.58,
+              0.006999999999999511,
+              -104.61999469696666
+            ],
+            [
+              70.25999999999999,
+              4.62,
+              4.619994696966653
+            ]
+          ]
+        },
+        "HandRPart025": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.58,
+              -4.62,
+              -104.61999469696666
+            ],
+            [
+              70.25999999999999,
+              -0.0069999999999985005,
+              4.619994696966653
+            ]
+          ]
+        },
+        "HandRPart026": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.22,
+              0.006999999999998652,
+              -105.39999546296106
+            ],
+            [
+              73.72,
+              5.4,
+              5.3999954629610585
+            ]
+          ]
+        },
+        "HandRPart027": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.22,
+              -5.4,
+              -105.39999546296106
+            ],
+            [
+              73.72,
+              -0.006999999999997216,
+              5.3999954629610585
+            ]
+          ]
+        },
+        "HandRPart028": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.67,
+              -3.87,
+              -112.04
+            ],
+            [
+              75.11,
+              3.72,
+              -8.6
+            ]
+          ]
+        },
+        "HandRPart029": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.67,
+              -3.87,
+              -91.4
+            ],
+            [
+              75.11,
+              3.72,
+              12.040000000000001
+            ]
+          ]
+        },
+        "HandRPart030": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.28,
+              -10.1,
+              -112.2
+            ],
+            [
+              75.57,
+              3.0000001167615996e-17,
+              12.2
+            ]
+          ]
+        },
+        "HandRPart031": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.1,
+              -16.15,
+              -112.2
+            ],
+            [
+              75.57000000000001,
+              57.4,
+              78.99218702310463
+            ]
+          ]
+        },
+        "InstalledPiece218": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.499999999999968,
+              -48.7387018289189,
+              -111.6032137171862
+            ],
+            [
+              64.0,
+              -0.4387018289188873,
+              11.666475770362561
+            ]
+          ]
+        },
+        "InstalledPiece220": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              78.0,
+              -31.088701828918893,
+              -133.7532137171862
+            ],
+            [
+              90.00000000000001,
+              -17.088701828918893,
+              -19.753213717186195
+            ]
+          ]
+        },
+        "InstalledPiece221": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              45.45,
+              25.5,
+              -75.45
+            ],
+            [
+              52.55,
+              31.5,
+              31.249999999999996
+            ]
+          ]
+        },
+        "InstalledPiece222": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              42.0,
+              16.5,
+              -75.7
+            ],
+            [
+              56.0,
+              32.9,
+              35.849999999999994
+            ]
+          ]
+        },
+        "MainBenchBearingCap": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.12,
+              -29.66,
+              -63.76229516856366
+            ],
+            [
+              75.42,
+              -2.1499999999997588,
+              49.58770483143634
+            ]
+          ]
+        },
+        "MainBenchBearingCapScrew1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.2,
+              -26.38,
+              -66.94229516856366
+            ],
+            [
+              73.56,
+              -23.02,
+              43.13770483143634
+            ]
+          ]
+        },
+        "MainBenchBearingCapScrew2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              72.0,
+              -29.58,
+              -66.94229516856366
+            ],
+            [
+              75.36,
+              -26.22,
+              43.13770483143634
+            ]
+          ]
+        },
+        "MainDrawer": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.07999999999999,
+              -41.150000000000006,
+              -89.50825173846363
+            ],
+            [
+              75.42,
+              14.500000000000002,
+              67.17655552968594
+            ]
+          ]
+        },
+        "MainFrontCirclip": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              74.75,
+              -23.030805733026746,
+              -71.76229516856367
+            ],
+            [
+              75.24000000000001,
+              -4.414738606138448,
+              46.93770483143634
+            ]
+          ]
+        },
+        "MainHubBush": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.7,
+              -22.680805733026748,
+              -71.41229516856366
+            ],
+            [
+              74.7,
+              -4.680805733026748,
+              46.58770483143634
+            ]
+          ]
+        },
+        "MainPinion": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.2,
+              -35.597651197831595,
+              -84.32914063336857
+            ],
+            [
+              81.50035833708846,
+              8.23603973177819,
+              59.50455029624122
+            ]
+          ]
+        },
+        "MainRearKeeper": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.199999999999989,
+              -39.82291458706196,
+              -76.00328200039695
+            ],
+            [
+              19.35,
+              12.461303127061967,
+              51.17869166039692
+            ]
+          ]
+        },
+        "MainRearKeeperScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.47,
+              -38.58152084262603,
+              -73.14817256681836
+            ],
+            [
+              25.0,
+              -33.32152084262602,
+              32.11182743318164
+            ]
+          ]
+        },
+        "MainRearKeeperScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.47,
+              5.959909382626033,
+              -56.93641777318167
+            ],
+            [
+              25.0,
+              11.219909382626032,
+              48.32358222681834
+            ]
+          ]
+        },
+        "MainRotor": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.70000000000002,
+              -16.180805733026773,
+              -64.91229516856367
+            ],
+            [
+              81.70000000000002,
+              -11.180805733026771,
+              40.087704831436334
+            ]
+          ]
+        },
+        "MainShoulderBolt1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.55,
+              6.970000000000001,
+              -74.23
+            ],
+            [
+              70.62,
+              13.03,
+              31.830000000000002
+            ]
+          ]
+        },
+        "MainShoulderBolt2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.55,
+              6.370000000000001,
+              -48.88
+            ],
+            [
+              70.62,
+              12.43,
+              57.18
+            ]
+          ]
+        },
+        "MainStator": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.699999999999996,
+              -40.78903069398663,
+              -89.52052012952353
+            ],
+            [
+              60.70000000000001,
+              13.427419227933093,
+              67.7501078882835
+            ]
+          ]
+        },
+        "MainThrustRing": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.97999999999999,
+              -21.91080573302675,
+              -70.64229516856366
+            ],
+            [
+              71.62,
+              -5.450805733026748,
+              45.817704831436345
+            ]
+          ]
+        },
+        "MainThrustRing001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              74.75999999999999,
+              -21.91080573302675,
+              -70.64229516856366
+            ],
+            [
+              75.47999999999999,
+              -5.450805733026748,
+              45.817704831436345
+            ]
+          ]
+        },
+        "PitchRAnchorScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.6,
+              -39.3,
+              -88.91
+            ],
+            [
+              53.199999999999996,
+              -34.7,
+              20.15
+            ]
+          ]
+        },
+        "PitchRAnchorScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              53.77685694750336,
+              -39.3,
+              -89.27082200503884
+            ],
+            [
+              59.39568789335109,
+              -34.7,
+              20.385457166167726
+            ]
+          ]
+        },
+        "PitchRPart": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              43.50000000000004,
+              -83.45000000000003,
+              -88.24999999999997
+            ],
+            [
+              53.00000000000004,
+              -40.950000000000024,
+              54.250000000000036
+            ]
+          ]
+        },
+        "PitchRPart001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              28.500000000000043,
+              -82.40000000000003,
+              -87.19999999999997
+            ],
+            [
+              43.50000000000004,
+              -42.00000000000003,
+              53.20000000000003
+            ]
+          ]
+        },
+        "PitchRPart002": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.000000000000043,
+              -83.45000000000003,
+              -88.24999999999997
+            ],
+            [
+              28.500000000000043,
+              -40.950000000000024,
+              54.250000000000036
+            ]
+          ]
+        },
+        "PitchRPart003": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.850000000000044,
+              -69.70000000000003,
+              -46.74999999999997
+            ],
+            [
+              26.650000000000045,
+              -54.70000000000003,
+              57.25000000000003
+            ]
+          ]
+        },
+        "PitchRPart004": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              53.00000000000004,
+              -73.45000000000003,
+              -78.24999999999997
+            ],
+            [
+              56.00000000000004,
+              -50.95000000000003,
+              44.25000000000003
+            ]
+          ]
+        },
+        "PitchRPart005": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.0,
+              -64.75,
+              -69.55
+            ],
+            [
+              77.0,
+              -59.650000000000006,
+              35.55
+            ]
+          ]
+        },
+        "PitchRPart007": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              16.85,
+              -49.9,
+              -69.8
+            ],
+            [
+              21.650000000000002,
+              -36.1,
+              35.8
+            ]
+          ]
+        },
+        "PitchRPart008": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.4,
+              -39.5,
+              -68.6
+            ],
+            [
+              21.6,
+              -35.2,
+              34.6
+            ]
+          ]
+        },
+        "PitchRPart009": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.04999999999987,
+              -72.0873189456284,
+              -76.91982495331749
+            ],
+            [
+              70.3,
+              -52.31268105437161,
+              42.91982495331749
+            ]
+          ]
+        },
+        "PitchRPart010": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.04999999999973,
+              -59.148994106887,
+              -105.2096179371552
+            ],
+            [
+              70.3,
+              -15.524211600819001,
+              38.45627114217121
+            ]
+          ]
+        },
+        "PitchRPart011": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.8,
+              -65.81157226854278,
+              -111.85066310681256
+            ],
+            [
+              66.75000000000102,
+              -8.872251419085487,
+              45.09574317489094
+            ]
+          ]
+        },
+        "PitchRPart012": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.8,
+              -13.734996966773922,
+              -113.73447781502838
+            ],
+            [
+              66.75000000000054,
+              13.71851659517102,
+              13.723490306486184
+            ]
+          ]
+        },
+        "PitchRPart013": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.04,
+              -66.0,
+              -70.8
+            ],
+            [
+              67.025,
+              -58.400000000000006,
+              36.8
+            ]
+          ]
+        },
+        "PitchRPart014": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.335,
+              -66.75,
+              -71.55
+            ],
+            [
+              72.69999999999999,
+              -57.650000000000006,
+              37.55
+            ]
+          ]
+        },
+        "PitchRPart015": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.835,
+              -63.0,
+              -64.81
+            ],
+            [
+              72.43499999999999,
+              -61.400000000000006,
+              37.33
+            ]
+          ]
+        },
+        "PitchRPart016": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.15,
+              -41.336602853853094,
+              -87.37667339749203
+            ],
+            [
+              64.5,
+              -33.336602853853094,
+              20.623326602507966
+            ]
+          ]
+        },
+        "PitchRPart017": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.55,
+              -41.336602853853094,
+              -87.37667339749203
+            ],
+            [
+              73.45,
+              -33.336602853853094,
+              20.623326602507966
+            ]
+          ]
+        },
+        "PitchRPart018": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.63,
+              -39.826602853853004,
+              -85.866673397492
+            ],
+            [
+              73.92,
+              -34.846602853853,
+              19.113326602508003
+            ]
+          ]
+        },
+        "PitchRPart019": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.64,
+              -40.576602853853004,
+              -86.616673397492
+            ],
+            [
+              60.980000000000004,
+              -34.096602853853,
+              19.863326602508003
+            ]
+          ]
+        },
+        "PitchRPart020": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              73.56,
+              -40.576602853853004,
+              -86.616673397492
+            ],
+            [
+              73.9,
+              -34.096602853853,
+              19.863326602508003
+            ]
+          ]
+        },
+        "PitchRPart021": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.57,
+              -5.0,
+              -105.0
+            ],
+            [
+              76.85,
+              5.0,
+              4.999577482147867
+            ]
+          ]
+        },
+        "PitchRPart022": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              74.37,
+              -2.86,
+              -97.98
+            ],
+            [
+              76.72999999999999,
+              2.37,
+              4.38
+            ]
+          ]
+        },
+        "PitchRPart023": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.2,
+              -3.74,
+              -103.74
+            ],
+            [
+              65.57,
+              3.74,
+              3.74
+            ]
+          ]
+        },
+        "PitchRPart024": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.1,
+              -86.6,
+              -102.83917339749203
+            ],
+            [
+              73.45,
+              -31.636602853853095,
+              48.0
+            ]
+          ]
+        },
+        "PitchRServiceInsert1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.68,
+              -39.22,
+              -83.17
+            ],
+            [
+              53.12,
+              -34.78,
+              20.6
+            ]
+          ]
+        },
+        "PitchRServiceInsert2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.08829513739495,
+              -39.22,
+              -83.64769382353761
+            ],
+            [
+              60.23462549025075,
+              -34.78,
+              20.988242131018108
+            ]
+          ]
+        },
+        "SwitchPlunger": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              47.349999,
+              26.849999,
+              -76.44
+            ],
+            [
+              50.650001,
+              30.150001,
+              25.049999999999994
+            ]
+          ]
+        }
+      },
+      "reverse_same_swept_set": true,
+      "status": "clear",
+      "stroke_mm": [
+        0,
+        0,
+        -100
+      ]
+    },
+    "Loaded bay leg 3": {
+      "fixed_count": 92,
+      "members": {
+        "AxialBayBridgeInsert3": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.7,
+              -241.37,
+              -107.8
+            ],
+            [
+              24.3,
+              -56.37,
+              -103.2
+            ]
+          ]
+        },
+        "AxialBayBridgeInsert4": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.7,
+              -241.37,
+              -96.8
+            ],
+            [
+              24.3,
+              -56.37,
+              -92.2
+            ]
+          ]
+        },
+        "AxialBayBridgeScrew3": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.27,
+              -249.5,
+              -108.23
+            ],
+            [
+              24.73,
+              -56.7,
+              -102.77
+            ]
+          ]
+        },
+        "AxialBayBridgeScrew4": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.27,
+              -249.5,
+              -97.23
+            ],
+            [
+              24.73,
+              -56.7,
+              -91.77
+            ]
+          ]
+        },
+        "AxialRightBayFrame": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.999999999999998,
+              -243.0,
+              -177.0
+            ],
+            [
+              92.70000000000002,
+              51.17412825451789,
+              -40.9
+            ]
+          ]
+        },
+        "FixtureHandle": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              16.5,
+              -279.0,
+              -109.0
+            ],
+            [
+              27.5,
+              -61.55,
+              -91.0
+            ]
+          ]
+        },
+        "FixtureMandrel": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              43.8,
+              -206.4087018289189,
+              -129.0732137171862
+            ],
+            [
+              74.3,
+              -21.7687018289189,
+              -124.6332137171862
+            ]
+          ]
+        },
+        "FixturePlatform": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.0,
+              -180.0,
+              -182.0
+            ],
+            [
+              56.0,
+              28.0,
+              -177.0
+            ]
+          ]
+        },
+        "HandRAnchorScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.5,
+              -181.12,
+              -66.25
+            ],
+            [
+              63.0,
+              10.54,
+              -61.75
+            ]
+          ]
+        },
+        "HandRAnchorScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.5,
+              -181.12,
+              -66.25
+            ],
+            [
+              75.0,
+              10.54,
+              -61.75
+            ]
+          ]
+        },
+        "HandRCaptiveHub": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.1,
+              -186.15,
+              -106.15
+            ],
+            [
+              79.57333427902276,
+              6.15,
+              -93.85
+            ]
+          ]
+        },
+        "HandRCaptiveLock": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.44798952942449,
+              -177.44,
+              -100.78274068086584
+            ],
+            [
+              78.84,
+              4.02,
+              -99.21725772668164
+            ]
+          ]
+        },
+        "HandRLowerJaw": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.1,
+              -188.12,
+              -102.42
+            ],
+            [
+              78.95,
+              -3.864867397466567,
+              -97.58
+            ]
+          ]
+        },
+        "HandRLowerJawM12_1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              76.47999999999999,
+              -187.78,
+              -102.23
+            ],
+            [
+              78.93,
+              -6.04,
+              -100.49
+            ]
+          ]
+        },
+        "HandRLowerJawM12_2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              76.47999999999999,
+              -187.78,
+              -99.51
+            ],
+            [
+              78.93,
+              -6.04,
+              -97.77
+            ]
+          ]
+        },
+        "HandRPart": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              43.49999999999997,
+              -168.25000000000003,
+              -57.25781297689543
+            ],
+            [
+              52.99999999999997,
+              54.24999999999998,
+              -14.757812976895423
+            ]
+          ]
+        },
+        "HandRPart001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              28.49999999999997,
+              -167.20000000000002,
+              -56.20781297689543
+            ],
+            [
+              43.49999999999997,
+              53.199999999999974,
+              -15.807812976895434
+            ]
+          ]
+        },
+        "HandRPart002": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              17.99999999999997,
+              -168.25000000000003,
+              -57.25781297689543
+            ],
+            [
+              28.49999999999997,
+              54.24999999999998,
+              -14.757812976895423
+            ]
+          ]
+        },
+        "HandRPart003": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.849999999999973,
+              -154.50000000000003,
+              -60.25781297689543
+            ],
+            [
+              26.649999999999974,
+              40.49999999999997,
+              -56.25781297689543
+            ]
+          ]
+        },
+        "HandRPart004": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              52.99999999999997,
+              -158.25000000000003,
+              -47.25781297689543
+            ],
+            [
+              55.99999999999997,
+              44.24999999999997,
+              -24.757812976895423
+            ]
+          ]
+        },
+        "HandRPart005": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.0,
+              -149.55,
+              -38.557812976895
+            ],
+            [
+              77.0,
+              35.55,
+              -33.457812976895
+            ]
+          ]
+        },
+        "HandRPart007": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              16.85,
+              -173.1,
+              -38.80781297689537
+            ],
+            [
+              21.65,
+              20.7,
+              -33.20781297689537
+            ]
+          ]
+        },
+        "HandRPart008": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.4,
+              -174.3,
+              -37.607812976895374
+            ],
+            [
+              21.6,
+              10.3,
+              -34.40781297689537
+            ]
+          ]
+        },
+        "HandRPart009": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.9599999999999,
+              -153.25456457756331,
+              -42.26237755445832
+            ],
+            [
+              70.3,
+              39.254564577563315,
+              -29.75324839933168
+            ]
+          ]
+        },
+        "HandRPart010": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.05,
+              -187.1661123887997,
+              -107.16611238879969
+            ],
+            [
+              70.22999999999999,
+              40.1661123887997,
+              -28.841700588095676
+            ]
+          ]
+        },
+        "HandRPart011": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.04,
+              -150.8,
+              -39.807812976895
+            ],
+            [
+              66.655,
+              36.8,
+              -32.207812976895
+            ]
+          ]
+        },
+        "HandRPart012": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.68,
+              -153.91,
+              -42.91781297689501
+            ],
+            [
+              66.96000000000001,
+              39.91,
+              -29.097812976895
+            ]
+          ]
+        },
+        "HandRPart013": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.3,
+              -153.91,
+              -42.91781297689501
+            ],
+            [
+              70.56,
+              39.91,
+              -29.097812976895
+            ]
+          ]
+        },
+        "HandRPart014": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.57,
+              -151.55,
+              -40.559396279380735
+            ],
+            [
+              72.65,
+              37.55,
+              -31.457812976895
+            ]
+          ]
+        },
+        "HandRPart015": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.95,
+              -147.8,
+              -40.297812976895
+            ],
+            [
+              72.55,
+              33.8,
+              -38.197812976895
+            ]
+          ]
+        },
+        "HandRPart016": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.22,
+              -183.15,
+              -107.68
+            ],
+            [
+              79.46000000000001,
+              3.0999999999999996,
+              -105.44
+            ]
+          ]
+        },
+        "HandRPart017": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              77.22,
+              -183.15,
+              -94.56
+            ],
+            [
+              79.46000000000001,
+              3.0999999999999996,
+              -92.32
+            ]
+          ]
+        },
+        "HandRPart018": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.8,
+              -179.98800000000028,
+              -107.93999093198475
+            ],
+            [
+              78.9500000000005,
+              7.94,
+              -92.06000906801525
+            ]
+          ]
+        },
+        "HandRPart019": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              66.8,
+              -187.94,
+              -107.93999093198475
+            ],
+            [
+              78.9500000000005,
+              -0.011999999999889432,
+              -92.06000906801525
+            ]
+          ]
+        },
+        "HandRPart020": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.32,
+              -179.993,
+              -108.74999719999956
+            ],
+            [
+              73.45,
+              8.75,
+              -91.25000280000044
+            ]
+          ]
+        },
+        "HandRPart021": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.32,
+              -188.75,
+              -108.74999719999956
+            ],
+            [
+              73.45,
+              -0.006999999999996869,
+              -91.25000280000044
+            ]
+          ]
+        },
+        "HandRPart022": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              73.81,
+              -179.993,
+              -108.74999719999956
+            ],
+            [
+              75.28999999999999,
+              8.75,
+              -91.25000280000044
+            ]
+          ]
+        },
+        "HandRPart023": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              73.81,
+              -188.75,
+              -108.74999719999956
+            ],
+            [
+              75.28999999999999,
+              -0.006999999999996869,
+              -91.25000280000044
+            ]
+          ]
+        },
+        "HandRPart024": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.58,
+              -179.993,
+              -104.61999469696666
+            ],
+            [
+              70.25999999999999,
+              4.62,
+              -95.38000530303334
+            ]
+          ]
+        },
+        "HandRPart025": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.58,
+              -184.62,
+              -104.61999469696666
+            ],
+            [
+              70.25999999999999,
+              -0.0069999999999985005,
+              -95.38000530303334
+            ]
+          ]
+        },
+        "HandRPart026": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.22,
+              -179.993,
+              -105.39999546296106
+            ],
+            [
+              73.72,
+              5.4,
+              -94.60000453703894
+            ]
+          ]
+        },
+        "HandRPart027": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.22,
+              -185.4,
+              -105.39999546296106
+            ],
+            [
+              73.72,
+              -0.006999999999997216,
+              -94.60000453703894
+            ]
+          ]
+        },
+        "HandRPart028": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.67,
+              -183.87,
+              -112.04
+            ],
+            [
+              75.11,
+              3.72,
+              -108.6
+            ]
+          ]
+        },
+        "HandRPart029": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.67,
+              -183.87,
+              -91.4
+            ],
+            [
+              75.11,
+              3.72,
+              -87.96
+            ]
+          ]
+        },
+        "HandRPart030": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.28,
+              -190.1,
+              -112.2
+            ],
+            [
+              75.57,
+              3.0000001167615996e-17,
+              -87.8
+            ]
+          ]
+        },
+        "HandRPart031": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.1,
+              -196.15,
+              -112.2
+            ],
+            [
+              75.57000000000001,
+              57.4,
+              -21.007812976895366
+            ]
+          ]
+        },
+        "InstalledPiece218": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.499999999999968,
+              -228.7387018289189,
+              -111.6032137171862
+            ],
+            [
+              64.0,
+              -0.4387018289188873,
+              -88.33352422963743
+            ]
+          ]
+        },
+        "InstalledPiece220": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              78.0,
+              -211.0887018289189,
+              -133.7532137171862
+            ],
+            [
+              90.00000000000001,
+              -17.088701828918893,
+              -119.7532137171862
+            ]
+          ]
+        },
+        "InstalledPiece221": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              45.45,
+              -154.5,
+              -75.45
+            ],
+            [
+              52.55,
+              31.5,
+              -68.75
+            ]
+          ]
+        },
+        "InstalledPiece222": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              42.0,
+              -163.5,
+              -75.7
+            ],
+            [
+              56.0,
+              32.9,
+              -64.15
+            ]
+          ]
+        },
+        "MainBenchBearingCap": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.12,
+              -209.66,
+              -63.76229516856366
+            ],
+            [
+              75.42,
+              -2.1499999999997588,
+              -50.41229516856366
+            ]
+          ]
+        },
+        "MainBenchBearingCapScrew1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.2,
+              -206.38,
+              -66.94229516856366
+            ],
+            [
+              73.56,
+              -23.02,
+              -56.86229516856366
+            ]
+          ]
+        },
+        "MainBenchBearingCapScrew2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              72.0,
+              -209.57999999999998,
+              -66.94229516856366
+            ],
+            [
+              75.36,
+              -26.22,
+              -56.86229516856366
+            ]
+          ]
+        },
+        "MainDrawer": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.07999999999999,
+              -221.15,
+              -89.50825173846363
+            ],
+            [
+              75.42,
+              14.500000000000002,
+              -32.82344447031406
+            ]
+          ]
+        },
+        "MainFrontCirclip": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              74.75,
+              -203.03080573302674,
+              -71.76229516856367
+            ],
+            [
+              75.24000000000001,
+              -4.414738606138448,
+              -53.06229516856366
+            ]
+          ]
+        },
+        "MainHubBush": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              71.7,
+              -202.68080573302674,
+              -71.41229516856366
+            ],
+            [
+              74.7,
+              -4.680805733026748,
+              -53.41229516856366
+            ]
+          ]
+        },
+        "MainPinion": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.2,
+              -215.5976511978316,
+              -84.32914063336857
+            ],
+            [
+              81.50035833708846,
+              8.23603973177819,
+              -40.49544970375878
+            ]
+          ]
+        },
+        "MainRearKeeper": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.199999999999989,
+              -219.82291458706197,
+              -76.00328200039695
+            ],
+            [
+              19.35,
+              12.461303127061967,
+              -48.82130833960308
+            ]
+          ]
+        },
+        "MainRearKeeperScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.47,
+              -218.58152084262602,
+              -73.14817256681836
+            ],
+            [
+              25.0,
+              -33.32152084262602,
+              -67.88817256681835
+            ]
+          ]
+        },
+        "MainRearKeeperScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              15.47,
+              -174.04009061737398,
+              -56.93641777318167
+            ],
+            [
+              25.0,
+              11.219909382626032,
+              -51.67641777318166
+            ]
+          ]
+        },
+        "MainRotor": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.70000000000002,
+              -196.18080573302677,
+              -64.91229516856367
+            ],
+            [
+              81.70000000000002,
+              -11.180805733026771,
+              -59.912295168563666
+            ]
+          ]
+        },
+        "MainShoulderBolt1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.55,
+              -173.03,
+              -74.23
+            ],
+            [
+              70.62,
+              13.03,
+              -68.17
+            ]
+          ]
+        },
+        "MainShoulderBolt2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              58.55,
+              -173.63,
+              -48.88
+            ],
+            [
+              70.62,
+              12.43,
+              -42.82
+            ]
+          ]
+        },
+        "MainStator": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.699999999999996,
+              -220.78903069398663,
+              -89.52052012952353
+            ],
+            [
+              60.70000000000001,
+              13.427419227933093,
+              -32.249892111716505
+            ]
+          ]
+        },
+        "MainThrustRing": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.97999999999999,
+              -201.91080573302673,
+              -70.64229516856366
+            ],
+            [
+              71.62,
+              -5.450805733026748,
+              -54.182295168563655
+            ]
+          ]
+        },
+        "MainThrustRing001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              74.75999999999999,
+              -201.91080573302673,
+              -70.64229516856366
+            ],
+            [
+              75.47999999999999,
+              -5.450805733026748,
+              -54.182295168563655
+            ]
+          ]
+        },
+        "PitchRAnchorScrew": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.6,
+              -219.3,
+              -88.91
+            ],
+            [
+              53.199999999999996,
+              -34.7,
+              -79.85
+            ]
+          ]
+        },
+        "PitchRAnchorScrew001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              53.77685694750336,
+              -219.3,
+              -89.27082200503884
+            ],
+            [
+              59.39568789335109,
+              -34.7,
+              -79.61454283383227
+            ]
+          ]
+        },
+        "PitchRPart": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              43.50000000000004,
+              -263.45000000000005,
+              -88.24999999999997
+            ],
+            [
+              53.00000000000004,
+              -40.950000000000024,
+              -45.749999999999964
+            ]
+          ]
+        },
+        "PitchRPart001": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              28.500000000000043,
+              -262.40000000000003,
+              -87.19999999999997
+            ],
+            [
+              43.50000000000004,
+              -42.00000000000003,
+              -46.79999999999997
+            ]
+          ]
+        },
+        "PitchRPart002": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.000000000000043,
+              -263.45000000000005,
+              -88.24999999999997
+            ],
+            [
+              28.500000000000043,
+              -40.950000000000024,
+              -45.749999999999964
+            ]
+          ]
+        },
+        "PitchRPart003": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              19.850000000000044,
+              -249.70000000000005,
+              -46.74999999999997
+            ],
+            [
+              26.650000000000045,
+              -54.70000000000003,
+              -42.74999999999997
+            ]
+          ]
+        },
+        "PitchRPart004": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              53.00000000000004,
+              -253.45000000000005,
+              -78.24999999999997
+            ],
+            [
+              56.00000000000004,
+              -50.95000000000003,
+              -55.74999999999997
+            ]
+          ]
+        },
+        "PitchRPart005": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.0,
+              -244.75,
+              -69.55
+            ],
+            [
+              77.0,
+              -59.650000000000006,
+              -64.45
+            ]
+          ]
+        },
+        "PitchRPart007": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              16.85,
+              -229.9,
+              -69.8
+            ],
+            [
+              21.650000000000002,
+              -36.1,
+              -64.2
+            ]
+          ]
+        },
+        "PitchRPart008": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.4,
+              -219.5,
+              -68.6
+            ],
+            [
+              21.6,
+              -35.2,
+              -65.4
+            ]
+          ]
+        },
+        "PitchRPart009": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.04999999999987,
+              -252.0873189456284,
+              -76.91982495331749
+            ],
+            [
+              70.3,
+              -52.31268105437161,
+              -57.08017504668251
+            ]
+          ]
+        },
+        "PitchRPart010": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              67.04999999999973,
+              -239.14899410688702,
+              -105.2096179371552
+            ],
+            [
+              70.3,
+              -15.524211600819001,
+              -61.54372885782879
+            ]
+          ]
+        },
+        "PitchRPart011": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.8,
+              -245.81157226854276,
+              -111.85066310681256
+            ],
+            [
+              66.75000000000102,
+              -8.872251419085487,
+              -54.90425682510906
+            ]
+          ]
+        },
+        "PitchRPart012": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.8,
+              -193.73499696677393,
+              -113.73447781502838
+            ],
+            [
+              66.75000000000054,
+              13.71851659517102,
+              -86.27650969351382
+            ]
+          ]
+        },
+        "PitchRPart013": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              56.04,
+              -246.0,
+              -70.8
+            ],
+            [
+              67.025,
+              -58.400000000000006,
+              -63.2
+            ]
+          ]
+        },
+        "PitchRPart014": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.335,
+              -246.75,
+              -71.55
+            ],
+            [
+              72.69999999999999,
+              -57.650000000000006,
+              -62.45
+            ]
+          ]
+        },
+        "PitchRPart015": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.835,
+              -243.0,
+              -64.81
+            ],
+            [
+              72.43499999999999,
+              -61.400000000000006,
+              -62.67
+            ]
+          ]
+        },
+        "PitchRPart016": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              61.15,
+              -221.3366028538531,
+              -87.37667339749203
+            ],
+            [
+              64.5,
+              -33.336602853853094,
+              -79.37667339749203
+            ]
+          ]
+        },
+        "PitchRPart017": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              70.55,
+              -221.3366028538531,
+              -87.37667339749203
+            ],
+            [
+              73.45,
+              -33.336602853853094,
+              -79.37667339749203
+            ]
+          ]
+        },
+        "PitchRPart018": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.63,
+              -219.826602853853,
+              -85.866673397492
+            ],
+            [
+              73.92,
+              -34.846602853853,
+              -80.88667339749199
+            ]
+          ]
+        },
+        "PitchRPart019": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              60.64,
+              -220.576602853853,
+              -86.616673397492
+            ],
+            [
+              60.980000000000004,
+              -34.096602853853,
+              -80.13667339749199
+            ]
+          ]
+        },
+        "PitchRPart020": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              73.56,
+              -220.576602853853,
+              -86.616673397492
+            ],
+            [
+              73.9,
+              -34.096602853853,
+              -80.13667339749199
+            ]
+          ]
+        },
+        "PitchRPart021": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.57,
+              -185.0,
+              -105.0
+            ],
+            [
+              76.85,
+              5.0,
+              -95.00042251785213
+            ]
+          ]
+        },
+        "PitchRPart022": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              74.37,
+              -182.86,
+              -97.98
+            ],
+            [
+              76.72999999999999,
+              2.37,
+              -95.62
+            ]
+          ]
+        },
+        "PitchRPart023": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              64.2,
+              -183.74,
+              -103.74
+            ],
+            [
+              65.57,
+              3.74,
+              -96.26
+            ]
+          ]
+        },
+        "PitchRPart024": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              18.1,
+              -266.6,
+              -102.83917339749203
+            ],
+            [
+              73.45,
+              -31.636602853853095,
+              -52.0
+            ]
+          ]
+        },
+        "PitchRServiceInsert1": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              48.68,
+              -219.22,
+              -83.17
+            ],
+            [
+              53.12,
+              -34.78,
+              -79.4
+            ]
+          ]
+        },
+        "PitchRServiceInsert2": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              55.08829513739495,
+              -219.22,
+              -83.64769382353761
+            ],
+            [
+              60.23462549025075,
+              -34.78,
+              -79.01175786898189
+            ]
+          ]
+        },
+        "SwitchPlunger": {
+          "axis_exclusions": 92,
+          "status": "clear",
+          "sweep_bounds_mm": [
+            [
+              47.349999,
+              -153.150001,
+              -76.44
+            ],
+            [
+              50.650001,
+              30.150001,
+              -74.95
+            ]
+          ]
+        }
+      },
+      "reverse_same_swept_set": true,
+      "status": "clear",
+      "stroke_mm": [
+        0,
+        -180,
+        0
+      ]
+    },
+    "SideR indexed pinion +X35 bench from parked": {
+      "axis_exclusions": 92,
+      "envelope_result": {
+        "overlap_mm3": {},
+        "status": "clear",
+        "tested": [
+          "AxialRightBayFrame"
+        ],
+        "unchecked": []
+      },
+      "members_checked": [
+        "AxialRightBayFrame"
+      ],
+      "missing": [],
+      "profile_error": "SMLib boolean: operation: solidcore: SmApiBoolean: boolean::topology_intersector::p1::relate: relating the operands' entities failed: the edge from (53.8, -17.08870182891, -26.75321371718) to (53.8, -24.08870182891, -19.75321371718) of the B-rep is related to the edge from (53.79999749999999, -17.08870182891, -26.75321371718) to (53.79999749999999, -24.08870182891, -19.75321371718) and was asked for the edge from (53.79999749999999, -24.08870182891, -19.75321371718) to (53.79999749999999, -17.08870182891, -26.75321371718): another entity is already related to the other one",
+      "proof": "conservative swept box",
+      "reversible": true,
+      "slices": [],
+      "source_bounds_mm": [
+        [
+          53.8,
+          -31.088701828918893,
+          -33.7532137171862
+        ],
+        [
+          65.80000000000001,
+          -17.088701828918893,
+          -19.753213717186195
+        ]
+      ],
+      "status": "clear",
+      "stroke_mm": [
+        35,
+        0,
+        0
+      ],
+      "sweep_bounds_mm": [
+        [
+          53.8,
+          -31.088701828918893,
+          -33.7532137171862
+        ],
+        [
+          100.80000000000001,
+          -17.088701828918893,
+          -19.753213717186195
+        ]
+      ]
+    }
+  },
+  "imports": {
+    "AxialBayBridge": {
+      "body": "AxialBayBridge",
+      "component": 19,
+      "format": "step",
+      "occurrence": 20,
+      "parity": {
+        "bbox": {
+          "max": [
+            10.0,
+            -61.54999999999998,
+            9.0
+          ],
+          "min": [
+            -10.0,
+            -67.0,
+            -9.0
+          ]
+        },
+        "center_of_mass_mm": [
+          3.6861176922589677e-16,
+          -64.90102213033866,
+          -1.4265710031181173e-16
+        ],
+        "closed": true,
+        "delta_volume_mm3": 6.821210263296962e-13,
+        "max_bound_delta_mm": 1.4210854715202004e-14,
+        "max_centroid_delta_mm": 4.263256414560601e-14,
+        "pass": true,
+        "volume_mm3": 1372.9705864439272
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeInsert1": {
+      "body": "AxialBayBridgeInsert1",
+      "component": 22,
+      "format": "step",
+      "occurrence": 23,
+      "parity": {
+        "bbox": {
+          "max": [
+            -3.7,
+            -56.37,
+            -3.2
+          ],
+          "min": [
+            -8.3,
+            -61.370000000000005,
+            -7.8
+          ]
+        },
+        "center_of_mass_mm": [
+          -6.000000000000001,
+          -58.87,
+          -5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.552713678800501e-14,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 8.881784197001252e-16,
+        "pass": true,
+        "volume_mm3": 46.56429361242622
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeInsert2": {
+      "body": "AxialBayBridgeInsert2",
+      "component": 28,
+      "format": "step",
+      "occurrence": 29,
+      "parity": {
+        "bbox": {
+          "max": [
+            -3.7,
+            -56.37,
+            7.8
+          ],
+          "min": [
+            -8.3,
+            -61.370000000000005,
+            3.2
+          ]
+        },
+        "center_of_mass_mm": [
+          -6.000000000000001,
+          -58.87,
+          5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 7.105427357601002e-15,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 7.105427357601002e-15,
+        "pass": true,
+        "volume_mm3": 46.56429361242619
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeInsert3": {
+      "body": "AxialBayBridgeInsert3",
+      "component": 37,
+      "format": "step",
+      "occurrence": 38,
+      "parity": {
+        "bbox": {
+          "max": [
+            8.3,
+            -56.37,
+            -3.2
+          ],
+          "min": [
+            3.7,
+            -61.370000000000005,
+            -7.8
+          ]
+        },
+        "center_of_mass_mm": [
+          6.000000000000001,
+          -58.87,
+          -5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.4210854715202004e-14,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 7.105427357601002e-15,
+        "pass": true,
+        "volume_mm3": 46.564293612426205
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeInsert4": {
+      "body": "AxialBayBridgeInsert4",
+      "component": 46,
+      "format": "step",
+      "occurrence": 47,
+      "parity": {
+        "bbox": {
+          "max": [
+            8.3,
+            -56.37,
+            7.8
+          ],
+          "min": [
+            3.7,
+            -61.370000000000005,
+            3.2
+          ]
+        },
+        "center_of_mass_mm": [
+          6.0,
+          -58.87,
+          5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.4210854715202004e-14,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 7.105427357601002e-15,
+        "pass": true,
+        "volume_mm3": 46.56429361242621
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeScrew1": {
+      "body": "AxialBayBridgeScrew1",
+      "component": 13,
+      "format": "step",
+      "occurrence": 14,
+      "parity": {
+        "bbox": {
+          "max": [
+            -3.27,
+            -56.699999999999996,
+            -2.7699999999999996
+          ],
+          "min": [
+            -8.73,
+            -69.50000000000001,
+            -8.23
+          ]
+        },
+        "center_of_mass_mm": [
+          -6.0,
+          -64.45217769026668,
+          -5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.6716406864579767e-12,
+        "max_bound_delta_mm": 1.4210854715202004e-14,
+        "max_centroid_delta_mm": 1.2789769243681803e-13,
+        "pass": true,
+        "volume_mm3": 123.80316124336343
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeScrew2": {
+      "body": "AxialBayBridgeScrew2",
+      "component": 25,
+      "format": "step",
+      "occurrence": 26,
+      "parity": {
+        "bbox": {
+          "max": [
+            -3.27,
+            -56.699999999999996,
+            8.23
+          ],
+          "min": [
+            -8.73,
+            -69.50000000000001,
+            2.7699999999999996
+          ]
+        },
+        "center_of_mass_mm": [
+          -6.0,
+          -64.45217769026668,
+          5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.6716406864579767e-12,
+        "max_bound_delta_mm": 1.4210854715202004e-14,
+        "max_centroid_delta_mm": 1.2789769243681803e-13,
+        "pass": true,
+        "volume_mm3": 123.80316124336343
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeScrew3": {
+      "body": "AxialBayBridgeScrew3",
+      "component": 31,
+      "format": "step",
+      "occurrence": 32,
+      "parity": {
+        "bbox": {
+          "max": [
+            8.73,
+            -56.699999999999996,
+            -2.7699999999999996
+          ],
+          "min": [
+            3.27,
+            -69.5,
+            -8.23
+          ]
+        },
+        "center_of_mass_mm": [
+          6.0,
+          -64.45217769026668,
+          -5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.6574298317427747e-12,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 1.2789769243681803e-13,
+        "pass": true,
+        "volume_mm3": 123.80316124336343
+      },
+      "reader": "solidcraft"
+    },
+    "AxialBayBridgeScrew4": {
+      "body": "AxialBayBridgeScrew4",
+      "component": 43,
+      "format": "step",
+      "occurrence": 44,
+      "parity": {
+        "bbox": {
+          "max": [
+            8.73,
+            -56.699999999999996,
+            8.23
+          ],
+          "min": [
+            3.27,
+            -69.5,
+            2.7699999999999996
+          ]
+        },
+        "center_of_mass_mm": [
+          6.0,
+          -64.45217769026668,
+          5.5
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.6716406864579767e-12,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 1.2789769243681803e-13,
+        "pass": true,
+        "volume_mm3": 123.80316124336343
+      },
+      "reader": "solidcraft"
+    },
+    "AxialRightBayFrame": {
+      "body": "AxialRightBayFrame",
+      "component": 40,
+      "format": "step",
+      "occurrence": 41,
+      "parity": {
+        "bbox": {
+          "max": [
+            76.70000000000002,
+            51.174128254518,
+            59.1
+          ],
+          "min": [
+            -1.1266750552155648e-15,
+            -63.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          48.4131742125509,
+          -4.629193156501668,
+          -11.422385373340909
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.02038785521290265,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 6.9588962077205e-06,
+        "pass": true,
+        "volume_mm3": 68331.65901878868
+      },
+      "reader": "solidcraft"
+    },
+    "ConnectedTrialFrame": {
+      "body": "ConnectedTrialFrame",
+      "component": 4,
+      "format": "step",
+      "occurrence": 5,
+      "parity": {
+        "bbox": {
+          "max": [
+            4.1995522861474e-15,
+            40.850369249194,
+            67.269960410567
+          ],
+          "min": [
+            -76.7,
+            -66.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          -47.69322683658841,
+          -9.777569817949324,
+          -9.04975581997146
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.11401774623664096,
+        "max_bound_delta_mm": 3.979039320256561e-13,
+        "max_centroid_delta_mm": 7.496408535700994e-05,
+        "pass": true,
+        "volume_mm3": 87602.9987379065
+      },
+      "reader": "cadmpeg"
+    },
+    "HandLPart007": {
+      "body": "HandLPart007",
+      "component": 10,
+      "format": "step",
+      "occurrence": 11,
+      "parity": {
+        "bbox": {
+          "max": [
+            -0.8499999999999999,
+            20.7,
+            66.792187023105
+          ],
+          "min": [
+            -5.650000000000001,
+            6.899999999999999,
+            61.19218702310499
+          ]
+        },
+        "center_of_mass_mm": [
+          -2.3620017730800416,
+          12.15217842350717,
+          63.992187023105
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.00013227355040612565,
+        "max_bound_delta_mm": 9.999999972531981e-08,
+        "max_centroid_delta_mm": 3.892757222345722e-06,
+        "pass": true,
+        "volume_mm3": 125.36926457179703
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece220": {
+      "body": "InstalledPiece220",
+      "component": 49,
+      "format": "step",
+      "occurrence": 50,
+      "parity": {
+        "bbox": {
+          "max": [
+            74.00000000000001,
+            -17.08870182891,
+            -19.75321371718
+          ],
+          "min": [
+            61.99999999999999,
+            -31.08870182891,
+            -33.75321371718001
+          ]
+        },
+        "center_of_mass_mm": [
+          67.68442315544654,
+          -24.08870182891399,
+          -26.725853323612235
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.0031620806548744e-10,
+        "max_bound_delta_mm": 8.892442338037654e-12,
+        "max_centroid_delta_mm": 4.888534022029489e-12,
+        "pass": true,
+        "volume_mm3": 1087.1375816932887
+      },
+      "reader": "solidcraft"
+    },
+    "PitchLPart007": {
+      "body": "PitchLPart007",
+      "component": 7,
+      "format": "step",
+      "occurrence": 8,
+      "parity": {
+        "bbox": {
+          "max": [
+            -0.8499999999999999,
+            -36.09999999999999,
+            35.8
+          ],
+          "min": [
+            -5.65,
+            -49.9,
+            30.2
+          ]
+        },
+        "center_of_mass_mm": [
+          -2.362001773080043,
+          -41.35217842350717,
+          33.0
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0001322735498234806,
+        "max_bound_delta_mm": 1.0000000028043132e-07,
+        "max_centroid_delta_mm": 3.892757185042228e-06,
+        "pass": true,
+        "volume_mm3": 125.36926457179696
+      },
+      "reader": "solidcraft"
+    },
+    "PitchLPart024": {
+      "body": "PitchLPart024",
+      "component": 16,
+      "format": "step",
+      "occurrence": 17,
+      "parity": {
+        "bbox": {
+          "max": [
+            -2.0999999999999996,
+            -31.636602853850004,
+            48.00000000000001
+          ],
+          "min": [
+            -57.45000000000001,
+            -86.6,
+            -2.839173397492
+          ]
+        },
+        "center_of_mass_mm": [
+          -40.90011706225614,
+          -54.23872381077822,
+          23.104403411620535
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.4176609915448353e-06,
+        "max_bound_delta_mm": 3.090860900556436e-12,
+        "max_centroid_delta_mm": 1.194035803564475e-08,
+        "pass": true,
+        "volume_mm3": 8641.85501609969
+      },
+      "reader": "solidcraft"
+    },
+    "PitchRPart024": {
+      "body": "PitchRPart024",
+      "component": 34,
+      "format": "step",
+      "occurrence": 35,
+      "parity": {
+        "bbox": {
+          "max": [
+            57.45000000000001,
+            -31.636602853850004,
+            48.00000000000001
+          ],
+          "min": [
+            2.0999999999999996,
+            -86.6,
+            -2.839173397492
+          ]
+        },
+        "center_of_mass_mm": [
+          40.91308120346732,
+          -54.49922573396072,
+          23.195578404442802
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.3735309039475396e-05,
+        "max_bound_delta_mm": 3.090860900556436e-12,
+        "max_centroid_delta_mm": 3.7811901165696327e-08,
+        "pass": true,
+        "volume_mm3": 8513.18587718906
+      },
+      "reader": "solidcraft"
+    }
+  },
+  "volume_threshold_mm3": 2e-06
+}

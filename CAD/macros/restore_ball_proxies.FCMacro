@@ -1,0 +1,24 @@
+"""Repair a BallGen document opened before its generator was registered.
+
+Run once in the existing FreeCAD session. No geometry recompute or save occurs.
+Restarting FreeCAD and reopening the original file also restores the proxies.
+"""
+from pathlib import Path
+import importlib
+import sys
+import FreeCAD as App
+
+addon = (Path(App.getUserAppDataDir()) / "Mod/BallGen").resolve()
+if not (addon / "ballgen_restore.py").is_file():
+    raise RuntimeError("Install this project's BallGen add-on in the active FreeCAD profile first.")
+if str(addon) not in sys.path:
+    sys.path.insert(0, str(addon))
+helper = importlib.import_module('ballgen_restore')
+if Path(helper.__file__).resolve().parent != addon:
+    raise RuntimeError('BallGen repair helper did not load from the installed add-on.')
+helper = importlib.reload(helper)
+
+if App.ActiveDocument is None:
+    raise RuntimeError("Open the native BallGen document first.")
+restored = helper.restore_document(App.ActiveDocument)
+App.Console.PrintMessage("BallGen: restored %d blocked proxies; colors and geometry preserved.\n" % len(restored))

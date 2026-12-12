@@ -1,0 +1,482 @@
+{
+  "ready": true,
+  "models": [
+    {
+      "version": 7,
+      "candidate_sha256": "29e060df98850b72157f0cd3842c7bb83aa8c535a0aeddd5c783e0f778a3e2e9",
+      "generator_module": "ballgen7_layout",
+      "revision": "layout",
+      "moments_kg_mm": {
+        "fixed": [
+          -0.0014304620251886085,
+          -22.865269093428772,
+          -8.158222034426643
+        ],
+        "moving": [
+          -1.2147760918003967e-12,
+          17.54084032168161,
+          -13.367472024252884
+        ]
+      },
+      "masses_kg": {
+        "fixed": 1.6522317213201652,
+        "moving": 0.42264456380077176
+      },
+      "negative_max": {
+        "lean_deg": -53.91901303546804,
+        "swing_deg": -90.0
+      },
+      "positive_max": {
+        "lean_deg": 53.91317633720561,
+        "swing_deg": 90.0
+      },
+      "extrema_difference_deg": 0.005836698262427831,
+      "sample_count": 7201,
+      "parts": [
+        {
+          "part": "Battery",
+          "mass_kg": 0.08,
+          "center_mm": [
+            -10.36570271218822,
+            8.45,
+            -46.0
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "BatteryCase",
+          "mass_kg": 0.03956285152661055,
+          "center_mm": [
+            -5.492429932264541e-15,
+            44.55073582653632,
+            -15.334679372197481
+          ],
+          "group": "moving"
+        },
+        {
+          "part": "CapL",
+          "mass_kg": 0.010449960024341332,
+          "center_mm": [
+            -77.14155846356256,
+            1.0156228214551012e-16,
+            -1.808672034537061e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "CapR",
+          "mass_kg": 0.010449960024341325,
+          "center_mm": [
+            77.14155846356262,
+            3.0669079443432324e-16,
+            3.166174223814326e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmGearL",
+          "mass_kg": 0.010293753280110904,
+          "center_mm": [
+            -70.87161619744731,
+            1.8723754214735354e-14,
+            -0.003344261229430016
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmGearR",
+          "mass_kg": 0.010293753280110906,
+          "center_mm": [
+            70.87161619744718,
+            3.438367027906173e-15,
+            -0.003344261229430075
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmL",
+          "mass_kg": 0.003610235320677436,
+          "center_mm": [
+            -106.46560960754812,
+            3.900805822047821e-16,
+            -11.666043103472523
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmLidL",
+          "mass_kg": 0.005534737064550633,
+          "center_mm": [
+            -43.108080210426614,
+            -22.860957565950834,
+            5.835699446414415
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmLidR",
+          "mass_kg": 0.005753663369305008,
+          "center_mm": [
+            42.21111363142481,
+            -24.79915959178006,
+            5.935090256121477
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmPinionL",
+          "mass_kg": 0.0007563643556940655,
+          "center_mm": [
+            -66.2953993701455,
+            -25.45584412271571,
+            -25.434395263421276
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmPinionR",
+          "mass_kg": 0.0007563643556940655,
+          "center_mm": [
+            66.29539937014549,
+            -25.455844122715707,
+            -25.434395263421276
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmPlateR",
+          "mass_kg": 0.010164011914131901,
+          "center_mm": [
+            -0.008907093695228352,
+            67.54644002060729,
+            3.542190452986406e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmR",
+          "mass_kg": 0.003610235320677436,
+          "center_mm": [
+            106.46560960754812,
+            3.900805822047821e-16,
+            -11.666043103472523
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmSpacerL",
+          "mass_kg": 0.00018089176616636383,
+          "center_mm": [
+            -97.25,
+            2.693755450242415e-16,
+            8.013118627066261e-16
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GArmSpacerR",
+          "mass_kg": 0.00018089176616636383,
+          "center_mm": [
+            97.25,
+            2.693755450242415e-16,
+            8.013118627066261e-16
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GBoard_cnc",
+          "mass_kg": 0.04,
+          "center_mm": [
+            0.0,
+            -5.0,
+            65.56641726392063
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GBoard_steck",
+          "mass_kg": 0.013,
+          "center_mm": [
+            -38.999999999999986,
+            -52.03775393341208,
+            9.05
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GBoard_stepdown",
+          "mass_kg": 0.015,
+          "center_mm": [
+            -4.695094316827164e-16,
+            45.27597046631392,
+            62.24653321479098
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GCoinRetainer0",
+          "mass_kg": 0.0004952205417803021,
+          "center_mm": [
+            34.04236084516847,
+            34.68097060563628,
+            -32.99999999999997
+          ],
+          "group": "moving"
+        },
+        {
+          "part": "GCoinRetainer1",
+          "mass_kg": 0.0004952205417802998,
+          "center_mm": [
+            -34.04236084516852,
+            34.68097060563634,
+            -33.00000000000004
+          ],
+          "group": "moving"
+        },
+        {
+          "part": "GCoins",
+          "mass_kg": 0.09600000000000004,
+          "center_mm": [
+            4.083250324899447e-15,
+            46.099999999999994,
+            -32.99999999999999
+          ],
+          "group": "moving"
+        },
+        {
+          "part": "GMainFork",
+          "mass_kg": 0.0014794069537905174,
+          "center_mm": [
+            40.30000000000001,
+            -8.650795616115854,
+            25.287169438991764
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GPoleAdapterL",
+          "mass_kg": 0.0008586522500975284,
+          "center_mm": [
+            -88.96229202301353,
+            6.726651237978129e-16,
+            -8.440595018448765e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GPoleAdapterR",
+          "mass_kg": 0.0008586522500975284,
+          "center_mm": [
+            88.96229202301353,
+            6.726651237978129e-16,
+            -8.440595018448765e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GSideExtL",
+          "mass_kg": 0.0009872190383711295,
+          "center_mm": [
+            -90.39738879228383,
+            -1.1149311874410802e-16,
+            0.047968917808241265
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GSideExtR",
+          "mass_kg": 0.0009872190383711295,
+          "center_mm": [
+            90.39738879228383,
+            -1.1149311874410802e-16,
+            0.047968917808241265
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GSwitchA",
+          "mass_kg": 0.001,
+          "center_mm": [
+            27.0,
+            28.5,
+            26.202742470740365
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GSwitchB",
+          "mass_kg": 0.001,
+          "center_mm": [
+            -27.0,
+            28.5,
+            26.202742470740365
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GSwitchKeeperA",
+          "mass_kg": 0.00022091839999999882,
+          "center_mm": [
+            27.0,
+            30.27033500831078,
+            31.108022481377702
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GSwitchKeeperB",
+          "mass_kg": 0.00022091839999999882,
+          "center_mm": [
+            -27.0,
+            30.27033500831078,
+            31.108022481377702
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GWSRetainerClip",
+          "mass_kg": 0.0002993392731422164,
+          "center_mm": [
+            -6.60996389307962e-16,
+            74.0,
+            12.078805611082531
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GXT60",
+          "mass_kg": 0.015,
+          "center_mm": [
+            8.150000000000004,
+            -7.6269624476333115,
+            -41.943951054916305
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "GXT60Gate",
+          "mass_kg": 0.00024636399999999984,
+          "center_mm": [
+            8.013083080320184,
+            -12.944597019045007,
+            -45.07526911399394
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "MainGear",
+          "mass_kg": 0.011532991417725161,
+          "center_mm": [
+            52.420052105814875,
+            -30.647396215123752,
+            25.716218862285974
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "MainMotor",
+          "mass_kg": 0.28,
+          "center_mm": [
+            -1.9868952952013604e-15,
+            -30.96181840278103,
+            25.980050402351484
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "PendulumFrame",
+          "mass_kg": 0.13072521845660212,
+          "center_mm": [
+            -1.7208496735883207,
+            -2.454868084321457,
+            -3.8699916607022593
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "PoleBearingL",
+          "mass_kg": 0.012,
+          "center_mm": [
+            -90.25000000000001,
+            -1.2675857911351393e-16,
+            1.0109564143070208e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "PoleBearingR",
+          "mass_kg": 0.012,
+          "center_mm": [
+            90.25000000000001,
+            -1.2675857911351393e-16,
+            1.0109564143070208e-15
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "ShellLeftJ",
+          "mass_kg": 0.16566,
+          "center_mm": [
+            -47.578026006649615,
+            2.6208986708259376e-08,
+            -0.016269488827365394
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "ShellRightJ",
+          "mass_kg": 0.20212,
+          "center_mm": [
+            43.08925078001695,
+            -1.0679867327780025e-08,
+            3.145946747868226e-08
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "SideMotorL",
+          "mass_kg": 0.28,
+          "center_mm": [
+            -39.14793159890345,
+            -25.455844122715714,
+            -25.87473351776899
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "SideMotorR",
+          "mass_kg": 0.28,
+          "center_mm": [
+            39.14793159890345,
+            -25.45584412271571,
+            -25.87473351776899
+          ],
+          "group": "fixed"
+        },
+        {
+          "part": "WSGearPrint",
+          "mass_kg": 0.0010912711906005486,
+          "center_mm": [
+            -1.1134596339639312e-09,
+            69.34684213590249,
+            -33.0216236927478
+          ],
+          "group": "moving"
+        },
+        {
+          "part": "WSMotor",
+          "mass_kg": 0.28,
+          "center_mm": [
+            2.8561619868519635e-16,
+            39.447931598903466,
+            -33.41778343397266
+          ],
+          "group": "moving"
+        }
+      ]
+    }
+  ],
+  "nominal_extrema_tolerance_deg": 0.25,
+  "assumptions": "Estimated printed densities: frame .553, carriage .92, caps .734, other .85 g/cm3. Motors280g, battery80g, CNC40g, ESP13g, stepdown15g, full bearings12g each, switches1g each, XT60 15g; fixed wiring35g at frame COM and WS lead5g at motor COM. Includes both actual saved shell COMs with existing V2 sliced masses: right202.12g, left165.66g. Stock coin mass identified from actual solid geometry: 10Rp19.15x1.45mm/3g or20Rp21.05x1.65mm/4g (SNB). Free pitch equilibration at saved neutral shell pose. Final physical balance must be checked with actual printed parts, shell and wiring fitted.",
+  "coin_specification_source": "https://www.snb.ch/en/the-snb/mandates-goals/cash/coins"
+}

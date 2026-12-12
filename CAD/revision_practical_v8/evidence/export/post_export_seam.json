@@ -1,0 +1,74 @@
+{
+  "ready": true,
+  "native_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+  "input_mesh_sha256": "394123f336037b26c4d12841d0e8bfd6dcd118fa5d59252d623adc2e45b6d4b4",
+  "input_open_edge_count": 3,
+  "patches": [
+    {
+      "area_mm2": 3.028500673327027e-06,
+      "edge_lengths_mm": [
+        0.4080066690315078,
+        1.52587890625e-05,
+        0.40800314137580307
+      ],
+      "mesh_vertices_mm": [
+        [
+          86.502197265625,
+          95.81512451171875,
+          15.28537368774414
+        ],
+        [
+          86.83921813964844,
+          95.60539245605469,
+          15.379707336425781
+        ],
+        [
+          86.83921813964844,
+          95.60539245605469,
+          15.379692077636719
+        ]
+      ],
+      "sampled_exact_CAD_surface_distances_mm": [
+        3.285489258701298e-08,
+        2.7075546374054342e-06,
+        5.311963065686736e-06,
+        4.038949452101868e-06,
+        6.360854331638493e-07,
+        5.590179330710658e-06,
+        6.7109370571313575e-06
+      ],
+      "signed_mesh_volume_change_mm3": 0.00012826024541112702
+    }
+  ],
+  "method": "One tiny triangular tessellation seam closed with its reverse oriented boundary. Native CAD remains byteidentical; no smoothing, vertex welding, simplification or feature deletion.",
+  "output_mesh_sha256": "e700ebbabd040ad111a676bc2b22a1cfbe0f48d9122b765434c2d5e2fa27de31",
+  "output_facets": 24758,
+  "protected_other_meshes_sha256": {
+    "BatteryCase.stl": "bf7ab86fc6e3122f02e26f21860a3ef38b68599a312845764aa9b205fbcd2419",
+    "GArmPlateR.stl": "44d2cc2f737906056d27a933c9250c3b48da11935bf6336bdf40abb88e9db021",
+    "WSGearPrint.stl": "d19a1fa0ba4cffd5d06a6651d4c0ad4fb0eb00c682241d78063cdfef09c10177",
+    "MainGear.stl": "ec8fc3d445a0b09a54915206e0291d7e3db0333ca6192e643b909e466ff231f2",
+    "GSideExtR.stl": "264db884a98b970c9687a9cd42783ff9a9a9f8f89465a846160ca52d5cbb73f9",
+    "GSideExtL.stl": "5f2b8609e28fc656c3540ba54a369a876c2e152a8b4b418bb4c3358a4cdf4109",
+    "GArmR.stl": "4f800cd60665c22b60bb41884fdf6c460a33a464bf0a43be09eefe970315b27e",
+    "GArmL.stl": "bbffe811341bff5da1712388995f8571c23ce9db11b19cc004317fdd84ffe965",
+    "CapR.stl": "9e30cd3c2a4ddfc6579de5b841593ff198b92edf1d70b6f3fa857874ef7098b8",
+    "CapL.stl": "32d1ad467567d3722df796dbbfa3521bb9ec2f12a8a00f5960d5446295f4bded",
+    "GArmGearR.stl": "eed723e5de5c7e5a862d070f5f5f064aae9d331aa84c6e207a09754c24f186d7",
+    "GArmGearL.stl": "3a4e02d35e9a1562386e3d772d40a658e5515fe4e9fe4869082138b038808f1e",
+    "GArmPinionR.stl": "298642cbb87673ac0565982a3fc143fd72137065536de85bef11da0e397679e9",
+    "GArmPinionL.stl": "ac4f01380d9cea05406c33cfe29f2f0945193b1de9bd1dbcc0f528467a26002a",
+    "GArmLidR.stl": "bb1df4ce69df473d0db487d6b03c9821f4edd586153261273de098be39c0ef1c",
+    "GArmLidL.stl": "b7a68d09f8b65f7daf1c317877ad1e9c7c91a82285ceb32d1769e7bc4bf1a246",
+    "GPoleAdapterR.stl": "64ce33a0e6c97115a4b74d80e04b74cd82799ed979c3662e0ca3ba47285aafef",
+    "GPoleAdapterL.stl": "6eeb0d7f9184c5638d3f24644bbcc13d83333328eda86a80a8faebf9e3ac420a",
+    "GOutputSpacerR.stl": "9f04173b1d981367d52e0ac4366e3a909332cfcd45c26d16bb0259339171a88d",
+    "GOutputSpacerL.stl": "f10b29256af82ac8aa239aec488373403137a1a7734b715b7f6318aa2624f879",
+    "GCoinRetainerR.stl": "c570c519413ca8f15381d52bfce52c5350ae5485edd0d2fe32057ea2072afc5b",
+    "GCoinRetainerL.stl": "aac16244a630a2d4aa0fab0625244fd1691a09b118838d0a84072be67b98950f",
+    "GSwitchKeeperA.stl": "fda58e869b21a081f69d566861aee8ae90a4e3c0a52ad11d0a604a4cbe55af08",
+    "GSwitchKeeperB.stl": "fda58e869b21a081f69d566861aee8ae90a4e3c0a52ad11d0a604a4cbe55af08"
+  },
+  "helper_sha256": "a4704d3c1a929ff6acf04c41edaaa12c0fe4b3736155bc24d7209f00f1b4bbf0",
+  "native_unchanged": true
+}

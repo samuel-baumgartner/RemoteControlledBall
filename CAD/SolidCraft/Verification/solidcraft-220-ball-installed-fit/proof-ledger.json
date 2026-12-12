@@ -1,0 +1,583 @@
+{
+  "schema": "rcball/installed-fit-audit/1",
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "source_baseline_manifest_sha256": "592748b747e3e8250c42f7289d8d59ab96ed01be959a364acff16a0c2b5eccf8",
+  "old_pair_census_sha256": "c5a1915773193404a94b9e65cf8f8e1c1f4ab990e763630528dff02711b16994",
+  "model_disposition": "byte-identical pinned baseline. Both pilot cuts are scratch-only.",
+  "live_bodies": 563,
+  "total_pairs": 158203,
+  "installed_pairs": 143380,
+  "all_status_counts": {
+    "adaptive_envelope_separated": 9,
+    "adaptive_native_separated": 1,
+    "broad_separated": 128445,
+    "certified_clear": 85,
+    "current_guarded_envelope": 21063,
+    "current_invariant_guarded_clear": 84,
+    "current_invariant_nominal_contact": 6,
+    "current_invariant_positive_overlap": 4,
+    "current_moving_admissible_overlap": 13,
+    "current_shell_full_roll_clear": 113,
+    "invariant_nominal_contact": 37,
+    "invariant_positive_overlap": 1,
+    "invariant_positive_shaft_envelope": 10,
+    "invariant_separated": 174,
+    "invariant_shell_seam_zero_common": 1,
+    "invariant_zero_common": 1,
+    "nominal_contact_gate": 5,
+    "open_invariant": 1106,
+    "open_moving": 3955,
+    "open_moving_partial_exact": 72,
+    "reference_relationship": 2800,
+    "shell_continuous_separated": 218
+  },
+  "installed_status_counts": {
+    "adaptive_envelope_separated": 3,
+    "adaptive_native_separated": 1,
+    "broad_separated": 119395,
+    "certified_clear": 85,
+    "current_guarded_envelope": 18212,
+    "current_invariant_guarded_clear": 84,
+    "current_invariant_nominal_contact": 6,
+    "current_invariant_positive_overlap": 4,
+    "current_moving_admissible_overlap": 11,
+    "current_shell_full_roll_clear": 99,
+    "invariant_nominal_contact": 36,
+    "invariant_positive_shaft_envelope": 10,
+    "invariant_separated": 168,
+    "invariant_shell_seam_zero_common": 1,
+    "invariant_zero_common": 1,
+    "nominal_contact_gate": 5,
+    "open_invariant": 1060,
+    "open_moving": 3916,
+    "open_moving_partial_exact": 72,
+    "shell_continuous_separated": 211
+  },
+  "rebound_old_passes": {
+    "old_installed_passes_inherited": {
+      "broad_separated": 119395,
+      "shell_continuous_separated": 211,
+      "invariant_separated": 168,
+      "certified_clear": 85,
+      "adaptive_native_separated": 1,
+      "adaptive_envelope_separated": 3
+    },
+    "old_installed_passes_unqualified": {
+      "changed_or_unestablished": 8978,
+      "inactive_or_replaced": 1001
+    },
+    "historical_invariant": {
+      "GArm_kernel_unresolved": 94
+    },
+    "current_open_pure_shell_pairs": 124,
+    "current_open_priority_moving_pairs": 3215,
+    "current_open_invariants": 1200
+  },
+  "bounded_scope_counts": {
+    "shell": {
+      "scheduled": 126,
+      "attempted": 126,
+      "uncovered_pair_ids": [],
+      "scoped_dispositions": {
+        "current_shell_full_roll_clear": 115,
+        "open_moving_partial_exact": 9,
+        "current_moving_admissible_overlap": 2
+      }
+    },
+    "garm": {
+      "scheduled": 94,
+      "attempted": 94,
+      "uncovered_pair_ids": [],
+      "scoped_dispositions": {
+        "current_invariant_guarded_clear": 84,
+        "current_invariant_nominal_contact": 6,
+        "current_invariant_positive_overlap": 4
+      }
+    },
+    "moving": {
+      "scheduled": 90,
+      "attempted": 90,
+      "uncovered_pair_ids": [],
+      "scoped_dispositions": {
+        "open_moving_partial_exact": 66,
+        "current_shell_full_roll_clear": 13,
+        "current_moving_admissible_overlap": 11
+      }
+    }
+  },
+  "old_scope_reference": {
+    "installed_moving_open": 4012,
+    "installed_invariant_pending": 1014,
+    "pure_ShellRoll_dispositions_for_97_old_pairs": {
+      "current_clear": 64,
+      "open_other_disposition": 30,
+      "inactive_or_replaced": 3
+    }
+  },
+  "new_positive_pairs": [
+    {
+      "pair_id": "281:756",
+      "feature_a": "281",
+      "feature_b": "756",
+      "name_a": "AxialRightBayFrame",
+      "name_b": "InstalledPiece044",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 16.176036169758603,
+      "evidence": "receipts/moving-04-exact.json",
+      "relative_commands": "HandRInput,SideRInput,PitchRInput",
+      "relative_domain_deg": "HandRInput=0:252,SideRInput=0:829080,PitchRInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "639:963",
+      "feature_a": "639",
+      "feature_b": "963",
+      "name_a": "InstalledPiece002",
+      "name_b": "InstalledPiece115",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_invariant_positive_overlap",
+      "gap_floor_mm_or_overlap_mm3": 2.179479903427924,
+      "evidence": "receipts/garm-00-exact.json",
+      "relative_commands": "",
+      "relative_domain_deg": "",
+      "old_status": "invariant_kernel_unresolved",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "645:963",
+      "feature_a": "645",
+      "feature_b": "963",
+      "name_a": "InstalledPiece004",
+      "name_b": "InstalledPiece115",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 10.993737704944879,
+      "evidence": "receipts/moving-08-exact.json",
+      "relative_commands": "SideRInput,PitchRInput",
+      "relative_domain_deg": "SideRInput=0:2520,PitchRInput=0:32760",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "654:963",
+      "feature_a": "654",
+      "feature_b": "963",
+      "name_a": "InstalledPiece007",
+      "name_b": "InstalledPiece115",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 0.8707097988473367,
+      "evidence": "receipts/moving-08-exact.json",
+      "relative_commands": "SideRInput,PitchRInput",
+      "relative_domain_deg": "SideRInput=0:2820,PitchRInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "675:1035",
+      "feature_a": "675",
+      "feature_b": "1035",
+      "name_a": "InstalledPiece015",
+      "name_b": "InstalledPiece140",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_invariant_positive_overlap",
+      "gap_floor_mm_or_overlap_mm3": 2.179479903427888,
+      "evidence": "receipts/garm-05-exact.json",
+      "relative_commands": "",
+      "relative_domain_deg": "",
+      "old_status": "invariant_kernel_unresolved",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "744:963",
+      "feature_a": "744",
+      "feature_b": "963",
+      "name_a": "InstalledPiece039",
+      "name_b": "InstalledPiece115",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 298.35689373543,
+      "evidence": "receipts/moving-09-exact.json",
+      "relative_commands": "SideRInput,PitchRInput",
+      "relative_domain_deg": "SideRInput=0:2820,PitchRInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "756:963",
+      "feature_a": "756",
+      "feature_b": "963",
+      "name_a": "InstalledPiece044",
+      "name_b": "InstalledPiece115",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 76.32295501975018,
+      "evidence": "receipts/moving-03-exact.json",
+      "relative_commands": "HandRInput,SideRInput,PitchRInput",
+      "relative_domain_deg": "HandRInput=0:252,SideRInput=0:414540,PitchRInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "759:1035",
+      "feature_a": "759",
+      "feature_b": "1035",
+      "name_a": "InstalledPiece045",
+      "name_b": "InstalledPiece140",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 0.649113488422008,
+      "evidence": "receipts/moving-06-exact.json",
+      "relative_commands": "SideLInput,PitchLInput",
+      "relative_domain_deg": "SideLInput=0:2820,PitchLInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "768:963",
+      "feature_a": "768",
+      "feature_b": "963",
+      "name_a": "InstalledPiece048",
+      "name_b": "InstalledPiece115",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 0.09309382781513506,
+      "evidence": "receipts/moving-09-exact.json",
+      "relative_commands": "SideRInput,PitchRInput",
+      "relative_domain_deg": "SideRInput=0:2820,PitchRInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "789:1035",
+      "feature_a": "789",
+      "feature_b": "1035",
+      "name_a": "InstalledPiece055",
+      "name_b": "InstalledPiece140",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 168.37747835376723,
+      "evidence": "receipts/moving-00-exact.json",
+      "relative_commands": "HandLInput,SideLInput,PitchLInput",
+      "relative_domain_deg": "HandLInput=0:252,SideLInput=0:414540,PitchLInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "810:1035",
+      "feature_a": "810",
+      "feature_b": "1035",
+      "name_a": "InstalledPiece062",
+      "name_b": "InstalledPiece140",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 20.915617061038155,
+      "evidence": "receipts/moving-06-exact.json",
+      "relative_commands": "SideLInput,PitchLInput",
+      "relative_domain_deg": "SideLInput=0:2520,PitchLInput=0:32760",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "879:1035",
+      "feature_a": "879",
+      "feature_b": "1035",
+      "name_a": "InstalledPiece087",
+      "name_b": "InstalledPiece140",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 1.4257814124255326,
+      "evidence": "receipts/moving-07-exact.json",
+      "relative_commands": "SideLInput,PitchLInput",
+      "relative_domain_deg": "SideLInput=0:2820,PitchLInput=0:36660",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "882:1035",
+      "feature_a": "882",
+      "feature_b": "1035",
+      "name_a": "InstalledPiece088",
+      "name_b": "InstalledPiece140",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 22.666104884666137,
+      "evidence": "receipts/moving-07-exact.json",
+      "relative_commands": "SideLInput,PitchLInput",
+      "relative_domain_deg": "SideLInput=0:2520,PitchLInput=0:32760",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "963:1173",
+      "feature_a": "963",
+      "feature_b": "1173",
+      "name_a": "InstalledPiece115",
+      "name_b": "InstalledPiece189",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_invariant_positive_overlap",
+      "gap_floor_mm_or_overlap_mm3": 2.179479903427913,
+      "evidence": "receipts/garm-04-exact.json",
+      "relative_commands": "",
+      "relative_domain_deg": "",
+      "old_status": "invariant_kernel_unresolved",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "1035:1200",
+      "feature_a": "1035",
+      "feature_b": "1200",
+      "name_a": "InstalledPiece140",
+      "name_b": "InstalledPiece198",
+      "role_a": "installed",
+      "role_b": "installed",
+      "status": "current_invariant_positive_overlap",
+      "gap_floor_mm_or_overlap_mm3": 2.1794799034279175,
+      "evidence": "receipts/garm-09-exact.json",
+      "relative_commands": "",
+      "relative_domain_deg": "",
+      "old_status": "invariant_kernel_unresolved",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "1248:1458",
+      "feature_a": "1248",
+      "feature_b": "1458",
+      "name_a": "InstalledPiece291",
+      "name_b": "WSAxialDriver solid 2",
+      "role_a": "installed",
+      "role_b": "service_fixture",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 6.416097672209892,
+      "evidence": "receipts/shell-06-exact.json",
+      "relative_commands": "ShellRoll",
+      "relative_domain_deg": "ShellRoll=0:360",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    },
+    {
+      "pair_id": "1251:1458",
+      "feature_a": "1251",
+      "feature_b": "1458",
+      "name_a": "InstalledPiece292",
+      "name_b": "WSAxialDriver solid 2",
+      "role_a": "installed",
+      "role_b": "service_fixture",
+      "status": "current_moving_admissible_overlap",
+      "gap_floor_mm_or_overlap_mm3": 22.060711380550938,
+      "evidence": "receipts/shell-08-exact.json",
+      "relative_commands": "ShellRoll",
+      "relative_domain_deg": "ShellRoll=0:360",
+      "old_status": "open_moving_envelope",
+      "old_both_operands_correspond": "true"
+    }
+  ],
+  "domain": {
+    "control_order": [
+      "ShellRoll",
+      "HandLInput",
+      "HandRInput",
+      "SideLInput",
+      "SideRInput",
+      "PitchLInput",
+      "PitchRInput",
+      "WS"
+    ],
+    "WS_deg": [
+      -90,
+      90
+    ],
+    "non_WS": "all real commands modulo exact rational kinematic periods",
+    "per_pair": "relative_domain_deg column lists representative periods after common outer factors cancel",
+    "service": "as-saved Operating service variables stationary for operating census",
+    "numeric_mm": {
+      "envelope_per_body": 0.012,
+      "shell_combined": 0.024,
+      "exact_guarded_crop": 0.012,
+      "crop_margin": 0.05,
+      "positive_volume_mm3": 2e-06
+    }
+  },
+  "ranked_open_work": [
+    {
+      "commands": "HandLInput,SideLInput,PitchLInput",
+      "installed_open_pairs": 899
+    },
+    {
+      "commands": "HandRInput,SideRInput,PitchRInput",
+      "installed_open_pairs": 896
+    },
+    {
+      "commands": "SideRInput,PitchRInput",
+      "installed_open_pairs": 689
+    },
+    {
+      "commands": "SideLInput,PitchLInput",
+      "installed_open_pairs": 684
+    },
+    {
+      "commands": "HandRInput",
+      "installed_open_pairs": 93
+    },
+    {
+      "commands": "HandRInput,SideRInput",
+      "installed_open_pairs": 76
+    },
+    {
+      "commands": "HandLInput,SideLInput",
+      "installed_open_pairs": 76
+    },
+    {
+      "commands": "PitchRInput",
+      "installed_open_pairs": 72
+    },
+    {
+      "commands": "HandLInput",
+      "installed_open_pairs": 71
+    },
+    {
+      "commands": "PitchLInput",
+      "installed_open_pairs": 65
+    },
+    {
+      "commands": "SideRInput",
+      "installed_open_pairs": 58
+    },
+    {
+      "commands": "SideLInput",
+      "installed_open_pairs": 57
+    },
+    {
+      "commands": "WS",
+      "installed_open_pairs": 40
+    },
+    {
+      "commands": "ShellRoll",
+      "installed_open_pairs": 31
+    },
+    {
+      "commands": "HandRInput,PitchRInput",
+      "installed_open_pairs": 28
+    },
+    {
+      "commands": "ShellRoll,HandRInput",
+      "installed_open_pairs": 24
+    },
+    {
+      "commands": "HandLInput,PitchLInput",
+      "installed_open_pairs": 21
+    },
+    {
+      "commands": "HandRInput,SideRInput,PitchRInput,WS",
+      "installed_open_pairs": 17
+    },
+    {
+      "commands": "HandLInput,SideLInput,PitchLInput,WS",
+      "installed_open_pairs": 17
+    },
+    {
+      "commands": "ShellRoll,HandRInput,SideRInput,PitchRInput",
+      "installed_open_pairs": 13
+    },
+    {
+      "commands": "ShellRoll,PitchRInput",
+      "installed_open_pairs": 8
+    },
+    {
+      "commands": "ShellRoll,HandLInput",
+      "installed_open_pairs": 7
+    },
+    {
+      "commands": "ShellRoll,HandLInput,SideLInput,PitchLInput",
+      "installed_open_pairs": 7
+    },
+    {
+      "commands": "ShellRoll,SideRInput,PitchRInput",
+      "installed_open_pairs": 7
+    },
+    {
+      "commands": "ShellRoll,PitchLInput",
+      "installed_open_pairs": 7
+    },
+    {
+      "commands": "ShellRoll,SideLInput,PitchLInput",
+      "installed_open_pairs": 5
+    },
+    {
+      "commands": "HandLInput,HandRInput,SideRInput,PitchRInput",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "HandLInput,HandRInput,SideLInput,PitchLInput",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "ShellRoll,SideRInput",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "HandRInput,SideRInput,PitchLInput,PitchRInput",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "HandLInput,SideLInput,PitchLInput,PitchRInput",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "ShellRoll,SideLInput",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "ShellRoll,WS",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "PitchLInput,WS",
+      "installed_open_pairs": 2
+    },
+    {
+      "commands": "HandLInput,HandRInput,SideLInput,SideRInput,PitchLInput,PitchRInput",
+      "installed_open_pairs": 1
+    },
+    {
+      "commands": "SideRInput,PitchRInput,WS",
+      "installed_open_pairs": 1
+    },
+    {
+      "commands": "SideLInput,PitchLInput,WS",
+      "installed_open_pairs": 1
+    },
+    {
+      "commands": "PitchRInput,WS",
+      "installed_open_pairs": 1
+    }
+  ],
+  "open_invariant_count": 1060,
+  "invariant_next": "Prioritize other compact old kernel failures and open invariant contacts. Rank by overlap of guarded local windows and ability to validate exact operand fidelity.",
+  "fastener_hardware_gate": "The envelope has no resolved flank, root, runout, drill-point, thread lead, torque or load model. The open-sided radial wall, Shield 2 underhead gap and altered entry load path require physical qualification.",
+  "service": {
+    "unchanged_G_and_H": "baseline clean replay receipt",
+    "exact_B_and_D": "five local forward/return legs",
+    "distinct_open_items": [
+      "HandL blocked journal and indexed belt teardown",
+      "connected Mini560 lead crossover"
+    ]
+  },
+  "acceptance": "Census partial. Pending and past wall-time failures remain uncovered."
+}

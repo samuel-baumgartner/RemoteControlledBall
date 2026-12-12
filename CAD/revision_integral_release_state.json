@@ -1,0 +1,67 @@
+{
+  "status": "published_and_integrity_verified",
+  "scope": [
+    7,
+    9
+  ],
+  "baseline_models": [
+    {
+      "version": 7,
+      "model_sha256": "29e060df98850b72157f0cd3842c7bb83aa8c535a0aeddd5c783e0f778a3e2e9",
+      "generator": "generator/ballgen7_layout.py",
+      "generator_sha256": "c7a9ec1c8f7ff4c9a859594a36082b378c0ca4451eb3e1fde703003f36fd60f8"
+    },
+    {
+      "version": 8,
+      "model_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+      "generator": "generator/ballgen8_layout.py",
+      "generator_sha256": "28bedc331c4c23b70afbb3830764ceacee2f3d580b55576b332623a816cd9dca"
+    }
+  ],
+  "requested_changes": [
+    "Remove main-pinion thrust keys from V7/V8; preserve user-tested pressfit geometry",
+    "Integrate XT60 retention into larger holder on V7/V8",
+    "Replace V8 separate WS motor keeper with accessible cradle latches holding from above"
+  ],
+  "not_in_scope": [
+    "V8 changes",
+    "V7 side-cap style revision"
+  ],
+  "agents": [],
+  "next": "Fetch frozen candidates; independent GUI/BOM; exact package review and publication with backups.",
+  "candidate_spec": "revision_integral_candidates.json",
+  "V7": {
+    "candidate": "revision_integral_v7/candidate/Ball_v7.FCStd",
+    "model_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+    "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075",
+    "builder_sha256": "b92b10c1a5e251af15723f0cf4ced47f9402b7cc6cd02cbe2b639ba8b9e88db0",
+    "GUI": "validation_common/integral_v7_ui_20261103T152214",
+    "GUI_job": "20261103T152214-ef2e953304e8",
+    "native_preservation": "revision_integral_v7/parent_native_preservation.json",
+    "pending": "None",
+    "status": "published_verified"
+  },
+  "V8": {
+    "candidate": "revision_integral_v8/candidate/Ball_v8.FCStd",
+    "model_sha256": "d33a715f5221271e7fedd8495be92381de35e23d296923c60baaf866eabf5edc",
+    "generator_sha256": "206d6036e14d7187a4919160849fbaecb5b448be83545cd0498e912c7e900484",
+    "builder_sha256": "9f277bf4d0c6a74e58d947136b2887993701eee17c02e59c6f49bc9bedb92593",
+    "native_preservation": "revision_integral_v8/parent_native_preservation.json",
+    "pending": "None",
+    "GUI": "validation_common/integral_v8_ui_20261103T162746",
+    "GUI_job": "20261103T162746-0ff97c2c0289",
+    "status": "published_verified_final17_2_relief",
+    "superseded_GUI": "validation_common/integral_v8_ui_20261103T154634"
+  },
+  "runner_storage_repair": "Extended SSOT clean-job-temporaries to completedjob home/.print-audit-venv only;33runner tests pass, installede63a7b42ca61e25b7d14; four knowncompletedprintenvs(~1GB) removed throughsharedstorage; no workspaces/inputs/outputs removed.; Laterguardeddryrun699finishedEXACTproject/rootjobs +sharedcleanup699IDs freed11.3GiBcaches/tmp from511nonemptyfinishedjobs. Immutableinputs/workspaces/outputs preserved. No AWSvolume/hostchanges.",
+  "publication_command": "python3 CAD/tools/publish_integral_release.py --gui-evidence validation_common/integral_release_verification_20261103T162858",
+  "parent_gui_aggregate_superseded_for_v8": "validation_common/integral_release_verification_20261103T154750",
+  "independent_review": "v7_integral_retention read-only: exact hook radial14.320964..24.453272 withinrelief13.5..25.5, Y18..19.2 within17.55..19.4; bridgewingsrearstart17.2 canleave0.35skin at17.55 relief start.",
+  "independent_review_resolution": "17.2start removesformer0.35mmwings; centralprotectedregionnotclaimedsolid27mmdisc. Bench/offjournalmotorreleaseexplicit.",
+  "parent_gui_aggregate": "validation_common/integral_release_verification_20261103T162858",
+  "pending_packets": [],
+  "published_release": "functional_release.json",
+  "backup": "backups/before_integral_20261103T163957",
+  "publication_completed_at_utc": "2026-11-03T16:39:57.766627+00:00",
+  "battery_lead_confirmation": "User confirmed the free battery wire length is enough for the checked loading routes; exact length remains unmeasured. No further wire-length input required."
+}

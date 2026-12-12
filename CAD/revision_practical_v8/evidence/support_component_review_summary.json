@@ -1,0 +1,37 @@
+{
+  "run": "support-complete-20261105T223818",
+  "host": "pop-os",
+  "ready": false,
+  "components_reviewed": 501,
+  "changed_meshes": 5,
+  "continuous_mesh_region_classification": {
+    "vertically_visible": 119,
+    "mixed": 91,
+    "vertically_occluded": 291
+  },
+  "unmapped_projected_area_mm2": 0.0000361893,
+  "native_interface_targets_verified": 12,
+  "native_cylinder_trials": 60,
+  "new_clear_samples_layers": [
+    322,
+    323,
+    698
+  ],
+  "remaining_failed_samples": 9,
+  "verified_trapped_pockets": 0,
+  "native_overlap_limit_mm3": 0.001,
+  "continuous_native_finite_width_coverage": false,
+  "slicer_found": false,
+  "inputs_unchanged": true,
+  "geometry_changes": false,
+  "original_sweep_rerun": false,
+  "zip_sha256": "a6825849a9b4a66b163a530bce4737dc74a88bbfdd8468a957d15800a5c9c4a4",
+  "raw_component_report_sha256": "4394eed3433dd23e3e42d66fb6dce52d2296734e7d867147f1b46676722fcb5d",
+  "thread": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:1d24db1768ef4e7a73e298b546341c430dbe505c6347af877c202ebae53bc0e3>",
+  "evidence_availability": "Completed task summary retrieved through T3. Raw report, native probes, component partitions and run-only ZIP remain on linked host.",
+  "remaining": [
+    "Continuous finite-width native clearance and lateral removal connectivity",
+    "Actual slicer support islands and removal strategy"
+  ],
+  "diagnosis": "No verified trapped pocket. The nine remaining failed targets do not establish enclosure and are not the entire remaining validation scope. No defensible necessary CAD cut has been established."
+}

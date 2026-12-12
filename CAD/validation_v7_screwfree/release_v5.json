@@ -1,0 +1,88 @@
+{
+  "ready": true,
+  "status": "validated_ready_for_parent_promotion",
+  "candidate": "checkpoint_v5/Ball_v7.FCStd",
+  "candidate_sha256": "8a5d56eb5d3840f063b9a0bd367bc223c593f4b579c45d13396b8011afd66a48",
+  "generator": "../generator/ballgen7_screwfree.py",
+  "generator_sha256": "36c7447e82ded57d1b687a2443c3efcb2f52b35b30a93049d877ab3a56b5a40b",
+  "builder_sha256": "737bbccb6cba848d760a0438de78749917ec14405e0349218cdc8753a1486e7a",
+  "checker_sha256": "d6f6ffb539641bc32e28957cdc54276501c0498e729918cb5d6dc352cd706b15",
+  "printed_features": 34,
+  "new_STLs": 32,
+  "reused_existing_V2_shells": 2,
+  "hardware_features": 14,
+  "restored_proxies": 88,
+  "core_gates": {
+    "required_batches_complete": true,
+    "no_unexpected_collisions": true,
+    "all_physical_valid": true,
+    "saved_geometry_unchanged": true,
+    "all12_roots_positive": true,
+    "actual_motion_coupled": true,
+    "four_lid_leaves_capture": true,
+    "all_forks_and_keepers_capture": true,
+    "two_plungers_only_actuate": true,
+    "v2_shells_preserved": true,
+    "no_invalid_objects": true,
+    "all_saved_proxies_current_source": true,
+    "input_file_unchanged": true,
+    "neutral_restored": true
+  },
+  "reports": {
+    "core": {
+      "path": "audit_v5/v7_screwfree_audit.json",
+      "job": "20261101T023257-2953fd8b1c79",
+      "sha256": "c62a6567e83e3d0eb56f63494a5cb2a4cbcd25383dfdbd47459433a61cac0e2c",
+      "ready": true
+    },
+    "small_hardware": {
+      "path": "access_v5/v7_small_mounts_audit.json",
+      "job": "20261101T023509-b4e01ea352a2",
+      "sha256": "4d40dc1c2403c1e1f10ae1909ee7c402f6cafc43474f746f0319bf610ecd8647",
+      "ready": true
+    },
+    "access": {
+      "path": "access_v5/v7_screwfree_access.json",
+      "job": "20261101T023259-ad03ad983b63",
+      "sha256": "fe4a8e4fedfe73e00f0fab5ddeb33097c72eb40e2475712f7a32cff9d0e9b4f8",
+      "ready": true
+    },
+    "stators": {
+      "path": "stator_restraint_v5/v7_stator_restraint.json",
+      "job": "20261101T023301-7654c4868e9e",
+      "sha256": "22ef68b1128e0ea7f6c514eff39ae5554e2747b8b30ba3b37e360213e144de68",
+      "ready": true
+    },
+    "WS_stator_orbit": {
+      "path": "stator_restraint_v5/v7_ws_stator_restraint.json",
+      "job": "20261101T023302-c75574920bda",
+      "sha256": "2e97740a0ba7fcb5339b6da67857ddf4affc21c051d1fa8fee116fba254c9240",
+      "ready": true
+    }
+  },
+  "labeled_pair_counts": {
+    "core": 27122,
+    "small": 5778,
+    "access": 2137,
+    "stators": 1551,
+    "WS_stator_orbit": 1739,
+    "XTstock_entry": 528,
+    "ESP_support": 5,
+    "CNCroot_support": 1
+  },
+  "parent_UI_job": "20261101T023226-613a5c91ef90",
+  "parent_UI": "parent_ui_20261101T023226",
+  "complete_print_kit": "print_kit_v5",
+  "print_review": "parent_print_kit_v5.json",
+  "support_review": "access_v5/support_access_review.json",
+  "support_review_sha256": "511082fba3aadc96640d69f35e98b5a377f59b8ad1a7995bcab3136c7aac4107",
+  "guide": "../V7_SCREWFREE.md",
+  "stock_XT60_entry": "access_v5/xt60_stock_entry.json",
+  "provenance_note": "Promote ORIGINAL8a cold file only. Core saves a private presentation copy but verifies every48normalizedBREP unchanged and inputhash preserved; fresh parentUI and small-hardware audit use exactcold8a directly. No source/model changes after cold build.",
+  "unresolved": [],
+  "physical_limitations": [
+    "Printed strength/fatigue/tolerances, actual support removal, motor torque and wiring need physical fit/bench tests.",
+    "CAD tests do not demonstrate real hardware operation."
+  ],
+  "history_note": "V1-V4 checkpoints rejected and retained. Final release uses only exact V5 artifacts and corrected d6 checker."
+}

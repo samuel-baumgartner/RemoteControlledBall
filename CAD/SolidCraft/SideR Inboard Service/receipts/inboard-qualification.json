@@ -1,0 +1,587 @@
+{
+  "native_portable_common_difference_mm3": [
+    0.0,
+    0.0
+  ],
+  "native_export_fidelity": {
+    "volume_mm3": 1.8480932340025902e-09,
+    "bounds_mm": 3.481659405224491e-13,
+    "centroid_mm": 1.0302869668521453e-12
+  },
+  "protected_region_added_removed_mm3": {
+    "four bridge pilot receivers and X=0 split": [
+      0.0,
+      0.0
+    ],
+    "right bay platform foot": [
+      0.0,
+      0.0
+    ],
+    "Main registers, upper beds and Hand drive": [
+      0.0,
+      0.0
+    ],
+    "right shoulder seats and end cap rails": [
+      0.0,
+      0.0
+    ],
+    "original lobe retained": [
+      0.0,
+      0.0
+    ],
+    "native pole register stock": [
+      0.0,
+      0.0
+    ],
+    "original keeper and both drivers": [
+      0.0,
+      0.0
+    ],
+    "right battery receiver": [
+      0.0,
+      0.0
+    ],
+    "right Hand nested seat": [
+      0.0,
+      0.0
+    ]
+  },
+  "seam_keepout_common_mm3": 0.0,
+  "Shield1_forward_reverse": {
+    "status": "clear",
+    "method": "start solid and boundary sweep",
+    "cover_common_mm3": 8.614039020353735,
+    "unresolved_boundary_faces": []
+  },
+  "pinion_D_clock_positive_control_mm3": 3.3008061436164504,
+  "added": {
+    "volume_mm3": 821.168999999999,
+    "bounds_mm": [
+      48.3,
+      58.5,
+      -37.0,
+      -12.949999999999992,
+      -35.5,
+      -13.79999999999999
+    ],
+    "valid": true,
+    "solids": 1
+  },
+  "removed": {
+    "volume_mm3": 430.2871048133078,
+    "bounds_mm": [
+      48.045,
+      57.55,
+      -32.2887018289189,
+      -15.8887018289189,
+      -36.3,
+      -30.099999999998005
+    ],
+    "valid": true,
+    "solids": 1
+  },
+  "updated_right_Pitch_relay_continuous_axial_or_radial_gap_mm": {
+    "PitchRPart010": 0.15312402521593071,
+    "PitchRPart011": 0.4932540252159292
+  },
+  "v95_relative_gear_unmesh": {
+    "source_receipt": "right_SideR_pinion.pinion_inward",
+    "max_common_mm3": {
+      "InstalledPiece226": 0.0,
+      "InstalledPiece224": 0.0
+    },
+    "forward_reverse_world_strokes": [
+      -8.2,
+      -0.0,
+      -0.0
+    ],
+    "world_operand_fidelity": {
+      "InstalledPiece220": {
+        "bounds_mm": 8.892442338037654e-12,
+        "volume_mm3": 7.041762728476897e-10,
+        "centroid_mm": 9.348535194204226e-12,
+        "rounded_vertex_symmetric_difference_count": 0
+      },
+      "InstalledPiece224": {
+        "bounds_mm": 1.4210854715202004e-14,
+        "volume_mm3": 3.805325832217932e-09,
+        "centroid_mm": 5.332707124526766e-12,
+        "rounded_vertex_symmetric_difference_count": 0
+      }
+    },
+    "scope": "The old pinion/gear pair follows the same relative indexed -X8.2 mm stroke. The installed gear stays fixed.",
+    "world_X_gap_at_pinon_park_mm": 0.2
+  },
+  "bench_unchanged_drive_peers": {
+    "covered_body_legs": 93,
+    "all_axis_separated": true,
+    "lowest_axis_gap_mm": 0.06552218498000073,
+    "cases": [
+      {
+        "control": "MainRearScrewService",
+        "body": "MainRearKeeperScrew",
+        "added_web_AABB_gap_mm": 40.65182743318201
+      },
+      {
+        "control": "MainRearScrewService",
+        "body": "MainRearKeeperScrew001",
+        "added_web_AABB_gap_mm": 56.863582226818
+      },
+      {
+        "control": "MainRearKeeperService",
+        "body": "MainRearKeeper",
+        "added_web_AABB_gap_mm": 44.949999999999996
+      },
+      {
+        "control": "MainMotorService",
+        "body": "MainRotor",
+        "added_web_AABB_gap_mm": 48.887704831436
+      },
+      {
+        "control": "MainMotorService",
+        "body": "MainStator",
+        "added_web_AABB_gap_mm": 24.279479870476003
+      },
+      {
+        "control": "MainCapScrewService",
+        "body": "MainBenchBearingCapScrew1",
+        "added_web_AABB_gap_mm": 46.857704831435996
+      },
+      {
+        "control": "MainCapScrewService",
+        "body": "MainBenchBearingCapScrew2",
+        "added_web_AABB_gap_mm": 46.857704831435996
+      },
+      {
+        "control": "MainCapService",
+        "body": "MainBenchBearingCap",
+        "added_web_AABB_gap_mm": 50.03770483143634
+      },
+      {
+        "control": "MainPinionService",
+        "body": "MainFrontCirclip",
+        "added_web_AABB_gap_mm": 42.037704831436
+      },
+      {
+        "control": "MainPinionService",
+        "body": "MainHubBush",
+        "added_web_AABB_gap_mm": 42.387704831436
+      },
+      {
+        "control": "MainPinionService",
+        "body": "MainPinion",
+        "added_web_AABB_gap_mm": 29.471217702604413
+      },
+      {
+        "control": "MainPinionService",
+        "body": "MainThrustRing",
+        "added_web_AABB_gap_mm": 43.157704831436
+      },
+      {
+        "control": "MainPinionService",
+        "body": "MainThrustRing001",
+        "added_web_AABB_gap_mm": 43.157704831436
+      },
+      {
+        "control": "HandGrubService",
+        "body": "HandRPart015",
+        "added_web_AABB_gap_mm": 66.25424981303208
+      },
+      {
+        "control": "HandCollarService",
+        "body": "HandRPart014",
+        "added_web_AABB_gap_mm": 76.007237551816
+      },
+      {
+        "control": "HandSpacerService",
+        "body": "HandRPart013",
+        "added_web_AABB_gap_mm": 73.647237551816
+      },
+      {
+        "control": "HandPinionService",
+        "body": "HandRPart009",
+        "added_web_AABB_gap_mm": 74.272055551692
+      },
+      {
+        "control": "HandGuideService",
+        "body": "HandRSliderShoulderScrew",
+        "added_web_AABB_gap_mm": 69.446858585942
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart",
+        "added_web_AABB_gap_mm": 52.929197718398996
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart001",
+        "added_web_AABB_gap_mm": 54.513524392372005
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart002",
+        "added_web_AABB_gap_mm": 52.929197718398996
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart003",
+        "added_web_AABB_gap_mm": 55.806121507045006
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart004",
+        "added_web_AABB_gap_mm": 69.307237548818
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart005",
+        "added_web_AABB_gap_mm": 78.00723755181599
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart006",
+        "added_web_AABB_gap_mm": 48.377918276770004
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart011",
+        "added_web_AABB_gap_mm": 76.757237551816
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRPart012",
+        "added_web_AABB_gap_mm": 73.647237551816
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRRearKeeper",
+        "added_web_AABB_gap_mm": 93.52966939314399
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRRearKeeperScrew",
+        "added_web_AABB_gap_mm": 98.24209114626099
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRSlide",
+        "added_web_AABB_gap_mm": 66.357237528809
+      },
+      {
+        "control": "HandCarrierService",
+        "body": "HandRSliderPilotClamp",
+        "added_web_AABB_gap_mm": 82.685552148679
+      },
+      {
+        "control": "PitchGrubService",
+        "body": "PitchRPart015",
+        "added_web_AABB_gap_mm": 48.989999999999995
+      },
+      {
+        "control": "PitchCollarService",
+        "body": "PitchRPart014",
+        "added_web_AABB_gap_mm": 42.25
+      },
+      {
+        "control": "PitchSpacerService",
+        "body": "PitchRInputFaceSpacer",
+        "added_web_AABB_gap_mm": 42.64
+      },
+      {
+        "control": "PitchPinionService",
+        "body": "PitchRPart009",
+        "added_web_AABB_gap_mm": 33.758028450556
+      },
+      {
+        "control": "PitchKeeperScrewService",
+        "body": "PitchStockMotorKeeperM2",
+        "added_web_AABB_gap_mm": 49.129999999999995
+      },
+      {
+        "control": "PitchKeeperService",
+        "body": "PitchStockMotorKeeper",
+        "added_web_AABB_gap_mm": 52.0
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart",
+        "added_web_AABB_gap_mm": 25.55
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart001",
+        "added_web_AABB_gap_mm": 26.6
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart002",
+        "added_web_AABB_gap_mm": 35.8
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart003",
+        "added_web_AABB_gap_mm": 67.05
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart004",
+        "added_web_AABB_gap_mm": 35.55
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart005",
+        "added_web_AABB_gap_mm": 44.25
+      },
+      {
+        "control": "PitchMotorService",
+        "body": "PitchRPart013",
+        "added_web_AABB_gap_mm": 43.0
+      },
+      {
+        "control": "MainLocatorBoltService",
+        "body": "MainShoulderBolt1",
+        "added_web_AABB_gap_mm": 39.57
+      },
+      {
+        "control": "MainLocatorBoltService",
+        "body": "MainShoulderBolt2",
+        "added_web_AABB_gap_mm": 64.92
+      },
+      {
+        "control": "MainLocatorService",
+        "body": "MainLocator1",
+        "added_web_AABB_gap_mm": 38.8
+      },
+      {
+        "control": "MainLocatorService",
+        "body": "MainLocator2",
+        "added_web_AABB_gap_mm": 64.15
+      },
+      {
+        "control": "MainDrawerService",
+        "body": "MainDrawer",
+        "added_web_AABB_gap_mm": 24.599999999999902
+      },
+      {
+        "control": "PitchRelayScrewService",
+        "body": "PitchRelayCapM1p6_11",
+        "added_web_AABB_gap_mm": 6.700000000000001
+      },
+      {
+        "control": "PitchRelayScrewService",
+        "body": "PitchRelayCapM1p6_12",
+        "added_web_AABB_gap_mm": 18.200000000000003
+      },
+      {
+        "control": "PitchRelayScrewService",
+        "body": "PitchRelayCapM1p6_21",
+        "added_web_AABB_gap_mm": 6.700000000000001
+      },
+      {
+        "control": "PitchRelayScrewService",
+        "body": "PitchRelayCapM1p6_22",
+        "added_web_AABB_gap_mm": 18.200000000000003
+      },
+      {
+        "control": "PitchRelayCapService",
+        "body": "PitchSplitRelayCap1",
+        "added_web_AABB_gap_mm": 6.200000000000001
+      },
+      {
+        "control": "PitchRelayCapService",
+        "body": "PitchSplitRelayCap2",
+        "added_web_AABB_gap_mm": 6.200000000000001
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRJournalM1p6Screw",
+        "added_web_AABB_gap_mm": 12.510000000000002
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRPart010",
+        "added_web_AABB_gap_mm": 0.15312402521593071
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRPart011",
+        "added_web_AABB_gap_mm": 0.4932540252159292
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRPart016",
+        "added_web_AABB_gap_mm": 9.799999602507967
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRPart017",
+        "added_web_AABB_gap_mm": 9.799999602507967
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRPart018",
+        "added_web_AABB_gap_mm": 11.309999604003314
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRPart020",
+        "added_web_AABB_gap_mm": 10.559999602507967
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRRelayFaceSpacer",
+        "added_web_AABB_gap_mm": 10.260000000000002
+      },
+      {
+        "control": "PitchRelayService",
+        "body": "PitchRRemovableJournal",
+        "added_web_AABB_gap_mm": 10.57
+      },
+      {
+        "control": "HandTerminalAnchorService",
+        "body": "RightOutputAnchor1",
+        "added_web_AABB_gap_mm": 0.29999999999999716
+      },
+      {
+        "control": "HandTerminalAnchorService",
+        "body": "RightOutputAnchor2",
+        "added_web_AABB_gap_mm": 0.3399999999999963
+      },
+      {
+        "control": "HandBeltEscort",
+        "body": "HandRPart010",
+        "added_web_AABB_gap_mm": 6.634064337705
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRCaptiveHub",
+        "added_web_AABB_gap_mm": 7.65
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRCaptiveLock",
+        "added_web_AABB_gap_mm": 15.509999999999998
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRLowerJaw",
+        "added_web_AABB_gap_mm": 11.38
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRLowerJawM12_1",
+        "added_web_AABB_gap_mm": 11.57
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRLowerJawM12_2",
+        "added_web_AABB_gap_mm": 14.290000000000001
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandROutputRemovableInboardFlange",
+        "added_web_AABB_gap_mm": 6.890000000000001
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart016",
+        "added_web_AABB_gap_mm": 9.799999999999999
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart017",
+        "added_web_AABB_gap_mm": 19.240000000000002
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart018",
+        "added_web_AABB_gap_mm": 12.961999999999987
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart019",
+        "added_web_AABB_gap_mm": 5.8600090680150005
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart020",
+        "added_web_AABB_gap_mm": 12.956999999999997
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart021",
+        "added_web_AABB_gap_mm": 5.0500028000000015
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart022",
+        "added_web_AABB_gap_mm": 12.956999999999997
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart023",
+        "added_web_AABB_gap_mm": 5.0500028000000015
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart024",
+        "added_web_AABB_gap_mm": 12.956999999999995
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart025",
+        "added_web_AABB_gap_mm": 9.180005303033
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart026",
+        "added_web_AABB_gap_mm": 12.956999999999999
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart027",
+        "added_web_AABB_gap_mm": 8.400004537038944
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart030",
+        "added_web_AABB_gap_mm": 12.949999999999923
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "HandRPart031",
+        "added_web_AABB_gap_mm": 0.09999999999999964
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "PitchRPart012",
+        "added_web_AABB_gap_mm": 0.06552218498000073
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "PitchRPart021",
+        "added_web_AABB_gap_mm": 8.8
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "PitchRPart022",
+        "added_web_AABB_gap_mm": 15.82
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "PitchRPart023",
+        "added_web_AABB_gap_mm": 10.059999999999999
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "RightOutputCapM2_1",
+        "added_web_AABB_gap_mm": 9.7
+      },
+      {
+        "control": "HandTerminalService",
+        "body": "RightOutputCapM2_2",
+        "added_web_AABB_gap_mm": 22.23
+      }
+    ]
+  }
+}

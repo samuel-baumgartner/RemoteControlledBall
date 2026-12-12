@@ -1,0 +1,448 @@
+[
+  {
+    "version": 7,
+    "controls": "Motion",
+    "applied": {
+      "arm_angle_r": 1.0,
+      "arm_angle_l": 1.0,
+      "swing": 1.0
+    },
+    "restored": {
+      "arm_angle_r": 0.0,
+      "arm_angle_l": 0.0,
+      "swing": 0.0
+    },
+    "colors_preserved": true,
+    "motion_panel_visible": true,
+    "apply_seconds": 1.1598867789980432,
+    "cancel_seconds": 1.161448267997912,
+    "coupled_placement_errors": {
+      "GArmGearR": 0.0,
+      "GSideExtR": 0.0,
+      "GArmR": 0.0,
+      "GArmSpacerR": 0.0,
+      "GArmGearL": 0.0,
+      "GSideExtL": 0.0,
+      "GArmL": 0.0,
+      "GArmSpacerL": 0.0
+    },
+    "coin_motion_error_mm": 1.2260803654376782e-14,
+    "fixed_trim_motion_errors_mm": {},
+    "fixed_layout_motion_errors_mm": {
+      "MainMotor": 2.9307205689842146e-14,
+      "Battery": 0.0,
+      "GBoard_cnc": 0.0,
+      "GBoard_steck": 0.0,
+      "GBoard_stepdown": 0.0,
+      "GArmPlateR": 0.0,
+      "GWSRetainerClip": 0.0
+    },
+    "saved_camera": {
+      "position": [
+        1027.0715,
+        -1027.0709,
+        1027.0713
+      ],
+      "focal_distance": 1778.9396,
+      "near": 1598.8617,
+      "far": 1959.3745,
+      "distance_from_assembly_center": 1778.9395591258153,
+      "assembly_diagonal": 355.7879143534811
+    },
+    "physical_parts": {
+      "Battery": {
+        "solids": 1,
+        "volume_mm3": 39375.0
+      },
+      "BatteryCase": {
+        "solids": 1,
+        "volume_mm3": 43003.099485446255
+      },
+      "CapL": {
+        "solids": 1,
+        "volume_mm3": 14237.002757958217
+      },
+      "CapR": {
+        "solids": 1,
+        "volume_mm3": 14237.002757958211
+      },
+      "GArmGearL": {
+        "solids": 1,
+        "volume_mm3": 12110.297976601065
+      },
+      "GArmGearR": {
+        "solids": 1,
+        "volume_mm3": 12110.297976601067
+      },
+      "GArmL": {
+        "solids": 1,
+        "volume_mm3": 4247.335671385219
+      },
+      "GArmLidL": {
+        "solids": 1,
+        "volume_mm3": 6511.455370059568
+      },
+      "GArmLidR": {
+        "solids": 1,
+        "volume_mm3": 6769.015728594127
+      },
+      "GArmPinionL": {
+        "solids": 1,
+        "volume_mm3": 889.8404184636065
+      },
+      "GArmPinionR": {
+        "solids": 1,
+        "volume_mm3": 889.8404184636065
+      },
+      "GArmPlateR": {
+        "solids": 1,
+        "volume_mm3": 11957.661075449296
+      },
+      "GArmR": {
+        "solids": 1,
+        "volume_mm3": 4247.335671385219
+      },
+      "GArmSpacerL": {
+        "solids": 1,
+        "volume_mm3": 212.81384254866333
+      },
+      "GArmSpacerR": {
+        "solids": 1,
+        "volume_mm3": 212.81384254866333
+      },
+      "GBoard_cnc": {
+        "solids": 1,
+        "volume_mm3": 35043.71999999999
+      },
+      "GBoard_steck": {
+        "solids": 1,
+        "volume_mm3": 9395.278000000008
+      },
+      "GBoard_stepdown": {
+        "solids": 1,
+        "volume_mm3": 15496.935999999996
+      },
+      "GCoinRetainer0": {
+        "solids": 1,
+        "volume_mm3": 582.6124020944732
+      },
+      "GCoinRetainer1": {
+        "solids": 1,
+        "volume_mm3": 582.6124020944703
+      },
+      "GCoins": {
+        "solids": 32,
+        "volume_mm3": 13364.275458110564
+      },
+      "GPoleAdapterL": {
+        "solids": 1,
+        "volume_mm3": 1010.1791177617981
+      },
+      "GPoleAdapterR": {
+        "solids": 1,
+        "volume_mm3": 1010.1791177617981
+      },
+      "GSideExtL": {
+        "solids": 1,
+        "volume_mm3": 1161.4341627895642
+      },
+      "GSideExtR": {
+        "solids": 1,
+        "volume_mm3": 1161.4341627895642
+      },
+      "GSwitchA": {
+        "solids": 1,
+        "volume_mm3": 133.20345613940424
+      },
+      "GSwitchB": {
+        "solids": 1,
+        "volume_mm3": 133.20345613940418
+      },
+      "GSwitchKeeperA": {
+        "solids": 1,
+        "volume_mm3": 259.90399999999863
+      },
+      "GSwitchKeeperB": {
+        "solids": 1,
+        "volume_mm3": 259.90399999999863
+      },
+      "GWSRetainerClip": {
+        "solids": 1,
+        "volume_mm3": 352.16385075554865
+      },
+      "GXT60": {
+        "solids": 1,
+        "volume_mm3": 3956.475
+      },
+      "MainGear": {
+        "solids": 1,
+        "volume_mm3": 13568.225197323727
+      },
+      "MainMotor": {
+        "solids": 1,
+        "volume_mm3": 73239.46693875536
+      },
+      "PendulumFrame": {
+        "solids": 1,
+        "volume_mm3": 236496.31399156922
+      },
+      "PoleBearingL": {
+        "solids": 1,
+        "volume_mm3": 2474.004214701962
+      },
+      "PoleBearingR": {
+        "solids": 1,
+        "volume_mm3": 2474.004214701962
+      },
+      "ShellLeftJ": {
+        "solids": 1,
+        "volume_mm3": 176153.7010291419
+      },
+      "ShellRightJ": {
+        "solids": 1,
+        "volume_mm3": 229737.55741951306
+      },
+      "SideMotorL": {
+        "solids": 1,
+        "volume_mm3": 73239.46693875531
+      },
+      "SideMotorR": {
+        "solids": 1,
+        "volume_mm3": 73239.46693875533
+      },
+      "WSGearPrint": {
+        "solids": 1,
+        "volume_mm3": 1283.8484595300572
+      },
+      "WSMotor": {
+        "solids": 1,
+        "volume_mm3": 73239.46693875531
+      }
+    },
+    "model_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+    "generator_module": "ballgen7_integral",
+    "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075"
+  },
+  {
+    "version": 8,
+    "controls": "Motion",
+    "applied": {
+      "arm_angle_r": 1.0,
+      "arm_angle_l": 1.0,
+      "swing": 1.0
+    },
+    "restored": {
+      "arm_angle_r": 0.0,
+      "arm_angle_l": 0.0,
+      "swing": 0.0
+    },
+    "colors_preserved": true,
+    "motion_panel_visible": true,
+    "apply_seconds": 2.083046570998704,
+    "cancel_seconds": 2.2069588049998856,
+    "coupled_placement_errors": {
+      "GArmGearR": 0.0,
+      "GSideExtR": 0.0,
+      "GArmR": 0.0,
+      "GOutputSpacerR": 0.0,
+      "GArmGearL": 0.0,
+      "GSideExtL": 0.0,
+      "GArmL": 0.0,
+      "GOutputSpacerL": 0.0
+    },
+    "coin_motion_error_mm": 2.871702969924047e-14,
+    "fixed_trim_motion_errors_mm": {},
+    "fixed_layout_motion_errors_mm": {
+      "MainMotor": 2.9307205689842146e-14,
+      "Battery": 0.0,
+      "GBoard_cnc": 0.0,
+      "GBoard_steck": 0.0,
+      "GBoard_stepdown": 0.0
+    },
+    "saved_camera": {
+      "position": [
+        1027.0715,
+        -1027.0709,
+        1027.0713
+      ],
+      "focal_distance": 1778.9396,
+      "near": 1598.8617,
+      "far": 1959.3745,
+      "distance_from_assembly_center": 1778.9395591258153,
+      "assembly_diagonal": 355.7879143534811
+    },
+    "physical_parts": {
+      "Battery": {
+        "solids": 1,
+        "volume_mm3": 39375.0
+      },
+      "BatteryCase": {
+        "solids": 1,
+        "volume_mm3": 39215.25663665566
+      },
+      "CapL": {
+        "solids": 1,
+        "volume_mm3": 7477.033506088413
+      },
+      "CapR": {
+        "solids": 1,
+        "volume_mm3": 7477.033506593343
+      },
+      "GArmGearL": {
+        "solids": 1,
+        "volume_mm3": 34662.38374649602
+      },
+      "GArmGearR": {
+        "solids": 1,
+        "volume_mm3": 34662.383746496
+      },
+      "GArmL": {
+        "solids": 1,
+        "volume_mm3": 4247.335671385219
+      },
+      "GArmLidL": {
+        "solids": 1,
+        "volume_mm3": 5504.762615142672
+      },
+      "GArmLidR": {
+        "solids": 1,
+        "volume_mm3": 5533.169276152785
+      },
+      "GArmPinionL": {
+        "solids": 1,
+        "volume_mm3": 683.8576621523043
+      },
+      "GArmPinionR": {
+        "solids": 1,
+        "volume_mm3": 683.8576621523039
+      },
+      "GArmPlateR": {
+        "solids": 1,
+        "volume_mm3": 11998.56690248113
+      },
+      "GArmR": {
+        "solids": 1,
+        "volume_mm3": 4247.335671385219
+      },
+      "GBoard_cnc": {
+        "solids": 1,
+        "volume_mm3": 35043.71999999999
+      },
+      "GBoard_steck": {
+        "solids": 1,
+        "volume_mm3": 9395.278000000004
+      },
+      "GBoard_stepdown": {
+        "solids": 1,
+        "volume_mm3": 15496.935999999994
+      },
+      "GCoinRetainerL": {
+        "solids": 1,
+        "volume_mm3": 578.7802772846935
+      },
+      "GCoinRetainerR": {
+        "solids": 1,
+        "volume_mm3": 578.7802772846961
+      },
+      "GCoins": {
+        "solids": 32,
+        "volume_mm3": 13364.275458110564
+      },
+      "GOutputSpacerL": {
+        "solids": 1,
+        "volume_mm3": 212.81384254866333
+      },
+      "GOutputSpacerR": {
+        "solids": 1,
+        "volume_mm3": 212.81384254866333
+      },
+      "GPoleAdapterL": {
+        "solids": 1,
+        "volume_mm3": 1010.1791177617981
+      },
+      "GPoleAdapterR": {
+        "solids": 1,
+        "volume_mm3": 1010.1791177617981
+      },
+      "GSideExtL": {
+        "solids": 1,
+        "volume_mm3": 1161.4341627895642
+      },
+      "GSideExtR": {
+        "solids": 1,
+        "volume_mm3": 1161.4341627895642
+      },
+      "GSwitchA": {
+        "solids": 1,
+        "volume_mm3": 133.2034561394042
+      },
+      "GSwitchB": {
+        "solids": 1,
+        "volume_mm3": 133.20345613940418
+      },
+      "GSwitchKeeperA": {
+        "solids": 1,
+        "volume_mm3": 259.90399999999875
+      },
+      "GSwitchKeeperB": {
+        "solids": 1,
+        "volume_mm3": 259.90399999999886
+      },
+      "GWSRetainerClip": {
+        "solids": 1,
+        "volume_mm3": 186.93428785831054
+      },
+      "GXT60": {
+        "solids": 1,
+        "volume_mm3": 3956.475
+      },
+      "MainGear": {
+        "solids": 1,
+        "volume_mm3": 13805.417967273526
+      },
+      "MainMotor": {
+        "solids": 1,
+        "volume_mm3": 73239.46693875536
+      },
+      "PendulumFrame": {
+        "solids": 1,
+        "volume_mm3": 288388.3150830825
+      },
+      "PoleBearingL": {
+        "solids": 1,
+        "volume_mm3": 2474.004214701962
+      },
+      "PoleBearingR": {
+        "solids": 1,
+        "volume_mm3": 2474.004214701962
+      },
+      "ShellLeftJ": {
+        "solids": 1,
+        "volume_mm3": 176153.7010291419
+      },
+      "ShellRightJ": {
+        "solids": 1,
+        "volume_mm3": 229737.55741951306
+      },
+      "SideMotorL": {
+        "solids": 1,
+        "volume_mm3": 71639.71693875531
+      },
+      "SideMotorR": {
+        "solids": 1,
+        "volume_mm3": 71639.71693875533
+      },
+      "WSGearPrint": {
+        "solids": 1,
+        "volume_mm3": 1171.6656439236194
+      },
+      "WSMotor": {
+        "solids": 1,
+        "volume_mm3": 73239.46693875531
+      }
+    },
+    "model_sha256": "d33a715f5221271e7fedd8495be92381de35e23d296923c60baaf866eabf5edc",
+    "generator_module": "ballgen8_integral",
+    "generator_sha256": "206d6036e14d7187a4919160849fbaecb5b448be83545cd0498e912c7e900484"
+  }
+]

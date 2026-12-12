@@ -1,0 +1,82 @@
+Import BatteryMountScrew
+Import BatteryMountScrew001
+Import BatteryStock
+Import CNCShield1Keeper
+Import CNCShield1KeeperScrew
+Import CNCShield1KeeperScrew001
+Import CNCShield1MountScrew
+Import CNCShield1MountScrew001
+Import CNCShield1OpenTray
+Import CNCShield1Stock
+Import CNCShield2KeeperScrew
+Import CNCShield2KeeperScrew001
+Import CNCShield2MountScrew
+Import CNCShield2MountScrew001
+Import CNCShield2Stock
+Import HandLPart
+Import HandLPart001
+Import HandLPart031
+Import IndexedMotorShaft004
+Import InstalledPiece219
+Import InstalledPiece325
+Import InstalledPiece326
+Import unresolved InstalledPiece326 {'solidcraft': "{'bodies': [{'area_mm2': 743.3491530914332, 'bbox': {'max': [8.335941637129, 74.70000000000002, -24.564343645549933], 'min': [-8.450488061119344, 64.49999999999999, -41.42435877117072]}, 'center_of_mass': None, 'closed': False, 'edges': 213, 'face_types': {'cone': 1, 'cylinder': 64, 'plane': 34}, 'faces': 99, 'kernel': {'edges': 320, 'faces': 99, 'shells': 31, 'vertices': 253}, 'material': 'Default', 'measured_by': 'smlib', 'name': 'Open CASCADE STEP translator 7.8 22', 'notes': [], 'vertices': 146, 'volume_mm3': None}], 'body_count': 1, 'total': {'area_mm2': 743.3491530914332, 'edges': 213, 'faces': 99, 'mass_g': -0.0, 'open_bodies_skipped': 1, 'vertices': 146, 'volume_mm3': -0.0}}", 'cadmpeg': "execute {'command': 'file.insert_step', 'params': {'path': '/tmp/sc220-delivery-replay.FkqxX8yu/stock-21.step', 'name': 'InstalledPiece326', 'reader': 'cadmpeg', 'flatten': True, 'link': False}, 'verbose': False}: [{'text': '/tmp/sc220-delivery-replay.FkqxX8yu/stock-21.step: stock-21.step: this step file has no solids that can be imported (step:data:body#15: not imported: the outer shell is not closed)', 'type': 'text'}]"}
+Import InstalledPiece327
+Import InstalledV79V78BatterySaddle
+Import InstalledV79V78LowerShieldKeeper
+Import InstalledV79V78LowerShieldTray
+Import ShellEquatorScrew003
+Import SideLStator
+Import SideRStator
+Import StepdownKeeper
+Import StepdownKeeperScrew
+Import StepdownKeeperScrew001
+Import StepdownMountScrew
+Import StepdownMountScrew001
+Import StepdownOpenTray
+Import StepdownStock
+Import V78XT60DockScrew1
+Import V78XT60DockScrew2
+Import V78XT60Female
+Import V78XT60Keeper
+Import V78XT60KeeperPin
+Import V78XT60Male
+Import V78XT60MountedDock
+Import Left shell XT60 window
+Import Left shell wiring window
+Import Right arm plate harness window
+Import Left frame battery window
+Import Right frame battery window
+Import Left frame lead window
+Native 1 mm³ common and 2 mm gap [('Kernel control 1', 'Kernel control 2', 1.0)] unchecked 0
+Alternate installed candidate versus assimilated v96 stock [('Alternate dock', 'BatteryStock', 10.436065), ('Alternate dock', 'InstalledV79V78BatterySaddle', 22.867664), ('Alternate dock', 'Left shell XT60 window', 2.408888)] unchecked 0
+Keeper and positive axial reaction
+6.5 mm male advance lies in seated female [('6.5 mm male occupied approach', 'V78XT60Female', 790.075)] unchecked 0
+Primary male-only advance into seated female [('Primary battery-side female 1097', 'Primary male follows 0.25 mm', 30.3875)] unchecked 0
+Alternate male-only advance into seated female [('Alternate female 1097', 'Alternate male follows 0.25 mm', 30.3875)] unchecked 0
+Installed female keeper axial stop [('Primary removable bridge keeper', 'Installed female keeper axial stop witness', 1.08801)] unchecked 0
+Installed male keeper downward stop [('Primary removable bridge keeper', 'Installed male keeper downward stop witness', 11.6875)] unchecked 0
+Fixed dock opposite male axial stop [('Primary open-sided dock', 'Fixed dock opposite male axial stop witness', 3.06918)] unchecked 0
+Attached pair 0.20 mm drop prior open-sided dock [('v93 local window diagnostic', 'Attached pair 0.20 mm drop prior open-sided dock witness', 0.5425)] unchecked 0
+Attached pair 0.20 mm drop full-depth dock [('Primary open-sided dock', 'Attached pair 0.20 mm drop full-depth dock witness', 0.5425)] unchecked 0
+Primary tongue cannot attach to the seated seam [('Primary battery-side female 1097', 'Primary axial tongue fit witness', 10.0)] unchecked 0
+Alternate tongue cannot attach to the seated seam [('Alternate female 1097', 'Alternate axial tongue fit witness', 10.0)] unchecked 0
+Bridge screws in their designed pilot engagement [('Primary open-sided dock', 'Bridge screw A', 8.040514), ('Primary open-sided dock', 'Bridge screw B', 8.040514)] unchecked 0
+v96 pilot 1 head land [('Native pilot 1 1 µm seat witness', 'V78XT60MountedDock', 0.003541)] unchecked 0
+open-sided pilot 1 head land [('Primary open-sided dock', 'Native pilot 1 1 µm seat witness', 0.007037)] unchecked 0
+v96 pilot 2 head land [('Native pilot 2 1 µm seat witness', 'V78XT60MountedDock', 0.004303)] unchecked 0
+open-sided pilot 2 head land [('Primary open-sided dock', 'Native pilot 2 1 µm seat witness', 0.007037)] unchecked 0
+Battery terminal and fit
+v96 stock female A boot at 12 mm [('v96 stock A full-unplug boot', 'CNCShield1OpenTray', 2.185988)] unchecked 0
+v96 stock female B boot at 12 mm [('v96 stock B full-unplug boot', 'CNCShield1OpenTray', 2.185988)] unchecked 0
+Original open-sided v93 B core at 3.5 mm [('v93 local window diagnostic', 'B required R8 core at 3.5 mm drop', 0.032704)] unchecked 0
+Original open-sided v93 B core at 9 mm [('v93 local window diagnostic', 'B required R8 core at 9 mm drop', 0.033027)] unchecked 0
+Female A unplugged first R8 down insertion turn [('Female A full-unplug R8 down', 'CNCShield1OpenTray', 0.383395)] unchecked 0
+Female B unplugged first R8 down insertion turn [('Female B full-unplug R8 down', 'CNCShield1OpenTray', 2.986327)] unchecked 0
+Conservative continuous unplugged battery and terminal transport [('Primary open-sided dock', 'InstalledV79V78BatterySaddle continuous 65 mm escort cover', 2.935414), ('InstalledV79V78BatterySaddle continuous 65 mm escort cover', 'InstalledPiece325', 284.87025), ('InstalledV79V78BatterySaddle continuous 65 mm escort cover', 'SideLStator', 65.301758), ('InstalledV79V78BatterySaddle continuous 65 mm escort cover', 'SideRStator', 65.301758), ('InstalledV79V78BatterySaddle continuous 65 mm escort cover', 'Left frame battery window', 1236.353053), ('InstalledV79V78BatterySaddle continuous 65 mm escort cover', 'Right frame battery window 1', 239.798826), ('InstalledV79V78BatterySaddle continuous 65 mm escort cover', 'Right frame battery window 2', 573.686538), ('Battery B first R8 departure continuous 65 mm escort cover', 'Left frame battery window', 22.876673)] unchecked 0
+Attached battery cannot begin descent with pair [('Primary open-sided dock', 'Still mated male at drop 0.20 mm', 0.5425)] unchecked 0
+Native male wiring and WS
+Conservative full-range WS cylinder InstalledPiece325 [('Male A R8 jacket section 07', 'InstalledPiece325 full-range WS outer cylinder', 0.609586), ('Male A R8 jacket section 11', 'InstalledPiece325 full-range WS outer cylinder', 30.350065), ('Male A R8 jacket section 12', 'InstalledPiece325 full-range WS outer cylinder', 72.930567), ('Male A R8 jacket section 13', 'InstalledPiece325 full-range WS outer cylinder', 41.979532), ('Male A R8 jacket section 14', 'InstalledPiece325 full-range WS outer cylinder', 0.00072), ('Male B R8 jacket section 05', 'InstalledPiece325 full-range WS outer cylinder', 7.247906), ('Male B R8 jacket section 06', 'InstalledPiece325 full-range WS outer cylinder', 9.436033), ('Male B R8 jacket section 07', 'InstalledPiece325 full-range WS outer cylinder', 17.314749)] unchecked 0
+Conservative full-range WS cylinder InstalledPiece327 [('Male A R8 jacket section 07', 'InstalledPiece327 full-range WS outer cylinder', 1.488558), ('Male A R8 jacket section 10', 'InstalledPiece327 full-range WS outer cylinder', 0.271261), ('Male A R8 jacket section 11', 'InstalledPiece327 full-range WS outer cylinder', 69.699186), ('Male A R8 jacket section 12', 'InstalledPiece327 full-range WS outer cylinder', 72.930567), ('Male A R8 jacket section 13', 'InstalledPiece327 full-range WS outer cylinder', 67.639983), ('Male A R8 jacket section 14', 'InstalledPiece327 full-range WS outer cylinder', 25.004523), ('Male A R8 jacket section 15', 'InstalledPiece327 full-range WS outer cylinder', 20.150714), ('Male B R8 jacket section 06', 'InstalledPiece327 full-range WS outer cylinder', 0.17834), ('Male B R8 jacket section 07', 'InstalledPiece327 full-range WS outer cylinder', 41.889095)] unchecked 0
+Native service controls and save
+Checked replay matches published native results.

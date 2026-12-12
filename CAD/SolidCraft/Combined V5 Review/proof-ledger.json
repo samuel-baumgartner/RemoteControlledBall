@@ -1,0 +1,156 @@
+{
+  "classification": "Verified wired and WS integration, combined service release blocked at Stage E",
+  "solidcraft": "0.51.2",
+  "archives": {
+    "Ø220-Combined-V5-REVIEW.sc": {
+      "file": "Ø220-Combined-V5-REVIEW.sc",
+      "sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1"
+    },
+    "Ø220-Combined-V5-EXTERIOR.sc": {
+      "file": "Ø220-Combined-V5-EXTERIOR.sc",
+      "sha256": "bcbc6eb198936a81e3f603b3ecc454016f8f252ee894a27a2b049f2bca1c5caf"
+    },
+    "Ø220-Combined-V5-EARLY.sc": {
+      "file": "Ø220-Combined-V5-EARLY.sc",
+      "sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1"
+    },
+    "Ø220-Combined-V5-STAGED-H.sc": {
+      "file": "Ø220-Combined-V5-STAGED-H.sc",
+      "sha256": "3bf5af71cfd50c91f66c2504e074c732721407a30247f5d9a41d669749fee0fa"
+    }
+  },
+  "source_pins": "inputs.sha256",
+  "portable_merge_map": "source-id-merge-map.json",
+  "closed_body_inventory": "closed-body-inventory.json",
+  "reopen": {
+    "closed_positive_bodies": 546,
+    "body_identities": 546,
+    "unchanged_geometry_pose_members": 542,
+    "method": "Source-masked standalone container parsing and fresh bounded native recomputes.",
+    "receipts": [
+      "receipts/document-binding.json",
+      "receipts/inventory-plan.json",
+      "receipts/standalone-scenes.json"
+    ]
+  },
+  "operating_WS": {
+    "range_deg": [
+      -90,
+      90
+    ],
+    "planet_relative_degrees_per_WS": 3.4,
+    "independent_shell_roll_deg": [
+      0,
+      360
+    ],
+    "shell_halves": [
+      "InstalledPiece291",
+      "InstalledPiece292"
+    ],
+    "prechange_positive_witnesses": 7,
+    "postchange_common_volume_witnesses": 0,
+    "continuous_rigid_pair_count": 97,
+    "padded_native_wire_pairs_passed": 504,
+    "retained_dock_pairs_passed": 99,
+    "fixed_native_harness_pairs_passed": 168,
+    "bound_gear_cells": 3840,
+    "actual_archive_gear_cells_replayed": 3840,
+    "gear_minimum_lower_mm": 0.0024834754793333783,
+    "new_exact_cradle_frame_thrust_sweeps_clear": true,
+    "method": "Native SMLib sampled Booleans, exact OCCT B-reps, conservative displacement bounds and swept contact surfaces.",
+    "scope_limit": "WS and independent shell roll on named stocked peers. Arbitrary simultaneous operation of eight drives remains open.",
+    "right_shell_transfer_note": "OCCT exchange volume differs from SMLib for the right shell. Bounds agree, the exact geometric native operand and phase chain bind to the sealed WS certificate and V4, and native mixed samples corroborate both shell clearances.",
+    "receipts": [
+      "receipts/continuous-WS.json",
+      "receipts/full-frame-thrust.json",
+      "receipts/ws-certificate-binding.json",
+      "receipts/operating-V4.json",
+      "receipts/operating-V5.json"
+    ]
+  },
+  "pitch": {
+    "meshes": [
+      "L1",
+      "L2",
+      "R1",
+      "R2"
+    ],
+    "eight_tooth_ids_and_phase_chains": "Identical V3, V4 and V5",
+    "independent_tolerances": "Per mesh, up to 0.025 mm center offset and ±0.025° other-wheel setting error at fixed parallel axes.",
+    "new_WS_interference": "All four all-phase tooth envelopes clear the named full-angle WS peers and added support stock.",
+    "service_support_scope": "Cached indexed left and right tooth service certificates inherit their documented support prerequisites.",
+    "receipts": [
+      "receipts/pitch-binding.json",
+      "receipts/pitch-changed-peers.json"
+    ]
+  },
+  "wired_service": {
+    "native_bends_retained": 24,
+    "nominal_pack_centerline_mm_each": 80,
+    "flex": {
+      "inherited_cells": 744,
+      "all_spans_delta_checked": 20,
+      "replayed_changed_peer_cells": 591,
+      "replayed_changed_peer_unresolved": 0,
+      "min_added_material_Y_gap_mm": 9.5153798
+    },
+    "A": "Both original shell controls replayed at named forward and reverse poses. V2 indexing and support transfer remain prerequisites.",
+    "B": "Five-member stocked Shield 2 release and continuous 90 mm stow after 42 mm release. Return pack first.",
+    "C": "Retained dock and original native tangents. Physical two-pole total release at the 5 mm datum remains a gate.",
+    "D": {
+      "finite_stroke_mm": 65,
+      "wire_payload_checks": 338,
+      "saddle_frame_exact_release_contact_clear": true,
+      "condition": "Remove both released battery screws to a tray. The displayed -Z25 mm backoff alone leaves them in the saddle escort sweep.",
+      "blocked_with_parked_screws_mm3": [
+        9.144454,
+        5.025555
+      ]
+    },
+    "E": {
+      "status": "BLOCKED",
+      "last_sampled_clear_X_mm": -5.4,
+      "stator_stop": {
+        "X_mm": -6.4,
+        "common_mm3": 201.771,
+        "peer": "AxialRightBayFrame"
+      },
+      "counterfactual_drop": {
+        "X_mm": -8,
+        "Z_mm": -3,
+        "rotor_common_mm3": 45.339531
+      },
+      "receipt": "receipts/stage-e-native.json"
+    },
+    "F": "Named +Z55 mm forward and reverse stations on the separately staged E terminal, with original Steck lead handling.",
+    "G": {
+      "staged_native_reverse_restores_pose": true,
+      "board_pairs_continuous_passed": 14,
+      "dry_tray_order": [
+        "+Z6 mm",
+        "+Y2.2 mm",
+        "+Z74 mm"
+      ],
+      "condition": "Supported converter board and disconnected, managed terminal guide wires. Padded guide envelopes remain unresolved if left in place.",
+      "reverse_at_seated_mounts": "Two mounted screw contacts with InstalledPiece181 are present. Exposed witness volumes 0.111301 and 0.079939 mm³."
+    },
+    "H": {
+      "staged_native_reverse_restores_pose": true,
+      "indexed_WS_deg": 0,
+      "clamp_backoff_mm": 3.6,
+      "packet_withdrawal_mm": 110,
+      "clamp_peer_pairs": 96,
+      "packet_peer_pairs": 1440,
+      "both_parked_shells": true,
+      "fork_bench": "Named +Z12/+Y48 controls are preserved. The combined fork-and-screws bench lift overlaps the cradle by 13.124 mm³ per screw at +Z6. Screw release and supported bench separation remain open."
+    },
+    "chain_boundary": "F through H and their reverse are independently staged beyond the Stage E stop."
+  },
+  "hardware_and_release_gates": [
+    "Stage E reachable traversal and end-to-end supported reverse.",
+    "Physical electrical discontinuity and complete connector contact release before tilt.",
+    "Converter guide-to-pad wiring, populated board datum and cut lengths.",
+    "Installed and fixture mechanical load, printing, tolerances, fit, retention and fatigue.",
+    "Arbitrary simultaneous drive motion and Hand belt elastic behavior."
+  ]
+}

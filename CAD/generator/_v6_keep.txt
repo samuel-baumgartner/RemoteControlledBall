@@ -1,0 +1,211 @@
+
+=====XT
+XT60_WALL = 1.5      # cradle walls and rear stop
+XT60_FLOOR = 1.2     # cradle floor
+XT60_HOOK = 0.7      # snap hook overlap on the housing's +x face
+XT60_LIP = 1.0       # rear stop rim left beside the wire slot
+
+
+def xt60_geom(p):
+    """Battery XT60 male hanging in a cradle on the bay's -y wall: plug axis -z (solder cups up, the female plugs
+    on from below), housing long side along x, open towards +x like the bay. Pocket x (floor, hook face, open
+    end), y (outer, inner = bay side) and z (cradle bottom, housing rear) plus the housing's mating face zf."""
+    B = bay_geom(p); W, T, f = p.xt60_width, p.xt60_thickness, p.xt60_fit
+    xt = B["xo"]
+    xh = xt - 0.2 - XT60_HOOK
+    y1 = B["yo0"] - 0.2
+    zr = p.xt60_z
+    return dict(x0=xh - W - 2 * f, xh=xh, xt=xt, y0=y1 - T - 2 * f, y1=y1, yc=B["yo0"] + 0.5,
+                zt=zr - p.xt60_hold, zr=zr, zf=zr - p.xt60_length)
+
+
+def xt60_cradle(p):
+    """Clip-in cradle for the battery's XT60 male, open towards +x (the top in print, so nothing needs support):
+    press the housing in along -x and the outer wall flexes until its hook snaps over the housing. The rear stop
+    on top takes the plugging force (open wire slot for the solder cups) and the front hangs out of the cradle so
+    the female plugs on from below. The floor stands on a 45 deg wedge from the bay wall. Returns body, cuts, hook."""
+    g = xt60_geom(p); t, h, lip = XT60_WALL, XT60_HOOK, XT60_LIP
+    x0, xh, xt, y0, y1, yc, zr, zt = g["x0"], g["xh"], g["xt"], g["y0"], g["y1"], g["yc"], g["zr"], g["zt"]
+    yo, zb, xf = y0 - t, zr + t, x0 - XT60_FLOOR
+    body = fuse([box(xf, xt, yo, yc, zt, zb), prism([(xf, yo), (xf, yc), (xf - (yc - yo), yc)], "xy", zt, zb)])
+    hook = prism([(xh, y0 - 0.01), (xh, y0 + h), (xh + 0.2, y0 + h), (xh + 0.2 + h, y0 - 0.01)], "xy", zt, zr - 2.3)
+    cuts = [box(x0, xt + 1, y0, y1, zt - 1, zr),
+            box(x0 + lip, xt + 1, y0 + lip, y1 - lip, zr - 0.01, zb + 1),
+            box(x0 + 1.0, xt + 1, yo - 0.1, y0 + h + 0.1, zr - 1.5, zr - 0.7)]
+    return body, fuse(cuts), hook
+
+
+def xt60_model(p):
+    """XT60 male in the cradle (housing with its two chamfered corners towards the bay, solder cups) and the mated
+    female under it."""
+    g = xt60_geom(p); W, T, f = p.xt60_width, p.xt60_thickness, p.xt60_fit
+    xa, xb, ya, yb = g["x0"] + f, g["x0"] + f + W, g["y0"] + f, g["y0"] + f + T
+    c = 2.0
+    sec = [(xa, ya), (xb, ya), (xb, yb - c), (xb - c, yb), (xa + c, yb), (xa, yb - c)]
+    xm, ym = (xa + xb) / 2, (ya + yb) / 2
+    return fuse([prism(sec, "xy", g["zf"] - 6.5, g["zr"]),
+                 box(xm - 6.0, xm + 6.0, ym - 2.8, ym + 2.8, g["zr"], g["zr"] + 8.0),
+                 box(xm - 6.0, xm + 6.0, ym - 3.0, ym + 3.0, g["zf"] - 16.0, g["zf"] - 6.5)])
+
+
+# ---------------------------------------------------------------- back ballast tube (fixed, frame)
+def back_geom(p):
+    """5 CHF coins stacked along x under the main motor holder, loaded from +x and closed by a plug."""
+    r = p.coin_diameter / 2 + p.coin_fit
+    ro = r + p.bay_wall
+    x0 = p.back_x0
+    xs = x0 + p.bay_wall
+    x1 = xs + int(p.ballast_max) * p.coin_thickness + p.coin_fit + p.back_plug
+    return dict(r=r, ro=ro, y=p.back_y, z=p.back_z, x0=x0, xs=xs, x1=x1)
+
+
+def back_tube(p):
+    """Tube with a flat closed -x end (in the x-up print it starts in mid-air and needs a support), a plate along
+    the bay's bottom wall and a web up into the main motor holder's bottom wall (the motor slot cutter trims it),
+    clear of the latch tongue."""
+    b = back_geom(p); B = bay_geom(p)
+    y, z, ro = b["y"], b["z"], b["ro"]
+    tube = Part.makeCylinder(ro, b["x1"] - b["x0"], V(b["x0"], y, z), V(1, 0, 0))
+    plate = box(b["x0"], b["x1"], y + 0.5 * ro, B["yo0"] + 0.5, B["zo0"], B["zo0"] + 3.0)
+    web = box(b["x0"], b["x1"], y - 6.0, y + 6.0, z, -20.0)
+    return fuse([tube, plate, web])
+
+
+def back_bore(p):
+    b = back_geom(p)
+    return Part.makeCylinder(b["r"], b["x1"] - b["xs"] + 1.0, V(b["xs"], b["y"], b["z"]), V(1, 0, 0))
+
+
+def ballast_model(p):
+    b = back_geom(p); d, t = p.coin_diameter, p.coin_thickness
+    n = int(p.ballast_coins)
+    zc = b["z"] - p.coin_fit
+    if n <= 0:
+        return Part.makeSphere(0.01, V(b["xs"] + 1, b["y"], b["z"]))
+    return Part.makeCompound([Part.makeCylinder(d / 2, t, V(b["xs"] + k * t, b["y"], zc), V(1, 0, 0)) for k in range(n)])
+
+
+def back_plug(p):
+    """Hollow cup behind the ballast stack up to the tube mouth (open end against the coins), held by three crush
+    ribs. Print closed end down."""
+    b = back_geom(p); n = int(p.ballast_coins)
+    x0 = b["xs"] + n * p.coin_thickness + 0.2
+    L = b["x1"] - x0
+    r, w = b["r"] - 0.15, 1.2
+    parts = [Part.makeCylinder(r, L, V(x0, b["y"], b["z"]), V(1, 0, 0))]
+    for k in range(3):
+        a = math.radians(90 + 120 * k)
+        cy, cz = b["y"] + r * math.cos(a), b["z"] + r * math.sin(a)
+        parts.append(Part.makeCylinder(0.6, L - 1.0, V(x0 + 1.0, cy, cz), V(1, 0, 0)))
+    return fuse(parts).cut(Part.makeCylinder(r - w, L - w + 0.01, V(x0 - 0.01, b["y"], b["z"]), V(1, 0, 0)))
+
+
+
+=====POLAR
+def polar_sweep_faces(pts, origin, a, dr=0.25):
+    """Region covered by a section (boundary points pts in x-z) turned by up to +-a about the y axis. In polar
+    form: at each radius the section covers an angle range (from straight down, + towards +x) that the swing
+    widens by a both ways; where that closes the circle the region is a full ring. Returns faces at y = 0."""
+    bins = {}
+    for x, z in pts:
+        i = int(math.hypot(x, z) / dr); f = math.atan2(x, -z)
+        lo, hi = bins.get(i, (f, f))
+        bins[i] = (min(lo, f), max(hi, f))
+    if not bins:
+        return []
+    i_lo, imax = min(bins), max(bins)
+    rng = {}
+    for i in range(0 if origin else i_lo, imax + 1):
+        near = [bins[j] for j in (i - 1, i, i + 1) if j in bins]
+        if not near:
+            rng[i] = "full" if origin and i < i_lo else None
+            continue
+        lo, hi = min(q[0] for q in near) - a, max(q[1] for q in near) + a
+        rng[i] = "full" if hi - lo >= 2 * math.pi - 0.05 else (lo, hi)
+    runs, cur = [], []
+    for i in sorted(rng):
+        if rng[i] is None:
+            if cur:
+                runs.append(cur); cur = []
+        else:
+            cur.append(i)
+    if cur:
+        runs.append(cur)
+    xz = lambda r, f: V(r * math.sin(f), 0, -r * math.cos(f))
+
+    def arc(r, f0, f1):
+        n = max(2, int(abs(f1 - f0) / math.radians(2)))
+        return [xz(r, f0 + (f1 - f0) * k / n) for k in range(n + 1)]
+
+    circle = lambda r: Part.Face(Part.Wire(Part.makeCircle(r, V(0, 0, 0), V(0, 1, 0))))
+    faces = []
+    for run in runs:
+        full = [i for i in run if rng[i] == "full"]
+        r_in = run[0] * dr
+        shapes = []
+        if full:
+            k = max(full)
+            ring = circle((k + 1) * dr + 0.25)
+            if r_in > 0.5:
+                ring = ring.cut(circle(r_in))
+            shapes.append(ring)
+            part, r0 = [i for i in run if i > k], (k + 1) * dr
+        else:
+            part, r0 = run, r_in
+        if part:
+            lo0, hi0 = rng[part[0]]
+            loi, hii = rng[part[-1]]
+            loop = arc(r0, lo0, hi0) + [xz((i + 1) * dr, rng[i][1]) for i in part]
+            loop += arc((part[-1] + 1) * dr, hii, loi)[1:-1] + [xz((i + 1) * dr, rng[i][0]) for i in reversed(part)]
+            shapes.append(Part.Face(Part.makePolygon(loop + [loop[0]])))
+        f = shapes[0].fuse(shapes[1:]).removeSplitter() if len(shapes) > 1 else shapes[0]
+        faces += f.Faces
+    return faces
+
+
+
+=====SW
+def switch_bay_half(p):
+    """Half width of the wire bay behind the switch across its leg rows: the legs plus room for a solder joint with
+    heat-shrink on each."""
+    return p.switch_pin_pitch / 2 + p.switch_joint_room
+
+
+def switch_joint_drop(p):
+    """How far the bay floor goes below the switch body for the joints on the lower legs."""
+    return max(0.0, p.switch_pin_spacing / 2 + p.switch_joint_room - p.switch_size / 2 - p.switch_fit)
+
+
+
+=====DB
+def _mx(s, sx):
+    return s.mirror(V(0, 0, 0), V(1, 0, 0)) if sx < 0 else s
+
+
+def d_bore(p, center, axis, length, motor_face):
+    """Motor shaft bore (5 mm NEMA17 shaft) along +x or +y. The shaft is round for shaft_round_length from the
+    motor face (axis coordinate motor_face) and has the D-flat beyond, so the bore is round there too."""
+    r = 2.5 + p.shaft_bore_fit
+    ax = V(*axis)
+    cyl = Part.makeCylinder(r, length, center, ax)
+    flat_depth = p.shaft_flat_depth - p.shaft_bore_fit
+    c0 = center.x if ax.x else center.y
+    a, b = c0 - 1, c0 + length + 1
+    edge = p.shaft_round_length + 2 * p.shaft_bore_fit
+    if motor_face <= c0:
+        a = max(a, motor_face + edge)
+    else:
+        b = min(b, motor_face - edge)
+    if b <= a:
+        return cyl
+    if ax.x:
+        key = box(a, b, center.y - 5, center.y + 5, center.z + 2.5 - flat_depth, center.z + 10)
+    else:
+        key = box(center.x - 5, center.x + 5, a, b, center.z + 2.5 - flat_depth, center.z + 10)
+    return cyl.cut(key)
+
+
+def main_bore(p):
+    return d_bore(p, V(p.main_motor_front_x + 2, -p.main_motor_radius, 0), (1, 0, 0), 21.5, p.main_motor_front_x)
+
+

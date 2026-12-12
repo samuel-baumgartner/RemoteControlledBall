@@ -1,0 +1,109 @@
+{
+  "source_sha256": "df6a5ed085dc9e08b197fc7a1a3fafc2ba24567ddf3846b85c9cd8bbf9c00c79",
+  "archive_sha256": "6c6e1707cfeb6113492d389c2c5df8e5044ce59f46a378c9f5e7c1e89b8fe4f5",
+  "changed": {
+    "1826": {
+      "registered_body": "Converter B section 09",
+      "before": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "base": [
+          -55.0,
+          69.25,
+          -17.054714569659115
+        ],
+        "body_names": [
+          "Converter B section 09"
+        ],
+        "height": "33.7894357521492",
+        "id": 1826,
+        "name": "Converter B section 09",
+        "operation": "new_body",
+        "param_names": [
+          "d142",
+          "d143"
+        ],
+        "radius": "(ConverterJacketDiameter) / 2",
+        "suppressed": false,
+        "type": "cylinder"
+      },
+      "after": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "base": [
+          -55.0,
+          69.25,
+          -17.054714569659115
+        ],
+        "body_names": [
+          "Converter B section 09"
+        ],
+        "height": "2.939242850255269",
+        "id": 1826,
+        "name": "Converter B section 09",
+        "operation": "new_body",
+        "param_names": [
+          "d142",
+          "d143"
+        ],
+        "radius": "(ConverterJacketDiameter) / 2",
+        "suppressed": false,
+        "type": "cylinder"
+      }
+    }
+  },
+  "inserted_features": {
+    "43009": {
+      "name": "Mini560 B stow reserve 2 | profile",
+      "type": "sketch"
+    },
+    "43010": {
+      "name": "Mini560 B stow reserve 2",
+      "type": "revolve"
+    },
+    "43011": {
+      "name": "Mini560 B stow reserve 3 | profile",
+      "type": "sketch"
+    },
+    "43012": {
+      "name": "Mini560 B stow reserve 3",
+      "type": "revolve"
+    },
+    "43013": {
+      "name": "Mini560 B stow reserve 4 | profile",
+      "type": "sketch"
+    },
+    "43014": {
+      "name": "Mini560 B stow reserve 4",
+      "type": "revolve"
+    },
+    "43015": {
+      "name": "Mini560 B stow reserve 5 | profile",
+      "type": "sketch"
+    },
+    "43016": {
+      "name": "Mini560 B stow reserve 5",
+      "type": "revolve"
+    },
+    "43017": {
+      "name": "Mini560 B stow reserve 6",
+      "type": "cylinder"
+    },
+    "43018": {
+      "name": "Mini560 B | join continuous R8 stow reserve",
+      "type": "combine"
+    }
+  },
+  "net_live_body_change": 0,
+  "all_other_source_feature_rows_byte_equivalent": true,
+  "source_feature_count": 891,
+  "configuration_table_exact": true,
+  "hand_clearance_trials_installed": false,
+  "rigid_park_trials_installed": false
+}

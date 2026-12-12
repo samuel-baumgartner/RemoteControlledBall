@@ -1,0 +1,2862 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "scope": "saved multibody native projection",
+  "source_projection_sha256": "4a67be1ba2952854748ee8523fcdd7b22c9baf0fe334b02391e7dd11cac9ec64",
+  "modes": {
+    "Operating": {
+      "active_belts": {
+        "HandR": "HandRPart010 circulating",
+        "HandL": "HandLPart010 circulating"
+      },
+      "seated_anchor": {
+        "area_mm2": 162.76786911796756,
+        "bbox": {
+          "max": [
+            -54.269999999999996,
+            10.000000000000002,
+            38.480000000000004
+          ],
+          "min": [
+            -59.23000000000001,
+            -1.12,
+            33.519999999999996
+          ]
+        },
+        "center_of_mass": [
+          -56.75000000000009,
+          5.37984674865813,
+          35.99999999999995
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.12829522893056425,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "HandLAnchorScrew001",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 99.4536658376467
+      },
+      "switch_housings": {
+        "InstalledPiece221": {
+          "area_mm2": 208.1085567113206,
+          "bbox": {
+            "max": [
+              36.55,
+              31.5,
+              31.25
+            ],
+            "min": [
+              29.45,
+              25.5,
+              24.549999999999997
+            ]
+          },
+          "center_of_mass": [
+            33.0,
+            28.5,
+            26.440279877854937
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 31
+          },
+          "faces": 32,
+          "kernel": {
+            "edges": 87,
+            "faces": 32,
+            "shells": 1,
+            "vertices": 58
+          },
+          "mass_g": 0.15062421213840077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece221",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 116.76295514604709
+        },
+        "InstalledPiece215": {
+          "area_mm2": 208.1085567113206,
+          "bbox": {
+            "max": [
+              -29.45,
+              31.5,
+              31.25
+            ],
+            "min": [
+              -36.55,
+              25.5,
+              24.549999999999997
+            ]
+          },
+          "center_of_mass": [
+            -33.0,
+            28.5,
+            26.440279877854934
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 31
+          },
+          "faces": 32,
+          "kernel": {
+            "edges": 87,
+            "faces": 32,
+            "shells": 1,
+            "vertices": 58
+          },
+          "mass_g": 0.15062421213840074,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece215",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 116.76295514604708
+        }
+      },
+      "signed_control_trials": [
+        {
+          "controls": {
+            "ShellRoll": "225 deg",
+            "HandLInput": "-21 deg",
+            "HandRInput": "19 deg",
+            "SideLInput": "-31 deg",
+            "SideRInput": "23 deg",
+            "PitchLInput": "-33 deg",
+            "PitchRInput": "29 deg",
+            "WS": "-90 deg"
+          },
+          "readback": {
+            "HandLPart009": {
+              "area_mm2": 410.85932279370536,
+              "bbox": {
+                "max": [
+                  -50.959999999999994,
+                  39.27895641475146,
+                  70.27114343785628
+                ],
+                "min": [
+                  -54.300000000000004,
+                  26.72104358524883,
+                  57.713230608353655
+                ]
+              },
+              "center_of_mass": [
+                -52.63,
+                32.99319570936737,
+                63.97446123998455
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.399965983083175,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687985
+            },
+            "HandLCaptiveHub": {
+              "area_mm2": 442.9442124368238,
+              "bbox": {
+                "max": [
+                  -61.099999999999994,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  -63.50000000000001,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                -62.29427937441974,
+                -0.04129783758942419,
+                0.015879778177464113
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947122,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732335
+            },
+            "HandLAnchorScrew001": {
+              "area_mm2": 162.76786911796756,
+              "bbox": {
+                "max": [
+                  -54.269999999999996,
+                  10.000000000000002,
+                  38.480000000000004
+                ],
+                "min": [
+                  -59.23000000000001,
+                  -1.12,
+                  33.519999999999996
+                ]
+              },
+              "center_of_mass": [
+                -56.75000000000009,
+                5.37984674865813,
+                35.99999999999995
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 24,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 10
+              },
+              "faces": 12,
+              "kernel": {
+                "edges": 24,
+                "faces": 12,
+                "shells": 1,
+                "vertices": 16
+              },
+              "mass_g": 0.12829522893056425,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLAnchorScrew001",
+              "notes": [],
+              "vertices": 16,
+              "volume_mm3": 99.4536658376467
+            },
+            "HandLPart010 circulating": {
+              "area_mm2": 1747.0634666971357,
+              "bbox": {
+                "max": [
+                  -51.05,
+                  40.16619495255761,
+                  71.15838197566222
+                ],
+                "min": [
+                  -54.23,
+                  -7.166194952557598,
+                  -7.166194952557598
+                ]
+              },
+              "center_of_mass": [
+                -52.64000000000002,
+                16.500000000000004,
+                31.996093511552278
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1602,
+              "face_types": {
+                "plane": 536
+              },
+              "faces": 536,
+              "kernel": {
+                "edges": 1602,
+                "faces": 536,
+                "shells": 1,
+                "vertices": 1068
+              },
+              "mass_g": 0.7807641127289486,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart010 circulating",
+              "notes": [],
+              "vertices": 1068,
+              "volume_mm3": 605.243498239495
+            },
+            "SwitchPlunger001": {
+              "area_mm2": 32.553206952607894,
+              "bbox": {
+                "max": [
+                  -31.349999,
+                  30.150001,
+                  25.05
+                ],
+                "min": [
+                  -34.650001,
+                  26.849999,
+                  23.56
+                ]
+              },
+              "center_of_mass": [
+                -33.0,
+                28.5,
+                24.30500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.016439701076325284,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger001",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.74395432273278
+            },
+            "HandRPart010 circulating": {
+              "area_mm2": 1747.0636987968514,
+              "bbox": {
+                "max": [
+                  54.23,
+                  34.13758855902265,
+                  73.92315136188566
+                ],
+                "min": [
+                  51.05,
+                  -7.165913833076962,
+                  -7.165913833076962
+                ]
+              },
+              "center_of_mass": [
+                52.63999999999997,
+                13.485837362972806,
+                33.378618764404266
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1602,
+              "face_types": {
+                "plane": 536
+              },
+              "faces": 536,
+              "kernel": {
+                "edges": 1602,
+                "faces": 536,
+                "shells": 1,
+                "vertices": 1068
+              },
+              "mass_g": 0.7807643229013516,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart010 circulating",
+              "notes": [],
+              "vertices": 1068,
+              "volume_mm3": 605.2436611638384
+            },
+            "HandRPart009": {
+              "area_mm2": 410.8593227937065,
+              "bbox": {
+                "max": [
+                  54.300000000000004,
+                  33.257871578422666,
+                  73.04343441184776
+                ],
+                "min": [
+                  50.959999999999994,
+                  20.68547785446713,
+                  60.47104068789223
+                ]
+              },
+              "center_of_mass": [
+                52.63,
+                26.979481933835913,
+                66.73993006262135
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317166,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687723
+            },
+            "HandRCaptiveHub": {
+              "area_mm2": 442.9442124368167,
+              "bbox": {
+                "max": [
+                  63.5,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  61.099999999999994,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                62.29427937441973,
+                -0.04184330365525046,
+                -0.014381122478519668
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947134,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732336
+            },
+            "SwitchPlunger": {
+              "area_mm2": 32.5532069526079,
+              "bbox": {
+                "max": [
+                  34.650001,
+                  30.150001,
+                  25.44
+                ],
+                "min": [
+                  31.349999,
+                  26.849999,
+                  23.95
+                ]
+              },
+              "center_of_mass": [
+                33.0,
+                28.5,
+                24.69500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.01643970107632529,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.743954322732783
+            }
+          }
+        },
+        {
+          "controls": {
+            "ShellRoll": "315 deg",
+            "HandLInput": "21 deg",
+            "HandRInput": "-19 deg",
+            "SideLInput": "-630 deg",
+            "SideRInput": "630 deg",
+            "PitchLInput": "33 deg",
+            "PitchRInput": "-29 deg",
+            "WS": "90 deg"
+          },
+          "readback": {
+            "HandLPart009": {
+              "area_mm2": 410.85932279370587,
+              "bbox": {
+                "max": [
+                  -50.959999999999994,
+                  39.27571325625516,
+                  70.26790027936028
+                ],
+                "min": [
+                  -54.300000000000004,
+                  26.724286743744553,
+                  57.71647376684968
+                ]
+              },
+              "center_of_mass": [
+                -52.63,
+                33.00680429063262,
+                63.97446123998455
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317416,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687916
+            },
+            "HandLCaptiveHub": {
+              "area_mm2": 442.9442124368239,
+              "bbox": {
+                "max": [
+                  -61.1,
+                  6.150000000000002,
+                  6.150000000000002
+                ],
+                "min": [
+                  -63.50000000000001,
+                  -6.150000000000002,
+                  -6.15
+                ]
+              },
+              "center_of_mass": [
+                -62.29427937441974,
+                -0.04131591990871692,
+                -0.015832672125209668
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.1938187648994712,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.24710457323349
+            },
+            "HandLAnchorScrew001": {
+              "area_mm2": 162.76786911796756,
+              "bbox": {
+                "max": [
+                  -54.269999999999996,
+                  10.000000000000002,
+                  38.480000000000004
+                ],
+                "min": [
+                  -59.23000000000001,
+                  -1.12,
+                  33.519999999999996
+                ]
+              },
+              "center_of_mass": [
+                -56.75000000000009,
+                5.37984674865813,
+                35.99999999999995
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 24,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 10
+              },
+              "faces": 12,
+              "kernel": {
+                "edges": 24,
+                "faces": 12,
+                "shells": 1,
+                "vertices": 16
+              },
+              "mass_g": 0.12829522893056425,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLAnchorScrew001",
+              "notes": [],
+              "vertices": 16,
+              "volume_mm3": 99.4536658376467
+            },
+            "HandLPart010 circulating": {
+              "area_mm2": 1747.063466697136,
+              "bbox": {
+                "max": [
+                  -51.05,
+                  40.16579210542065,
+                  71.15797912852526
+                ],
+                "min": [
+                  -54.23,
+                  -7.1657921054206355,
+                  -7.1657921054206355
+                ]
+              },
+              "center_of_mass": [
+                -52.64000000000002,
+                16.499999999999932,
+                31.99609351155222
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1602,
+              "face_types": {
+                "plane": 536
+              },
+              "faces": 536,
+              "kernel": {
+                "edges": 1602,
+                "faces": 536,
+                "shells": 1,
+                "vertices": 1068
+              },
+              "mass_g": 0.7807641127289624,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart010 circulating",
+              "notes": [],
+              "vertices": 1068,
+              "volume_mm3": 605.2434982395057
+            },
+            "SwitchPlunger001": {
+              "area_mm2": 32.5532069526079,
+              "bbox": {
+                "max": [
+                  -31.349999,
+                  30.150001,
+                  25.44
+                ],
+                "min": [
+                  -34.650001,
+                  26.849999,
+                  23.95
+                ]
+              },
+              "center_of_mass": [
+                -33.0,
+                28.5,
+                24.69500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.016439701076325284,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger001",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.74395432273278
+            },
+            "HandRPart010 circulating": {
+              "area_mm2": 1747.0636987968498,
+              "bbox": {
+                "max": [
+                  54.23,
+                  34.137382492377924,
+                  73.92294529524092
+                ],
+                "min": [
+                  51.05,
+                  -7.165707766432227,
+                  -7.165707766432227
+                ]
+              },
+              "center_of_mass": [
+                52.63999999999997,
+                13.485837362972859,
+                33.37861876440435
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1602,
+              "face_types": {
+                "plane": 536
+              },
+              "faces": 536,
+              "kernel": {
+                "edges": 1602,
+                "faces": 536,
+                "shells": 1,
+                "vertices": 1068
+              },
+              "mass_g": 0.7807643229013566,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart010 circulating",
+              "notes": [],
+              "vertices": 1068,
+              "volume_mm3": 605.2436611638423
+            },
+            "HandRPart009": {
+              "area_mm2": 410.85932279370684,
+              "bbox": {
+                "max": [
+                  54.300000000000004,
+                  33.25392734237086,
+                  73.03949016220047
+                ],
+                "min": [
+                  50.959999999999994,
+                  20.689422120480376,
+                  60.47498494030904
+                ]
+              },
+              "center_of_mass": [
+                52.63,
+                26.967171349551773,
+                66.73879246220753
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317144,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.0511496768771
+            },
+            "HandRCaptiveHub": {
+              "area_mm2": 442.9442124368167,
+              "bbox": {
+                "max": [
+                  63.50000000000001,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  61.099999999999994,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                62.29427937441973,
+                -0.04182687632873369,
+                0.014428830898882215
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947134,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732336
+            },
+            "SwitchPlunger": {
+              "area_mm2": 32.553206952607894,
+              "bbox": {
+                "max": [
+                  34.650001,
+                  30.150001,
+                  25.05
+                ],
+                "min": [
+                  31.349999,
+                  26.849999,
+                  23.56
+                ]
+              },
+              "center_of_mass": [
+                33.0,
+                28.5,
+                24.30500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.01643970107632529,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.743954322732783
+            }
+          }
+        }
+      ],
+      "anchor_control": [
+        {
+          "mode": "Operating",
+          "withdrawal_inhibited": true
+        }
+      ],
+      "exact_mode_return": true
+    },
+    "Service": {
+      "active_belts": {
+        "HandR": "HandRPart010",
+        "HandL": "HandLPart010"
+      },
+      "seated_anchor": {
+        "area_mm2": 162.76786911796756,
+        "bbox": {
+          "max": [
+            -54.269999999999996,
+            10.000000000000002,
+            38.480000000000004
+          ],
+          "min": [
+            -59.23000000000001,
+            -1.12,
+            33.519999999999996
+          ]
+        },
+        "center_of_mass": [
+          -56.75000000000009,
+          5.37984674865813,
+          35.99999999999995
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.12829522893056425,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "HandLAnchorScrew001",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 99.4536658376467
+      },
+      "switch_housings": {
+        "InstalledPiece221": {
+          "area_mm2": 208.1085567113206,
+          "bbox": {
+            "max": [
+              36.55,
+              31.5,
+              31.25
+            ],
+            "min": [
+              29.45,
+              25.5,
+              24.549999999999997
+            ]
+          },
+          "center_of_mass": [
+            33.0,
+            28.5,
+            26.440279877854937
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 31
+          },
+          "faces": 32,
+          "kernel": {
+            "edges": 87,
+            "faces": 32,
+            "shells": 1,
+            "vertices": 58
+          },
+          "mass_g": 0.15062421213840077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece221",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 116.76295514604709
+        },
+        "InstalledPiece215": {
+          "area_mm2": 208.1085567113206,
+          "bbox": {
+            "max": [
+              -29.45,
+              31.5,
+              31.25
+            ],
+            "min": [
+              -36.55,
+              25.5,
+              24.549999999999997
+            ]
+          },
+          "center_of_mass": [
+            -33.0,
+            28.5,
+            26.440279877854934
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 31
+          },
+          "faces": 32,
+          "kernel": {
+            "edges": 87,
+            "faces": 32,
+            "shells": 1,
+            "vertices": 58
+          },
+          "mass_g": 0.15062421213840074,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece215",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 116.76295514604708
+        }
+      },
+      "signed_control_trials": [
+        {
+          "controls": {
+            "ShellRoll": "225 deg",
+            "HandLInput": "-21 deg",
+            "HandRInput": "19 deg",
+            "SideLInput": "-31 deg",
+            "SideRInput": "23 deg",
+            "PitchLInput": "-33 deg",
+            "PitchRInput": "29 deg",
+            "WS": "-90 deg"
+          },
+          "readback": {
+            "HandLPart009": {
+              "area_mm2": 410.85932279370536,
+              "bbox": {
+                "max": [
+                  -50.959999999999994,
+                  39.27895641475146,
+                  70.27114343785628
+                ],
+                "min": [
+                  -54.300000000000004,
+                  26.72104358524883,
+                  57.713230608353655
+                ]
+              },
+              "center_of_mass": [
+                -52.63,
+                32.99319570936737,
+                63.97446123998455
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.399965983083175,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687985
+            },
+            "HandLCaptiveHub": {
+              "area_mm2": 442.9442124368238,
+              "bbox": {
+                "max": [
+                  -61.099999999999994,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  -63.50000000000001,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                -62.29427937441974,
+                -0.04129783758942419,
+                0.015879778177464113
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947122,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732335
+            },
+            "HandLAnchorScrew001": {
+              "area_mm2": 162.76786911796756,
+              "bbox": {
+                "max": [
+                  -54.269999999999996,
+                  10.000000000000002,
+                  38.480000000000004
+                ],
+                "min": [
+                  -59.23000000000001,
+                  -1.12,
+                  33.519999999999996
+                ]
+              },
+              "center_of_mass": [
+                -56.75000000000009,
+                5.37984674865813,
+                35.99999999999995
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 24,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 10
+              },
+              "faces": 12,
+              "kernel": {
+                "edges": 24,
+                "faces": 12,
+                "shells": 1,
+                "vertices": 16
+              },
+              "mass_g": 0.12829522893056425,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLAnchorScrew001",
+              "notes": [],
+              "vertices": 16,
+              "volume_mm3": 99.4536658376467
+            },
+            "HandLPart010": {
+              "area_mm2": 1747.0632184470974,
+              "bbox": {
+                "max": [
+                  -51.05,
+                  40.1661123888,
+                  71.158299411904
+                ],
+                "min": [
+                  -54.23,
+                  -7.1661123888,
+                  -7.1661123888
+                ]
+              },
+              "center_of_mass": [
+                -52.64,
+                16.500000000000032,
+                31.996093511552434
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.780763784586539,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865534
+            },
+            "SwitchPlunger001": {
+              "area_mm2": 32.553206952607894,
+              "bbox": {
+                "max": [
+                  -31.349999,
+                  30.150001,
+                  25.05
+                ],
+                "min": [
+                  -34.650001,
+                  26.849999,
+                  23.56
+                ]
+              },
+              "center_of_mass": [
+                -33.0,
+                28.5,
+                24.30500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.016439701076325284,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger001",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.74395432273278
+            },
+            "HandRPart010": {
+              "area_mm2": 1747.06321844713,
+              "bbox": {
+                "max": [
+                  54.23,
+                  34.137610378423,
+                  73.923173195071
+                ],
+                "min": [
+                  51.05,
+                  -7.165935662295,
+                  -7.165935662295
+                ]
+              },
+              "center_of_mass": [
+                52.64,
+                13.48583735806342,
+                33.37861876638793
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.7807637845865312,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865528
+            },
+            "HandRPart009": {
+              "area_mm2": 410.8593227937065,
+              "bbox": {
+                "max": [
+                  54.300000000000004,
+                  33.257871578422666,
+                  73.04343441184776
+                ],
+                "min": [
+                  50.959999999999994,
+                  20.68547785446713,
+                  60.47104068789223
+                ]
+              },
+              "center_of_mass": [
+                52.63,
+                26.979481933835913,
+                66.73993006262135
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317166,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687723
+            },
+            "HandRCaptiveHub": {
+              "area_mm2": 442.9442124368167,
+              "bbox": {
+                "max": [
+                  63.5,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  61.099999999999994,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                62.29427937441973,
+                -0.04184330365525046,
+                -0.014381122478519668
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947134,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732336
+            },
+            "SwitchPlunger": {
+              "area_mm2": 32.5532069526079,
+              "bbox": {
+                "max": [
+                  34.650001,
+                  30.150001,
+                  25.44
+                ],
+                "min": [
+                  31.349999,
+                  26.849999,
+                  23.95
+                ]
+              },
+              "center_of_mass": [
+                33.0,
+                28.5,
+                24.69500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.01643970107632529,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.743954322732783
+            }
+          }
+        },
+        {
+          "controls": {
+            "ShellRoll": "315 deg",
+            "HandLInput": "21 deg",
+            "HandRInput": "-19 deg",
+            "SideLInput": "-630 deg",
+            "SideRInput": "630 deg",
+            "PitchLInput": "33 deg",
+            "PitchRInput": "-29 deg",
+            "WS": "90 deg"
+          },
+          "readback": {
+            "HandLPart009": {
+              "area_mm2": 410.85932279370587,
+              "bbox": {
+                "max": [
+                  -50.959999999999994,
+                  39.27571325625516,
+                  70.26790027936028
+                ],
+                "min": [
+                  -54.300000000000004,
+                  26.724286743744553,
+                  57.71647376684968
+                ]
+              },
+              "center_of_mass": [
+                -52.63,
+                33.00680429063262,
+                63.97446123998455
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317416,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687916
+            },
+            "HandLCaptiveHub": {
+              "area_mm2": 442.9442124368239,
+              "bbox": {
+                "max": [
+                  -61.1,
+                  6.150000000000002,
+                  6.150000000000002
+                ],
+                "min": [
+                  -63.50000000000001,
+                  -6.150000000000002,
+                  -6.15
+                ]
+              },
+              "center_of_mass": [
+                -62.29427937441974,
+                -0.04131591990871692,
+                -0.015832672125209668
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.1938187648994712,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.24710457323349
+            },
+            "HandLAnchorScrew001": {
+              "area_mm2": 162.76786911796756,
+              "bbox": {
+                "max": [
+                  -54.269999999999996,
+                  10.000000000000002,
+                  38.480000000000004
+                ],
+                "min": [
+                  -59.23000000000001,
+                  -1.12,
+                  33.519999999999996
+                ]
+              },
+              "center_of_mass": [
+                -56.75000000000009,
+                5.37984674865813,
+                35.99999999999995
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 24,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 10
+              },
+              "faces": 12,
+              "kernel": {
+                "edges": 24,
+                "faces": 12,
+                "shells": 1,
+                "vertices": 16
+              },
+              "mass_g": 0.12829522893056425,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLAnchorScrew001",
+              "notes": [],
+              "vertices": 16,
+              "volume_mm3": 99.4536658376467
+            },
+            "HandLPart010": {
+              "area_mm2": 1747.0632184470974,
+              "bbox": {
+                "max": [
+                  -51.05,
+                  40.1661123888,
+                  71.158299411904
+                ],
+                "min": [
+                  -54.23,
+                  -7.1661123888,
+                  -7.1661123888
+                ]
+              },
+              "center_of_mass": [
+                -52.64,
+                16.500000000000032,
+                31.996093511552434
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.780763784586539,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865534
+            },
+            "SwitchPlunger001": {
+              "area_mm2": 32.5532069526079,
+              "bbox": {
+                "max": [
+                  -31.349999,
+                  30.150001,
+                  25.44
+                ],
+                "min": [
+                  -34.650001,
+                  26.849999,
+                  23.95
+                ]
+              },
+              "center_of_mass": [
+                -33.0,
+                28.5,
+                24.69500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.016439701076325284,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger001",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.74395432273278
+            },
+            "HandRPart010": {
+              "area_mm2": 1747.06321844713,
+              "bbox": {
+                "max": [
+                  54.23,
+                  34.137610378423,
+                  73.923173195071
+                ],
+                "min": [
+                  51.05,
+                  -7.165935662295,
+                  -7.165935662295
+                ]
+              },
+              "center_of_mass": [
+                52.64,
+                13.48583735806342,
+                33.37861876638793
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.7807637845865312,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865528
+            },
+            "HandRPart009": {
+              "area_mm2": 410.85932279370684,
+              "bbox": {
+                "max": [
+                  54.300000000000004,
+                  33.25392734237086,
+                  73.03949016220047
+                ],
+                "min": [
+                  50.959999999999994,
+                  20.689422120480376,
+                  60.47498494030904
+                ]
+              },
+              "center_of_mass": [
+                52.63,
+                26.967171349551773,
+                66.73879246220753
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317144,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.0511496768771
+            },
+            "HandRCaptiveHub": {
+              "area_mm2": 442.9442124368167,
+              "bbox": {
+                "max": [
+                  63.50000000000001,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  61.099999999999994,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                62.29427937441973,
+                -0.04182687632873369,
+                0.014428830898882215
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947134,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732336
+            },
+            "SwitchPlunger": {
+              "area_mm2": 32.553206952607894,
+              "bbox": {
+                "max": [
+                  34.650001,
+                  30.150001,
+                  25.05
+                ],
+                "min": [
+                  31.349999,
+                  26.849999,
+                  23.56
+                ]
+              },
+              "center_of_mass": [
+                33.0,
+                28.5,
+                24.30500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.01643970107632529,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.743954322732783
+            }
+          }
+        }
+      ],
+      "anchor_control": [
+        {
+          "Y_mm": 0.5,
+          "center_mm": [
+            -56.75000000000009,
+            5.87984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.4536658376467
+        },
+        {
+          "Y_mm": 4.0,
+          "center_mm": [
+            -56.750000000000085,
+            9.379846748658132,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764674
+        },
+        {
+          "Y_mm": 9.2,
+          "center_mm": [
+            -56.750000000000085,
+            14.579846748658127,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764665
+        },
+        {
+          "Y_mm": 30.0,
+          "center_mm": [
+            -56.75000000000009,
+            35.37984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764674
+        },
+        {
+          "Y_mm": 9.2,
+          "center_mm": [
+            -56.750000000000085,
+            14.579846748658127,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764665
+        },
+        {
+          "Y_mm": 4.0,
+          "center_mm": [
+            -56.750000000000085,
+            9.379846748658132,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764674
+        },
+        {
+          "Y_mm": 0.5,
+          "center_mm": [
+            -56.75000000000009,
+            5.87984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.4536658376467
+        },
+        {
+          "Y_mm": 0.0,
+          "center_mm": [
+            -56.75000000000009,
+            5.37984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.4536658376467
+        }
+      ],
+      "exact_mode_return": true
+    },
+    "Service with tilted pack": {
+      "active_belts": {
+        "HandR": "HandRPart010",
+        "HandL": "HandLPart010"
+      },
+      "seated_anchor": {
+        "area_mm2": 162.76786911796756,
+        "bbox": {
+          "max": [
+            -54.269999999999996,
+            10.000000000000002,
+            38.480000000000004
+          ],
+          "min": [
+            -59.23000000000001,
+            -1.12,
+            33.519999999999996
+          ]
+        },
+        "center_of_mass": [
+          -56.75000000000009,
+          5.37984674865813,
+          35.99999999999995
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.12829522893056425,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "HandLAnchorScrew001",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 99.4536658376467
+      },
+      "switch_housings": {
+        "InstalledPiece221": {
+          "area_mm2": 208.1085567113206,
+          "bbox": {
+            "max": [
+              36.55,
+              31.5,
+              31.25
+            ],
+            "min": [
+              29.45,
+              25.5,
+              24.549999999999997
+            ]
+          },
+          "center_of_mass": [
+            33.0,
+            28.5,
+            26.440279877854937
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 31
+          },
+          "faces": 32,
+          "kernel": {
+            "edges": 87,
+            "faces": 32,
+            "shells": 1,
+            "vertices": 58
+          },
+          "mass_g": 0.15062421213840077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece221",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 116.76295514604709
+        },
+        "InstalledPiece215": {
+          "area_mm2": 208.1085567113206,
+          "bbox": {
+            "max": [
+              -29.45,
+              31.5,
+              31.25
+            ],
+            "min": [
+              -36.55,
+              25.5,
+              24.549999999999997
+            ]
+          },
+          "center_of_mass": [
+            -33.0,
+            28.5,
+            26.440279877854934
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 31
+          },
+          "faces": 32,
+          "kernel": {
+            "edges": 87,
+            "faces": 32,
+            "shells": 1,
+            "vertices": 58
+          },
+          "mass_g": 0.15062421213840074,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece215",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 116.76295514604708
+        }
+      },
+      "signed_control_trials": [
+        {
+          "controls": {
+            "ShellRoll": "225 deg",
+            "HandLInput": "-21 deg",
+            "HandRInput": "19 deg",
+            "SideLInput": "-31 deg",
+            "SideRInput": "23 deg",
+            "PitchLInput": "-33 deg",
+            "PitchRInput": "29 deg",
+            "WS": "-90 deg"
+          },
+          "readback": {
+            "HandLPart009": {
+              "area_mm2": 410.85932279370536,
+              "bbox": {
+                "max": [
+                  -50.959999999999994,
+                  39.27895641475146,
+                  70.27114343785628
+                ],
+                "min": [
+                  -54.300000000000004,
+                  26.72104358524883,
+                  57.713230608353655
+                ]
+              },
+              "center_of_mass": [
+                -52.63,
+                32.99319570936737,
+                63.97446123998455
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.399965983083175,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687985
+            },
+            "HandLCaptiveHub": {
+              "area_mm2": 442.9442124368238,
+              "bbox": {
+                "max": [
+                  -61.099999999999994,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  -63.50000000000001,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                -62.29427937441974,
+                -0.04129783758942419,
+                0.015879778177464113
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947122,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732335
+            },
+            "HandLAnchorScrew001": {
+              "area_mm2": 162.76786911796756,
+              "bbox": {
+                "max": [
+                  -54.269999999999996,
+                  10.000000000000002,
+                  38.480000000000004
+                ],
+                "min": [
+                  -59.23000000000001,
+                  -1.12,
+                  33.519999999999996
+                ]
+              },
+              "center_of_mass": [
+                -56.75000000000009,
+                5.37984674865813,
+                35.99999999999995
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 24,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 10
+              },
+              "faces": 12,
+              "kernel": {
+                "edges": 24,
+                "faces": 12,
+                "shells": 1,
+                "vertices": 16
+              },
+              "mass_g": 0.12829522893056425,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLAnchorScrew001",
+              "notes": [],
+              "vertices": 16,
+              "volume_mm3": 99.4536658376467
+            },
+            "HandLPart010": {
+              "area_mm2": 1747.0632184470974,
+              "bbox": {
+                "max": [
+                  -51.05,
+                  40.1661123888,
+                  71.158299411904
+                ],
+                "min": [
+                  -54.23,
+                  -7.1661123888,
+                  -7.1661123888
+                ]
+              },
+              "center_of_mass": [
+                -52.64,
+                16.500000000000032,
+                31.996093511552434
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.780763784586539,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865534
+            },
+            "SwitchPlunger001": {
+              "area_mm2": 32.553206952607894,
+              "bbox": {
+                "max": [
+                  -31.349999,
+                  30.150001,
+                  25.05
+                ],
+                "min": [
+                  -34.650001,
+                  26.849999,
+                  23.56
+                ]
+              },
+              "center_of_mass": [
+                -33.0,
+                28.5,
+                24.30500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.016439701076325284,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger001",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.74395432273278
+            },
+            "HandRPart010": {
+              "area_mm2": 1747.06321844713,
+              "bbox": {
+                "max": [
+                  54.23,
+                  34.137610378423,
+                  73.923173195071
+                ],
+                "min": [
+                  51.05,
+                  -7.165935662295,
+                  -7.165935662295
+                ]
+              },
+              "center_of_mass": [
+                52.64,
+                13.48583735806342,
+                33.37861876638793
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.7807637845865312,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865528
+            },
+            "HandRPart009": {
+              "area_mm2": 410.8593227937065,
+              "bbox": {
+                "max": [
+                  54.300000000000004,
+                  33.257871578422666,
+                  73.04343441184776
+                ],
+                "min": [
+                  50.959999999999994,
+                  20.68547785446713,
+                  60.47104068789223
+                ]
+              },
+              "center_of_mass": [
+                52.63,
+                26.979481933835913,
+                66.73993006262135
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317166,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687723
+            },
+            "HandRCaptiveHub": {
+              "area_mm2": 442.9442124368167,
+              "bbox": {
+                "max": [
+                  63.5,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  61.099999999999994,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                62.29427937441973,
+                -0.04184330365525046,
+                -0.014381122478519668
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947134,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732336
+            },
+            "SwitchPlunger": {
+              "area_mm2": 32.5532069526079,
+              "bbox": {
+                "max": [
+                  34.650001,
+                  30.150001,
+                  25.44
+                ],
+                "min": [
+                  31.349999,
+                  26.849999,
+                  23.95
+                ]
+              },
+              "center_of_mass": [
+                33.0,
+                28.5,
+                24.69500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.01643970107632529,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.743954322732783
+            }
+          }
+        },
+        {
+          "controls": {
+            "ShellRoll": "315 deg",
+            "HandLInput": "21 deg",
+            "HandRInput": "-19 deg",
+            "SideLInput": "-630 deg",
+            "SideRInput": "630 deg",
+            "PitchLInput": "33 deg",
+            "PitchRInput": "-29 deg",
+            "WS": "90 deg"
+          },
+          "readback": {
+            "HandLPart009": {
+              "area_mm2": 410.85932279370587,
+              "bbox": {
+                "max": [
+                  -50.959999999999994,
+                  39.27571325625516,
+                  70.26790027936028
+                ],
+                "min": [
+                  -54.300000000000004,
+                  26.724286743744553,
+                  57.71647376684968
+                ]
+              },
+              "center_of_mass": [
+                -52.63,
+                33.00680429063262,
+                63.97446123998455
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317416,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.05114967687916
+            },
+            "HandLCaptiveHub": {
+              "area_mm2": 442.9442124368239,
+              "bbox": {
+                "max": [
+                  -61.1,
+                  6.150000000000002,
+                  6.150000000000002
+                ],
+                "min": [
+                  -63.50000000000001,
+                  -6.150000000000002,
+                  -6.15
+                ]
+              },
+              "center_of_mass": [
+                -62.29427937441974,
+                -0.04131591990871692,
+                -0.015832672125209668
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.1938187648994712,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.24710457323349
+            },
+            "HandLAnchorScrew001": {
+              "area_mm2": 162.76786911796756,
+              "bbox": {
+                "max": [
+                  -54.269999999999996,
+                  10.000000000000002,
+                  38.480000000000004
+                ],
+                "min": [
+                  -59.23000000000001,
+                  -1.12,
+                  33.519999999999996
+                ]
+              },
+              "center_of_mass": [
+                -56.75000000000009,
+                5.37984674865813,
+                35.99999999999995
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 24,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 10
+              },
+              "faces": 12,
+              "kernel": {
+                "edges": 24,
+                "faces": 12,
+                "shells": 1,
+                "vertices": 16
+              },
+              "mass_g": 0.12829522893056425,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLAnchorScrew001",
+              "notes": [],
+              "vertices": 16,
+              "volume_mm3": 99.4536658376467
+            },
+            "HandLPart010": {
+              "area_mm2": 1747.0632184470974,
+              "bbox": {
+                "max": [
+                  -51.05,
+                  40.1661123888,
+                  71.158299411904
+                ],
+                "min": [
+                  -54.23,
+                  -7.1661123888,
+                  -7.1661123888
+                ]
+              },
+              "center_of_mass": [
+                -52.64,
+                16.500000000000032,
+                31.996093511552434
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.780763784586539,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandLPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865534
+            },
+            "SwitchPlunger001": {
+              "area_mm2": 32.5532069526079,
+              "bbox": {
+                "max": [
+                  -31.349999,
+                  30.150001,
+                  25.44
+                ],
+                "min": [
+                  -34.650001,
+                  26.849999,
+                  23.95
+                ]
+              },
+              "center_of_mass": [
+                -33.0,
+                28.5,
+                24.69500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.016439701076325284,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger001",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.74395432273278
+            },
+            "HandRPart010": {
+              "area_mm2": 1747.06321844713,
+              "bbox": {
+                "max": [
+                  54.23,
+                  34.137610378423,
+                  73.923173195071
+                ],
+                "min": [
+                  51.05,
+                  -7.165935662295,
+                  -7.165935662295
+                ]
+              },
+              "center_of_mass": [
+                52.64,
+                13.48583735806342,
+                33.37861876638793
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 1596,
+              "face_types": {
+                "plane": 534
+              },
+              "faces": 534,
+              "kernel": {
+                "edges": 3312,
+                "faces": 1106,
+                "shells": 1,
+                "vertices": 2208
+              },
+              "mass_g": 0.7807637845865312,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart010",
+              "notes": [],
+              "vertices": 1064,
+              "volume_mm3": 605.243243865528
+            },
+            "HandRPart009": {
+              "area_mm2": 410.85932279370684,
+              "bbox": {
+                "max": [
+                  54.300000000000004,
+                  33.25392734237086,
+                  73.03949016220047
+                ],
+                "min": [
+                  50.959999999999994,
+                  20.689422120480376,
+                  60.47498494030904
+                ]
+              },
+              "center_of_mass": [
+                52.63,
+                26.967171349551773,
+                66.73879246220753
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 366,
+              "face_types": {
+                "cylinder": 1,
+                "plane": 123
+              },
+              "faces": 124,
+              "kernel": {
+                "edges": 369,
+                "faces": 125,
+                "shells": 1,
+                "vertices": 246
+              },
+              "mass_g": 0.39996598308317144,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRPart009",
+              "notes": [],
+              "vertices": 244,
+              "volume_mm3": 310.0511496768771
+            },
+            "HandRCaptiveHub": {
+              "area_mm2": 442.9442124368167,
+              "bbox": {
+                "max": [
+                  63.50000000000001,
+                  6.150000000000001,
+                  6.150000000000001
+                ],
+                "min": [
+                  61.099999999999994,
+                  -6.150000000000001,
+                  -6.150000000000001
+                ]
+              },
+              "center_of_mass": [
+                62.29427937441973,
+                -0.04182687632873369,
+                0.014428830898882215
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 66,
+              "face_types": {
+                "cylinder": 9,
+                "other": 5,
+                "plane": 16
+              },
+              "faces": 30,
+              "kernel": {
+                "edges": 74,
+                "faces": 30,
+                "shells": 1,
+                "vertices": 52
+              },
+              "mass_g": 0.19381876489947134,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "HandRCaptiveHub",
+              "notes": [],
+              "vertices": 44,
+              "volume_mm3": 150.2471045732336
+            },
+            "SwitchPlunger": {
+              "area_mm2": 32.553206952607894,
+              "bbox": {
+                "max": [
+                  34.650001,
+                  30.150001,
+                  25.05
+                ],
+                "min": [
+                  31.349999,
+                  26.849999,
+                  23.56
+                ]
+              },
+              "center_of_mass": [
+                33.0,
+                28.5,
+                24.30500020134226
+              ],
+              "closed": true,
+              "density_g_cm3": 1.29,
+              "edges": 6,
+              "face_types": {
+                "cylinder": 2,
+                "plane": 3
+              },
+              "faces": 5,
+              "kernel": {
+                "edges": 6,
+                "faces": 5,
+                "shells": 1,
+                "vertices": 4
+              },
+              "mass_g": 0.01643970107632529,
+              "material": "Default",
+              "measured_by": "smlib",
+              "name": "SwitchPlunger",
+              "notes": [],
+              "vertices": 4,
+              "volume_mm3": 12.743954322732783
+            }
+          }
+        }
+      ],
+      "anchor_control": [
+        {
+          "Y_mm": 0.5,
+          "center_mm": [
+            -56.75000000000009,
+            5.87984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.4536658376467
+        },
+        {
+          "Y_mm": 4.0,
+          "center_mm": [
+            -56.750000000000085,
+            9.379846748658132,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764674
+        },
+        {
+          "Y_mm": 9.2,
+          "center_mm": [
+            -56.750000000000085,
+            14.579846748658127,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764665
+        },
+        {
+          "Y_mm": 30.0,
+          "center_mm": [
+            -56.75000000000009,
+            35.37984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764674
+        },
+        {
+          "Y_mm": 9.2,
+          "center_mm": [
+            -56.750000000000085,
+            14.579846748658127,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764665
+        },
+        {
+          "Y_mm": 4.0,
+          "center_mm": [
+            -56.750000000000085,
+            9.379846748658132,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.45366583764674
+        },
+        {
+          "Y_mm": 0.5,
+          "center_mm": [
+            -56.75000000000009,
+            5.87984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.4536658376467
+        },
+        {
+          "Y_mm": 0.0,
+          "center_mm": [
+            -56.75000000000009,
+            5.37984674865813,
+            35.99999999999995
+          ],
+          "volume_mm3": 99.4536658376467
+        }
+      ],
+      "exact_mode_return": true
+    }
+  },
+  "exact_default_return": true
+}

@@ -1,0 +1,38 @@
+{
+  "ready": true,
+  "candidate_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+  "source_report": "20261103T103147-6bf055f2c819_layout_audit.json",
+  "superseded_only": {
+    "batch": "XT60_existing_gate_actual_release_exit",
+    "reason": "Stationary plug incorrectly blocked the gate sidestep. Both real partners now move 0.25 mm back in the open track, then gate slides independently.",
+    "replacement": "xt60_gate_service.json"
+  },
+  "esp_external_gate": "esp_release.json",
+  "all_other_batches_complete_clear": true,
+  "actual_main_lower_catch_mm3": 590.4804739958759,
+  "actual_main_upper_catch_mm3": 0.0,
+  "winders": [
+    {
+      "name": "R",
+      "working_volume_mm3": 1179.792647943776,
+      "holder_root_volume_mm3": 2246.0767078169206,
+      "missing_working_material_mm3": 1.5438672562595457e-10,
+      "actual_holder_root_overlap_mm3": 1740.589280069095
+    },
+    {
+      "name": "L",
+      "working_volume_mm3": 1179.792647943776,
+      "holder_root_volume_mm3": 2246.0767078169206,
+      "missing_working_material_mm3": -9.094947017729282e-13,
+      "actual_holder_root_overlap_mm3": 1740.5640571487188
+    },
+    {
+      "name": "Main",
+      "working_volume_mm3": 868.0324356542717,
+      "holder_root_volume_mm3": 448.3913636817779,
+      "missing_working_material_mm3": -5.636795776808867e-07,
+      "actual_holder_root_overlap_mm3": 448.3913636817788
+    }
+  ],
+  "pair_count": 44581
+}

@@ -1,0 +1,1012 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "scope": "Exact housing endpoint tests and a necessary unconstrained wire-length condition for the landed pad route. No chord test demonstrates a viable R8 path.",
+  "keyed_direction": [
+    0.0697564720543948,
+    0.9975640503779816,
+    0.0
+  ],
+  "upstream_receipt_sha256": "c831b5e2e661ec030c3d22a8f5d0a8777ec178ebe04aaac0a1cbcf88838f6d30",
+  "first_bend_release_need_mm": {
+    "A": 17.48575608513007,
+    "B": 18.234404407955402
+  },
+  "results": [
+    {
+      "housing_pose": "fixed male",
+      "translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 0,
+        "distance_mm": 0.18000000000000682,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 115.69662999953525,
+            "shortfall_mm": -46.302739857634975
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 121.77649999539878,
+            "shortfall_mm": -40.22286986177144
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 127.32130988616697,
+            "shortfall_mm": -34.67805997100325
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 134.77505685819375,
+            "shortfall_mm": -27.224312998976472
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 144.1746023095932,
+            "shortfall_mm": -17.82476754757701
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 153.6499786889974,
+            "shortfall_mm": -8.349391168172815
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 172.7782276536293,
+            "shortfall_mm": 10.778857796459079
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 192.08413768744506,
+            "shortfall_mm": 30.084767830274842
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 116.81398455565076,
+            "shortfall_mm": -39.01755687876161
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 123.01256725443875,
+            "shortfall_mm": -32.81897417997362
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 128.5040532533033,
+            "shortfall_mm": -27.32748818110906
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 135.892942062963,
+            "shortfall_mm": -19.938599371449385
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 145.22014909277505,
+            "shortfall_mm": -10.611392341637327
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 154.63147060843667,
+            "shortfall_mm": -1.2000708259757005
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 173.6516389284242,
+            "shortfall_mm": 17.820097494011833
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 192.87014207110394,
+            "shortfall_mm": 37.03860063669157
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed male 20 mm",
+      "translation_mm": [
+        -1.3951294410878958,
+        -19.951281007559633,
+        -0.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 0,
+        "distance_mm": 0.18000000000000682,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 122.72537985972072,
+            "shortfall_mm": -39.273989997449505
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 128.8142471003344,
+            "shortfall_mm": -33.185122756835824
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 134.06830444227302,
+            "shortfall_mm": -27.931065414897205
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 141.16625041427574,
+            "shortfall_mm": -20.833119442894485
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 150.1662753617669,
+            "shortfall_mm": -11.833094495403316
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 159.28562476264455,
+            "shortfall_mm": -2.7137450945256774
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 177.80863380619627,
+            "shortfall_mm": 15.809263949026047
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 196.6212355164772,
+            "shortfall_mm": 34.62186565930699
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 125.26630722845944,
+            "shortfall_mm": -30.565234205952933
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 131.40022099619182,
+            "shortfall_mm": -24.431320438220553
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 136.5548171169661,
+            "shortfall_mm": -19.27672431744628
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 143.52985082500453,
+            "shortfall_mm": -12.301690609407842
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 152.39034771877138,
+            "shortfall_mm": -3.441193715640992
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 161.3840700870072,
+            "shortfall_mm": 5.552528652594816
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 179.69089592366123,
+            "shortfall_mm": 23.859354489248858
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 198.3250313950512,
+            "shortfall_mm": 42.49348996063884
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed male then -Z6",
+      "translation_mm": [
+        -1.3951294410878958,
+        -19.951281007559633,
+        -6.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 0,
+        "distance_mm": 0.926309907307892,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 127.94811003572012,
+            "shortfall_mm": -34.0512598214501
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 134.06830444227302,
+            "shortfall_mm": -27.931065414897205
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 139.38260385007163,
+            "shortfall_mm": -22.61676600709859
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 146.55070882130187,
+            "shortfall_mm": -15.448661035868355
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 155.62490242896862,
+            "shortfall_mm": -6.374467428201598
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 164.80628099689042,
+            "shortfall_mm": 2.8069111397201993
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 183.42603483700455,
+            "shortfall_mm": 21.426664979834328
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 202.30944183607943,
+            "shortfall_mm": 40.31007197890921
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 130.38729894684832,
+            "shortfall_mm": -25.444242487564054
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 136.5548171169661,
+            "shortfall_mm": -19.27672431744628
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 141.7759432267973,
+            "shortfall_mm": -14.055598207615077
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 148.82882139507808,
+            "shortfall_mm": -7.002720039334292
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 157.7720446652323,
+            "shortfall_mm": 1.9405032308199281
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 166.83530225299455,
+            "shortfall_mm": 11.00376081858218
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 185.25122962573838,
+            "shortfall_mm": 29.419688191326003
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 203.9657277040632,
+            "shortfall_mm": 48.134186269650826
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed male then +Z0.3",
+      "translation_mm": [
+        -1.3951294410878958,
+        -19.951281007559633,
+        0.3
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 3.5416722785662857,
+        "distance_mm": 0.0,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 122.46611311588502,
+            "shortfall_mm": -39.5332567412852
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 128.55325844188474,
+            "shortfall_mm": -33.446111415285486
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 133.8041115064332,
+            "shortfall_mm": -28.19525835073702
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 140.8983330491387,
+            "shortfall_mm": -21.101036808031523
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 149.8944303702643,
+            "shortfall_mm": -12.10493948690592
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 159.01050360283125,
+            "shortfall_mm": -2.988866254338973
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 177.5284209810531,
+            "shortfall_mm": 15.52905112388288
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 196.33731243965323,
+            "shortfall_mm": 34.33794258248301
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 125.0123103004452,
+            "shortfall_mm": -30.81923113396718
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 131.14437875047506,
+            "shortfall_mm": -24.687162683937316
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 136.29544408324168,
+            "shortfall_mm": -19.536097351170696
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 143.26635361398732,
+            "shortfall_mm": -12.565187820425052
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 152.1224772275552,
+            "shortfall_mm": -3.709064206857164
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 161.11253234260846,
+            "shortfall_mm": 5.280990908196088
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 179.41362288814096,
+            "shortfall_mm": 23.58208145372859
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 198.0435509625296,
+            "shortfall_mm": 42.21200952811722
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed male then -X0.3",
+      "translation_mm": [
+        -1.6951294410878959,
+        -19.951281007559633,
+        -0.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 1.363904052825256,
+        "distance_mm": 0.0,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 122.81584960947588,
+            "shortfall_mm": -39.18352024769435
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 128.90044340346802,
+            "shortfall_mm": -33.098926453702205
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 134.15112489133537,
+            "shortfall_mm": -27.84824496583485
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 141.24490896882145,
+            "shortfall_mm": -20.754460888348774
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 150.24022200998857,
+            "shortfall_mm": -11.759147847181652
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 159.3553397586998,
+            "shortfall_mm": -2.6440300984704095
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 177.87108902126465,
+            "shortfall_mm": 15.87171916409443
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 196.67771686088554,
+            "shortfall_mm": 34.67834700371532
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 125.33982943174705,
+            "shortfall_mm": -30.491712002665324
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 131.47031297282555,
+            "shortfall_mm": -24.36122846158682
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 136.62226463198706,
+            "shortfall_mm": -19.209276802425308
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 143.59402213592566,
+            "shortfall_mm": -12.237519298486717
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 152.4507894147246,
+            "shortfall_mm": -3.380752019687776
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 161.44114467251742,
+            "shortfall_mm": 5.609603238105052
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 179.74215752898013,
+            "shortfall_mm": 23.910616094567757
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 198.3714777713084,
+            "shortfall_mm": 42.539936336896034
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "additional keyed +5 mm",
+      "translation_mm": [
+        -1.7439118013598698,
+        -24.93910125944954,
+        -0.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 0,
+        "distance_mm": 0.9178235124458087,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 124.92185969168322,
+            "shortfall_mm": -37.077510165487
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 130.99239990262856,
+            "shortfall_mm": -31.00696995454166
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 136.16243546679888,
+            "shortfall_mm": -25.83693439037134
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 143.15658850451197,
+            "shortfall_mm": -18.84278135265825
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 152.03883988063762,
+            "shortfall_mm": -9.960529976532598
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 161.05219288246332,
+            "shortfall_mm": -0.9471769747069061
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 179.39288958108168,
+            "shortfall_mm": 17.393519723911453
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 198.05506515171524,
+            "shortfall_mm": 36.05569529454502
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 127.78177847947074,
+            "shortfall_mm": -28.049762954941627
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 133.88240986656206,
+            "shortfall_mm": -21.949131567850316
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 138.94495194744613,
+            "shortfall_mm": -16.886589486966244
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 145.80569149274697,
+            "shortfall_mm": -10.025849941665399
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 154.53575531791375,
+            "shortfall_mm": -1.2957861164986184
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 163.4114429031153,
+            "shortfall_mm": 7.5799014687029285
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 181.51391040820565,
+            "shortfall_mm": 25.682368973793274
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 199.9782479963211,
+            "shortfall_mm": 44.14670656190873
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "additional keyed +15 mm",
+      "translation_mm": [
+        -2.4414765219038177,
+        -34.91474176322936,
+        -0.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 0,
+        "distance_mm": 3.2334037793006614,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 129.7820302008729,
+            "shortfall_mm": -32.21733965629733
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 135.79692921674808,
+            "shortfall_mm": -26.20244064042214
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 140.79064594176165,
+            "shortfall_mm": -21.20872391540857
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 147.5655989202717,
+            "shortfall_mm": -14.433770936898526
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 156.19733027391501,
+            "shortfall_mm": -5.802039583255208
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 164.9836536893837,
+            "shortfall_mm": 2.984283832213464
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 182.93060428670344,
+            "shortfall_mm": 20.93123442953322
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 201.2650143087429,
+            "shortfall_mm": 39.26564445157268
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 133.23382934082477,
+            "shortfall_mm": -22.597712093587603
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 139.25323285058136,
+            "shortfall_mm": -16.578308583831017
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 144.12724537483615,
+            "shortfall_mm": -11.704296059576222
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 150.752322898648,
+            "shortfall_mm": -5.079218535764369
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 159.211377920481,
+            "shortfall_mm": 3.3798364860686263
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 167.8399918354926,
+            "shortfall_mm": 12.008450401080239
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 185.5108160171213,
+            "shortfall_mm": 29.679274582708928
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 203.6130223225868,
+            "shortfall_mm": 47.78148088817443
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed 25 mm and positive Z6",
+      "translation_mm": [
+        -1.7439118013598698,
+        -24.93910125944954,
+        6.0
+      ],
+      "housing_dock": {
+        "status": "exact local common and distance",
+        "overlap_mm3": 61.86718637589833,
+        "distance_mm": 0.0,
+        "valid_common": true
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 119.8677230484862,
+            "shortfall_mm": -42.131646808684025
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 125.89602389372814,
+            "shortfall_mm": -36.10334596344208
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 130.99239990262856,
+            "shortfall_mm": -31.00696995454166
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 137.90072092723145,
+            "shortfall_mm": -24.098648929938776
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 146.69222485275137,
+            "shortfall_mm": -15.307145004418857
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 155.6297170602394,
+            "shortfall_mm": -6.369652796930836
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 173.85226151031273,
+            "shortfall_mm": 11.852891653142507
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 192.42819136563688,
+            "shortfall_mm": 30.428821508466655
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 122.8453617821061,
+            "shortfall_mm": -32.98617965230628
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 128.9003478338135,
+            "shortfall_mm": -26.931193600598874
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 133.88240986656206,
+            "shortfall_mm": -21.949131567850316
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 140.64885236530768,
+            "shortfall_mm": -15.182689069104697
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 149.27859750037214,
+            "shortfall_mm": -6.552943934040229
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 158.0699201988731,
+            "shortfall_mm": 2.2383787644607196
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 176.04005132832162,
+            "shortfall_mm": 20.208509893909252
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 194.40704635295015,
+            "shortfall_mm": 38.575504918537774
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed 35 mm and positive Z20",
+      "translation_mm": [
+        -2.4414765219038177,
+        -34.91474176322936,
+        20.0
+      ],
+      "housing_dock": {
+        "status": "separated by conservative axis bounds",
+        "floor_mm": 5.310000000000002
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 114.01480326282321,
+            "shortfall_mm": -47.984566594347015
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 119.81988977084936,
+            "shortfall_mm": -42.179480086320865
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 124.49098756415458,
+            "shortfall_mm": -37.50838229301564
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 130.88776101950285,
+            "shortfall_mm": -31.111608837667376
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 139.11723827297064,
+            "shortfall_mm": -22.882131584199584
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 147.5655989202717,
+            "shortfall_mm": -14.433770936898526
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 164.9836536893837,
+            "shortfall_mm": 2.984283832213464
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 182.93060428670344,
+            "shortfall_mm": 20.93123442953322
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 117.92901797615386,
+            "shortfall_mm": -37.902523458258514
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 123.72333191172241,
+            "shortfall_mm": -32.10820952268996
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 128.2523405608577,
+            "shortfall_mm": -27.57920087355467
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 134.4703047491833,
+            "shortfall_mm": -21.361236685229073
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 142.49302740603918,
+            "shortfall_mm": -13.338514028373197
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 150.752322898648,
+            "shortfall_mm": -5.079218535764369
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 167.8399918354926,
+            "shortfall_mm": 12.008450401080239
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 185.5108160171213,
+            "shortfall_mm": 29.679274582708928
+          }
+        ]
+      }
+    },
+    {
+      "housing_pose": "keyed male then -Z20",
+      "translation_mm": [
+        -1.3951294410878958,
+        -19.951281007559633,
+        -20.0
+      ],
+      "housing_dock": {
+        "status": "separated by conservative axis bounds",
+        "floor_mm": 10.70999999999971
+      },
+      "lanes": {
+        "A": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 140.3763472302679,
+            "shortfall_mm": -21.623022626902326
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 146.55070882130187,
+            "shortfall_mm": -15.448661035868355
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 151.98128258448804,
+            "shortfall_mm": -10.01808727268218
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 159.28562476264455,
+            "shortfall_mm": -2.7137450945256774
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 168.50492650372573,
+            "shortfall_mm": 6.505556646555505
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 177.80863380619627,
+            "shortfall_mm": 15.809263949026047
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 196.6212355164772,
+            "shortfall_mm": 34.62186565930699
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 215.64765302693652,
+            "shortfall_mm": 53.6482831697663
+          }
+        ],
+        "B": [
+          {
+            "lift_mm": 0.0,
+            "minimum_length_mm": 142.6031126120843,
+            "shortfall_mm": -13.228428822328084
+          },
+          {
+            "lift_mm": 6.0,
+            "minimum_length_mm": 148.82882139507808,
+            "shortfall_mm": -7.002720039334292
+          },
+          {
+            "lift_mm": 12.0,
+            "minimum_length_mm": 154.1791752405235,
+            "shortfall_mm": -1.6523661938888665
+          },
+          {
+            "lift_mm": 20.0,
+            "minimum_length_mm": 161.3840700870072,
+            "shortfall_mm": 5.552528652594816
+          },
+          {
+            "lift_mm": 30.0,
+            "minimum_length_mm": 170.48993541510904,
+            "shortfall_mm": 14.658393980696673
+          },
+          {
+            "lift_mm": 40.0,
+            "minimum_length_mm": 179.69089592366123,
+            "shortfall_mm": 23.859354489248858
+          },
+          {
+            "lift_mm": 60.0,
+            "minimum_length_mm": 198.3250313950512,
+            "shortfall_mm": 42.49348996063884
+          },
+          {
+            "lift_mm": 80.0,
+            "minimum_length_mm": 217.20225154875365,
+            "shortfall_mm": 61.37071011434128
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Executing _v7_layout.py
+LAYOUT_REBUILD_START
+LAYOUT_REBUILD_DONE
+Traceback (most recent call last):
+  File "/home/ubuntu/remote-work-results/RemoteControlledBall-3f03a665/20261102T234911-788ed693a43e/run_script.FCMacro", line 10, in <module>
+    exec(compile(open('/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py').read(), '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py', 'exec'), {'__name__': '__main__', '__file__': '/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py'})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cybersaemi/projects/RemoteControlledBall/CAD/_v7_layout.py", line 48, in <module>
+    assert not report['errors'],report['errors']
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: [('PendulumFrame', "['Touched', 'Invalid', 'Expanded']")]

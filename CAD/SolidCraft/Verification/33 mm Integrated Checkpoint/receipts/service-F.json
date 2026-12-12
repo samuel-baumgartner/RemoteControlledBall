@@ -1,0 +1,186 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service with tilted pack",
+  "stage_entry": {
+    "ConverterTrayLift": "0",
+    "PackScrewWithdraw": "35 mm",
+    "SteckScrewDrop": "0",
+    "SideRKeeperScrewDrop": "1",
+    "Shield2Withdraw": "42 mm",
+    "SideRPinionPark": "8.2 mm",
+    "BridgeScrewParkX": "50 mm",
+    "BridgeParkX": "50 mm",
+    "SideRKeeperParkY": "65 mm",
+    "PackScrewParkX": "65 mm",
+    "WSAxialDriverPark": "0 mm",
+    "SteckLift": "0",
+    "FemaleAxialUnplug": "5 mm",
+    "BridgeScrewWithdraw": "30 mm",
+    "Shield1Withdraw": "56 mm",
+    "s2_mount_release": "24 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleTilt": "-20 deg",
+    "MaleGripRetract": "35 mm",
+    "SideRKeeperScrewParkY": "135 mm",
+    "s2_mount_park": "45 mm",
+    "ConverterTrayDogleg": "0",
+    "Shield2Stow": "90 mm",
+    "SideRKeeperDrop": "1",
+    "ConverterMountService": "0",
+    "SeamTwist": "-22 deg",
+    "SideRServiceIn": "1",
+    "PackEscort": "65 mm",
+    "SideRServiceDrop": "1",
+    "SideRServiceY": "24 mm",
+    "Shield1ScrewDrop": "1",
+    "RightShellWithdrawal": "133 mm",
+    "SideRKeeperScrewExtraZ": "35 mm",
+    "WSPull": "0 mm",
+    "BridgeLower": "9 mm",
+    "WSClampBackoff": "0 mm",
+    "SeamWithdrawal": "120.85 mm",
+    "RightShellDogleg": "0 mm"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "remove Steck tray mounts",
+      "controls": {
+        "SteckScrewDrop": "1"
+      },
+      "moving": [
+        "SteckMountScrew",
+        "SteckMountScrew001"
+      ],
+      "peers": [
+        "SteckOpenTray",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "SteckMountScrew": [
+          -17.0,
+          8.45,
+          42.91293034542542
+        ],
+        "SteckMountScrew001": [
+          -7.6,
+          8.45,
+          42.91293034542542
+        ]
+      },
+      "native_changed_mm": {
+        "SteckMountScrew": [
+          0.0,
+          0.0,
+          -16.0
+        ],
+        "SteckMountScrew001": [
+          0.0,
+          0.0,
+          -16.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "raise the supported Steck packet",
+      "controls": {
+        "SteckLift": "1"
+      },
+      "moving": [
+        "SteckOpenTray",
+        "SteckStock",
+        "SteckKeeper",
+        "SteckKeeperScrew",
+        "SteckKeeperScrew001"
+      ],
+      "peers": [
+        "SteckMountScrew",
+        "SteckMountScrew001",
+        "AxialRightBayFrame",
+        "SideRStator",
+        "SideRRotor",
+        "HandRPart031",
+        "StepdownOpenTray"
+      ],
+      "centers_mm": {
+        "SteckOpenTray": [
+          -1.5675924171719884,
+          -15.529950592647952,
+          126.20327409853472
+        ],
+        "SteckStock": [
+          2.113470732530441e-16,
+          -19.0,
+          138.63325304274315
+        ],
+        "SteckKeeper": [
+          3.0450598020816752e-15,
+          -4.956338748877326,
+          133.0650577248603
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          126.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          126.8554115488082
+        ]
+      },
+      "native_changed_mm": {
+        "SteckKeeper": [
+          -7.888609052210118e-31,
+          0.0,
+          54.999999999999986
+        ],
+        "SteckKeeperScrew": [
+          0.0,
+          0.0,
+          55.0
+        ],
+        "SteckKeeperScrew001": [
+          0.0,
+          0.0,
+          55.0
+        ],
+        "SteckOpenTray": [
+          -6.661338147750939e-16,
+          1.7763568394002505e-15,
+          55.0
+        ],
+        "SteckStock": [
+          -1.2874068012484604e-17,
+          0.0,
+          55.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "SteckLift": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SteckScrewDrop": "0"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

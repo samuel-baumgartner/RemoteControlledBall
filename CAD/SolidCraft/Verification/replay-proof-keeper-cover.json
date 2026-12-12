@@ -1,0 +1,478 @@
+{
+  "checks": {
+    "Main keeper -X26": {
+      "containment_remainder_mm3": 0.0,
+      "missing": [],
+      "projected_strap_sweep": {
+        "checks": [
+          {
+            "overlap_mm3": {
+              "PitchRPart007": 10.77203584787204
+            },
+            "status": "overlap",
+            "tested": [
+              "AxialRightBayFrame",
+              "HandRPart002",
+              "HandRPart031",
+              "MainDrawer",
+              "MainStator",
+              "PitchRPart007",
+              "PitchRPart008",
+              "PitchRPart024"
+            ],
+            "unchecked": []
+          },
+          {
+            "overlap_mm3": {},
+            "status": "clear",
+            "tested": [
+              "AxialRightBayFrame",
+              "HandRPart002",
+              "HandRPart031",
+              "MainDrawer",
+              "MainStator",
+              "PitchRPart007",
+              "PitchRPart008",
+              "PitchRPart024"
+            ],
+            "unchecked": []
+          }
+        ],
+        "containment_remainder_mm3": 15.970371077525272
+      },
+      "reversible": false,
+      "status": "open",
+      "stroke_mm": -26,
+      "sweep_checks": {
+        "AheadPilot1": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "AheadPilot2": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "AheadRearPad1": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "AheadRearPad2": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "BehindPilot1": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "BehindPilot2": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "BehindRearPad1": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "BehindRearPad2": {
+          "overlap_mm3": {},
+          "status": "clear",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        },
+        "KeeperSweepStrap": {
+          "overlap_mm3": {
+            "PitchRPart007": 10.772035865128508
+          },
+          "status": "overlap",
+          "tested": [
+            "AxialRightBayFrame",
+            "HandRPart002",
+            "HandRPart031",
+            "MainDrawer",
+            "MainStator",
+            "PitchRPart007",
+            "PitchRPart008",
+            "PitchRPart024"
+          ],
+          "unchecked": []
+        }
+      }
+    }
+  },
+  "imports": {
+    "AxialRightBayFrame": {
+      "body": "AxialRightBayFrame",
+      "component": 28,
+      "format": "step",
+      "occurrence": 29,
+      "parity": {
+        "bbox": {
+          "max": [
+            76.70000000000002,
+            51.174128254518,
+            59.1
+          ],
+          "min": [
+            -1.1266750552155648e-15,
+            -63.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          48.4131742125509,
+          -4.629193156501668,
+          -11.422385373340909
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.02038785521290265,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 6.9588962077205e-06,
+        "pass": true,
+        "volume_mm3": 68331.65901878868
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart002": {
+      "body": "HandRPart002",
+      "component": 7,
+      "format": "step",
+      "occurrence": 8,
+      "parity": {
+        "bbox": {
+          "max": [
+            12.5,
+            54.25,
+            85.242187023105
+          ],
+          "min": [
+            2.0,
+            11.75,
+            42.742187023105
+          ]
+        },
+        "center_of_mass_mm": [
+          7.25,
+          33.0,
+          64.12190100313677
+        ],
+        "closed": true,
+        "delta_volume_mm3": 7.275957614183426e-12,
+        "max_bound_delta_mm": 4.263256414560601e-13,
+        "max_centroid_delta_mm": 4.263256414560601e-13,
+        "pass": true,
+        "volume_mm3": 18684.185000000005
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart031": {
+      "body": "HandRPart031",
+      "component": 16,
+      "format": "step",
+      "occurrence": 17,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.57000000000006,
+            57.400000000000006,
+            78.992187023105
+          ],
+          "min": [
+            2.0999999999999996,
+            -16.15,
+            -12.2
+          ]
+        },
+        "center_of_mass_mm": [
+          39.751079832779055,
+          16.675622893392315,
+          52.41927827962446
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0005564809225688805,
+        "max_bound_delta_mm": 9.99999993922529e-08,
+        "max_centroid_delta_mm": 2.2269415254072555e-06,
+        "pass": true,
+        "volume_mm3": 6754.001960367356
+      },
+      "reader": "solidcraft"
+    },
+    "MainDrawer": {
+      "body": "MainDrawer",
+      "component": 25,
+      "format": "step",
+      "occurrence": 26,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.42,
+            14.150000120025409,
+            63.150000000000006
+          ],
+          "min": [
+            -0.9200000000000012,
+            -41.15,
+            10.799999999999903
+          ]
+        },
+        "center_of_mass_mm": [
+          32.85522709950279,
+          -10.865856543587304,
+          38.536479219981075
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.005804038502901676,
+        "max_bound_delta_mm": 9.999999406318238e-08,
+        "max_centroid_delta_mm": 1.1011405987915168e-05,
+        "pass": true,
+        "volume_mm3": 13911.072079025282
+      },
+      "reader": "cadmpeg"
+    },
+    "MainRearKeeper": {
+      "body": "MainRearKeeper",
+      "component": 13,
+      "format": "step",
+      "occurrence": 14,
+      "parity": {
+        "bbox": {
+          "max": [
+            3.3500000000000005,
+            12.461303127062,
+            51.178691660397
+          ],
+          "min": [
+            -0.8000000000000002,
+            -39.82291458706,
+            23.996717999603
+          ]
+        },
+        "center_of_mass_mm": [
+          0.6827323907211389,
+          -13.368886664352058,
+          37.65836863483745
+        ],
+        "closed": true,
+        "delta_volume_mm3": 7.44580574973952e-09,
+        "max_bound_delta_mm": 9.99999993922529e-08,
+        "max_centroid_delta_mm": 7.453593298123451e-12,
+        "pass": true,
+        "volume_mm3": 1399.4790747285533
+      },
+      "reader": "solidcraft"
+    },
+    "MainStator": {
+      "body": "MainStator",
+      "component": 4,
+      "format": "step",
+      "occurrence": 5,
+      "parity": {
+        "bbox": {
+          "max": [
+            44.70000000000001,
+            13.427419227933,
+            67.750107888283
+          ],
+          "min": [
+            2.7,
+            -40.78903069398,
+            10.479479870476
+          ]
+        },
+        "center_of_mass_mm": [
+          22.472272545806106,
+          -13.824658970720934,
+          37.98293835370073
+        ],
+        "closed": true,
+        "delta_volume_mm3": 4.409230314195156e-09,
+        "max_bound_delta_mm": 6.629363724641735e-12,
+        "max_centroid_delta_mm": 6.494360604847316e-12,
+        "pass": true,
+        "volume_mm3": 72845.52677770659
+      },
+      "reader": "solidcraft"
+    },
+    "PitchRPart007": {
+      "body": "PitchRPart007",
+      "component": 10,
+      "format": "step",
+      "occurrence": 11,
+      "parity": {
+        "bbox": {
+          "max": [
+            5.65,
+            -36.09999999999999,
+            35.8
+          ],
+          "min": [
+            0.8499999999999999,
+            -49.9,
+            30.2
+          ]
+        },
+        "center_of_mass_mm": [
+          2.3620017730800433,
+          -41.35217842350717,
+          33.0
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.00013227354975242633,
+        "max_bound_delta_mm": 1.0000000028043132e-07,
+        "max_centroid_delta_mm": 3.892757185042228e-06,
+        "pass": true,
+        "volume_mm3": 125.36926457179703
+      },
+      "reader": "solidcraft"
+    },
+    "PitchRPart008": {
+      "body": "PitchRPart008",
+      "component": 1,
+      "format": "step",
+      "occurrence": 2,
+      "parity": {
+        "bbox": {
+          "max": [
+            5.6,
+            -35.2,
+            34.6
+          ],
+          "min": [
+            2.3999999999999995,
+            -39.5,
+            31.399999999999995
+          ]
+        },
+        "center_of_mass_mm": [
+          3.9999999999999996,
+          -36.74645922765186,
+          33.0
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.3145040611561853e-13,
+        "max_bound_delta_mm": 3.552713678800501e-15,
+        "max_centroid_delta_mm": 1.4210854715202004e-14,
+        "pass": true,
+        "volume_mm3": 13.503537744447812
+      },
+      "reader": "solidcraft"
+    },
+    "PitchRPart024": {
+      "body": "PitchRPart024",
+      "component": 19,
+      "format": "step",
+      "occurrence": 20,
+      "parity": {
+        "bbox": {
+          "max": [
+            57.45000000000001,
+            -31.636602853850004,
+            48.00000000000001
+          ],
+          "min": [
+            2.0999999999999996,
+            -86.6,
+            -2.839173397492
+          ]
+        },
+        "center_of_mass_mm": [
+          40.91308120346732,
+          -54.49922573396072,
+          23.195578404442802
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.3735309039475396e-05,
+        "max_bound_delta_mm": 3.090860900556436e-12,
+        "max_centroid_delta_mm": 3.7811901165696327e-08,
+        "pass": true,
+        "volume_mm3": 8513.18587718906
+      },
+      "reader": "solidcraft"
+    }
+  },
+  "volume_threshold_mm3": 2e-06
+}

@@ -1,0 +1,44 @@
+{
+  "ready_for_visual_review": false,
+  "source_job": "20261031T205407-7509f3d810ff",
+  "input_sha256": "199e46d4fca33c8655a419fa0c519f68afdbfede933ef053cdba6133b854e79f",
+  "output_sha256": "e37002f054bea2448abc42ef8834c5457f13e578b01870a9c92db3235d0b61ff",
+  "original_report_sha256": "cfbc49e6373bcd65683e9b3118049b7b8af0055eca134c69232908a5636a8bce",
+  "explanation": "Original comparison omitted integer/scientific-integer zero tokens. All seven flagged mirrored BREPs are identical after normalizing every numeric token to12decimal places, including signed zero. Every other shape fingerprint and every expression, placement and diffuse color already matched.",
+  "corrected_numeric12_proofs": {
+    "GArmPinionScrewL": {
+      "input_numeric12_sha256": "d2c23191c14aaf45aa3987e10c83556eb917623c3b4e90e8fca7aaab44d9cfcc",
+      "output_numeric12_sha256": "d2c23191c14aaf45aa3987e10c83556eb917623c3b4e90e8fca7aaab44d9cfcc"
+    },
+    "GArmLidL": {
+      "input_numeric12_sha256": "6e16174a18f443fa039d845432674f01bb5a4603377479b55c65a7e919803a05",
+      "output_numeric12_sha256": "6e16174a18f443fa039d845432674f01bb5a4603377479b55c65a7e919803a05"
+    },
+    "GArmGearL": {
+      "input_numeric12_sha256": "801fb57575a91a434146834ff011d44d6c34c439b38b8f8cb069c643a3dc4838",
+      "output_numeric12_sha256": "801fb57575a91a434146834ff011d44d6c34c439b38b8f8cb069c643a3dc4838"
+    },
+    "GArmPinionL": {
+      "input_numeric12_sha256": "2ee7acdf0331b329a61eccbc78cfdc512992c2a8ed2a22256447c56f57ba80e8",
+      "output_numeric12_sha256": "2ee7acdf0331b329a61eccbc78cfdc512992c2a8ed2a22256447c56f57ba80e8"
+    },
+    "PendulumFrame": {
+      "input_numeric12_sha256": "2773c1cb4a14a1d8fffd5f14093a237b3be335f8f883b0b9fc82c104935cc934",
+      "output_numeric12_sha256": "2773c1cb4a14a1d8fffd5f14093a237b3be335f8f883b0b9fc82c104935cc934"
+    },
+    "CapL": {
+      "input_numeric12_sha256": "28babdd7d612071973a97db9ca160e34f54a14477d4b8524c779b36317dc6c28",
+      "output_numeric12_sha256": "28babdd7d612071973a97db9ca160e34f54a14477d4b8524c779b36317dc6c28"
+    },
+    "GSideExtL": {
+      "input_numeric12_sha256": "98b8564c0d40bed1aab2d69557e36d6a30be4186bc13380e4556682bc87a43c6",
+      "output_numeric12_sha256": "98b8564c0d40bed1aab2d69557e36d6a30be4186bc13380e4556682bc87a43c6"
+    }
+  },
+  "visible_helpers": [],
+  "camera_before_save": "#Inventor V2.1 ascii\n\n\nOrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 1029.2638 -1029.2632 1029.2635\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 1602.3091\n  farDistance 1963.5223\n  aspectRatio 1\n  focalDistance 1782.7367\n  height 356.54733\n\n}\n",
+  "camera_after_reopen": "#Inventor V2.1 ascii\n\n\nOrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 1029.2638 -1029.2632 1029.2635\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 1602.3091\n  farDistance 1963.5223\n  aspectRatio 1\n  focalDistance 1782.7367\n  height 356.54733\n\n}\n",
+  "hidden_unused_helper": "GStriker: zero-ballast dummy sphere at z200",
+  "status": "REJECTED:84functional proxies serialized null",
+  "superseded_by": "23a30f3292c5b4a50958f9265bc984d02b63d9ff0e6a5065ef8a349543c7d761"
+}

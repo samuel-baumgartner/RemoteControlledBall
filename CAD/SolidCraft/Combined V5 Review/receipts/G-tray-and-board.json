@@ -1,0 +1,883 @@
+{
+  "actual_archive_sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1",
+  "prerequisite_poses": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm",
+    "Shield2Withdraw": "42 mm",
+    "BridgeScrewWithdraw": "8 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Stow": "90 mm",
+    "MaleGripRetract": "35 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "FemaleTilt": "-20 deg",
+    "Shield1ScrewDrop": "1",
+    "Shield1Withdraw": "56 mm",
+    "PackScrewWithdraw": "25 mm",
+    "PackEscort": "65 mm",
+    "SideRKeeperScrewDrop": "1",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm",
+    "SideRServiceIn": "1",
+    "SideRServiceDrop": "1",
+    "SteckScrewDrop": "1",
+    "SteckLift": "1"
+  },
+  "prerequisite_condition": "Counterfactual staged terminal beyond the measured Stage E stop.",
+  "members": [
+    "StepdownOpenTray",
+    "StepdownKeeper",
+    "StepdownKeeperScrew",
+    "StepdownKeeperScrew001",
+    "StepdownStock",
+    "StepdownMountScrew",
+    "StepdownMountScrew001",
+    "HandRPart002",
+    "InstalledPiece181",
+    "SteckOpenTray",
+    "SteckStock",
+    "Converter A section 11",
+    "Converter A section 12",
+    "Converter A section 13",
+    "Converter A section 14",
+    "Converter A section 15",
+    "Converter B section 11",
+    "Converter B section 12",
+    "Converter B section 13",
+    "Converter B section 14",
+    "Converter B section 15"
+  ],
+  "forward_reverse": [
+    {
+      "name": "release converter mounts",
+      "changes": {
+        "ConverterMountService": "1"
+      },
+      "pairs": {
+        "bodies": 2,
+        "ms": 167.455927,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 26,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownMountScrew": [
+          -10.65,
+          55.57,
+          14.21119543065537
+        ],
+        "StepdownMountScrew001": [
+          10.65,
+          55.57,
+          14.21119543065537
+        ]
+      }
+    },
+    {
+      "name": "board +Y12",
+      "changes": {
+        "ConverterBoardService": ".2"
+      },
+      "pairs": {
+        "bodies": 1,
+        "ms": 2.279185,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownStock": [
+          0.0,
+          79.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "name": "board +Y30",
+      "changes": {
+        "ConverterBoardService": ".5"
+      },
+      "pairs": {
+        "bodies": 1,
+        "ms": 2.1829039999999997,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownStock": [
+          0.0,
+          97.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "name": "board +Y60",
+      "changes": {
+        "ConverterBoardService": "1"
+      },
+      "pairs": {
+        "bodies": 1,
+        "ms": 2.2936520000000002,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownStock": [
+          0.0,
+          127.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "name": "tray +Z6",
+      "changes": {
+        "ConverterTrayLift": ".075"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 525.9177430000001,
+        "near": [
+          {
+            "a": "Converter A section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              64.64149510921665,
+              40.98665178699411
+            ],
+            "to": [
+              -31.15,
+              64.64149510921665,
+              40.98665178699411
+            ]
+          },
+          {
+            "a": "Converter B section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              68.35065766847472,
+              40.886020143082966
+            ],
+            "to": [
+              -31.15,
+              68.35065766847472,
+              40.886020143082966
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 53,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.414264621736409e-15,
+          77.04729497925649,
+          46.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          77.2,
+          46.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          77.2,
+          46.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706147,
+          63.36515391236234,
+          42.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "tray +Y2.2 at +Z6",
+      "changes": {
+        "ConverterTrayDogleg": "1"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 553.7896420000001,
+        "near": [
+          {
+            "a": "Converter A section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              63.64999999999899,
+              41.04919333848271
+            ],
+            "to": [
+              -31.15,
+              63.650000000000006,
+              41.04919333847877
+            ]
+          },
+          {
+            "a": "Converter B section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              68.77567607740033,
+              41.05559686325526
+            ],
+            "to": [
+              -31.15,
+              68.77567607740033,
+              41.05559686325526
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 54,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.023277192814858e-15,
+          79.2472949792565,
+          46.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          46.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          46.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706144,
+          65.56515391236235,
+          42.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "tray +Z16",
+      "changes": {
+        "ConverterTrayLift": ".2"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 31.401816,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 56,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.0232771928148577e-15,
+          79.2472949792565,
+          56.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          56.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          56.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706144,
+          65.56515391236235,
+          52.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "tray +Z40",
+      "changes": {
+        "ConverterTrayLift": ".5"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 23.952712000000002,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 56,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.206046614529524e-15,
+          79.2472949792565,
+          80.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          80.24385364430502
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          80.24385364430502
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706155,
+          65.56515391236233,
+          76.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "tray +Z80",
+      "changes": {
+        "ConverterTrayLift": "1"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 27.920981,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 56,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.2060466145295253e-15,
+          79.2472949792565,
+          120.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          120.24385364430502
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          120.24385364430502
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706152,
+          65.56515391236233,
+          116.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "reverse tray +Z80",
+      "changes": {
+        "ConverterTrayLift": ".5"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 2.84024,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 56,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.206046614529524e-15,
+          79.2472949792565,
+          80.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          80.24385364430502
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          80.24385364430502
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706155,
+          65.56515391236233,
+          76.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "reverse tray +Z40",
+      "changes": {
+        "ConverterTrayLift": ".2"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 2.0409170000000003,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 56,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.0232771928148577e-15,
+          79.2472949792565,
+          56.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          56.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          56.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706144,
+          65.56515391236235,
+          52.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "reverse tray +Z16",
+      "changes": {
+        "ConverterTrayLift": ".075"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 1.945888,
+        "near": [
+          {
+            "a": "Converter A section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              63.64999999999899,
+              41.04919333848271
+            ],
+            "to": [
+              -31.15,
+              63.650000000000006,
+              41.04919333847877
+            ]
+          },
+          {
+            "a": "Converter B section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              68.77567607740033,
+              41.05559686325526
+            ],
+            "to": [
+              -31.15,
+              68.77567607740033,
+              41.05559686325526
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 54,
+        "pairs_reused": 2,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.023277192814858e-15,
+          79.2472949792565,
+          46.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          46.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          46.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706144,
+          65.56515391236235,
+          42.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "reverse tray +Y2.2 at +Z6",
+      "changes": {
+        "ConverterTrayDogleg": "0"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 2.325612,
+        "near": [
+          {
+            "a": "Converter A section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              64.64149510921665,
+              40.98665178699411
+            ],
+            "to": [
+              -31.15,
+              64.64149510921665,
+              40.98665178699411
+            ]
+          },
+          {
+            "a": "Converter B section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              -31.15,
+              68.35065766847472,
+              40.886020143082966
+            ],
+            "to": [
+              -31.15,
+              68.35065766847472,
+              40.886020143082966
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 53,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.414264621736409e-15,
+          77.04729497925649,
+          46.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          77.2,
+          46.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          77.2,
+          46.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706147,
+          63.36515391236234,
+          42.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "reverse tray +Z6",
+      "changes": {
+        "ConverterTrayLift": "0"
+      },
+      "pairs": {
+        "bodies": 4,
+        "ms": 10722.891094999999,
+        "near": [
+          {
+            "a": "InstalledPiece181",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.0,
+            "from": [
+              10.397350051982034,
+              58.30000000000002,
+              33.336181603512124
+            ],
+            "to": [
+              10.397350051982034,
+              58.3,
+              33.33618160351209
+            ]
+          },
+          {
+            "a": "Converter B section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.049999999999975196,
+            "from": [
+              -31.150000000000002,
+              70.39509745726517,
+              38.495145621539194
+            ],
+            "to": [
+              -31.150000000000002,
+              70.43400675138402,
+              38.46374392045199
+            ]
+          },
+          {
+            "a": "Converter A section 15",
+            "b": "StepdownOpenTray",
+            "distance_mm": 0.049999999999992994,
+            "from": [
+              -31.15,
+              63.04514546232592,
+              38.25490267122775
+            ],
+            "to": [
+              -31.15,
+              63.01374375924443,
+              38.21599337871836
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 4,
+        "pairs_pruned": 52,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownKeeper": [
+          1.414264621736409e-15,
+          77.04729497925649,
+          40.05165957257566
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          77.2,
+          40.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          77.2,
+          40.24385364430501
+        ],
+        "StepdownOpenTray": [
+          -6.161459867706148,
+          63.36515391236234,
+          36.08412150205403
+        ]
+      }
+    },
+    {
+      "name": "reverse board +Y60",
+      "changes": {
+        "ConverterBoardService": ".5"
+      },
+      "pairs": {
+        "bodies": 1,
+        "ms": 2.450366,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownStock": [
+          0.0,
+          97.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "name": "reverse board +Y30",
+      "changes": {
+        "ConverterBoardService": ".2"
+      },
+      "pairs": {
+        "bodies": 1,
+        "ms": 3.153749,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownStock": [
+          0.0,
+          79.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "name": "reverse board +Y12",
+      "changes": {
+        "ConverterBoardService": "0"
+      },
+      "pairs": {
+        "bodies": 1,
+        "ms": 2.766,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 14,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownStock": [
+          0.0,
+          67.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "name": "reverse release converter mounts",
+      "changes": {
+        "ConverterMountService": "0"
+      },
+      "pairs": {
+        "bodies": 2,
+        "ms": 948.054178,
+        "near": [],
+        "nearest": {},
+        "overlaps": [
+          {
+            "a": "InstalledPiece181",
+            "area_mm2": 2.0008776752503783,
+            "b": "StepdownMountScrew",
+            "bbox": {
+              "max": [
+                -9.694787294957997,
+                56.57,
+                33.33963584907231
+              ],
+              "min": [
+                -11.221259111723766,
+                55.86592007050273,
+                32.75
+              ]
+            },
+            "center": [
+              -10.381108030165153,
+              56.352044856685865,
+              32.920275518544464
+            ],
+            "volume_mm3": 0.11130062498620362
+          },
+          {
+            "a": "InstalledPiece181",
+            "area_mm2": 1.6390070884717287,
+            "b": "StepdownMountScrew001",
+            "bbox": {
+              "max": [
+                11.251652684593662,
+                56.57,
+                33.244863572083375
+              ],
+              "min": [
+                9.746583149720998,
+                55.99876333172504,
+                32.74999999999998
+              ]
+            },
+            "center": [
+              10.448443191351927,
+              56.389896041440984,
+              32.892739005596354
+            ],
+            "volume_mm3": 0.07993862326394885
+          }
+        ],
+        "pairs_checked": 2,
+        "pairs_pruned": 26,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      },
+      "centroids_mm": {
+        "StepdownMountScrew": [
+          -10.65,
+          55.57,
+          34.211195430655366
+        ],
+        "StepdownMountScrew001": [
+          10.65,
+          55.57,
+          34.211195430655366
+        ]
+      }
+    }
+  ],
+  "staged_restored": true
+}

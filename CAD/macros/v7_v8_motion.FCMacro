@@ -1,0 +1,125 @@
+# -*- coding: utf-8 -*-
+"""Control connected V7–V8 arms and weight shift after the functional refit.
+
+Open the refitted document, then execute this macro from Macro → Macros.
+Apply recomputes normally; Cancel restores the three original angles.
+"""
+import FreeCAD as App
+import FreeCADGui as Gui
+from pathlib import Path
+import sys
+import importlib
+
+try:
+    from PySide6 import QtWidgets
+except ImportError:
+    from PySide2 import QtWidgets
+
+
+def degrees(value):
+    return value.Value if hasattr(value, "Value") else float(value)
+
+
+def restore_installed_proxies(doc):
+    # Older sessions can display cached solids after blocking Python restore.
+    # Recover the saved generator state before accepting a motion command.
+    addon = (Path(App.getUserAppDataDir()) / "Mod/BallGen").resolve()
+    if (addon / "ballgen_restore.py").is_file():
+        if str(addon) not in sys.path:
+            sys.path.insert(0, str(addon))
+        helper = importlib.import_module('ballgen_restore')
+        if Path(helper.__file__).resolve().parent != addon:
+            raise RuntimeError('BallGen repair helper did not load from the installed add-on.')
+        helper = importlib.reload(helper)
+        restored = helper.restore_document(doc)
+        if restored:
+            App.Console.PrintMessage("BallGen: restored %d blocked proxies.\n" % len(restored))
+
+
+class MotionPanel:
+    def __init__(self, doc):
+        restore_installed_proxies(doc)
+        self.doc = doc
+        dimensions = doc.getObject("Params")
+        self.params = doc.getObject("Motion") or dimensions
+        required = ("arm_angle_r", "arm_angle_l", "swing")
+        if self.params is None or not all(hasattr(self.params, name) for name in required):
+            raise RuntimeError("Open a functionally refitted V7 or V8 document first.")
+        self.original = {name: degrees(getattr(self.params, name)) for name in required}
+        self.form = QtWidgets.QWidget()
+        self.form.setWindowTitle("Ball motion")
+        layout = QtWidgets.QVBoxLayout(self.form)
+        text = QtWidgets.QLabel("Set the output angles, then Apply. The gears, shafts, arms and retainers "
+                               "follow their saved relationships. Angle controls do not certify collision clearance.")
+        text.setWordWrap(True)
+        layout.addWidget(text)
+        fields = QtWidgets.QFormLayout()
+        self.inputs = {}
+        for name, label in (("arm_angle_r", "Right arm (°)"), ("arm_angle_l", "Left arm (°)"),
+                            ("swing", "Weight shift (°)")):
+            control = QtWidgets.QDoubleSpinBox()
+            control.setRange(-360.0, 360.0)
+            control.setDecimals(2)
+            control.setSingleStep(1.0)
+            if name == "swing":
+                positive = degrees(getattr(dimensions, "swing_max", 90))
+                negative = degrees(getattr(dimensions, "swing_max_neg", positive))
+                control.setRange(-negative, positive)
+            control.setValue(self.original[name])
+            fields.addRow(label, control)
+            self.inputs[name] = control
+        layout.addLayout(fields)
+        row = QtWidgets.QHBoxLayout()
+        apply_button = QtWidgets.QPushButton("Apply")
+        apply_button.clicked.connect(self.apply)
+        row.addWidget(apply_button)
+        neutral_button = QtWidgets.QPushButton("Neutral")
+        neutral_button.clicked.connect(self.neutral)
+        row.addWidget(neutral_button)
+        layout.addLayout(row)
+        self.status = QtWidgets.QLabel("")
+        self.status.setWordWrap(True)
+        layout.addWidget(self.status)
+
+    def apply(self):
+        if self.doc.Name not in App.listDocuments():
+            raise RuntimeError("The controlled document was closed.")
+        self.doc.openTransaction("Set connected ball motion")
+        try:
+            for name, control in self.inputs.items():
+                setattr(self.params, name, control.value())
+            self.doc.recompute()
+            bad = [obj.Name for obj in self.doc.Objects if any(flag in obj.State for flag in ("Invalid", "Error"))]
+            if bad:
+                raise RuntimeError("Recompute failed: " + ", ".join(bad))
+            self.doc.commitTransaction()
+        except Exception as error:
+            self.doc.abortTransaction()
+            self.status.setText(str(error))
+            raise
+        Gui.updateGui()
+        self.status.setText("Applied. Save the document to keep this pose.")
+
+    def neutral(self):
+        for control in self.inputs.values():
+            control.setValue(0)
+        self.apply()
+
+    def accept(self):
+        self.apply()
+        Gui.Control.closeDialog()
+
+    def reject(self):
+        for name, value in self.original.items():
+            self.inputs[name].setValue(value)
+        self.apply()
+        Gui.Control.closeDialog()
+
+    def getStandardButtons(self):
+        buttons = QtWidgets.QDialogButtonBox.Ok | QtWidgets.QDialogButtonBox.Cancel
+        return buttons.value if hasattr(buttons, "value") else int(buttons)
+
+
+if App.ActiveDocument is None:
+    raise RuntimeError("Open a refitted V7 or V8 document first.")
+Gui.Control.showDialog(MotionPanel(App.ActiveDocument))

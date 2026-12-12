@@ -1,0 +1,389 @@
+{
+  "ready": false,
+  "stage": "geometry_checkpoint_pending_full_audit",
+  "input_sha256": "23a30f3292c5b4a50958f9265bc984d02b63d9ff0e6a5065ef8a349543c7d761",
+  "generator_sha256": "9dd1e798da491bf77ff06d2dd8a54d23d67c9b02ed878a86f9ba59bf07daf1a9",
+  "builder_sha256": "e6a451b736687183d8fe338b969dba2bcc77486509244a7e16deb591a448c206",
+  "helper_sha256": "45ee0ace6d5c2ce55dd30e97ec2bb0603ac7390f9f22f461970195d8d0c941ff",
+  "candidate_sha256": "6e390b57fc1992429d85f576694201e0624b5311b733a786754b22ac2c355b97",
+  "issues": [],
+  "physical": [
+    "Battery",
+    "BatteryCase",
+    "CapL",
+    "CapR",
+    "GArmGearL",
+    "GArmGearR",
+    "GArmL",
+    "GArmLidL",
+    "GArmLidR",
+    "GArmPinionL",
+    "GArmPinionR",
+    "GArmPlateR",
+    "GArmR",
+    "GArmRetainerL",
+    "GArmRetainerR",
+    "GBoard_cnc",
+    "GBoard_steck",
+    "GBoard_stepdown",
+    "GCapKeyL0",
+    "GCapKeyL1",
+    "GCapKeyR0",
+    "GCapKeyR1",
+    "GCoinRetainerL",
+    "GCoinRetainerR",
+    "GCoins",
+    "GOutputSpacerL",
+    "GOutputSpacerR",
+    "GPoleAdapterL",
+    "GPoleAdapterR",
+    "GSideExtL",
+    "GSideExtR",
+    "GSwitchA",
+    "GSwitchB",
+    "GWSMotorKeeper",
+    "GWSRetainerClip",
+    "GWinderKeeperL0",
+    "GWinderKeeperL1",
+    "GWinderKeeperMain0",
+    "GWinderKeeperMain1",
+    "GWinderKeeperR0",
+    "GWinderKeeperR1",
+    "GXT60",
+    "MainGear",
+    "MainMotor",
+    "PendulumFrame",
+    "PoleBearingL",
+    "PoleBearingR",
+    "ShellLeftJ",
+    "ShellRightJ",
+    "SideMotorL",
+    "SideMotorR",
+    "WSGearPrint",
+    "WSMotor"
+  ],
+  "printed": [
+    "BatteryCase",
+    "CapL",
+    "CapR",
+    "GArmGearL",
+    "GArmGearR",
+    "GArmL",
+    "GArmLidL",
+    "GArmLidR",
+    "GArmPinionL",
+    "GArmPinionR",
+    "GArmPlateR",
+    "GArmR",
+    "GArmRetainerL",
+    "GArmRetainerR",
+    "GCapKeyL0",
+    "GCapKeyL1",
+    "GCapKeyR0",
+    "GCapKeyR1",
+    "GCoinRetainerL",
+    "GCoinRetainerR",
+    "GOutputSpacerL",
+    "GOutputSpacerR",
+    "GPoleAdapterL",
+    "GPoleAdapterR",
+    "GSideExtL",
+    "GSideExtR",
+    "GWSMotorKeeper",
+    "GWSRetainerClip",
+    "GWinderKeeperL0",
+    "GWinderKeeperL1",
+    "GWinderKeeperMain0",
+    "GWinderKeeperMain1",
+    "GWinderKeeperR0",
+    "GWinderKeeperR1",
+    "MainGear",
+    "PendulumFrame",
+    "ShellLeftJ",
+    "ShellRightJ",
+    "WSGearPrint"
+  ],
+  "hardware": [
+    "Battery",
+    "GBoard_cnc",
+    "GBoard_steck",
+    "GBoard_stepdown",
+    "GCoins",
+    "GSwitchA",
+    "GSwitchB",
+    "GXT60",
+    "MainMotor",
+    "PoleBearingL",
+    "PoleBearingR",
+    "SideMotorL",
+    "SideMotorR",
+    "WSMotor"
+  ],
+  "topology": {
+    "GPoleAdapterL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1010.1791177617981
+    },
+    "GBoard_cnc": {
+      "valid": true,
+      "solids": 1,
+      "volume": 35043.71999999999
+    },
+    "GArmPinionL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 683.8576621523032
+    },
+    "GArmPinionR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 683.8576621523032
+    },
+    "GCapKeyL1": {
+      "valid": true,
+      "solids": 1,
+      "volume": 17.833918724679837
+    },
+    "GSideExtR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1255.2131072650611
+    },
+    "CapL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 7121.7613582456715
+    },
+    "GArmRetainerR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 47.5401045886299
+    },
+    "GWinderKeeperL1": {
+      "valid": true,
+      "solids": 1,
+      "volume": 46.48254215111248
+    },
+    "Battery": {
+      "valid": true,
+      "solids": 1,
+      "volume": 39375.0
+    },
+    "GBoard_steck": {
+      "valid": true,
+      "solids": 1,
+      "volume": 9395.278000000004
+    },
+    "GCoinRetainerR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 578.7802772846961
+    },
+    "GCoins": {
+      "valid": true,
+      "solids": 32,
+      "volume": 13364.275458110564
+    },
+    "ShellRightJ": {
+      "valid": true,
+      "solids": 1,
+      "volume": 229737.55741951225
+    },
+    "WSMotor": {
+      "valid": true,
+      "solids": 1,
+      "volume": 73239.46693875531
+    },
+    "MainGear": {
+      "valid": true,
+      "solids": 1,
+      "volume": 11924.225067424662
+    },
+    "ShellLeftJ": {
+      "valid": true,
+      "solids": 1,
+      "volume": 176153.7010291419
+    },
+    "GBoard_stepdown": {
+      "valid": true,
+      "solids": 1,
+      "volume": 15496.935999999992
+    },
+    "GWinderKeeperL0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 46.482542151112526
+    },
+    "GSideExtL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1255.2131072650611
+    },
+    "GArmLidR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 4507.771004887917
+    },
+    "PoleBearingR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 2474.004214701962
+    },
+    "GArmLidL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 6134.178597182244
+    },
+    "CapR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 7121.7613582456315
+    },
+    "WSGearPrint": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1171.6656439236194
+    },
+    "GSwitchA": {
+      "valid": true,
+      "solids": 1,
+      "volume": 133.2034561394042
+    },
+    "GArmGearR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 34662.383746496
+    },
+    "GArmGearL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 34662.383746496
+    },
+    "SideMotorR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 71639.71693875533
+    },
+    "GCapKeyL0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 17.833918724679837
+    },
+    "GWinderKeeperMain0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 46.48254215111252
+    },
+    "GWinderKeeperMain1": {
+      "valid": true,
+      "solids": 1,
+      "volume": 46.482542151112526
+    },
+    "GWSRetainerClip": {
+      "valid": true,
+      "solids": 1,
+      "volume": 63.38680611817314
+    },
+    "GOutputSpacerR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 212.81384254866333
+    },
+    "GOutputSpacerL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 212.81384254866333
+    },
+    "PoleBearingL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 2474.004214701962
+    },
+    "BatteryCase": {
+      "valid": true,
+      "solids": 1,
+      "volume": 43864.58674194843
+    },
+    "GCoinRetainerL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 578.7802772846926
+    },
+    "GXT60": {
+      "valid": true,
+      "solids": 1,
+      "volume": 3956.4749999999995
+    },
+    "MainMotor": {
+      "valid": true,
+      "solids": 1,
+      "volume": 73239.46693875531
+    },
+    "GSwitchB": {
+      "valid": true,
+      "solids": 1,
+      "volume": 133.20345613940418
+    },
+    "PendulumFrame": {
+      "valid": true,
+      "solids": 1,
+      "volume": 332772.4866853044
+    },
+    "GWinderKeeperR1": {
+      "valid": true,
+      "solids": 1,
+      "volume": 46.482542151112476
+    },
+    "GWinderKeeperR0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 46.482542151112526
+    },
+    "GCapKeyR0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 17.833918724679837
+    },
+    "GArmRetainerL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 47.5401045886299
+    },
+    "GPoleAdapterR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1010.1791177617981
+    },
+    "GWSMotorKeeper": {
+      "valid": true,
+      "solids": 1,
+      "volume": 390.87999999999965
+    },
+    "GArmPlateR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 11998.566902481132
+    },
+    "SideMotorL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 71639.71693875533
+    },
+    "GArmR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 4247.335671385219
+    },
+    "GArmL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 4247.335671385219
+    },
+    "GCapKeyR1": {
+      "valid": true,
+      "solids": 1,
+      "volume": 17.833918724679837
+    }
+  }
+}

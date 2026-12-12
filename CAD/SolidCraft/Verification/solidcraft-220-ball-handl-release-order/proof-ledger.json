@@ -1,0 +1,1417 @@
+{
+  "schema": "handl-release-order/1",
+  "source_archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "source_manifest_sha256": "1bce5a012c0b72ed48ed8159120c562af599e730958752c5a45fbe2df5fac15c",
+  "disposition": "evidence only",
+  "qualified_complete_release": false,
+  "new_native_model": false,
+  "indexed_source_pose": "Service with tilted pack",
+  "geometry_kernel": "FreeCAD 1.1.4 / OCCT 7.8.1",
+  "native_tool": "SolidCraft CLI 0.51.2",
+  "native_projection_home_bounds_audit": {
+    "predecessor_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+    "archived_full_inventory_count": 563,
+    "different_named_recipes": [
+      "Converter B section 09",
+      "HandL anchor reduced-head diameter gauge",
+      "HandL anchor socket cutter",
+      "HandL inboard anchor head diameter gauge",
+      "HandLAnchorScrew",
+      "HandLAnchorScrew001",
+      "InstalledPiece215",
+      "InstalledPiece221",
+      "Mini560 B stow reserve 2",
+      "Mini560 B stow reserve 3",
+      "Mini560 B stow reserve 4",
+      "Mini560 B stow reserve 5",
+      "Mini560 B stow reserve 6",
+      "WS | InstalledPiece215 nominal guided stroke",
+      "WS | InstalledPiece221 nominal guided stroke"
+    ],
+    "different_parameter_expressions": {
+      "HandLAnchorHeadRadius": "2.48 mm",
+      "HandLAnchorRelease": "0"
+    },
+    "nonmaterialized_consumed_tools": [
+      "HandL anchor reduced-head diameter gauge",
+      "HandL anchor socket cutter",
+      "HandL inboard anchor head diameter gauge",
+      "Mini560 B stow reserve 2",
+      "Mini560 B stow reserve 3",
+      "Mini560 B stow reserve 4",
+      "Mini560 B stow reserve 5",
+      "Mini560 B stow reserve 6",
+      "WS | InstalledPiece215 nominal guided stroke",
+      "WS | InstalledPiece221 nominal guided stroke"
+    ],
+    "changed_body_candidates_inactive": [],
+    "changed_body_candidates_measured": [
+      "Converter B section 09",
+      "HandLAnchorScrew",
+      "HandLAnchorScrew001",
+      "InstalledPiece215",
+      "InstalledPiece221"
+    ]
+  },
+  "bounds_selected_new_packet_peers": [],
+  "additional_peers_by_corridor_vs_previous_HandL_export": {
+    "shoulder screw": [
+      "InstalledPiece125",
+      "ShoulderLCouplingKey",
+      "ShoulderLCouplingScrew"
+    ],
+    "shoulder key": [
+      "InstalledPiece125",
+      "ShoulderLCouplingKey",
+      "ShoulderLCouplingScrew"
+    ],
+    "Pitch clamp": [],
+    "Pitch shaft": [
+      "InstalledPiece003",
+      "InstalledPiece011",
+      "InstalledPiece015",
+      "InstalledPiece020",
+      "InstalledPiece031",
+      "InstalledPiece041",
+      "InstalledPiece053",
+      "InstalledPiece077",
+      "InstalledPiece088",
+      "InstalledPiece102",
+      "InstalledPiece103",
+      "InstalledPiece125",
+      "InstalledPiece140",
+      "InstalledPiece159",
+      "InstalledPiece165",
+      "InstalledPiece167",
+      "InstalledPiece186",
+      "InstalledPiece198",
+      "InstalledPiece291",
+      "ShoulderLCouplingKey"
+    ],
+    "Hand core": [
+      "InstalledPiece003",
+      "InstalledPiece010",
+      "InstalledPiece011",
+      "InstalledPiece015",
+      "InstalledPiece020",
+      "InstalledPiece031",
+      "InstalledPiece041",
+      "InstalledPiece042",
+      "InstalledPiece053",
+      "InstalledPiece069",
+      "InstalledPiece077",
+      "InstalledPiece088",
+      "InstalledPiece102",
+      "InstalledPiece103",
+      "InstalledPiece125",
+      "InstalledPiece140",
+      "InstalledPiece159",
+      "InstalledPiece165",
+      "InstalledPiece167",
+      "InstalledPiece186",
+      "InstalledPiece198",
+      "InstalledPiece291",
+      "InstalledPiece400",
+      "ShoulderLCouplingKey",
+      "ShoulderLCouplingScrew"
+    ],
+    "CapL axial probe": [
+      "InstalledPiece125",
+      "InstalledPiece225",
+      "PitchLPart024",
+      "ShoulderLCouplingKey",
+      "ShoulderLCouplingScrew",
+      "SideLRotor",
+      "V78XT60DockScrew1",
+      "V78XT60DockScrew2"
+    ],
+    "pulley inboard": [
+      "HandLPart",
+      "HandLPart004"
+    ],
+    "pulley outboard": [
+      "HandLPart004"
+    ],
+    "upper radial": [],
+    "cap-screw positive": [],
+    "cap-screw negative": [],
+    "packet release": [],
+    "Pitch tool": [
+      "Converter A section 09"
+    ],
+    "Hand lock tool": [],
+    "split cap tool 028": [],
+    "split cap tool 029": [
+      "PitchLPart024"
+    ],
+    "lower key first leg": []
+  },
+  "new_exact_originals": {
+    "InstalledPiece143": {
+      "source_ids": {
+        "component": 105,
+        "occurrence": 106,
+        "feature": 107,
+        "component_name": "Left Pitch shaft [InstalledPiece143]",
+        "blobs": {
+          "step_blob": "blobs/361a696211f718b784d4907a1440b5035af3a5d8834b72b8d2d0c0e9c168d5f8.step"
+        },
+        "expressed_moves": [
+          {
+            "at": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "translate": [
+              "-LeftPitchOut",
+              null,
+              null
+            ]
+          }
+        ],
+        "timeline_moves": [
+          1507
+        ]
+      },
+      "bindings": [
+        0.0,
+        1.1368683772161603e-13
+      ],
+      "screened_near_pairs_at_first_station": {
+        "HandLPart030 | InstalledPiece143": {
+          "status": "separated",
+          "gap_mm": 5.430486657684871
+        },
+        "HandLPart019 | InstalledPiece143": {
+          "status": "separated",
+          "gap_mm": 2.568503400538542
+        },
+        "HandLPart023 | InstalledPiece143": {
+          "status": "separated",
+          "gap_mm": 5.327107104134363
+        }
+      }
+    },
+    "InstalledPiece200": {
+      "source_ids": {
+        "component": 192,
+        "occurrence": 193,
+        "feature": 194,
+        "component_name": "Left Hand core [InstalledPiece200]",
+        "blobs": {
+          "step_blob": "blobs/0400656b32dc763bd282a688e28122b3f8ad18238287606061aeea7dc5f6f996.step"
+        },
+        "expressed_moves": [
+          {
+            "at": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "translate": [
+              "-LeftHandOut",
+              null,
+              null
+            ]
+          }
+        ],
+        "timeline_moves": [
+          1505
+        ]
+      },
+      "bindings": [
+        0.0,
+        1.1368683772161603e-13
+      ],
+      "screened_near_pairs_at_first_station": {
+        "HandLPart019 | InstalledPiece200": {
+          "status": "separated",
+          "gap_mm": 1.8161065579496873
+        }
+      }
+    },
+    "InstalledPiece219": {
+      "source_ids": {
+        "component": 207,
+        "occurrence": 208,
+        "feature": 209,
+        "component_name": "CapL [InstalledPiece219]",
+        "blobs": {
+          "step_blob": "blobs/dccbaa228ab4bd1874d82842854268600447f6414062ca6a5579f14b6b323c8a.step"
+        },
+        "expressed_moves": [],
+        "timeline_moves": []
+      },
+      "bindings": [
+        0.0,
+        3.637978807091713e-12
+      ],
+      "screened_near_pairs_at_first_station": {
+        "HandLPart030 | InstalledPiece219": {
+          "status": "empty local peer",
+          "gap_lower_mm": 0.1
+        },
+        "HandLPart019 | InstalledPiece219": {
+          "status": "empty local peer",
+          "gap_lower_mm": 0.1
+        },
+        "HandLPart021 | InstalledPiece219": {
+          "status": "empty local peer",
+          "gap_lower_mm": 0.1
+        },
+        "HandLPart023 | InstalledPiece219": {
+          "status": "empty local peer",
+          "gap_lower_mm": 0.1
+        },
+        "HandLPart027 | InstalledPiece219": {
+          "status": "empty local peer",
+          "gap_lower_mm": 0.1
+        },
+        "keyed lower support | InstalledPiece219": {
+          "status": "empty local peer",
+          "gap_lower_mm": 0.1
+        }
+      }
+    }
+  },
+  "exact_transfer_limitations": {},
+  "prior_anchor_and_operator_gates": {
+    "parked_revised_anchor_mm": [
+      0,
+      30,
+      0
+    ],
+    "arm_park_replay": {
+      "source_arm_receipt_sha256": "43daa3fe26f7bf6d04649fd0b7642a9eecae1a85aa950f513db283f45efa0f74",
+      "source_native_operator_sha256": "8a2e008c7c8c549d17fd3c4555c0889fb9769f7f1a9028822474adfccf7d6271",
+      "controls": {
+        "RightBayArmEscort": "220 mm"
+      },
+      "moved_membership": {
+        "L": {
+          "move_feature": 20025,
+          "members": [
+            "InstalledPiece",
+            "InstalledPiece003",
+            "InstalledPiece005",
+            "InstalledPiece009",
+            "InstalledPiece010",
+            "InstalledPiece011",
+            "InstalledPiece013",
+            "InstalledPiece015",
+            "InstalledPiece020",
+            "InstalledPiece021",
+            "InstalledPiece024",
+            "InstalledPiece029",
+            "InstalledPiece032",
+            "InstalledPiece040",
+            "InstalledPiece041",
+            "InstalledPiece042",
+            "InstalledPiece045",
+            "InstalledPiece046",
+            "InstalledPiece047",
+            "InstalledPiece049",
+            "InstalledPiece053",
+            "InstalledPiece054",
+            "InstalledPiece055",
+            "InstalledPiece058",
+            "InstalledPiece059",
+            "InstalledPiece060",
+            "InstalledPiece061",
+            "InstalledPiece062",
+            "InstalledPiece063",
+            "InstalledPiece066",
+            "InstalledPiece069",
+            "InstalledPiece070",
+            "InstalledPiece077",
+            "InstalledPiece078",
+            "InstalledPiece081",
+            "InstalledPiece083",
+            "InstalledPiece084",
+            "InstalledPiece087",
+            "InstalledPiece088",
+            "InstalledPiece092",
+            "InstalledPiece094",
+            "InstalledPiece098",
+            "InstalledPiece099",
+            "InstalledPiece100",
+            "InstalledPiece102",
+            "InstalledPiece103",
+            "InstalledPiece110",
+            "InstalledPiece111",
+            "InstalledPiece112",
+            "InstalledPiece113",
+            "InstalledPiece114",
+            "InstalledPiece116",
+            "InstalledPiece117",
+            "InstalledPiece121",
+            "InstalledPiece122",
+            "InstalledPiece123",
+            "InstalledPiece124",
+            "InstalledPiece126",
+            "InstalledPiece128",
+            "InstalledPiece133",
+            "InstalledPiece134",
+            "InstalledPiece138",
+            "InstalledPiece140",
+            "InstalledPiece141",
+            "InstalledPiece142",
+            "InstalledPiece145",
+            "InstalledPiece147",
+            "InstalledPiece148",
+            "InstalledPiece151",
+            "InstalledPiece157",
+            "InstalledPiece158",
+            "InstalledPiece159",
+            "InstalledPiece163",
+            "InstalledPiece164",
+            "InstalledPiece165",
+            "InstalledPiece166",
+            "InstalledPiece167",
+            "InstalledPiece169",
+            "InstalledPiece170",
+            "InstalledPiece171",
+            "InstalledPiece172",
+            "InstalledPiece173",
+            "InstalledPiece175",
+            "InstalledPiece177",
+            "InstalledPiece180",
+            "InstalledPiece182",
+            "InstalledPiece183",
+            "InstalledPiece185",
+            "InstalledPiece186",
+            "InstalledPiece193",
+            "InstalledPiece194",
+            "InstalledPiece195",
+            "InstalledPiece197",
+            "InstalledPiece198",
+            "InstalledPiece199",
+            "InstalledPiece201",
+            "InstalledPiece204",
+            "InstalledPiece208",
+            "InstalledPiece400",
+            "InstalledPiece401"
+          ],
+          "delta_mm": [
+            -220,
+            0,
+            0
+          ]
+        },
+        "R": {
+          "move_feature": 20026,
+          "members": [
+            "InstalledPiece002",
+            "InstalledPiece004",
+            "InstalledPiece006",
+            "InstalledPiece007",
+            "InstalledPiece008",
+            "InstalledPiece014",
+            "InstalledPiece016",
+            "InstalledPiece017",
+            "InstalledPiece018",
+            "InstalledPiece019",
+            "InstalledPiece022",
+            "InstalledPiece023",
+            "InstalledPiece025",
+            "InstalledPiece026",
+            "InstalledPiece027",
+            "InstalledPiece028",
+            "InstalledPiece030",
+            "InstalledPiece033",
+            "InstalledPiece034",
+            "InstalledPiece035",
+            "InstalledPiece036",
+            "InstalledPiece037",
+            "InstalledPiece038",
+            "InstalledPiece039",
+            "InstalledPiece044",
+            "InstalledPiece048",
+            "InstalledPiece050",
+            "InstalledPiece051",
+            "InstalledPiece052",
+            "InstalledPiece056",
+            "InstalledPiece057",
+            "InstalledPiece064",
+            "InstalledPiece065",
+            "InstalledPiece068",
+            "InstalledPiece071",
+            "InstalledPiece072",
+            "InstalledPiece074",
+            "InstalledPiece075",
+            "InstalledPiece076",
+            "InstalledPiece079",
+            "InstalledPiece080",
+            "InstalledPiece082",
+            "InstalledPiece085",
+            "InstalledPiece086",
+            "InstalledPiece089",
+            "InstalledPiece090",
+            "InstalledPiece091",
+            "InstalledPiece095",
+            "InstalledPiece096",
+            "InstalledPiece097",
+            "InstalledPiece101",
+            "InstalledPiece104",
+            "InstalledPiece105",
+            "InstalledPiece106",
+            "InstalledPiece107",
+            "InstalledPiece108",
+            "InstalledPiece109",
+            "InstalledPiece115",
+            "InstalledPiece118",
+            "InstalledPiece119",
+            "InstalledPiece120",
+            "InstalledPiece127",
+            "InstalledPiece129",
+            "InstalledPiece130",
+            "InstalledPiece131",
+            "InstalledPiece132",
+            "InstalledPiece135",
+            "InstalledPiece136",
+            "InstalledPiece137",
+            "InstalledPiece139",
+            "InstalledPiece144",
+            "InstalledPiece146",
+            "InstalledPiece149",
+            "InstalledPiece150",
+            "InstalledPiece152",
+            "InstalledPiece154",
+            "InstalledPiece155",
+            "InstalledPiece156",
+            "InstalledPiece161",
+            "InstalledPiece162",
+            "InstalledPiece168",
+            "InstalledPiece176",
+            "InstalledPiece178",
+            "InstalledPiece179",
+            "InstalledPiece184",
+            "InstalledPiece187",
+            "InstalledPiece188",
+            "InstalledPiece189",
+            "InstalledPiece190",
+            "InstalledPiece191",
+            "InstalledPiece192",
+            "InstalledPiece196",
+            "InstalledPiece202",
+            "InstalledPiece203",
+            "InstalledPiece205",
+            "InstalledPiece206",
+            "InstalledPiece207",
+            "InstalledPiece210",
+            "InstalledPiece402",
+            "InstalledPiece403"
+          ],
+          "delta_mm": [
+            220,
+            0,
+            0
+          ]
+        }
+      },
+      "projection_shifts_mm": {
+        "InstalledPiece003": [
+          -220.0,
+          -6.661338147750939e-15,
+          -2.4424906541753444e-15
+        ],
+        "InstalledPiece010": [
+          -220.00000000000003,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece011": [
+          -220.0,
+          0.0,
+          -2.220446049250313e-15
+        ],
+        "InstalledPiece015": [
+          -220.0,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece020": [
+          -220.0,
+          -6.661338147750939e-16,
+          2.6645352591003757e-15
+        ],
+        "InstalledPiece041": [
+          -220.0,
+          -1.7141197860873974e-16,
+          -8.57059893043511e-16
+        ],
+        "InstalledPiece042": [
+          -220.00000000000003,
+          1.7834622667578515e-12,
+          -4.405364961712621e-13
+        ],
+        "InstalledPiece053": [
+          -219.99999999999997,
+          -4.799535401040296e-16,
+          -2.3997677005149743e-16
+        ],
+        "InstalledPiece069": [
+          -220.0,
+          8.881784197001252e-16,
+          -1.7763568394002505e-15
+        ],
+        "InstalledPiece077": [
+          -219.99999999999994,
+          -3.4282395721748194e-16,
+          1.1998838502611648e-15
+        ],
+        "InstalledPiece088": [
+          -220.00000000000003,
+          -3.9968028886505635e-15,
+          0.0
+        ],
+        "InstalledPiece102": [
+          -220.0,
+          -3.4130270642534283e-16,
+          -1.1747245916016486e-16
+        ],
+        "InstalledPiece103": [
+          -220.0,
+          1.0160761121369433e-12,
+          -1.0302869668521453e-12
+        ],
+        "InstalledPiece140": [
+          -220.0,
+          -1.0658141036401503e-14,
+          0.0
+        ],
+        "InstalledPiece159": [
+          -220.00000000000006,
+          6.418476861114186e-17,
+          -2.949029909160572e-16
+        ],
+        "InstalledPiece165": [
+          -220.0,
+          4.147008585870541e-16,
+          -4.08569875017557e-16
+        ],
+        "InstalledPiece167": [
+          -220.0,
+          6.661338147750939e-16,
+          4.884981308350689e-15
+        ],
+        "InstalledPiece186": [
+          -220.0,
+          5.689893001203927e-16,
+          -7.216449660063518e-16
+        ],
+        "InstalledPiece198": [
+          -220.0,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece400": [
+          -220.0,
+          1.7763568394002505e-15,
+          -4.440892098500626e-16
+        ]
+      },
+      "inverse_exact": true,
+      "source_gates": "v81 indexed support, keeper extraction and captive dog backoffs precede the arm park representation"
+    },
+    "shaft_stops_with_arm_seated": {
+      "Pitch vs. left root steel shaft at -X1": {
+        "status": "positive",
+        "overlap_mm3": 2.8274333882308547,
+        "witness": {
+          "solids": 1,
+          "faces": 3,
+          "edges": 3,
+          "vertices": 2,
+          "volume_mm3": 2.8274333882308547,
+          "area_mm2": 17.907078125461876,
+          "length_mm": 38.499111843077536,
+          "bounds_mm": [
+            [
+              -120.0,
+              -1.5,
+              -1.5
+            ],
+            [
+              -119.6,
+              1.5,
+              1.5
+            ]
+          ],
+          "file": "pitch-seated-arm-root-stop.brep"
+        }
+      },
+      "Hand vs. left root steel shaft at -X13": {
+        "status": "separated",
+        "gap_mm": 1.199999981907824
+      },
+      "Pitch vs. left root rear coupler at -X1": {
+        "status": "positive",
+        "overlap_mm3": 9.934684961832197,
+        "witness": {
+          "solids": 1,
+          "faces": 8,
+          "edges": 18,
+          "vertices": 12,
+          "volume_mm3": 9.934684961832197,
+          "area_mm2": 54.410442960889704,
+          "length_mm": 123.22693097582307,
+          "bounds_mm": [
+            [
+              -120.00000010000008,
+              -3.0000001,
+              -3.0000001
+            ],
+            [
+              -119.4999998999223,
+              3.0000001,
+              3.0000001
+            ]
+          ],
+          "file": "pitch-seated-arm-coupler-stop.brep"
+        }
+      }
+    },
+    "Pitch_lateral_escort": {
+      "translation_mm": [
+        0,
+        -24.0,
+        0
+      ],
+      "complete_swept_box_mm": [
+        [
+          -289.0000001000001,
+          -27.0000001,
+          -3.0000001
+        ],
+        [
+          -228.3,
+          3.0000001,
+          3.0000001
+        ]
+      ],
+      "inventory_peers": 561,
+      "conservative_clearance_mm": 10.321219507000023,
+      "near_or_unresolved_peers": {},
+      "inverse_same_pose_set": true
+    },
+    "operator_readback": {
+      "LeftCouplingBackoff": {
+        "translation_mm": [
+          -0.269999999999996,
+          0.0,
+          0.0
+        ],
+        "inverse_exact": true
+      },
+      "LeftKeyOut": {
+        "translation_mm": [
+          0.0,
+          50.228142967028,
+          13.458590345355997
+        ],
+        "inverse_exact": true
+      },
+      "LeftPitchBackoff": {
+        "translation_mm": [
+          0.0,
+          0.6499999999999999,
+          0.0
+        ],
+        "inverse_exact": true
+      },
+      "LeftPitchOut": {
+        "translation_mm": [
+          -170.0,
+          -5.572799166575493e-17,
+          4.7704895589362195e-17
+        ],
+        "inverse_exact": true
+      },
+      "LeftHandOut": {
+        "translation_mm": [
+          -165.00000000000003,
+          5.950101522600448e-16,
+          -9.037909309839165e-16
+        ],
+        "inverse_exact": true
+      }
+    },
+    "operator_path_unresolved_or_positive": {
+      "shoulder screw": [
+        "InstalledPiece125"
+      ],
+      "shoulder key": [
+        "InstalledPiece216"
+      ],
+      "Pitch clamp": [
+        "PitchLPart021"
+      ],
+      "Pitch shaft withdrawal": [],
+      "Hand core withdrawal with retained lock opened": []
+    },
+    "matched_retention_controls": {
+      "key pull with screw seated": {
+        "status": "positive",
+        "overlap_mm3": 0.004276384306888539,
+        "witness": {
+          "solids": 1,
+          "faces": 7,
+          "edges": 15,
+          "vertices": 10,
+          "volume_mm3": 0.004276384306888539,
+          "area_mm2": 0.32699416965721495,
+          "length_mm": 8.438484145528996,
+          "bounds_mm": [
+            [
+              -76.76,
+              3.69072368642178,
+              1.997247853451
+            ],
+            [
+              -76.6,
+              4.026088854820713,
+              2.686683898075558
+            ]
+          ],
+          "file": "key-locked-control.brep"
+        }
+      },
+      "core pull with lock seated": {
+        "status": "positive",
+        "overlap_mm3": 0.02039194369163784,
+        "witness": {
+          "solids": 1,
+          "faces": 6,
+          "edges": 12,
+          "vertices": 8,
+          "volume_mm3": 0.02039194369163784,
+          "area_mm2": 0.5260673072702665,
+          "length_mm": 7.639845789982079,
+          "bounds_mm": [
+            [
+              -62.20021262352141,
+              2.5599999,
+              -0.2989306294206883
+            ],
+            [
+              -62.009999900000004,
+              2.8500001,
+              0.29893062942071164
+            ]
+          ],
+          "file": "core-locked-control.brep"
+        }
+      },
+      "Pitch shaft pull with clamp seated": {
+        "status": "separated",
+        "gap_mm": 0.400000000000011
+      }
+    },
+    "native_left_lock_parameter": false
+  },
+  "split_cap_screw_results": {
+    "HandLPart028": {
+      "observed_socket_floor_faces": 1,
+      "approach_open_peers": [],
+      "sweep_open_peers": {
+        "shank": [],
+        "head": [
+          "HandLPart030"
+        ]
+      },
+      "positive_axes_probe": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "HandLPart028 | HandLPart030"
+        ]
+      ],
+      "exact_nominal_release_and_reseat": false
+    },
+    "HandLPart029": {
+      "observed_socket_floor_faces": 1,
+      "approach_open_peers": [],
+      "sweep_open_peers": {
+        "shank": [],
+        "head": [
+          "HandLPart030"
+        ]
+      },
+      "positive_axes_probe": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "HandLPart029 | HandLPart030"
+        ]
+      ],
+      "exact_nominal_release_and_reseat": false
+    }
+  },
+  "first_leg_matched_controls": {
+    "HandLPart010 | ConnectedTrialFrame": {
+      "sealed_mm3": 4.3069902168,
+      "replayed_mm3": 4.306990216767814,
+      "absolute_error_mm3": 3.218580957309314e-11
+    },
+    "keyed lower support | ConnectedTrialFrame": {
+      "sealed_mm3": 1.8095026213,
+      "replayed_mm3": 1.8095026213476444,
+      "absolute_error_mm3": 4.764433292336889e-11
+    },
+    "HandLPart019 | ConnectedTrialFrame": {
+      "sealed_mm3": 1.7282046811,
+      "replayed_mm3": 1.7282044294597878,
+      "absolute_error_mm3": 2.516402122232364e-07
+    },
+    "HandLPart010 | HandLPart009": {
+      "sealed_mm3": 3.9214986545,
+      "replayed_mm3": 3.921498654517308,
+      "absolute_error_mm3": 1.730793286469634e-11
+    },
+    "HandLPart010 | HandLPart018": {
+      "sealed_mm3": 1.5532144195,
+      "replayed_mm3": 1.5532144194614765,
+      "absolute_error_mm3": 3.852340668686338e-11
+    },
+    "HandLPart030 | HandLPart028": {
+      "sealed_mm3": 1.5063936774,
+      "replayed_mm3": 1.5063936773962663,
+      "absolute_error_mm3": 3.7336800318144014e-12
+    },
+    "HandLPart030 | HandLPart029": {
+      "sealed_mm3": 1.5063936774,
+      "replayed_mm3": 1.5063936773962805,
+      "absolute_error_mm3": 3.7194691770991994e-12
+    }
+  },
+  "first_leg_after_operator_trial": {
+    "HandLPart010 | ConnectedTrialFrame": {
+      "status": "positive",
+      "overlap_mm3": 4.306990216767814,
+      "witness": {
+        "solids": 4,
+        "faces": 86,
+        "edges": 234,
+        "vertices": 156,
+        "volume_mm3": 4.306990216767814,
+        "area_mm2": 114.7690248748433,
+        "length_mm": 586.1264366968812,
+        "bounds_mm": [
+          [
+            -54.23,
+            -6.68453796874398,
+            -5.36511243955969
+          ],
+          [
+            -51.05,
+            20.527118931872067,
+            55.82402410330869
+          ]
+        ],
+        "file": "packet-post-operator-00-HandLPart010-ConnectedTrialFrame.brep"
+      }
+    },
+    "HandLPart010 | HandLPart009": {
+      "status": "positive",
+      "overlap_mm3": 3.921498654517308,
+      "witness": {
+        "solids": 11,
+        "faces": 112,
+        "edges": 270,
+        "vertices": 180,
+        "volume_mm3": 3.921498654517308,
+        "area_mm2": 91.55361954826155,
+        "length_mm": 684.4594568468111,
+        "bounds_mm": [
+          [
+            -54.23,
+            28.805326169898954,
+            59.727864313251295
+          ],
+          [
+            -51.05,
+            39.254564577563,
+            70.24675160066815
+          ]
+        ],
+        "file": "packet-post-operator-00-HandLPart010-HandLPart009.brep"
+      }
+    },
+    "HandLPart010 | HandLPart018": {
+      "status": "positive",
+      "overlap_mm3": 1.5532144194614765,
+      "witness": {
+        "solids": 4,
+        "faces": 47,
+        "edges": 117,
+        "vertices": 78,
+        "volume_mm3": 1.5532144194614765,
+        "area_mm2": 40.20309767176161,
+        "length_mm": 297.3811739081828,
+        "bounds_mm": [
+          [
+            -54.23,
+            1.114444583928579,
+            -6.184477108518919
+          ],
+          [
+            -51.05,
+            5.728827114627343,
+            -1.650748767473175
+          ]
+        ],
+        "file": "packet-post-operator-00-HandLPart010-HandLPart018.brep"
+      }
+    },
+    "HandLPart030 | HandLPart028": {
+      "status": "positive",
+      "overlap_mm3": 1.5063936773962663,
+      "witness": {
+        "solids": 1,
+        "faces": 4,
+        "edges": 6,
+        "vertices": 4,
+        "volume_mm3": 1.5063936773962663,
+        "area_mm2": 16.355131354588273,
+        "length_mm": 69.86371096668817,
+        "bounds_mm": [
+          [
+            -59.11,
+            -3.0600000000000005,
+            -12.040000000000001
+          ],
+          [
+            -55.67,
+            -2.81,
+            -8.6
+          ]
+        ],
+        "file": "packet-post-operator-00-HandLPart030-HandLPart028.brep"
+      }
+    },
+    "HandLPart030 | HandLPart029": {
+      "status": "positive",
+      "overlap_mm3": 1.5063936773962805,
+      "witness": {
+        "solids": 1,
+        "faces": 4,
+        "edges": 6,
+        "vertices": 4,
+        "volume_mm3": 1.5063936773962805,
+        "area_mm2": 16.355131354588337,
+        "length_mm": 69.86371096668817,
+        "bounds_mm": [
+          [
+            -59.11,
+            -3.0600000000000005,
+            8.6
+          ],
+          [
+            -55.67,
+            -2.81,
+            12.040000000000001
+          ]
+        ],
+        "file": "packet-post-operator-00-HandLPart030-HandLPart029.brep"
+      }
+    },
+    "HandLPart019 | ConnectedTrialFrame": {
+      "status": "positive",
+      "overlap_mm3": 1.7282044294597878,
+      "witness": {
+        "solids": 7,
+        "faces": 43,
+        "edges": 89,
+        "vertices": 60,
+        "volume_mm3": 1.7282044294597878,
+        "area_mm2": 50.9876490866943,
+        "length_mm": 192.37496509495938,
+        "bounds_mm": [
+          [
+            -62.95000010000006,
+            -8.082853986036683,
+            -5.463982064392237
+          ],
+          [
+            -50.8,
+            -4.933999898816804,
+            6.411220266964483
+          ]
+        ],
+        "file": "packet-post-operator-00-HandLPart019-ConnectedTrialFrame.brep"
+      }
+    },
+    "keyed lower support | ConnectedTrialFrame": {
+      "status": "positive",
+      "overlap_mm3": 1.809502621347644,
+      "witness": {
+        "solids": 1,
+        "faces": 11,
+        "edges": 27,
+        "vertices": 18,
+        "volume_mm3": 1.809502621347644,
+        "area_mm2": 17.52929668492791,
+        "length_mm": 61.53270699205794,
+        "bounds_mm": [
+          [
+            -55.10000000000001,
+            -8.450000000000001,
+            -3.1500000000000012
+          ],
+          [
+            -50.8,
+            -8.2,
+            -1.299999999999942
+          ]
+        ],
+        "file": "packet-post-operator-00-keyed lower support-ConnectedTrialFrame.brep"
+      }
+    }
+  },
+  "first_leg_with_screws_physically_parked": {
+    "HandLPart010 | ConnectedTrialFrame": {
+      "status": "positive",
+      "overlap_mm3": 4.306990216767814,
+      "witness": {
+        "solids": 4,
+        "faces": 86,
+        "edges": 234,
+        "vertices": 156,
+        "volume_mm3": 4.306990216767814,
+        "area_mm2": 114.7690248748433,
+        "length_mm": 586.1264366968812,
+        "bounds_mm": [
+          [
+            -54.23,
+            -6.68453796874398,
+            -5.36511243955969
+          ],
+          [
+            -51.05,
+            20.527118931872067,
+            55.82402410330869
+          ]
+        ],
+        "file": "packet-trimmed-counterfactual-00-HandLPart010-ConnectedTrialFrame.brep"
+      }
+    },
+    "HandLPart010 | HandLPart009": {
+      "status": "positive",
+      "overlap_mm3": 3.921498654517308,
+      "witness": {
+        "solids": 11,
+        "faces": 112,
+        "edges": 270,
+        "vertices": 180,
+        "volume_mm3": 3.921498654517308,
+        "area_mm2": 91.55361954826155,
+        "length_mm": 684.4594568468111,
+        "bounds_mm": [
+          [
+            -54.23,
+            28.805326169898954,
+            59.727864313251295
+          ],
+          [
+            -51.05,
+            39.254564577563,
+            70.24675160066815
+          ]
+        ],
+        "file": "packet-trimmed-counterfactual-00-HandLPart010-HandLPart009.brep"
+      }
+    },
+    "HandLPart010 | HandLPart018": {
+      "status": "positive",
+      "overlap_mm3": 1.5532144194614765,
+      "witness": {
+        "solids": 4,
+        "faces": 47,
+        "edges": 117,
+        "vertices": 78,
+        "volume_mm3": 1.5532144194614765,
+        "area_mm2": 40.20309767176161,
+        "length_mm": 297.3811739081828,
+        "bounds_mm": [
+          [
+            -54.23,
+            1.114444583928579,
+            -6.184477108518919
+          ],
+          [
+            -51.05,
+            5.728827114627343,
+            -1.650748767473175
+          ]
+        ],
+        "file": "packet-trimmed-counterfactual-00-HandLPart010-HandLPart018.brep"
+      }
+    },
+    "HandLPart019 | ConnectedTrialFrame": {
+      "status": "positive",
+      "overlap_mm3": 1.7282044294597878,
+      "witness": {
+        "solids": 7,
+        "faces": 43,
+        "edges": 89,
+        "vertices": 60,
+        "volume_mm3": 1.7282044294597878,
+        "area_mm2": 50.9876490866943,
+        "length_mm": 192.37496509495938,
+        "bounds_mm": [
+          [
+            -62.95000010000006,
+            -8.082853986036683,
+            -5.463982064392237
+          ],
+          [
+            -50.8,
+            -4.933999898816804,
+            6.411220266964483
+          ]
+        ],
+        "file": "packet-trimmed-counterfactual-00-HandLPart019-ConnectedTrialFrame.brep"
+      }
+    },
+    "keyed lower support | ConnectedTrialFrame": {
+      "status": "positive",
+      "overlap_mm3": 1.809502621347644,
+      "witness": {
+        "solids": 1,
+        "faces": 11,
+        "edges": 27,
+        "vertices": 18,
+        "volume_mm3": 1.809502621347644,
+        "area_mm2": 17.52929668492791,
+        "length_mm": 61.53270699205794,
+        "bounds_mm": [
+          [
+            -55.10000000000001,
+            -8.450000000000001,
+            -3.1500000000000012
+          ],
+          [
+            -50.8,
+            -8.2,
+            -1.299999999999942
+          ]
+        ],
+        "file": "packet-trimmed-counterfactual-00-keyed lower support-ConnectedTrialFrame.brep"
+      }
+    }
+  },
+  "support_tip_trim": {
+    "trim_mm": 0.1,
+    "unchanged_land_mm3": 0,
+    "installed_all_phase_cover": {
+      "status": "separated",
+      "gap_mm": 0.03883523946877027
+    },
+    "positive_X_reaction": {
+      "stock": {
+        "status": "zero solid common",
+        "overlap_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "trimmed": {
+        "status": "zero solid common",
+        "overlap_mm3": 0,
+        "gap_mm": 0.0
+      }
+    },
+    "full_guarded_belt_relief": {
+      "0p25": {
+        "stroke_mm": 0.25,
+        "cover_axial_and_radial_guard_mm": 0.02,
+        "frame_material_in_cover": {
+          "status": "positive",
+          "overlap_mm3": 5.48219919764494,
+          "witness": {
+            "solids": 4,
+            "faces": 29,
+            "edges": 63,
+            "vertices": 42,
+            "volume_mm3": 5.48219919764494,
+            "area_mm2": 117.64744586326681,
+            "length_mm": 261.7058315159321,
+            "bounds_mm": [
+              [
+                -54.25,
+                -6.709019873306123,
+                -5.392489010073497
+              ],
+              [
+                -51.02999999999999,
+                20.52711893187207,
+                55.837934363985944
+              ]
+            ],
+            "file": "phase-belt-swept-0p25-frame.brep"
+          }
+        },
+        "stationary_protected_land_in_cover": {
+          "status": "positive",
+          "overlap_mm3": 1.002024951491757,
+          "witness": {
+            "solids": 1,
+            "faces": 6,
+            "edges": 12,
+            "vertices": 8,
+            "volume_mm3": 1.002024951491757,
+            "area_mm2": 12.230618608466786,
+            "length_mm": 40.18017746856974,
+            "bounds_mm": [
+              [
+                -54.25,
+                -7.244207440715742,
+                -3.1500000000000017
+              ],
+              [
+                -51.02999999999999,
+                -6.503493948767863,
+                -1.6499999999999986
+              ]
+            ],
+            "file": "phase-belt-swept-0p25-land.brep"
+          }
+        },
+        "stationary_trimmed_key_in_cover": {
+          "status": "positive",
+          "overlap_mm3": 1.002664028223082,
+          "witness": {
+            "solids": 1,
+            "faces": 11,
+            "edges": 27,
+            "vertices": 18,
+            "volume_mm3": 1.002664028223082,
+            "area_mm2": 12.274115180363145,
+            "length_mm": 47.61504185822664,
+            "bounds_mm": [
+              [
+                -54.25,
+                -7.244207440715742,
+                -3.1684282734130904
+              ],
+              [
+                -51.02999999999999,
+                -6.503493948767863,
+                -1.6499999999999986
+              ]
+            ],
+            "file": "phase-belt-swept-0p25-key.brep"
+          }
+        },
+        "moving_key_relative_to_belt": "common rigid translation: use the seated relative pose",
+        "method": "conservative full-stroke all-phase solid; intersected material is a guarded cut budget"
+      },
+      "2p0": {
+        "stroke_mm": 2.0,
+        "cover_axial_and_radial_guard_mm": 0.02,
+        "frame_material_in_cover": {
+          "status": "positive",
+          "overlap_mm3": 102.17724377731558,
+          "witness": {
+            "solids": 7,
+            "faces": 56,
+            "edges": 126,
+            "vertices": 84,
+            "volume_mm3": 102.17724377731558,
+            "area_mm2": 286.26806759862603,
+            "length_mm": 508.19660073503803,
+            "bounds_mm": [
+              [
+                -54.25,
+                -9.067633106193576,
+                -6.755055415113437
+              ],
+              [
+                -51.029999999999994,
+                28.269260617915645,
+                56.82669092402756
+              ]
+            ],
+            "file": "phase-belt-swept-2p0-frame.brep"
+          }
+        },
+        "stationary_protected_land_in_cover": {
+          "status": "positive",
+          "overlap_mm3": 7.037123994916769,
+          "witness": {
+            "solids": 1,
+            "faces": 8,
+            "edges": 18,
+            "vertices": 12,
+            "volume_mm3": 7.037123994916769,
+            "area_mm2": 25.61323856880453,
+            "length_mm": 65.02801751541907,
+            "bounds_mm": [
+              [
+                -54.25,
+                -8.200000000000003,
+                -3.1500000000000017
+              ],
+              [
+                -51.029999999999994,
+                -6.503493948767863,
+                -1.2999999999999403
+              ]
+            ],
+            "file": "phase-belt-swept-2p0-land.brep"
+          }
+        },
+        "stationary_trimmed_key_in_cover": {
+          "status": "positive",
+          "overlap_mm3": 7.276002506880124,
+          "witness": {
+            "solids": 1,
+            "faces": 16,
+            "edges": 42,
+            "vertices": 28,
+            "volume_mm3": 7.276002506880124,
+            "area_mm2": 26.932278153693062,
+            "length_mm": 88.99331344812646,
+            "bounds_mm": [
+              [
+                -54.25,
+                -8.679740842559944,
+                -3.2000000000000015
+              ],
+              [
+                -51.029999999999994,
+                -6.503493948767863,
+                -1.2999999999999403
+              ]
+            ],
+            "file": "phase-belt-swept-2p0-key.brep"
+          }
+        },
+        "moving_key_relative_to_belt": "common rigid translation: use the seated relative pose",
+        "method": "conservative full-stroke all-phase solid; intersected material is a guarded cut budget"
+      }
+    },
+    "new_fasteners": 0,
+    "qualified_capture": false
+  },
+  "remaining_geometric_constraints": [
+    "Prove accessible supported release and inverse for any moved pawl, screw, timing flange or journal stack.",
+    "Provide a closed-belt passage around the timing input and upper journal and clear the full first-leg frame envelope.",
+    "Preserve the measured lower bearing reaction strip and add an opposed shear reaction and captive seat without a new inaccessible fastening.",
+    "Prove exact continuous forward and inverse clearance with every relevant peer and signed operation for the whole saved merged native model."
+  ],
+  "receipt_sha256": {
+    "HandL-exact-binding.json": "d58ba963702f9a6715e50f0d023269c5e7055d6c2e754a582d1cc7d95e6c0ea5",
+    "HandL-lower-retention.json": "17e0b78b3f2ddc9f361030c2a0e4783026f0cccc30412f5c92c20bc1f9014e40",
+    "HandL-native-stage.json": "03d6a5ef8170d42fe8512787011cec05788ca5e9aa448f4ed027cb080bbb89b6",
+    "HandL-operator-sweeps.json": "3f696cfb5cd8ebba147dbd0c37a5227fac08335fda2d7fa359697b681a82ab55",
+    "HandL-order-controls.json": "1be883ba83394f14c3c38de20608b63772841a92c8af84bbccda172a2ae78512",
+    "HandL-precursor-trials.json": "2e83c2570d12f68a1c17ef377a422ec81b9e9c691930f892e1a8c66fc213470f"
+  }
+}

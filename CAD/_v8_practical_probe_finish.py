@@ -1,0 +1,9 @@
+"""Finish only the corrected transformed-spool coverage on6282 passed native pairs."""
+import os,json,hashlib,sys
+from pathlib import Path
+import FreeCAD as A
+import ballgen8_practical as b
+R=Path(__file__).resolve().parent;P=R/'revision_practical_v8';O=Path(os.environ['REMOTE_OUTPUT_DIR']);src=P/'candidate/Ball_v8.FCStd';prior=P/'evidence/mechanical_incomplete/practical_probe.json';r=json.loads(prior.read_text());sha=lambda f:hashlib.sha256(Path(f).read_bytes()).hexdigest();assert r['candidate_sha256']==sha(src)and r['generator_sha256']==sha(b.__file__)and len(r['batches'])==11 and sum(q['pair_count']for q in r['batches'].values())==6282 and not r['unresolved']and all(q['passed']and not q['hits']for q in r['batches'].values());d=A.openDocument(str(src));p=b.P(d.Params);r['completion_helper_sha256']=sha(__file__);r['inherited_completed_batch_report_sha256']=sha(prior);r['winders']=[]
+for name,q in zip(('R','L','Main'),b.simple_winder_parts(p)):
+ work=b.practical_winder_working(p,name,q);assert not work.isNull()and work.isValid()and len(work.Solids)==1;missing=work.cut(d.PendulumFrame.Shape,1e-8).Volume;r['winders'].append({'name':name,'desired_working_volume_mm3':work.Volume,'missing_working_material_mm3':missing,'coordinate_frame':'Main exact rigid roof transform; others world'})
+r['ready']=r['WS_roof_release']['valid']and r['WS_roof_release']['solids']==1 and abs(r['WS_roof_release']['volume_delta_mm3'])<.02 and all(abs(q['missing_working_material_mm3'])<.001 for q in r['winders'])and all(abs(q['actual_saved_leaf_mm3']-q['nominal_leaf_mm3'])<.001 and all(z['valid']and z['solids']==1 and abs(z['leaf_volume_change_mm3'])<.001 and abs(z['whole_volume_change_mm3'])<.02 for z in q['states'])for q in r['material'].values());(O/'practical_probe.json').write_text(json.dumps(r,indent=2)+'\n');print('PRACTICAL_MECHANICAL_COMPLETE',r['ready'],r['winders'],flush=True)

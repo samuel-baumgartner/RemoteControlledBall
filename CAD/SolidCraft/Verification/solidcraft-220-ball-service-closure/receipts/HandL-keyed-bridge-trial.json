@@ -1,0 +1,452 @@
+{
+  "source_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "preferred_motion": "straight positive X on a support",
+  "key_profile_yz_mm": [
+    [
+      10.45,
+      26.16,
+      15.05,
+      28.36
+    ],
+    [
+      11.0,
+      28.1,
+      14.5,
+      29.1
+    ]
+  ],
+  "release_axis_bounds_mm": [
+    -54.9,
+    -49.15
+  ],
+  "side_fit_mm": 0.02,
+  "removed_ground_volume_mm3": 73.08289700651949,
+  "replaced_web_stock_mm3": 71.35750000000013,
+  "pocket_leaves_single_ground_solid": true,
+  "original_exact_fixed_loop_length_opened_mm": 6.18,
+  "protected_parts": {
+    "HandLPart020": {
+      "gap_lower_mm": 17.4100028,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart021": {
+      "gap_lower_mm": 17.4100028,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart022": {
+      "gap_lower_mm": 17.4100028,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart023": {
+      "gap_lower_mm": 17.4100028,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart024": {
+      "gap_lower_mm": 21.540005303033,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart025": {
+      "gap_lower_mm": 21.540005303033,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart026": {
+      "gap_lower_mm": 20.76000453703894,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart027": {
+      "gap_lower_mm": 20.76000453703894,
+      "method": "disjoint exact axis bounds"
+    },
+    "HandLPart030": {
+      "gap_lower_mm": 13.959999900000001,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart021": {
+      "gap_lower_mm": 21.160422417852,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart022": {
+      "gap_lower_mm": 21.78,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart023": {
+      "gap_lower_mm": 22.42,
+      "method": "disjoint exact axis bounds"
+    },
+    "PitchLPart012": {
+      "gap_lower_mm": 11.963205831629994,
+      "method": "disjoint exact axis bounds"
+    }
+  },
+  "operating_part_subset_of_source": true,
+  "protected_belt_at_installed_seat": {
+    "overlap_mm3": 0,
+    "gap_mm": 2.287291479255372
+  },
+  "seating_and_shear_reactions": {
+    "negative X seating": {
+      "overlap_mm3": 0.3723000000000439,
+      "witness_bounds_mm": [
+        [
+          -54.93,
+          10.469999999999999,
+          26.18
+        ],
+        [
+          -54.9,
+          15.030000000000001,
+          29.080000000000002
+        ]
+      ]
+    },
+    "negative Y keyed shear": {
+      "overlap_mm3": 0.3311999999999935,
+      "witness_bounds_mm": [
+        [
+          -54.9,
+          10.43,
+          26.18
+        ],
+        [
+          -49.15,
+          11.0,
+          29.080000000000002
+        ]
+      ]
+    },
+    "positive Y keyed shear": {
+      "overlap_mm3": 0.3311999999999935,
+      "witness_bounds_mm": [
+        [
+          -54.9,
+          14.5,
+          26.18
+        ],
+        [
+          -49.15,
+          15.07,
+          29.080000000000002
+        ]
+      ]
+    },
+    "negative Z keyed shear": {
+      "overlap_mm3": 0.5243999999999895,
+      "witness_bounds_mm": [
+        [
+          -54.9,
+          10.469999999999999,
+          26.14
+        ],
+        [
+          -49.15,
+          15.030000000000001,
+          26.16
+        ]
+      ]
+    },
+    "positive Z keyed shear": {
+      "overlap_mm3": 0.5197999999999896,
+      "witness_bounds_mm": [
+        [
+          -54.9,
+          10.469999999999999,
+          28.36
+        ],
+        [
+          -49.15,
+          15.030000000000001,
+          29.12
+        ]
+      ]
+    }
+  },
+  "boolean_trials": [
+    {
+      "X_open_mm": -49.15,
+      "frame_valid": true,
+      "frame_solids": 1,
+      "plug_valid": true,
+      "plug_solids": [
+        {
+          "bounds_mm": [
+            [
+              -54.9,
+              10.469999999999999,
+              26.18
+            ],
+            [
+              -49.15,
+              15.030000000000001,
+              29.080000000000002
+            ]
+          ],
+          "center_mm": [
+            -52.02499999999999,
+            12.75,
+            27.55916035455278
+          ],
+          "volume_mm3": 71.35750000000013,
+          "solid_count": 1,
+          "valid": true
+        }
+      ]
+    }
+  ],
+  "release_cover_against_fixed_operands": {
+    "retained frame": {
+      "overlap_mm3": 179.73388989033705,
+      "witness_bounds_mm": [
+        [
+          -49.150000000000006,
+          10.46999989999999,
+          26.18
+        ],
+        [
+          -30.0,
+          15.030000000000001,
+          29.080000000000002
+        ]
+      ]
+    },
+    "HandLPart010": {
+      "overlap_mm3": 0,
+      "gap_mm": 2.287291479255372
+    },
+    "HandLPart031": {
+      "overlap_mm3": 0,
+      "gap_mm": 4.200809445809223
+    },
+    "HandLAnchorScrew001": {
+      "gap_lower_mm": 13.849999999999998,
+      "method": "disjoint exact axis bounds"
+    }
+  },
+  "checked_positive_X_motion_mm": 22.0,
+  "existing_anchor_to_key_at_seat": {
+    "gap_lower_mm": 4.300000000000001,
+    "method": "disjoint exact axis bounds"
+  },
+  "existing_anchor_reuse": "The existing screw does not cut through the insert. An added clamp lug would need a new positive load path and local clearance.",
+  "alternate_fixed_frame_link": {
+    "method": "Exact frame intersection of every straight edge of a closed polygon",
+    "absolute_linking_number": 1,
+    "wire_length_mm": 112.0,
+    "nodes_mm": [
+      [
+        -52.14,
+        21.87,
+        40.79
+      ],
+      [
+        -52.14,
+        21.87,
+        39.79
+      ],
+      [
+        -43.14,
+        21.87,
+        39.79
+      ],
+      [
+        -43.14,
+        21.87,
+        38.79
+      ],
+      [
+        -43.14,
+        20.87,
+        38.79
+      ],
+      [
+        -42.14,
+        20.87,
+        38.79
+      ],
+      [
+        -42.14,
+        20.87,
+        37.79
+      ],
+      [
+        -42.14,
+        18.87,
+        37.79
+      ],
+      [
+        -41.14,
+        18.87,
+        37.79
+      ],
+      [
+        -41.14,
+        18.87,
+        36.79
+      ],
+      [
+        -41.14,
+        17.87,
+        36.79
+      ],
+      [
+        -41.14,
+        17.87,
+        35.79
+      ],
+      [
+        -39.14,
+        17.87,
+        35.79
+      ],
+      [
+        -39.14,
+        17.87,
+        26.79
+      ],
+      [
+        -39.14,
+        4.870000000000001,
+        26.79
+      ],
+      [
+        -53.14,
+        4.870000000000001,
+        26.79
+      ],
+      [
+        -53.14,
+        4.870000000000001,
+        29.79
+      ],
+      [
+        -53.14,
+        6.870000000000001,
+        29.79
+      ],
+      [
+        -55.14,
+        6.870000000000001,
+        29.79
+      ],
+      [
+        -55.14,
+        12.870000000000001,
+        29.79
+      ],
+      [
+        -63.14,
+        12.870000000000001,
+        29.79
+      ],
+      [
+        -63.14,
+        13.870000000000001,
+        29.79
+      ],
+      [
+        -63.14,
+        13.870000000000001,
+        30.79
+      ],
+      [
+        -63.14,
+        14.870000000000001,
+        30.79
+      ],
+      [
+        -63.14,
+        14.870000000000001,
+        32.79
+      ],
+      [
+        -63.14,
+        15.870000000000001,
+        32.79
+      ],
+      [
+        -63.14,
+        15.870000000000001,
+        34.79
+      ],
+      [
+        -63.14,
+        16.87,
+        34.79
+      ],
+      [
+        -63.14,
+        16.87,
+        36.79
+      ],
+      [
+        -63.14,
+        17.87,
+        36.79
+      ],
+      [
+        -63.14,
+        17.87,
+        37.79
+      ],
+      [
+        -63.14,
+        18.87,
+        37.79
+      ],
+      [
+        -63.14,
+        18.87,
+        39.79
+      ],
+      [
+        -63.14,
+        19.87,
+        39.79
+      ],
+      [
+        -63.14,
+        19.87,
+        40.79
+      ],
+      [
+        -63.14,
+        22.87,
+        40.79
+      ],
+      [
+        -53.14,
+        22.87,
+        40.79
+      ],
+      [
+        -53.14,
+        21.87,
+        40.79
+      ]
+    ],
+    "max_uncertified_edge_length_mm": 0.0,
+    "all_X_plane_crossings": [
+      {
+        "point_mm": [
+          -52.64,
+          4.870000000000001,
+          26.79
+        ],
+        "radius_mm": 7.950389572187234,
+        "inside_spanning_disk": false,
+        "direction": -1
+      },
+      {
+        "point_mm": [
+          -52.64,
+          21.87,
+          40.79
+        ],
+        "radius_mm": 0.7422101416013582,
+        "inside_spanning_disk": true,
+        "direction": 1
+      }
+    ],
+    "minimum_exact_belt_distance_mm": 0.3816310978700647
+  },
+  "disposition": "Reversible full closed-belt release still blocked by a different exact fixed frame link."
+}

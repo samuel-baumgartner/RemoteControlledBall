@@ -1,0 +1,818 @@
+{
+  "nominal_closed_shell_gap": {
+    "overlaps": [],
+    "near": [
+      {
+        "a": "Primary open-sided dock",
+        "b": "Left shell XT60 window",
+        "distance_mm": 0.003838195014138598,
+        "from": [
+          -63.310530864508614,
+          16.516562138101907,
+          -70.5
+        ],
+        "to": [
+          -63.313652564191145,
+          16.517071510965216,
+          -70.50217422890809
+        ]
+      }
+    ],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 1,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "adverse_shell_allowance_probe_mm": 0.02,
+  "adverse_shell_allowance_probe": {
+    "overlaps": [
+      {
+        "a": "Audit dock 0.02 mm towards exact shell witness",
+        "area_mm2": 0.00920898191796975,
+        "b": "Left shell XT60 window",
+        "bbox": {
+          "max": [
+            -63.30715025212269,
+            16.51921636938215,
+            -70.482798485986
+          ],
+          "min": [
+            -63.341862444728825,
+            16.303775664355268,
+            -70.51132943427876
+          ]
+        },
+        "center": [
+          -63.32564424441865,
+          16.465194671153697,
+          -70.50420525697685
+        ],
+        "volume_mm3": 2.0112710063820587e-05
+      }
+    ],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 1,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "installed_housing_seam": {
+    "overlaps": [],
+    "near": [
+      {
+        "a": "Primary stationary male 1098",
+        "b": "Primary battery-side female 1097",
+        "distance_mm": 0.0,
+        "from": [
+          -41.26887861048637,
+          8.459387328483025,
+          -72.55
+        ],
+        "to": [
+          -41.26887861048637,
+          8.459387328483025,
+          -72.55
+        ]
+      }
+    ],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 1,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "male_only_axial_move": {
+    "boolean_ms": 15.424,
+    "budget_exceeded": false,
+    "budget_s": 25.0,
+    "checked": 2,
+    "count": 1,
+    "interferences": [
+      {
+        "a": "Primary battery-side female 1097",
+        "a_part": {
+          "component": "",
+          "path": [],
+          "path_ids": []
+        },
+        "area_mm2": 254.31421356237297,
+        "b": "Audit male axial slip 0.25 mm",
+        "b_part": {
+          "component": "",
+          "path": [],
+          "path_ids": []
+        },
+        "bbox": {
+          "max": [
+            -41.26887861048637,
+            9.540612671516966,
+            -64.45
+          ],
+          "min": [
+            -56.748560507949655,
+            8.209996315918065,
+            -72.55
+          ]
+        },
+        "center": [
+          -49.00871955921803,
+          8.875304493717518,
+          -68.61133964075141
+        ],
+        "volume_mm3": 30.38749999999995
+      }
+    ],
+    "ms": 24.945,
+    "pairs_candidate": 1,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 1,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Primary battery-side female 1097",
+        "b": "Audit male axial slip 0.25 mm",
+        "boolean_ms": 15.424,
+        "ms": 22.717,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 1,
+    "truncated": false,
+    "unchecked": []
+  },
+  "pair_axial_follow_against_fixed_dock_and_pilots": {
+    "overlaps": [],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 2,
+    "pairs_reused": 0,
+    "pairs_pruned": 4
+  },
+  "axially_slipped_pair_still_seated": {
+    "overlaps": [],
+    "near": [
+      {
+        "a": "Audit male axial slip 0.25 mm",
+        "b": "Audit female axial slip 0.25 mm",
+        "distance_mm": 0.0,
+        "from": [
+          -41.2863177289224,
+          8.209996315918069,
+          -72.55
+        ],
+        "to": [
+          -41.2863177289224,
+          8.209996315918069,
+          -72.55
+        ]
+      }
+    ],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 1,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "pair_follow_against_installed_keeper": {
+    "overlaps": [
+      {
+        "a": "Primary removable bridge keeper",
+        "area_mm2": 12.414199999999926,
+        "b": "Audit female axial slip 0.25 mm",
+        "bbox": {
+          "max": [
+            -55.63370933416624,
+            2.8369822537709526,
+            -68.7
+          ],
+          "min": [
+            -57.201977587286486,
+            2.6975376684848817,
+            -72.55
+          ]
+        },
+        "center": [
+          -56.41784346072636,
+          2.767259961127917,
+          -70.625
+        ],
+        "volume_mm3": 0.18133499999999766
+      }
+    ],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 2,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "mated_battery_first_drop": {
+    "overlaps": [
+      {
+        "a": "Primary open-sided dock",
+        "area_mm2": 108.88000000000021,
+        "b": "Audit mated 0.20 mm down / Primary stationary male 1098",
+        "bbox": {
+          "max": [
+            -40.38297139393594,
+            22.20967610981673,
+            -72.74
+          ],
+          "min": [
+            -56.08936183106768,
+            17.63697659087341,
+            -72.75
+          ]
+        },
+        "center": [
+          -48.23616661250183,
+          19.923326350345075,
+          -72.745
+        ],
+        "volume_mm3": 0.5425000000002769
+      }
+    ],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 10,
+    "pairs_reused": 0,
+    "pairs_pruned": 14
+  },
+  "descending_pair_still_seated": {
+    "overlaps": [],
+    "near": [
+      {
+        "a": "Audit mated 0.20 mm down / Primary stationary male 1098",
+        "b": "Audit mated 0.20 mm down / Primary battery-side female 1097",
+        "distance_mm": 0.0,
+        "from": [
+          -41.26887861048637,
+          8.459387328483025,
+          -72.75
+        ],
+        "to": [
+          -41.26887861048637,
+          8.459387328483025,
+          -72.75
+        ]
+      }
+    ],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 1,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "same_b_cores_prior_window": {
+    "overlaps": [
+      {
+        "a": "v93 local window diagnostic",
+        "area_mm2": 0.9167850450713505,
+        "b": "B required R8 core at 3.5 mm drop",
+        "bbox": {
+          "max": [
+            -40.4,
+            -0.7126662771610701,
+            -67.10849943298581
+          ],
+          "min": [
+            -40.55,
+            -0.9240802348690904,
+            -68.69150056701422
+          ]
+        },
+        "center": [
+          -40.474059111118066,
+          -0.8359299942234208,
+          -67.9
+        ],
+        "volume_mm3": 0.03270396547498833
+      },
+      {
+        "a": "v93 local window diagnostic",
+        "area_mm2": 0.8164490585540854,
+        "b": "B required R8 core at 9 mm drop",
+        "bbox": {
+          "max": [
+            -40.65,
+            -0.7306838436412861,
+            -72.51168268602417
+          ],
+          "min": [
+            -40.800000000000004,
+            -1.006305465614358,
+            -73.63000000000001
+          ]
+        },
+        "center": [
+          -40.725324977250935,
+          -0.8848391870141532,
+          -73.18910604992477
+        ],
+        "volume_mm3": 0.03302724133936458
+      }
+    ],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 2,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "same_b_cores_delivered_window": {
+    "overlaps": [],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 2,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "delivered_B_terminal_envelope": {
+    "overlaps": [],
+    "near": [],
+    "unchecked": [],
+    "truncated": false,
+    "pairs_checked": 2,
+    "pairs_reused": 0,
+    "pairs_pruned": 0
+  },
+  "native_x_bounds_mm": {
+    "Primary stationary male 1098": [
+      -56.73112138951364,
+      -40.152775030580365
+    ],
+    "Primary battery-side female 1097": [
+      -57.184538468850455,
+      -41.26887861048637
+    ],
+    "Primary open-sided dock": [
+      -67.07086279962492,
+      -38.753331386636546
+    ],
+    "Primary removable bridge keeper": [
+      -61.253624132792496,
+      -42.50888126379615
+    ],
+    "Bridge screw A": [
+      -61.16315425562103,
+      -57.32315425562101
+    ],
+    "Bridge screw B": [
+      -60.650444173601706,
+      -56.810444173601695
+    ],
+    "Female installed boot A": [
+      -55.385047067965836,
+      -51.21342403519181
+    ],
+    "Female installed boot B": [
+      -49.20014995635493,
+      -45.0285269235809
+    ],
+    "B tolerance plus full drop cover 1": [
+      -50.5409651,
+      -39.949999999999996
+    ],
+    "B tolerance plus full drop cover 2": [
+      -40.15,
+      -37.45
+    ],
+    "Male A R8 jacket section 01": [
+      -52.01439568060477,
+      -48.63927208430074
+    ],
+    "Male A R8 jacket section 02": [
+      -54.094786907048174,
+      -48.592978372446524
+    ],
+    "Male A R8 jacket section 03": [
+      -57.60145417377553,
+      -51.2138412674959
+    ],
+    "Male A R8 jacket section 04": [
+      -58.920706370644595,
+      -54.72050853422325
+    ],
+    "Male A R8 jacket section 05": [
+      -61.383450659357244,
+      -55.772931091398455
+    ],
+    "Male A R8 jacket section 06": [
+      -61.60000000000012,
+      -58.235675380111125
+    ],
+    "Male A R8 jacket section 07": [
+      -61.6,
+      -58.39999999999999
+    ],
+    "Male A R8 jacket section 08": [
+      -61.60000000000001,
+      -58.4
+    ],
+    "Male A R8 jacket section 09": [
+      -61.599999999999994,
+      -58.4
+    ],
+    "Male A R8 jacket section 10": [
+      -61.6,
+      -57.25530321053806
+    ],
+    "Male A R8 jacket section 11": [
+      -60.148204759481146,
+      -52.72988797375043
+    ],
+    "Male A R8 jacket section 12": [
+      -55.622789522693516,
+      -46.95301458820791
+    ],
+    "Male A R8 jacket section 13": [
+      -48.85256585001048,
+      -40.1677850682471
+    ],
+    "Male A R8 jacket section 14": [
+      -42.067336330049685,
+      -36.36868254464192
+    ],
+    "Male A R8 jacket section 15": [
+      -36.368682544641935,
+      -31.149999999999995
+    ],
+    "Male B R8 jacket section 01": [
+      -45.82949857967878,
+      -42.449561217529556
+    ],
+    "Male B R8 jacket section 02": [
+      -47.05936402371645,
+      -42.39629246128257
+    ],
+    "Male B R8 jacket section 03": [
+      -52.046738042800634,
+      -44.05222341423385
+    ],
+    "Male B R8 jacket section 04": [
+      -52.80754257192135,
+      -49.039597433318
+    ],
+    "Male B R8 jacket section 05": [
+      -55.39551433351884,
+      -49.65607107827734
+    ],
+    "Male B R8 jacket section 06": [
+      -55.649316461531576,
+      -52.2440428398748
+    ],
+    "Male B R8 jacket section 07": [
+      -56.50204530065876,
+      -52.45321592984997
+    ],
+    "Male B R8 jacket section 08": [
+      -56.6,
+      -53.305944768977035
+    ],
+    "Male B R8 jacket section 09": [
+      -56.599999999999994,
+      -53.400000000000006
+    ],
+    "Male B R8 jacket section 10": [
+      -56.6,
+      -52.45020990533462
+    ],
+    "Male B R8 jacket section 11": [
+      -55.175654899397216,
+      -46.201722143684215
+    ],
+    "Male B R8 jacket section 12": [
+      -48.92716713774685,
+      -45.11984583928466
+    ],
+    "Male B R8 jacket section 13": [
+      -47.30869036228788,
+      -40.213647696673384
+    ],
+    "Male B R8 jacket section 14": [
+      -42.40249221967662,
+      -35.83595865066692
+    ],
+    "Male B R8 jacket section 15": [
+      -35.83595865066694,
+      -31.14999999999999
+    ],
+    "Male installed reserved boot A": [
+      -52.4134212864661,
+      -48.24179825369207
+    ],
+    "Male installed reserved boot B": [
+      -46.228524174855195,
+      -42.05690114208116
+    ],
+    "V78XT60DockScrew1": [
+      -64.55,
+      -60.05
+    ],
+    "V78XT60DockScrew2": [
+      -64.55,
+      -60.05
+    ],
+    "Left shell XT60 window": [
+      -72.00000000000252,
+      -47.60806969858393
+    ]
+  },
+  "native_window_cover_bounds_mm": {
+    "B tolerance plus full drop cover 1": {
+      "max": [
+        -39.949999999999996,
+        3.3856405999999994,
+        -56.3717968
+      ],
+      "min": [
+        -50.5409651,
+        -4.5281724,
+        -131.9036926
+      ]
+    },
+    "B tolerance plus full drop cover 2": {
+      "max": [
+        -37.45,
+        0.0,
+        -62.099999999999994
+      ],
+      "min": [
+        -40.15,
+        -4.6,
+        -131.7
+      ]
+    }
+  },
+  "binary": {
+    "sha256": "f311ba8a9fbb7e1fe2ce6b68976f75f75e1c0ead6c860e5fbc315d827e04fc2e",
+    "imports": 48,
+    "verified_content_addressed_blobs": 48,
+    "bad_blob_refs": [],
+    "imports_without_embedded_bytes": [],
+    "linked_imports": [],
+    "cache_body_stream_bytes": 22871914,
+    "visibility": {
+      "hidden_bodies": [
+        "6.5 mm male occupied approach",
+        "Alternate axial tongue fit witness",
+        "Alternate dock",
+        "Alternate female 1097",
+        "Alternate female follows 0.25 mm",
+        "Alternate male 1098",
+        "Alternate male follows 0.25 mm",
+        "Attached pair 0.18 mm drop prior open-sided dock witness",
+        "Attached pair 0.20 mm drop full-depth dock witness",
+        "Attached pair 0.20 mm drop prior open-sided dock witness",
+        "B local continuous turn cover 0-1 of 16",
+        "B local continuous turn cover 1-2 of 16",
+        "B local continuous turn cover 10-11 of 16",
+        "B local continuous turn cover 11-12 of 16",
+        "B local continuous turn cover 12-13 of 16",
+        "B local continuous turn cover 13-14 of 16",
+        "B local continuous turn cover 14-15 of 16",
+        "B local continuous turn cover 15-16 of 16",
+        "B local continuous turn cover 2-3 of 16",
+        "B local continuous turn cover 3-4 of 16",
+        "B local continuous turn cover 4-5 of 16",
+        "B local continuous turn cover 5-6 of 16",
+        "B local continuous turn cover 6-7 of 16",
+        "B local continuous turn cover 7-8 of 16",
+        "B local continuous turn cover 8-9 of 16",
+        "B local continuous turn cover 9-10 of 16",
+        "B required R8 core at 3.5 mm drop",
+        "B required R8 core at 9 mm drop",
+        "B tolerance plus full drop cover 1",
+        "B tolerance plus full drop cover 2",
+        "Battery A first R8 departure at 3.5 mm battery drop",
+        "Battery A first R8 departure at 32.5 mm battery drop",
+        "Battery A first R8 departure at 65 mm battery drop",
+        "Battery A first R8 departure at 9 mm battery drop",
+        "Battery A first R8 departure continuous 65 mm escort cover",
+        "Battery B first R8 departure at 3.5 mm battery drop",
+        "Battery B first R8 departure at 32.5 mm battery drop",
+        "Battery B first R8 departure at 65 mm battery drop",
+        "Battery B first R8 departure at 9 mm battery drop",
+        "Battery B first R8 departure continuous 65 mm escort cover",
+        "Battery installed boot A at 3.5 mm battery drop",
+        "Battery installed boot A at 32.5 mm battery drop",
+        "Battery installed boot A at 65 mm battery drop",
+        "Battery installed boot A at 9 mm battery drop",
+        "Battery installed boot A continuous 65 mm escort cover",
+        "Battery installed boot B at 3.5 mm battery drop",
+        "Battery installed boot B at 32.5 mm battery drop",
+        "Battery installed boot B at 65 mm battery drop",
+        "Battery installed boot B at 9 mm battery drop",
+        "Battery installed boot B continuous 65 mm escort cover",
+        "BatteryMountScrew",
+        "BatteryMountScrew001",
+        "BatteryStock at 3.5 mm battery drop",
+        "BatteryStock at 32.5 mm battery drop",
+        "BatteryStock at 65 mm battery drop",
+        "BatteryStock at 9 mm battery drop",
+        "BatteryStock continuous 65 mm escort cover",
+        "Bridge driver cover 1",
+        "Bridge driver cover 2",
+        "Bridge hand cover 1",
+        "Bridge hand cover 2",
+        "Bridge screw 1 removal cover",
+        "Bridge screw 2 removal cover",
+        "Bridge screw A physically at 8 mm withdrawal",
+        "Bridge screw B physically at 8 mm withdrawal",
+        "CNCShield1Keeper",
+        "CNCShield1KeeperScrew",
+        "CNCShield1KeeperScrew001",
+        "CNCShield1MountScrew",
+        "CNCShield1MountScrew001",
+        "CNCShield2KeeperScrew",
+        "CNCShield2KeeperScrew001",
+        "CNCShield2MountScrew",
+        "CNCShield2MountScrew001",
+        "CNCShield2Stock continuous 42 mm gauge",
+        "CNCShield2Stock departed from fastening station",
+        "CNCShield2Stock extra 48 mm to lower stand",
+        "CNCShield2Stock physically parked below battery",
+        "Exact female shoulder path",
+        "Exact female tail path",
+        "Female A full-unplug R8 down",
+        "Female A full-unplug R8 up",
+        "Female B full-unplug R8 down",
+        "Female B full-unplug R8 up",
+        "Female at full 12 mm stroke conditional",
+        "Female at full 12 mm stroke conditional at 3.5 mm battery drop",
+        "Female at full 12 mm stroke conditional at 32.5 mm battery drop",
+        "Female at full 12 mm stroke conditional at 65 mm battery drop",
+        "Female at full 12 mm stroke conditional at 9 mm battery drop",
+        "Female at full 12 mm stroke conditional continuous 65 mm escort cover",
+        "Female boot full unplug pose A",
+        "Female boot full unplug pose A at 3.5 mm battery drop",
+        "Female boot full unplug pose A at 32.5 mm battery drop",
+        "Female boot full unplug pose A at 65 mm battery drop",
+        "Female boot full unplug pose A at 9 mm battery drop",
+        "Female boot full unplug pose A continuous 65 mm escort cover",
+        "Female boot full unplug pose B",
+        "Female boot full unplug pose B at 3.5 mm battery drop",
+        "Female boot full unplug pose B at 32.5 mm battery drop",
+        "Female boot full unplug pose B at 65 mm battery drop",
+        "Female boot full unplug pose B at 9 mm battery drop",
+        "Female boot full unplug pose B continuous 65 mm escort cover",
+        "Female exact 12 mm boot sweep A",
+        "Female exact 12 mm boot sweep B",
+        "Fixed dock opposite male axial stop witness",
+        "HandLPart",
+        "HandLPart001",
+        "HandLPart031",
+        "IndexedMotorShaft004",
+        "IndexedMotorShaft004 at native WS -90 deg",
+        "IndexedMotorShaft004 at native WS 90 deg",
+        "IndexedMotorShaft004 full-range WS outer cylinder",
+        "Installed female keeper axial stop witness",
+        "Installed male keeper downward stop witness",
+        "InstalledPiece219",
+        "InstalledPiece325",
+        "InstalledPiece325 at native WS -90 deg",
+        "InstalledPiece325 at native WS 90 deg",
+        "InstalledPiece325 full-range WS outer cylinder",
+        "InstalledPiece326 full-range WS outer cylinder",
+        "InstalledPiece327",
+        "InstalledPiece327 at native WS -90 deg",
+        "InstalledPiece327 at native WS 90 deg",
+        "InstalledPiece327 full-range WS outer cylinder",
+        "InstalledV79V78BatterySaddle at 3.5 mm battery drop",
+        "InstalledV79V78BatterySaddle at 32.5 mm battery drop",
+        "InstalledV79V78BatterySaddle at 65 mm battery drop",
+        "InstalledV79V78BatterySaddle at 9 mm battery drop",
+        "InstalledV79V78BatterySaddle continuous 65 mm escort cover",
+        "InstalledV79V78LowerShieldKeeper continuous 42 mm gauge",
+        "InstalledV79V78LowerShieldKeeper departed from fastening station",
+        "InstalledV79V78LowerShieldKeeper extra 48 mm to lower stand",
+        "InstalledV79V78LowerShieldKeeper physically parked below battery",
+        "InstalledV79V78LowerShieldTray continuous 42 mm gauge",
+        "InstalledV79V78LowerShieldTray departed from fastening station",
+        "InstalledV79V78LowerShieldTray extra 48 mm to lower stand",
+        "InstalledV79V78LowerShieldTray physically parked below battery",
+        "Keeper at 0 mm drop",
+        "Keeper at 1 mm drop",
+        "Keeper at 4.5 mm drop",
+        "Keeper at 9 mm drop",
+        "Keeper at clear 11 mm service height",
+        "Keeper continuous negative Y park cover",
+        "Keeper physically parked outside the terminal path",
+        "Keeper section 1 drop cover",
+        "Keeper section 2 drop cover",
+        "Keeper section 3 drop cover",
+        "Keeper section 4 drop cover",
+        "Keeper section 5 drop cover",
+        "Keeper section 6 drop cover",
+        "Kernel control 1",
+        "Kernel control 2",
+        "Kernel control 3",
+        "Left frame battery window",
+        "Left frame lead window 1",
+        "Left frame lead window 2",
+        "Left frame lead window 3",
+        "Left frame lead window 4",
+        "Left shell XT60 window",
+        "Left shell wiring window",
+        "Native pilot 1 1 µm seat witness",
+        "Native pilot 2 1 µm seat witness",
+        "Primary axial tongue fit witness",
+        "Primary female follows 0.25 mm",
+        "Primary male follows 0.25 mm",
+        "Right arm plate harness window 1",
+        "Right arm plate harness window 2",
+        "Right arm plate harness window 3",
+        "Right arm plate harness window 4",
+        "Right arm plate harness window 5",
+        "Right arm plate harness window 6",
+        "Right arm plate harness window 7",
+        "Right frame battery window 1",
+        "Right frame battery window 2",
+        "Right frame battery window 3",
+        "Right frame battery window 4",
+        "Right frame battery window 5",
+        "Saddle leading face 14 vertical swept prism",
+        "Saddle leading face 20 vertical swept prism",
+        "Saddle leading face 22 vertical swept prism",
+        "Saddle leading face 26 vertical swept prism",
+        "Saddle leading face 29 vertical swept prism",
+        "Saddle leading face 33 vertical swept prism",
+        "Saddle leading face 35 vertical swept prism",
+        "Saddle leading face 41 vertical swept prism",
+        "Saddle leading face 42 vertical swept prism",
+        "ShellEquatorScrew003",
+        "SideLStator",
+        "SideRStator",
+        "StepdownKeeper",
+        "StepdownKeeperScrew",
+        "StepdownKeeperScrew001",
+        "StepdownMountScrew",
+        "StepdownMountScrew001",
+        "Still mated battery stock at drop 0.20 mm",
+        "Still mated female at drop 0.20 mm",
+        "Still mated male at drop 0.20 mm",
+        "Still mated saddle at drop 0.20 mm",
+        "V78XT60Female",
+        "V78XT60Keeper",
+        "V78XT60KeeperPin",
+        "V78XT60Male",
+        "V78XT60MountedDock",
+        "v93 local window diagnostic",
+        "v96 stock A full-unplug boot",
+        "v96 stock B full-unplug boot"
+      ],
+      "hidden_occurrences": [],
+      "hidden_origin": [],
+      "hidden_sketches": [
+        221,
+        237,
+        239,
+        292,
+        294,
+        296,
+        298,
+        300,
+        302,
+        351,
+        353,
+        355,
+        357,
+        359,
+        361,
+        363,
+        365,
+        367,
+        390,
+        393,
+        396,
+        399,
+        402,
+        405,
+        408,
+        412,
+        415,
+        418,
+        421,
+        424,
+        427,
+        430
+      ],
+      "shown_sketches": []
+    }
+  },
+  "method": {
+    "cli": "/home/oliver/.local/opt/solidcraft-rcball/v0.51.2/solidcraft-cli-0.51.2-linux-x86_64/solidcraft-cli",
+    "cli_sha256": "a2d30d0dcf23e10d7f0bf9f0cf56915ffc30317cfbbaf36ce46211747cf6603a",
+    "host": "pop-os",
+    "fresh_headless_kernel": true,
+    "output_tree_masked_in_kernel": true
+  }
+}

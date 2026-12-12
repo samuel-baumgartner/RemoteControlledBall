@@ -1,0 +1,49 @@
+{
+  "trimesh": "4.9.0",
+  "shapely": "2.1.2",
+  "parts": [
+    {
+      "file": "CAD/validation_common/xt60_gate/XT60Gate_Zup.stl",
+      "sha256": "3eaa47f1eb01154af103ede18c3d233d70d34a75b2a21a1c5f30f6310336cf4e",
+      "layer_height_mm": 0.2,
+      "contact_tolerance_mm": 0.03,
+      "layers": 139,
+      "nonempty_layers": 139,
+      "volume_mm3": 289.83985061635116,
+      "bounds_mm": [
+        [
+          -9.100000381469727,
+          -5.875,
+          0.0
+        ],
+        [
+          9.099998474121094,
+          5.875,
+          27.79999542236328
+        ]
+      ],
+      "floating_islands": [],
+      "overhangs_beyond_45_degrees": [
+        {
+          "layer": 132,
+          "z_mm": 26.500000000000007,
+          "area_mm2": 4.679998474121092,
+          "bounds_xy_mm": [
+            -8.700000762939453,
+            -4.044999618530273,
+            8.700000762939453,
+            -2.875
+          ]
+        }
+      ],
+      "support_free_geometry_candidate": false,
+      "scope": "Sampled STL layers only; excludes adhesion, material, bridging and support-removal access."
+    }
+  ],
+  "complete": true,
+  "checker_sha256": "89df0b33ebe3e8ea4c20ce20f9102448f087709c5cd854e33559b7f575401735",
+  "support_free_required": false,
+  "support_free_geometry_clear": false,
+  "passed": false,
+  "status": "support_review_required"
+}

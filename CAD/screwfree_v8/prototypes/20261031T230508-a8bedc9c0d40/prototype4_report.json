@@ -1,0 +1,216 @@
+{
+  "parts": {
+    "posts": {
+      "valid": true,
+      "solids": 4,
+      "volume": 3333.848515212492,
+      "bounds": "BoundBox (-80.2, -3.8, -50.2, 80.2, 3.8, 50.2)",
+      "existingframe_rootvolume": 3047.8723690085185
+    },
+    "tabs": {
+      "valid": true,
+      "solids": 2,
+      "volume": 427.85218786944836,
+      "bounds": "BoundBox (76.9, -3.8, -50.9, 78.5, 3.8, 50.9)",
+      "existingframe_rootvolume": 0.0
+    },
+    "cap_key0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 17.833918724679837,
+      "bounds": "BoundBox (78.15, -3.2, 45.2013, 79.25, 0.866025, 51.5987)",
+      "existingframe_rootvolume": 0.0
+    },
+    "released_cap_key0": {
+      "valid": true,
+      "solids": 1,
+      "volume": 17.838540770129,
+      "bounds": "BoundBox (78.15, -3.2, 45.0856, 79.25, 0.866025, 51.7144)",
+      "existingframe_rootvolume": 0.0
+    },
+    "side_fork": {
+      "valid": true,
+      "solids": 1,
+      "volume": 646.3393017130805,
+      "bounds": "BoundBox (62.5, -33.5887, -36.2532, 65.3, 1, -25.7532)",
+      "existingframe_rootvolume": 126.9275100828196
+    },
+    "side_pinion": {
+      "valid": true,
+      "solids": 1,
+      "volume": 683.8576621523039,
+      "bounds": "BoundBox (62, -31.0887, -33.7532, 69.2, -17.0887, -19.7532)",
+      "existingframe_rootvolume": 0.0
+    }
+  },
+  "paths": [
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 0,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 1,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 3,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 6,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 12,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 24,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 40,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "side_pinion_motor_insertion",
+      "d": 65,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0,
+      "d": 0,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0,
+      "d": 1,
+      "overlaps": [
+        0.026211758268961514,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0,
+      "d": 2,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0,
+      "d": 4,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0,
+      "d": 8,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0.2,
+      "d": 0,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0.2,
+      "d": 1,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0.2,
+      "d": 2,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0.2,
+      "d": 4,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "cap_key_radial",
+      "release": 0.2,
+      "d": 8,
+      "overlaps": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "print_checks": [
+    {
+      "part": "cap_key0",
+      "file": "print_checks/cap_key0.stl",
+      "orientation": "inboard axial face down",
+      "supportnotes": "None; flat open key / anchored waist return ramp."
+    },
+    {
+      "part": "side_pinion",
+      "file": "print_checks/side_pinion.stl",
+      "orientation": "inboard axial face down",
+      "supportnotes": "None; flat open key / anchored waist return ramp."
+    }
+  ]
+}

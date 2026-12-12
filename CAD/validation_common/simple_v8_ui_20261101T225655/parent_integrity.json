@@ -1,0 +1,21 @@
+{
+  "ready": true,
+  "expected": [
+    {
+      "version": 8,
+      "module": "ballgen8_simple",
+      "candidate": "revision_simple_v8/candidate/Ball_v8.FCStd",
+      "model_sha256": "bfaee98c65e0ea1fc63ab1d864b10121bdd9a408673fdadb9a04d227331ac882",
+      "generator_sha256": "127809f6b4d79589ab0b1a1ba03f62cf0dd29ca47be341ac06702144977e22bd"
+    }
+  ],
+  "startup": [
+    {
+      "version": 8,
+      "proxy_module": "ballgen8_simple",
+      "proxy_class": "Gen",
+      "restored_proxies": 91
+    }
+  ],
+  "scope": "Exact simplified models and sources; installed startup, coupled Apply/Cancel, colors, camera and visible motion panel; independent current-BOM V7/V8 lean extrema."
+}

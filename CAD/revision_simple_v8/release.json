@@ -1,0 +1,100 @@
+{
+  "ready": true,
+  "status": "ready_for_parent_promotion",
+  "version": 8,
+  "revision": "simple_connections_three_trim_indexes",
+  "candidate": "candidate/Ball_v8.FCStd",
+  "candidate_sha256": "b280600c30a9afdb1124d69c23c0a2aedfc154ca110ff89a6236bd6dba6dd01d",
+  "generator": "../generator/ballgen8_simple.py",
+  "generator_sha256": "7f4064e25a5d2652b0c6104a2060fecbd5399326d4a252c21c795c3881bfa716",
+  "builder": "../_v8_simple.py",
+  "builder_sha256": "fa2ea38d09f28ada1de584a4f64623cc29979fddb6d60ab10b658c0807c91a4b",
+  "checker_sha256": "d6f6ffb539641bc32e28957cdc54276501c0498e729918cb5d6dc352cd706b15",
+  "printed_parts": 33,
+  "printed_stl_count": 31,
+  "previous_stl_count": 41,
+  "loose_parts_eliminated": 10,
+  "kit": "print_kit",
+  "archive": "print_kit.zip",
+  "archive_sha256": "da3f74fbd442ddcdb7d41151c03bd132c992ac616c94e47cc45ba43d73587cf6",
+  "assembly_guide": "ASSEMBLY.md",
+  "support_access_review": "SUPPORT_ACCESS_REVIEW.json",
+  "parent_GUI_job": "20261102T115713-806af3b0ac64",
+  "parent_GUI_evidence": "../validation_common/simple_v8_ui_20261102T115713",
+  "validated_swing_range_deg": [
+    -90,
+    90
+  ],
+  "physical_trim_indexes_mm": [
+    -1,
+    0,
+    1
+  ],
+  "fixed_trim_coins": {
+    "count": 38,
+    "type": "10Rp",
+    "nominal_mass_g": 114,
+    "reference_x_mm": -28.702025263754287
+  },
+  "wholeball_nominal_lean": {
+    "negative_max": {
+      "lean_deg": -59.9414717194408,
+      "swing_deg": -90.0
+    },
+    "positive_max": {
+      "lean_deg": 59.94226238022923,
+      "swing_deg": 90.0
+    },
+    "extrema_difference_deg": 0.0007906607884322625,
+    "sample_count": 7201
+  },
+  "stock_shafts_mm": 23.5,
+  "gates": {
+    "all33printed_valid_one_solid": true,
+    "all47other_bodies_placements_expressions_unchanged_after_each_delta": true,
+    "finalFrame_exact_previousFrame_minus_unused_teeth_preserving_stop": true,
+    "three_actual_latching_valleys_six_X_captures": true,
+    "loaded_same_Frame_stock_wire_adjustment1296pairs": true,
+    "pod_vertical_capture_three_indexes": true,
+    "cap_release_and_axial_datums_complete": true,
+    "side_drive50actualposes1750pairs": true,
+    "connected_cable_entry138pairs_and_three_liftcaptures": true,
+    "all31exact_mesh_hashes_topology_verified": true,
+    "all31layer_checks_complete": true,
+    "all16flagged_parts_and23Frame_regions_access_reviewed": true,
+    "parent_fresh_startup91proxies_actual_GUI_colors_camera_passed": true,
+    "parent_wholeball_mass_7201poses_matches": true
+  },
+  "evidence": {
+    "final_validation/final_delta.json": "8b2ce8d7e1fa82a810ff8e965ad9710bfc74f330855c060e9e5c2d1846d30469",
+    "final_validation/three_index_delta.json": "bdef157d50c5a0f0e0dc296d42683ec6ed45e843cc2ceb46d8ceeb008f520536",
+    "final_validation/extra_checks.json": "4479d1877abecf7e86cfb0a1cb2835f423dad695e96484d13d5dffabaa5947b1",
+    "final_validation/trim_wider_range_rejected.json": "4aa3e70bc47d07e78cba7e238f9e217ffae8c1d577443a36a72f2a01a4b626bb",
+    "final_validation/rejected_full_tooth_cut_witness.json": "d691ad95d3a43eb5ec754ce656a90e98573ca683049b68c47255b6448a8afbd6",
+    "final_validation/frame_topology.json": "d24791833d4f343399fc4c64b486ff5f4766c47757921f4d5bbb01519599cff6",
+    "final_validation/frame_layers.json": "96223f6f341a038a194a7aa6f3b00f32ef41d228868390b6110b3d9b6efdea03",
+    "final_validation/support_access.json": "12090f86cf7dbbd4c5432dc4b8f288f34e4baad0446bb396f95fb19e5f556bd7",
+    "final_validation/support_region_mapping.json": "d97783abfa173201aa5a290b8f20394725e2db65b5037a8b60f5545138edd589",
+    "print_audit/topology.json": "e270f01489bd315e9664f419a000cbb7ff98169aa26f0f2c2e8d6ed5e2122c0b",
+    "print_audit/layers.json": "00b4570f77f42dccf92db1bd792307bf7443b0ac7c33802e31054c515eaa1844",
+    "SUPPORT_ACCESS_REVIEW.json": "e0aaddb0685c24890c6557150f466ad43ff98193cf2727e2493f7902c8d51e20",
+    "ASSEMBLY.md": "56a386555ad0aa292a45a69dcd872b89fa25d06cf4ad6be87aa59aff2e72a240"
+  },
+  "parent_evidence": {
+    "parent_integrity.json": "9da4b4a6c361274827441a6196a1d8dada8b4ec25af5f33603d89d8d3102ba3c",
+    "addon_startup_report.json": "e138270a69f70e21cbb5ffb16997a6ed2d146a414e513c3147fcd41a4b32cca9",
+    "motion_panel_report.json": "31bf7b021a8c940c79f010e3079374e630a57f1f1bd4eb86133bf7289e930962",
+    "parent_balance_report.json": "64520c250907defc84c70e7273a204bfc15b9ca1cbf6a3e0766b289277d7723f"
+  },
+  "superseded": {
+    "cap_failures": "probe/bfa_audit_cap_findings.json",
+    "cap_completion": "final_validation/final_delta.json",
+    "wider_trim_range": "final_validation/trim_wider_range_rejected.json",
+    "full_tooth_cut_witness": "final_validation/rejected_full_tooth_cut_witness.json",
+    "explanation": "Capwindows/datums corrected and proven. Onlythreephysicaltrimvalleys remain; broader +2/+3positions are not offered. Fulltooth auditcutter was corrected to preserve the pre-existing rigidstopcorner; both corrected directional differences are0."
+  },
+  "limitations": [
+    "Static CAD mass estimates include both actual shell COMs/sliced masses; physical trim is required after printing and wiring.",
+    "Print fit, release force/fatigue, strength, motor torque, wiring reliability and powered robot operation require a physical prototype."
+  ]
+}

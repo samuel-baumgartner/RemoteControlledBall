@@ -1,0 +1,563 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "scope": "Saved native operands. Exact local queries after AABB exclusion at each signed station. Samples do not certify intervening mixed rotations.",
+  "group": "hand-left",
+  "poses": [
+    {
+      "pose": {
+        "ShellRoll": "0 deg",
+        "HandLInput": "0 deg",
+        "HandRInput": "0 deg",
+        "SideLInput": "0 deg",
+        "SideRInput": "0 deg",
+        "PitchLInput": "0 deg",
+        "PitchRInput": "0 deg",
+        "WS": "0 deg"
+      },
+      "total_pair_candidates": 75,
+      "tested_exact_or_unresolved": [
+        {
+          "pair": [
+            "HandLPart010 circulating",
+            "ConnectedTrialFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 39251.646568,
+            "near": [
+              {
+                "a": "ConnectedTrialFrame",
+                "b": "HandLPart010 circulating",
+                "distance_mm": 0.02999999999999403,
+                "from": [
+                  -51.02,
+                  5.344930057571618,
+                  26.0
+                ],
+                "to": [
+                  -51.05,
+                  5.344930057974892,
+                  26.00000000000003
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart010 circulating",
+            "HandLPart024"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 19.095748,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart010 circulating",
+            "HandLPart025"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 17.289313,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart010 circulating",
+            "PitchLPart021"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 50.454643,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart031",
+            "ConnectedTrialFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 44017.496123000004,
+            "near": [
+              {
+                "a": "ConnectedTrialFrame",
+                "b": "HandLPart031",
+                "distance_mm": 0.0,
+                "from": [
+                  -52.35,
+                  3.999999999999969,
+                  32.50480733676174
+                ],
+                "to": [
+                  -52.35,
+                  3.999999999999969,
+                  32.50480733676174
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart031",
+            "HandLPart024"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 39.427799,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart031",
+            "HandLPart025"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 27.12614,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart031",
+            "PitchLPart021"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 48.843204,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLPart031",
+            "StepdownOpenTray"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 286.864253,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandLAnchorScrew001",
+            "ConnectedTrialFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1106.435434,
+            "near": [],
+            "nearest": {},
+            "overlaps": [
+              {
+                "a": "ConnectedTrialFrame",
+                "area_mm2": 92.83846114329344,
+                "b": "HandLAnchorScrew001",
+                "bbox": {
+                  "max": [
+                    -55.25,
+                    3.9750000000000005,
+                    37.5
+                  ],
+                  "min": [
+                    -58.25,
+                    -1.12,
+                    34.5
+                  ]
+                },
+                "center": [
+                  -56.75000000000001,
+                  1.427499999999998,
+                  36.0
+                ],
+                "volume_mm3": 9.789523151036423
+              }
+            ],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        }
+      ],
+      "separated_bounds_at_station": 65,
+      "native_centers_mm": {
+        "StepdownStock": [
+          0.02003166168771449,
+          66.99018938446093,
+          36.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583877,
+          66.98553802856132,
+          39.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          64.05,
+          39.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          64.04194851640324,
+          39.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          63.349999999999994,
+          39.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          62.65805148359675,
+          39.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          62.65,
+          39.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          62.65,
+          38.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          69.15,
+          39.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          69.3653083692906,
+          39.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          70.545,
+          39.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          71.7246916307094,
+          39.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          71.94000000000003,
+          40.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          71.94,
+          40.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          71.94,
+          39.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          71.94,
+          38.1
+        ],
+        "ConnectedTrialFrame": [
+          -48.03974643138179,
+          -8.515373087582153,
+          -9.08248402502481
+        ],
+        "HandLPart024": [
+          -52.919999999999995,
+          2.6096681410355695,
+          1.278366960856329e-15
+        ],
+        "PitchLPart021": [
+          -55.4989863289551,
+          -0.04326759515516472,
+          -0.13505311919884938
+        ],
+        "HandLPart031": [
+          -39.869574961562996,
+          16.363943674992115,
+          52.1396416290107
+        ],
+        "PitchLPart024": [
+          -40.909133265565664,
+          -57.00539044302064,
+          19.595742717539935
+        ],
+        "HandLAnchorScrew001": [
+          -56.75,
+          5.665601445688893,
+          36.0
+        ],
+        "HandLPart010 circulating": [
+          -52.64000000000002,
+          16.499999999999947,
+          31.996093511552306
+        ],
+        "HandLPart025": [
+          -52.919999999999995,
+          -2.6096681410355687,
+          -1.0760377439255602e-15
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          74.69201904100912,
+          39.472947702200436
+        ],
+        "StepdownOpenTray": [
+          -4.27559823611692,
+          64.2934264710978,
+          35.87468099846567
+        ]
+      }
+    },
+    {
+      "pose": {
+        "ShellRoll": "225 deg",
+        "HandLInput": "-21 deg",
+        "HandRInput": "19 deg",
+        "SideLInput": "-31 deg",
+        "SideRInput": "23 deg",
+        "PitchLInput": "-33 deg",
+        "PitchRInput": "29 deg",
+        "WS": "-90 deg"
+      },
+      "total_pair_candidates": 75,
+      "tested_exact_or_unresolved": [
+        {
+          "a": "HandLPart010 circulating",
+          "scope_remaining_kernel_unresolved": "native closest-pair operation exceeded wall limit"
+        }
+      ],
+      "separated_bounds_at_station": null,
+      "native_centers_mm": {
+        "StepdownStock": [
+          0.02003166168771449,
+          66.99018938446093,
+          36.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583877,
+          66.98553802856132,
+          39.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          64.05,
+          39.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          64.04194851640324,
+          39.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          63.349999999999994,
+          39.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          62.65805148359675,
+          39.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          62.65,
+          39.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          62.65,
+          38.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          69.15,
+          39.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          69.3653083692906,
+          39.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          70.545,
+          39.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          71.7246916307094,
+          39.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          71.94000000000003,
+          40.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          71.94,
+          40.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          71.94,
+          39.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          71.94,
+          38.1
+        ],
+        "ConnectedTrialFrame": [
+          -48.03974643138179,
+          -8.515373087582153,
+          -9.08248402502481
+        ],
+        "HandLPart024": [
+          -52.919999999999995,
+          2.4363350961241474,
+          -0.9352214206966113
+        ],
+        "PitchLPart021": [
+          -55.4989863289551,
+          -0.1051617859838854,
+          -0.09514425134777958
+        ],
+        "HandLPart031": [
+          -39.869574961562996,
+          16.363943674992115,
+          52.1396416290107
+        ],
+        "PitchLPart024": [
+          -40.909133265565664,
+          -57.00539044302064,
+          19.595742717539935
+        ],
+        "HandLAnchorScrew001": [
+          -56.75,
+          5.665601445688893,
+          36.0
+        ],
+        "HandLPart010 circulating": [
+          -52.64000000000002,
+          16.500000000000004,
+          31.996093511552278
+        ],
+        "HandLPart025": [
+          -52.919999999999995,
+          -2.4363350961241457,
+          0.9352214206966116
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          74.69201904100912,
+          39.472947702200436
+        ],
+        "StepdownOpenTray": [
+          -4.27559823611692,
+          64.2934264710978,
+          35.87468099846567
+        ]
+      }
+    }
+  ]
+}

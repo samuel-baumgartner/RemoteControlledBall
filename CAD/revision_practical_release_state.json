@@ -1,0 +1,178 @@
+{
+  "status": "v8_smart_review_no_obvious_flaw",
+  "versions": [
+    7,
+    8
+  ],
+  "baseline_models": [
+    {
+      "version": 7,
+      "file": "Ball_v7.FCStd",
+      "sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+      "generator": "generator/ballgen7_integral.py",
+      "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075"
+    },
+    {
+      "version": 8,
+      "file": "Ball_v8.FCStd",
+      "sha256": "d33a715f5221271e7fedd8495be92381de35e23d296923c60baaf866eabf5edc",
+      "generator": "generator/ballgen8_integral.py",
+      "generator_sha256": "206d6036e14d7187a4919160849fbaecb5b448be83545cd0498e912c7e900484"
+    }
+  ],
+  "scope": [
+    "Remove allstepperpinion thrustforks; pressfitconfirmedbyuser",
+    "Integrate sunretainerinGArmPlateR, removeGWSRetainerClip",
+    "Strengthen simplecapcatches ~2mm/longflexspan",
+    "Restoreoldcontinuoussmoothovalspools, r3/flare7/lip1.5",
+    "RepaircachedproxyregistrationinrunningFreeCADwithoutdisablingsecurity"
+  ],
+  "coil_reference": [
+    "generator/ballgen7.py:winder",
+    "generator/ballgen8.py:winder",
+    "print_v5/v5_preview_main_winder.png",
+    "print_v5/v5_preview_side_winder.png"
+  ],
+  "agents": [
+    "v7_practical complete",
+    "v8_practical complete checkpoint; root handles T3 continuation"
+  ],
+  "wire_length": "About 10 cm from the short end of the pack to the XT60 plug. Matches the checked route. Do not ask again.",
+  "UI_error": "Fresh profile and simulated stale-session repair passed. Restore and motion macros reload only trusted installed code; no security setting changes.",
+  "next": "Smart checks only for later revisions: changed features, print-orientation tips, and known contact risks. Do not relaunch the full pair suites unless a smart check finds a real problem.",
+  "proxy_repair_evidence": "validation_common/live_proxy_repair_20261103T171848",
+  "proxy_repair_passed": true,
+  "V7": {
+    "candidate": "revision_practical_v7/candidate/Ball_v7.FCStd",
+    "model_sha256": "6999c2fff0d57b6960aa6b5270bd5ec0f757b3b04989dd7804d6e70be1cccbdc",
+    "generator_sha256": "bbfa9824e5cbc0ef6597860b43fdd25a6cbec935c689b59c97a899ded33f6b43",
+    "builder_sha256": "6d6c89168a838e0c1de570cf5c86f3114160e80fa8a9860406d2077c23451143",
+    "GUI": "validation_common/practical_v7_ui_20261103T183117",
+    "pending": "Publish with verified V8",
+    "status": "SEALED and independently reviewed; packaging-only flat ZIP amendment complete",
+    "cap_component_proof": {
+      "static_pairs": 80,
+      "release_pairs": 380,
+      "withdrawal_pairs": 1056,
+      "positive_captures": 4,
+      "hits": 0,
+      "scope": "Prototype geometry checked against saved native; not final native release proof"
+    },
+    "version": 7,
+    "module": "ballgen7_practical",
+    "independent_job": "20261103T183117-166f985ab1b1",
+    "native_preservation_ready": true,
+    "independent_ready": true,
+    "archive_sha256": "2c497665925056358af2f98e2c03f19d8aa5aa86da6e259d519f6b9999de2d0f",
+    "release_sha256": "42d32d9d0b5322300910e45f7d88780aa06cb83e9092d4cf852c052d7a5fb4fc"
+  },
+  "V8": {
+    "status": "Smart review of the frozen candidate. Full support-route sweep stopped by user request.",
+    "pending": "Do not rerun full collision or 6435-pair support gates. Winders, motion and print audit already passed on pop-os. Support flags are expected and documented; cleanup corridors were not exhaustively probed.",
+    "direct_frame_ready": true,
+    "original_23_cutters_preserved": true,
+    "still_active_job": "20261103T184601-92a18e57efa3",
+    "latest_failed_service_job": "20261103T184601-54a82b64c1bf",
+    "latest_winding_job": "20261103T184601-21aab99ec64a",
+    "latest_frame_delta_job": "20261103T184601-3d6edfc35cbd",
+    "unvalidated_main_spool_suggestion": {
+      "x": 59.5,
+      "y0": 8,
+      "y1": 16,
+      "floor": 32,
+      "top": 45.5,
+      "platform_box": [
+        44,
+        60,
+        8,
+        16,
+        26,
+        29
+      ],
+      "warning": "Only a bounded suggestion; measure and prove actual geometry before using."
+    },
+    "main_spool_alternative_proposal_status": "Both root +Y proposals rejected by actual component tests; do not use. Original tilted-roof spool passed and is selected.",
+    "motor_connector_motion_review": "Independent v7_practical analytic/native proof: lower-Z connector under\u00b190 travel hasZmax<=8.1, motor<=21.9. Side wrapsZ>=44.19; full360 annulus contacts are outside required travel.",
+    "usable_band_review": "Rectangular corner intrusion .223mm3 outside actual2.2mm circular wire envelope. Exact continuous rounded tube-sweep band preserves4.6mm usable height; require persisted proof on final transformed main/side spools.",
+    "independent_motion_envelope_review": {
+      "path": "validation_common/v8_ws_coil_review/v8_ws_coil_review.json",
+      "sha256": "e79e7526f2978919236f727e4959d2944144b3c53dd277190e280a45a2fd6e22",
+      "status": "Completed PASS: six reported contacts have real witnesses at\u00b1135, outside required\u00b190; continuous native-expression/hull proof."
+    },
+    "final_component_preflight_job": "20261103T192120-99116e9bf422",
+    "legacy_boolean_cleanup": "New source links all23 individual original cutters; remove only now-unused fused-cutter/cut/trim construction nodes after relinking to avoid recomputing empty obsolete Boolean. No cutter skipped.",
+    "generator_sha256": "05efb6b106b1e5fab22c8c78a1f8ed2553a7bd1b2bc54a5679cd71139cd72f35",
+    "builder_sha256": "53543ea3e395a6c82a53aa6910c252effbc0041f5a214b5a181105493d20fcc1",
+    "final_build_job": "20261103T193835-b3cbbe997240",
+    "initial_battery_x_mm": -3.3353530089,
+    "version": 8,
+    "candidate": "revision_practical_v8/candidate/Ball_v8.FCStd",
+    "module": "ballgen8_practical",
+    "model_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+    "GUI": "validation_common/practical_v8_ui_20261103T194435",
+    "independent_ready": true,
+    "independent_job": "20261103T194435-54618ca46106",
+    "native_preservation_ready": true,
+    "continuation_brief": "revision_practical_v8/T3_RESUME.md",
+    "continuation_archive": "revision_practical_v8/t3_resume_inputs.zip",
+    "continuation_sha256": "0ee8055a88caab0fc98689ab44eec7f2c76086e4c52c698809760483f7af6439",
+    "popos_remote_task": {
+      "taskId": "node:delegated-task:command%3Amcp%3Af563cc5b-8ed3-4a95-8949-620b16eafd90%3Aremote-delegate%3Av9-popos-four-gates-with-input-465e0f",
+      "environmentId": "5ba7006e-b7f9-4496-aa9e-09376052e9df",
+      "threadId": "mcp:launch:6fb43a877ce5a2869f6a89343e20ccce0f335c64233858e3f54aa27d647617e5",
+      "link": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:6fb43a877ce5a2869f6a89343e20ccce0f335c64233858e3f54aa27d647617e5>",
+      "projectId": "79e2f827-e1eb-48cf-8f6e-69ddf68b6113",
+      "workspaceRoot": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation"
+    },
+    "popos_runtime": {
+      "ready": true,
+      "FreeCAD": "1.1.4",
+      "Python": "3.11.14",
+      "OpenCascade": "7.8.1",
+      "revision": "20260928",
+      "commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+      "official_asset_sha256": "f6dc6ba676e5ac96a565ebc8d657232f94c6158e85b4352141bd1a46f6b43434",
+      "setup_reports_remote": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v8-resume/v8-runtime-setup-reports.zip",
+      "validation_gates_run": 0,
+      "validation_ready_reports": 0
+    },
+    "input_transfer": {
+      "method": "Existing authenticated SSH/scp",
+      "host": "oliver@10.1.2.127",
+      "path": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/assets/v8-inputs-0ee8055a88caab0f.zip",
+      "remote_sha256": "0ee8055a88caab0fc98689ab44eec7f2c76086e4c52c698809760483f7af6439",
+      "verified": true
+    },
+    "runtime_setup_archive_sha256": "db3934c6a09e7c537eec08d4bafb4e080b10d61ee2da0f711e1d97f94e94207d",
+    "smart_review": {
+      "instruction": "User: smart checks for obvious flaws, not full gates every time.",
+      "stopped": "pop-os support sweep interrupted around 2580/6435 overlapping pairs",
+      "passed_on_popos": {
+        "winders": "ready, 582 rows, zero clear-pair volume",
+        "motion": "ready, 118 pairs, zero hits, 308 containment witnesses",
+        "print": "topology 25/25, layers complete, zero section errors, 290 support flags"
+      },
+      "saved_spool_mm": {
+        "radius": 3,
+        "flare": 7,
+        "lip": 1.5
+      },
+      "print_kit_has_thrust_forks": false,
+      "gws_retainer_clip_removed": true,
+      "hidden_construction_leftover": "GMainForkSlots remains linked and hidden; final frame builder does not cut it and it is not a printed part",
+      "obvious_flaw": false
+    }
+  },
+  "execution_policy": {
+    "sha256": "e219b90b831eb986f848390b29ede4e9a9e6fc5850b0247f772bb8e94b9ea8ce",
+    "host": "pop-os",
+    "environmentId": "5ba7006e-b7f9-4496-aa9e-09376052e9df",
+    "new_aws_workloads": false,
+    "root_access_check": "Linked full-access/project registration/delegation now successful. Attachment tools have no cross-environment forwarding.",
+    "remote_projects": 1,
+    "link_request_status": "linked_full_access",
+    "link_request_turn_item": "turn-item:link-request:import%3Acodex%3A01a192f6-ca51-7723-8671-d996b912d3a2:f563cc5b-8ed3-4a95-8949-620b16eafd90:94773da8-4661-4904-82dc-77ef499858f9",
+    "session_ssh_authorization": "User explicitly authorized existing SSH access for input transfer and artifact retrieval; heavy work remains T3-delegated on pop-os."
+  },
+  "combined_gui_evidence": "validation_common/practical_release_verification_20261103T215018"
+}

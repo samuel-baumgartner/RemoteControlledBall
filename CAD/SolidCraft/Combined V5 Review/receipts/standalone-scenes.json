@@ -1,0 +1,1002 @@
+{
+  "early": {
+    "archive_sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1",
+    "masked_parse_stdout": "{\"bytes\":19997224,\"ms\":16.045364,\"step\":\"read\"}\n{\"features\":724,\"ms\":377.80613,\"saved_model\":false,\"step\":\"parse\"}\n",
+    "fresh_pose_measurements": {
+      "InstalledPiece325": {
+        "area_mm2": 10844.36759594744,
+        "bbox": {
+          "max": [
+            21.15,
+            61.5,
+            -11.85
+          ],
+          "min": [
+            -21.15,
+            19.5,
+            -62.15
+          ]
+        },
+        "center_of_mass": [
+          -2.5095629854226853e-16,
+          39.272272545806146,
+          -33.42059872932891
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 27,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 11
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 27,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 18
+        },
+        "mass_g": 93.9707295432471,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece325",
+        "notes": [],
+        "vertices": 18,
+        "volume_mm3": 72845.52677771093
+      },
+      "WSAxialClamp": {
+        "area_mm2": 371.0838007742429,
+        "bbox": {
+          "max": [
+            1.65,
+            80.2,
+            1.65
+          ],
+          "min": [
+            -1.65,
+            13.5,
+            -1.65
+          ]
+        },
+        "center_of_mass": [
+          -2.5458898778418908e-17,
+          49.053427641986815,
+          -3.0480685848071724e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.19029624927291697,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSAxialClamp",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 147.5164723045868
+      },
+      "InstalledPiece327": {
+        "area_mm2": 21549.85866316829,
+        "bbox": {
+          "max": [
+            24.8000000000038,
+            64.0,
+            7.25
+          ],
+          "min": [
+            -24.8000000000038,
+            14.6,
+            -49.50000000000001
+          ]
+        },
+        "center_of_mass": [
+          0.05168445781878172,
+          45.081933672900675,
+          -15.401761462560948
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 590,
+        "face_types": {
+          "cylinder": 30,
+          "plane": 178
+        },
+        "faces": 208,
+        "kernel": {
+          "edges": 594,
+          "faces": 208,
+          "shells": 1,
+          "vertices": 396
+        },
+        "mass_g": 43.27243813811236,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece327",
+        "notes": [],
+        "vertices": 392,
+        "volume_mm3": 33544.525688459194
+      },
+      "BatteryStock": {
+        "area_mm2": 8175.0,
+        "bbox": {
+          "max": [
+            37.5,
+            15.0,
+            -54.25
+          ],
+          "min": [
+            -37.5,
+            -15.0,
+            -71.75
+          ]
+        },
+        "center_of_mass": [
+          0.0,
+          1.0150610510858574e-16,
+          -63.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 50.79375,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "BatteryStock",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 39375.0
+      },
+      "V78XT60Female": {
+        "area_mm2": 876.669552621812,
+        "bbox": {
+          "max": [
+            -41.26887861048,
+            9.540612671517,
+            -64.45
+          ],
+          "min": [
+            -57.18453846885,
+            -7.379563646622,
+            -72.55
+          ]
+        },
+        "center_of_mass": [
+          -49.48565562466908,
+          2.0548009958594826,
+          -68.55967584191215
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 30,
+        "face_types": {
+          "plane": 13
+        },
+        "faces": 13,
+        "kernel": {
+          "edges": 30,
+          "faces": 13,
+          "shells": 1,
+          "vertices": 20
+        },
+        "mass_g": 1.9015567500003552,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "V78XT60Female",
+        "notes": [],
+        "vertices": 20,
+        "volume_mm3": 1474.0750000002752
+      },
+      "WSServiceFork": {
+        "area_mm2": 7572.79880310617,
+        "bbox": {
+          "max": [
+            20.4,
+            97.00000000000003,
+            35.95
+          ],
+          "min": [
+            -20.4,
+            53.7,
+            -46.0
+          ]
+        },
+        "center_of_mass": [
+          0.00045037495099480756,
+          87.57695849239694,
+          -15.020164883155667
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 249,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 79
+        },
+        "faces": 88,
+        "kernel": {
+          "edges": 257,
+          "faces": 88,
+          "shells": 1,
+          "vertices": 174
+        },
+        "mass_g": 8.322929091127342,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSServiceFork",
+        "notes": [],
+        "vertices": 166,
+        "volume_mm3": 6451.883016377785
+      }
+    }
+  },
+  "installed": {
+    "archive_sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1",
+    "masked_parse_stdout": "{\"bytes\":19997224,\"ms\":12.798,\"step\":\"read\"}\n{\"features\":724,\"ms\":383.735938,\"saved_model\":false,\"step\":\"parse\"}\n",
+    "fresh_pose_measurements": {
+      "InstalledPiece325": {
+        "area_mm2": 10844.36759594744,
+        "bbox": {
+          "max": [
+            21.15,
+            61.5,
+            -11.85
+          ],
+          "min": [
+            -21.15,
+            19.5,
+            -62.15
+          ]
+        },
+        "center_of_mass": [
+          -2.5095629854226853e-16,
+          39.272272545806146,
+          -33.42059872932891
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 27,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 11
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 27,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 18
+        },
+        "mass_g": 93.9707295432471,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece325",
+        "notes": [],
+        "vertices": 18,
+        "volume_mm3": 72845.52677771093
+      },
+      "WSAxialClamp": {
+        "area_mm2": 371.0838007742429,
+        "bbox": {
+          "max": [
+            1.65,
+            80.2,
+            1.65
+          ],
+          "min": [
+            -1.65,
+            13.5,
+            -1.65
+          ]
+        },
+        "center_of_mass": [
+          -2.5458898778418908e-17,
+          49.053427641986815,
+          -3.0480685848071724e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.19029624927291697,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSAxialClamp",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 147.5164723045868
+      },
+      "InstalledPiece327": {
+        "area_mm2": 21549.85866316829,
+        "bbox": {
+          "max": [
+            24.8000000000038,
+            64.0,
+            7.25
+          ],
+          "min": [
+            -24.8000000000038,
+            14.6,
+            -49.50000000000001
+          ]
+        },
+        "center_of_mass": [
+          0.05168445781878172,
+          45.081933672900675,
+          -15.401761462560948
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 590,
+        "face_types": {
+          "cylinder": 30,
+          "plane": 178
+        },
+        "faces": 208,
+        "kernel": {
+          "edges": 594,
+          "faces": 208,
+          "shells": 1,
+          "vertices": 396
+        },
+        "mass_g": 43.27243813811236,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece327",
+        "notes": [],
+        "vertices": 392,
+        "volume_mm3": 33544.525688459194
+      },
+      "BatteryStock": {
+        "area_mm2": 8175.0,
+        "bbox": {
+          "max": [
+            37.5,
+            15.0,
+            -54.25
+          ],
+          "min": [
+            -37.5,
+            -15.0,
+            -71.75
+          ]
+        },
+        "center_of_mass": [
+          0.0,
+          1.0150610510858574e-16,
+          -63.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 50.79375,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "BatteryStock",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 39375.0
+      },
+      "V78XT60Female": {
+        "area_mm2": 876.669552621812,
+        "bbox": {
+          "max": [
+            -41.26887861048,
+            9.540612671517,
+            -64.45
+          ],
+          "min": [
+            -57.18453846885,
+            -7.379563646622,
+            -72.55
+          ]
+        },
+        "center_of_mass": [
+          -49.48565562466908,
+          2.0548009958594826,
+          -68.55967584191215
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 30,
+        "face_types": {
+          "plane": 13
+        },
+        "faces": 13,
+        "kernel": {
+          "edges": 30,
+          "faces": 13,
+          "shells": 1,
+          "vertices": 20
+        },
+        "mass_g": 1.9015567500003552,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "V78XT60Female",
+        "notes": [],
+        "vertices": 20,
+        "volume_mm3": 1474.0750000002752
+      },
+      "WSServiceFork": {
+        "area_mm2": 7572.79880310617,
+        "bbox": {
+          "max": [
+            20.4,
+            97.00000000000003,
+            35.95
+          ],
+          "min": [
+            -20.4,
+            53.7,
+            -46.0
+          ]
+        },
+        "center_of_mass": [
+          0.00045037495099480756,
+          87.57695849239694,
+          -15.020164883155667
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 249,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 79
+        },
+        "faces": 88,
+        "kernel": {
+          "edges": 257,
+          "faces": 88,
+          "shells": 1,
+          "vertices": 174
+        },
+        "mass_g": 8.322929091127342,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSServiceFork",
+        "notes": [],
+        "vertices": 166,
+        "volume_mm3": 6451.883016377785
+      }
+    }
+  },
+  "exterior": {
+    "archive_sha256": "bcbc6eb198936a81e3f603b3ecc454016f8f252ee894a27a2b049f2bca1c5caf",
+    "masked_parse_stdout": "{\"bytes\":19997506,\"ms\":13.532,\"step\":\"read\"}\n{\"features\":725,\"ms\":379.432477,\"saved_model\":false,\"step\":\"parse\"}\n",
+    "fresh_pose_measurements": {
+      "InstalledPiece325": {
+        "area_mm2": 10844.36759594744,
+        "bbox": {
+          "max": [
+            21.15,
+            61.5,
+            -11.85
+          ],
+          "min": [
+            -21.15,
+            19.5,
+            -62.15
+          ]
+        },
+        "center_of_mass": [
+          -2.5095629854226853e-16,
+          39.272272545806146,
+          -33.42059872932891
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 27,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 11
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 27,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 18
+        },
+        "mass_g": 93.9707295432471,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece325",
+        "notes": [],
+        "vertices": 18,
+        "volume_mm3": 72845.52677771093
+      },
+      "WSAxialClamp": {
+        "area_mm2": 371.0838007742429,
+        "bbox": {
+          "max": [
+            1.65,
+            80.2,
+            1.65
+          ],
+          "min": [
+            -1.65,
+            13.5,
+            -1.65
+          ]
+        },
+        "center_of_mass": [
+          -2.5458898778418908e-17,
+          49.053427641986815,
+          -3.0480685848071724e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.19029624927291697,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSAxialClamp",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 147.5164723045868
+      },
+      "InstalledPiece327": {
+        "area_mm2": 21549.85866316829,
+        "bbox": {
+          "max": [
+            24.8000000000038,
+            64.0,
+            7.25
+          ],
+          "min": [
+            -24.8000000000038,
+            14.6,
+            -49.50000000000001
+          ]
+        },
+        "center_of_mass": [
+          0.05168445781878172,
+          45.081933672900675,
+          -15.401761462560948
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 590,
+        "face_types": {
+          "cylinder": 30,
+          "plane": 178
+        },
+        "faces": 208,
+        "kernel": {
+          "edges": 594,
+          "faces": 208,
+          "shells": 1,
+          "vertices": 396
+        },
+        "mass_g": 43.27243813811236,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece327",
+        "notes": [],
+        "vertices": 392,
+        "volume_mm3": 33544.525688459194
+      },
+      "BatteryStock": {
+        "area_mm2": 8175.0,
+        "bbox": {
+          "max": [
+            37.5,
+            15.0,
+            -119.25
+          ],
+          "min": [
+            -37.5,
+            -15.0,
+            -136.75
+          ]
+        },
+        "center_of_mass": [
+          0.0,
+          1.0150610510858574e-16,
+          -128.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 50.79375,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "BatteryStock",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 39375.0
+      },
+      "V78XT60Female": {
+        "area_mm2": 876.6695526218112,
+        "bbox": {
+          "max": [
+            -41.61766111048,
+            5.110890359983269,
+            -128.84100300819506
+          ],
+          "min": [
+            -57.53332096885,
+            -13.069017191755833,
+            -141.2528771141612
+          ]
+        },
+        "center_of_mass": [
+          -49.83443812466908,
+          -3.1979642654393725,
+          -134.94290056604495
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 30,
+        "face_types": {
+          "plane": 13
+        },
+        "faces": 13,
+        "kernel": {
+          "edges": 30,
+          "faces": 13,
+          "shells": 1,
+          "vertices": 20
+        },
+        "mass_g": 1.9015567500003543,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "V78XT60Female",
+        "notes": [],
+        "vertices": 20,
+        "volume_mm3": 1474.0750000002745
+      },
+      "WSServiceFork": {
+        "area_mm2": 7572.79880310617,
+        "bbox": {
+          "max": [
+            20.4,
+            97.00000000000003,
+            35.95
+          ],
+          "min": [
+            -20.4,
+            53.7,
+            -46.0
+          ]
+        },
+        "center_of_mass": [
+          0.00045037495099480756,
+          87.57695849239694,
+          -15.020164883155667
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 249,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 79
+        },
+        "faces": 88,
+        "kernel": {
+          "edges": 257,
+          "faces": 88,
+          "shells": 1,
+          "vertices": 174
+        },
+        "mass_g": 8.322929091127342,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSServiceFork",
+        "notes": [],
+        "vertices": 166,
+        "volume_mm3": 6451.883016377785
+      }
+    }
+  },
+  "conditional_H": {
+    "archive_sha256": "3bf5af71cfd50c91f66c2504e074c732721407a30247f5d9a41d669749fee0fa",
+    "masked_parse_stdout": "{\"bytes\":19997533,\"ms\":13.445878,\"step\":\"read\"}\n{\"features\":725,\"ms\":453.493417,\"saved_model\":false,\"step\":\"parse\"}\n",
+    "fresh_pose_measurements": {
+      "InstalledPiece325": {
+        "area_mm2": 10844.36759594744,
+        "bbox": {
+          "max": [
+            21.15,
+            171.5,
+            -11.85
+          ],
+          "min": [
+            -21.15,
+            129.5,
+            -62.15
+          ]
+        },
+        "center_of_mass": [
+          -3.2466539678004e-16,
+          149.27227254580615,
+          -33.42059872932891
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 27,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 11
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 27,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 18
+        },
+        "mass_g": 93.97072954324707,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece325",
+        "notes": [],
+        "vertices": 18,
+        "volume_mm3": 72845.52677771091
+      },
+      "WSAxialClamp": {
+        "area_mm2": 371.08380077424283,
+        "bbox": {
+          "max": [
+            1.65,
+            193.79999999999998,
+            1.65
+          ],
+          "min": [
+            -1.65,
+            127.1,
+            -1.65
+          ]
+        },
+        "center_of_mass": [
+          -7.173544745772671e-17,
+          162.65342764198678,
+          -1.1289142906693236e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 10
+        },
+        "faces": 12,
+        "kernel": {
+          "edges": 24,
+          "faces": 12,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 0.1902962492729169,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSAxialClamp",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 147.51647230458676
+      },
+      "InstalledPiece327": {
+        "area_mm2": 21549.85866316829,
+        "bbox": {
+          "max": [
+            24.8000000000038,
+            174.00000000000003,
+            7.25
+          ],
+          "min": [
+            -24.8000000000038,
+            124.6,
+            -49.50000000000001
+          ]
+        },
+        "center_of_mass": [
+          0.051684457818781775,
+          155.08193367290067,
+          -15.401761462560952
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 590,
+        "face_types": {
+          "cylinder": 30,
+          "plane": 178
+        },
+        "faces": 208,
+        "kernel": {
+          "edges": 594,
+          "faces": 208,
+          "shells": 1,
+          "vertices": 396
+        },
+        "mass_g": 43.27243813811238,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "InstalledPiece327",
+        "notes": [],
+        "vertices": 392,
+        "volume_mm3": 33544.5256884592
+      },
+      "BatteryStock": {
+        "area_mm2": 8175.0,
+        "bbox": {
+          "max": [
+            37.5,
+            15.0,
+            -119.25
+          ],
+          "min": [
+            -37.5,
+            -15.0,
+            -136.75
+          ]
+        },
+        "center_of_mass": [
+          0.0,
+          1.0150610510858574e-16,
+          -128.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 50.79375,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "BatteryStock",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 39375.0
+      },
+      "V78XT60Female": {
+        "area_mm2": 876.6695526218112,
+        "bbox": {
+          "max": [
+            -41.61766111048,
+            5.110890359983269,
+            -128.84100300819506
+          ],
+          "min": [
+            -57.53332096885,
+            -13.069017191755833,
+            -141.2528771141612
+          ]
+        },
+        "center_of_mass": [
+          -49.83443812466908,
+          -3.1979642654393725,
+          -134.94290056604495
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 30,
+        "face_types": {
+          "plane": 13
+        },
+        "faces": 13,
+        "kernel": {
+          "edges": 30,
+          "faces": 13,
+          "shells": 1,
+          "vertices": 20
+        },
+        "mass_g": 1.9015567500003543,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "V78XT60Female",
+        "notes": [],
+        "vertices": 20,
+        "volume_mm3": 1474.0750000002745
+      },
+      "WSServiceFork": {
+        "area_mm2": 7572.798803106171,
+        "bbox": {
+          "max": [
+            20.4,
+            207.00000000000003,
+            35.95
+          ],
+          "min": [
+            -20.4,
+            163.7,
+            -46.0
+          ]
+        },
+        "center_of_mass": [
+          0.0004503749509930098,
+          197.57695849239693,
+          -15.020164883155669
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 249,
+        "face_types": {
+          "cylinder": 9,
+          "plane": 79
+        },
+        "faces": 88,
+        "kernel": {
+          "edges": 257,
+          "faces": 88,
+          "shells": 1,
+          "vertices": 174
+        },
+        "mass_g": 8.322929091127337,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "WSServiceFork",
+        "notes": [],
+        "vertices": 166,
+        "volume_mm3": 6451.88301637778
+      }
+    }
+  }
+}

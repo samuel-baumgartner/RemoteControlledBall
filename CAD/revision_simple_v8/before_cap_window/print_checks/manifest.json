@@ -1,0 +1,411 @@
+{
+  "parts": [
+    {
+      "part": "PendulumFrame",
+      "file": "PendulumFrame.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "X-up. Open Ttrack tip needs external support; track has open ends. Remove windinglip supports from outside and clean all board/gear roots before assembly.",
+      "sha256": "30ded4518c570631944fbb5f02a84b3b1027f837903544151c60bae2a4ac6c26",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "BatteryCase",
+      "file": "BatteryCase.stl",
+      "orientation_up": [
+        0,
+        -1,
+        0
+      ],
+      "supportnotes": "External supports under projecting front plate/fork and coin bridges. Remove through open motor mouth/fork aperture before assembly; no blind hole needs support.",
+      "sha256": "ce4a3644113018a394c34ef4b3704fa883d3daa4654d78c89c000f690e6558fd",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmPlateR",
+      "file": "GArmPlateR.stl",
+      "orientation_up": [
+        0,
+        1,
+        0
+      ],
+      "supportnotes": "Back face down: anchored internal taper ends in open through passage; no support.",
+      "sha256": "67bc2bffdf093acf051ae2b80d7a8a1a27280eb59aaf7adb97d4fb6cd097fe76",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "WSGearPrint",
+      "file": "WSGearPrint.stl",
+      "orientation_up": [
+        0,
+        1,
+        0
+      ],
+      "supportnotes": "Tooth face down, hub up: waist upper ramp anchored to core. Tiny openD-transition span0.27mm, less than0.4mm bead.",
+      "sha256": "d19a1fa0ba4cffd5d06a6651d4c0ad4fb0eb00c682241d78063cdfef09c10177",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "MainGear",
+      "file": "MainGear.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Gear face down, hub up: waist return ramp grows from existing core. Tiny openD-transition span0.27mm, less than0.4mm bead.",
+      "sha256": "394c29874687809ab16bc03a2278d4610dccba71f9387b94869b342619d94b0a",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GSideExtR",
+      "file": "GSideExtR.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Integral split head tip-down: exposed1.6mm split opens at the bed. Both leaf tips start on the bed and join at their root; external flange supports remove from outside.",
+      "sha256": "264db884a98b970c9687a9cd42783ff9a9a9f8f89465a846160ca52d5cbb73f9",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GSideExtL",
+      "file": "GSideExtL.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Integral split head tip-down: exposed1.6mm split opens at the bed. Both leaf tips start on the bed and join at their root; external flange supports remove from outside.",
+      "sha256": "5f2b8609e28fc656c3540ba54a369a876c2e152a8b4b418bb4c3358a4cdf4109",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmR",
+      "file": "GArmR.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Outer flat arm face down; keyed hub and ribs grow from the plate. Inspect keyed socket; no support trapped behind retaining head.",
+      "sha256": "4f800cd60665c22b60bb41884fdf6c460a33a464bf0a43be09eefe970315b27e",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmL",
+      "file": "GArmL.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Outer flat arm face down; keyed hub and ribs grow from the plate. Inspect keyed socket; no support trapped behind retaining head.",
+      "sha256": "bbffe811341bff5da1712388995f8571c23ce9db11b19cc004317fdd84ffe965",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "CapR",
+      "file": "CapR.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Outer/inboard end face down as specified. Integral cap leaves12mm long with fully exterior support access; open radial latch notches, no small Ckeys.",
+      "sha256": "027a093bd893ce1c2ead7cf50263201f48220c04820bdf24a76d5239734cd3a3",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "CapL",
+      "file": "CapL.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Outer/inboard end face down as specified. Integral cap leaves12mm long with fully exterior support access; open radial latch notches, no small Ckeys.",
+      "sha256": "335451ce19099f9072a7ab08dd25db91b83625fe92b40dae31ee96f498f8b13d",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmGearR",
+      "file": "GArmGearR.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Shaft tip down with brim; external tree supports under OUTSIDE of broad joining disc, removable from outside rather than gear cup. Inspect short tooth-to-skirt transition before printing.",
+      "sha256": "eed723e5de5c7e5a862d070f5f5f064aae9d331aa84c6e207a09754c24f186d7",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmGearL",
+      "file": "GArmGearL.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Shaft tip down with brim; external tree supports under OUTSIDE of broad joining disc, removable from outside rather than gear cup. Inspect short tooth-to-skirt transition before printing.",
+      "sha256": "3a4e02d35e9a1562386e3d772d40a658e5515fe4e9fe4869082138b038808f1e",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmPinionR",
+      "file": "GArmPinionR.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Hub face down, teeth up; waist return grows from core, no support.",
+      "sha256": "298642cbb87673ac0565982a3fc143fd72137065536de85bef11da0e397679e9",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmPinionL",
+      "file": "GArmPinionL.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Hub face down, teeth up; waist return grows from core, no support.",
+      "sha256": "ac4f01380d9cea05406c33cfe29f2f0945193b1de9bd1dbcc0f528467a26002a",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmLidR",
+      "file": "GArmLidR.stl",
+      "orientation_up": [
+        0,
+        0,
+        -1
+      ],
+      "supportnotes": "Outer flange face down, skirt/12mm leaves/motor feet up; feet and locator tabs grow from flange. Exposed support under leaf spans is removable from outside through open edge before assembly.",
+      "sha256": "6fb5ab7e6bba162e63abe930586086db29bce077142e4ab68f6923709d2c7876",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GArmLidL",
+      "file": "GArmLidL.stl",
+      "orientation_up": [
+        0,
+        0,
+        -1
+      ],
+      "supportnotes": "Outer flange face down, skirt/12mm leaves/motor feet up; feet and locator tabs grow from flange. Exposed support under leaf spans is removable from outside through open edge before assembly.",
+      "sha256": "bd0c1cbae6b7978ef5470ec534b7109cee6dbee02f54dd1bb77fab55f029857b",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GPoleAdapterR",
+      "file": "GPoleAdapterR.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Broad flange face down; through bearing bore is open. Reuses exact fittedV2 interface.",
+      "sha256": "64ce33a0e6c97115a4b74d80e04b74cd82799ed979c3662e0ca3ba47285aafef",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GPoleAdapterL",
+      "file": "GPoleAdapterL.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Broad flange face down; through bearing bore is open. Reuses exact fittedV2 interface.",
+      "sha256": "6eeb0d7f9184c5638d3f24644bbcc13d83333328eda86a80a8faebf9e3ac420a",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GOutputSpacerR",
+      "file": "GOutputSpacerR.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Flat annular end on bed, through bore open; no support.",
+      "sha256": "9f04173b1d981367d52e0ac4366e3a909332cfcd45c26d16bb0259339171a88d",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GOutputSpacerL",
+      "file": "GOutputSpacerL.stl",
+      "orientation_up": [
+        -1,
+        0,
+        0
+      ],
+      "supportnotes": "Flat annular end on bed, through bore open; no support.",
+      "sha256": "f10b29256af82ac8aa239aec488373403137a1a7734b715b7f6318aa2624f879",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GCoinRetainerR",
+      "file": "GCoinRetainerR.stl",
+      "orientation_up": [
+        0,
+        1,
+        0
+      ],
+      "supportnotes": "Disk down, fingers up; barb grows45degrees from existing finger wall, no support.",
+      "sha256": "c570c519413ca8f15381d52bfce52c5350ae5485edd0d2fe32057ea2072afc5b",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GCoinRetainerL",
+      "file": "GCoinRetainerL.stl",
+      "orientation_up": [
+        0,
+        1,
+        0
+      ],
+      "supportnotes": "Disk down, fingers up; barb grows45degrees from existing finger wall, no support.",
+      "sha256": "aac16244a630a2d4aa0fab0625244fd1691a09b118838d0a84072be67b98950f",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GWSRetainerClip",
+      "file": "GWSRetainerClip.stl",
+      "orientation_up": [
+        0,
+        1,
+        0
+      ],
+      "supportnotes": "Flat openC profile: no support.",
+      "sha256": "149713cfdc012029fe2d35835a420be614a1dac6839fe7c938caedc6bca5cd42",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GWSMotorKeeper",
+      "file": "GWSMotorKeeper.stl",
+      "orientation_up": [
+        0,
+        1,
+        0
+      ],
+      "supportnotes": "Broad flatYface down: every leaf/root starts on bed; no support.",
+      "sha256": "1cdc1f4205e150081feb1801347b89622c87d756ae0d7b9ccc87c8194cb01804",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GMainPinionFork",
+      "file": "GMainPinionFork.stl",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "Flat sliding key: complete outline starts on bed; exposed17mm snap leaf, no support or blind latch pocket.",
+      "sha256": "322c132c68a95c7b2cf86e3fc368f3c8a1c77af5127562958181319003f431a5",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GSwitchKeeperA",
+      "file": "GSwitchKeeperA.stl",
+      "orientation_up": [
+        0,
+        -1,
+        0
+      ],
+      "supportnotes": "Front plate on bed; exposed long leaf grows from plate. Tiny external barb needs removable local support; no support inside a closed cavity.",
+      "sha256": "fda58e869b21a081f69d566861aee8ae90a4e3c0a52ad11d0a604a4cbe55af08",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GSwitchKeeperB",
+      "file": "GSwitchKeeperB.stl",
+      "orientation_up": [
+        0,
+        -1,
+        0
+      ],
+      "supportnotes": "Front plate on bed; exposed long leaf grows from plate. Tiny external barb needs removable local support; no support inside a closed cavity.",
+      "sha256": "fda58e869b21a081f69d566861aee8ae90a4e3c0a52ad11d0a604a4cbe55af08",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GXT60Gate",
+      "file": "GXT60Gate.stl",
+      "orientation_up": [
+        0,
+        0,
+        1
+      ],
+      "supportnotes": "Bottom C face on bed. Two exposed upper hooks need local external support, removed before installation. Release jaws then slide+worldX10mm and lower40mm before unplugging.",
+      "sha256": "8113fc6325184e058905ff610b480461f3102eb5ad77602e37e8d7e011bbce73",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GBalancePod",
+      "orientation_up": [
+        1,
+        0,
+        0
+      ],
+      "supportnotes": "X-up: T-slot axis vertical and open through both ends. Supports under exposed cup lips and top carriage remove through full open coin trough and external faces before loading.",
+      "file": "GBalancePod.stl",
+      "sha256": "ff2a0e55764bdf2ae689323bb047d69aa4da96729bd916477ac87d54f1873cc0",
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "part": "GBalanceCover",
+      "orientation_up": [
+        0,
+        0,
+        -1
+      ],
+      "supportnotes": "Broad outside roof down; cantilever jaws grow from roof. Open arches and external hooks have direct side access; remove any local supports with cover loose.",
+      "file": "GBalanceCover.stl",
+      "sha256": "516ace2eb2dbbb027e96c8dddd928e9ddd95f58d247552500bbfc33f776500cb",
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "model_sha256": "bfaee98c65e0ea1fc63ab1d864b10121bdd9a408673fdadb9a04d227331ac882",
+  "generator_sha256": "127809f6b4d79589ab0b1a1ba03f62cf0dd29ca47be341ac06702144977e22bd",
+  "geometry_export_model_sha256": "f0368875249656cedc4bfc94cb1dfaea9968d910e8062a474fc95dbbe3529e46",
+  "presentation_geometry_unchanged": true
+}

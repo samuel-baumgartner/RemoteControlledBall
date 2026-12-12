@@ -1,0 +1,32 @@
+{
+  "ready": true,
+  "proofs": [
+    {
+      "version": 7,
+      "source": "validation_common/layout_v7_ui_20261103T102432",
+      "parent_integrity_sha256": "41a20124583616ea1d8d5e05ceee5aa65c960fc36d989b04c164de87b2596841"
+    },
+    {
+      "version": 8,
+      "source": "validation_common/layout_v8_ui_20261103T103230",
+      "parent_integrity_sha256": "9bbfc01158575beedadfaccec80f7063c2ad4d8c73e3f772ee671a529f4ac942"
+    }
+  ],
+  "expected": [
+    {
+      "version": 7,
+      "candidate": "revision_layout_v7/candidate/Ball_v7.FCStd",
+      "module": "ballgen7_layout",
+      "model_sha256": "12692f558449fd05eb7d62d7ab1841d253ad1c17bb48c98dc574e8149637715f",
+      "generator_sha256": "b4934d333e788660b9db075400d315bcbfd6dd9d3949bfbacbf1a88b2fa1ace3"
+    },
+    {
+      "version": 8,
+      "candidate": "revision_layout_v8/candidate/Ball_v8.FCStd",
+      "module": "ballgen8_layout",
+      "model_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+      "generator_sha256": "28bedc331c4c23b70afbb3830764ceacee2f3d580b55576b332623a816cd9dca"
+    }
+  ],
+  "scope": "Exact existing-mass V7/V8 layouts and stronger V8 attachments; fresh startup, visible motion panel, coupled motion, colors/camera, independent actual-BOM nominal lean."
+}

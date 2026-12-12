@@ -1,0 +1,1177 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "scope": "selected B and D screw and adjacent geometry only",
+  "legs": [
+    {
+      "phase": "B",
+      "stage_station": 0,
+      "stage": "unthread shield mounts",
+      "screw": "CNCShield2MountScrew",
+      "translation_mm": [
+        0.0,
+        0.0,
+        -24.0
+      ],
+      "same_swept_set_forward_and_return": true,
+      "native_exact_service_return": true,
+      "approach_method": "screw envelopes translated through saved legs, unmodeled thread rotation",
+      "swept_bounds_mm": [
+        [
+          -25.75,
+          35.28,
+          -100.85
+        ],
+        [
+          -21.049999999999997,
+          39.980000000000004,
+          -70.6
+        ]
+      ],
+      "peer_checks": [
+        {
+          "peer": "AxialRightBayFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 21.025999999999996
+        },
+        {
+          "peer": "BatteryStock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 20.256
+        },
+        {
+          "peer": "CNCShield1OpenTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 60.57042276647
+        },
+        {
+          "peer": "CNCShield1Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 66.3686983722
+        },
+        {
+          "peer": "CNCShield2KeeperScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 69.73599999999999
+        },
+        {
+          "peer": "CNCShield2KeeperScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 69.73599999999999
+        },
+        {
+          "peer": "CNCShield2MountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 42.07599999999999
+        },
+        {
+          "peer": "CNCShield2Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 0.7560000000000011
+        },
+        {
+          "peer": "ConnectedTrialFrame",
+          "as_saved": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -25.8,
+                35.230000000000004,
+                -77.05
+              ],
+              [
+                -20.999999999999996,
+                40.03,
+                -70.55
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 11.163689617816143,
+            "bounds_mm": [
+              [
+                -24.8000001,
+                36.2299999,
+                -75.70000010245393
+              ],
+              [
+                -21.9999999,
+                39.0300001,
+                -70.5999999
+              ]
+            ]
+          },
+          "witness_geometry": "service-B-0-ConnectedTrialFrame-common.brep",
+          "scratch_pilot": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -25.8,
+                35.230000000000004,
+                -75.75000010170841
+              ],
+              [
+                -20.999999999999996,
+                40.03,
+                -70.55
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 7.037856657744685,
+            "bounds_mm": [
+              [
+                -24.8000001,
+                36.2299999,
+                -75.70000010245393
+              ],
+              [
+                -21.9999999,
+                39.0300001,
+                -70.5999999
+              ]
+            ]
+          }
+        },
+        {
+          "peer": "Converter A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.86527208430074
+        },
+        {
+          "peer": "Converter A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.81897837244651
+        },
+        {
+          "peer": "Converter A section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 25.4398412674959
+        },
+        {
+          "peer": "Converter B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 16.67556121752954
+        },
+        {
+          "peer": "Converter B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 16.62229246128257
+        },
+        {
+          "peer": "Converter B section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 18.27822341423385
+        },
+        {
+          "peer": "InstalledPiece291",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 95.22599999999998
+        },
+        {
+          "peer": "InstalledPiece292",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 142.02599999999998
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 14.705999999999689
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldKeeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 68.656
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "as_saved": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -25.8,
+                35.230000000000004,
+                -88.2
+              ],
+              [
+                -20.999999999999996,
+                39.35000000000078,
+                -73.55
+              ]
+            ],
+            "kind": "separated",
+            "gap_floor_mm": 0.03799999999999716,
+            "gap_raw_mm": 0.04999999999999716
+          }
+        },
+        {
+          "peer": "Pack A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 47.28663433522809
+        },
+        {
+          "peer": "Pack A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 48.08985180427337
+        },
+        {
+          "peer": "Pack B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 47.256966389361594
+        },
+        {
+          "peer": "Pack B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 46.18564346725999
+        },
+        {
+          "peer": "RightBatteryOffsetNut",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 52.51599999999999
+        },
+        {
+          "peer": "V78XT60Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 18.097290016722
+        },
+        {
+          "peer": "V78XT60MountedDock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 12.979331386630003
+        }
+      ]
+    },
+    {
+      "phase": "B",
+      "stage_station": 1,
+      "stage": "park both shield mounts",
+      "screw": "CNCShield2MountScrew",
+      "translation_mm": [
+        -45.00000000000001,
+        0.0,
+        0.0
+      ],
+      "same_swept_set_forward_and_return": true,
+      "native_exact_service_return": true,
+      "approach_method": "screw envelopes translated through saved legs, unmodeled thread rotation",
+      "swept_bounds_mm": [
+        [
+          -70.75,
+          35.28,
+          -100.85
+        ],
+        [
+          -21.049999999999997,
+          39.980000000000004,
+          -94.6
+        ]
+      ],
+      "peer_checks": [
+        {
+          "peer": "AxialRightBayFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 21.025999999999996
+        },
+        {
+          "peer": "BatteryStock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.825999999999993
+        },
+        {
+          "peer": "CNCShield1OpenTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 60.57042276647
+        },
+        {
+          "peer": "CNCShield1Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 66.3686983722
+        },
+        {
+          "peer": "CNCShield2KeeperScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 69.73599999999999
+        },
+        {
+          "peer": "CNCShield2KeeperScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 69.73599999999999
+        },
+        {
+          "peer": "CNCShield2MountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 42.07599999999999
+        },
+        {
+          "peer": "CNCShield2Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 7.775999999999997
+        },
+        {
+          "peer": "ConnectedTrialFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 17.575999999999993
+        },
+        {
+          "peer": "Converter A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 24.476
+        },
+        {
+          "peer": "Converter A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 24.476
+        },
+        {
+          "peer": "Converter A section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.076919193686905
+        },
+        {
+          "peer": "Converter B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 24.476
+        },
+        {
+          "peer": "Converter B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 24.476
+        },
+        {
+          "peer": "Converter B section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 30.04471674012207
+        },
+        {
+          "peer": "InstalledPiece291",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 50.225999999999985
+        },
+        {
+          "peer": "InstalledPiece292",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 142.02599999999998
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 21.07599999999998
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldKeeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 68.656
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 6.425999999999974
+        },
+        {
+          "peer": "Pack A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 47.28663433522809
+        },
+        {
+          "peer": "Pack A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 48.08985180427337
+        },
+        {
+          "peer": "Pack B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 47.256966389361594
+        },
+        {
+          "peer": "Pack B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 46.18564346725999
+        },
+        {
+          "peer": "RightBatteryOffsetNut",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 52.51599999999999
+        },
+        {
+          "peer": "V78XT60Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 20.025999999999982
+        },
+        {
+          "peer": "V78XT60MountedDock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 20.836
+        }
+      ]
+    },
+    {
+      "phase": "D",
+      "stage_station": 2,
+      "stage": "withdraw both pack screws",
+      "screw": "BatteryMountScrew",
+      "translation_mm": [
+        0.0,
+        0.0,
+        -25.0
+      ],
+      "same_swept_set_forward_and_return": true,
+      "native_exact_service_return": true,
+      "approach_method": "screw envelopes translated through saved legs, unmodeled thread rotation",
+      "swept_bounds_mm": [
+        [
+          -36.25,
+          15.069999999999999,
+          -80.36
+        ],
+        [
+          -31.549999999999997,
+          19.769999999999996,
+          -49.11
+        ]
+      ],
+      "peer_checks": [
+        {
+          "peer": "AxialRightBayFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.525999999999996
+        },
+        {
+          "peer": "Balance_arc",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.445999999999998
+        },
+        {
+          "peer": "Balance_plug",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 32.75728831867
+        },
+        {
+          "peer": "Balance_sleeve",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.046
+        },
+        {
+          "peer": "Balance_straight",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.359581092551153
+        },
+        {
+          "peer": "BatteryMountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 63.29599999999999
+        },
+        {
+          "peer": "BatteryStock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 0.04599999999999851
+        },
+        {
+          "peer": "CNCShield1Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 139.4020125373
+        },
+        {
+          "peer": "CNCShield1KeeperScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 138.44741838269582
+        },
+        {
+          "peer": "CNCShield1KeeperScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 138.44741838269582
+        },
+        {
+          "peer": "CNCShield1MountScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 49.205999999999996
+        },
+        {
+          "peer": "CNCShield1MountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 80.286
+        },
+        {
+          "peer": "CNCShield1OpenTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 96.36042276647
+        },
+        {
+          "peer": "CNCShield1Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 102.15869837219999
+        },
+        {
+          "peer": "CNCShield2Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 128.61599999999999
+        },
+        {
+          "peer": "ConnectedTrialFrame",
+          "as_saved": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -36.3,
+                15.019999999999998,
+                -77.05
+              ],
+              [
+                -31.499999999999996,
+                19.819999999999997,
+                -49.06
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 6.788319423120241,
+            "bounds_mm": [
+              [
+                -35.3000001,
+                16.0199999,
+                -52.95000009999999
+              ],
+              [
+                -32.4999999,
+                18.82000010000014,
+                -49.1099999
+              ]
+            ]
+          },
+          "witness_geometry": "service-D-2-ConnectedTrialFrame-common.brep",
+          "scratch_pilot": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -36.3,
+                15.019999999999998,
+                -53.00000010014257
+              ],
+              [
+                -31.499999999999996,
+                19.270000100000004,
+                -49.06
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 6.136843679205592,
+            "bounds_mm": [
+              [
+                -35.3000001,
+                16.0199999,
+                -52.950000100142574
+              ],
+              [
+                -32.4999999,
+                18.82000010000014,
+                -49.10999989999999
+              ]
+            ]
+          }
+        },
+        {
+          "peer": "Converter A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 13.252171944712972
+        },
+        {
+          "peer": "Converter A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 15.868030361007017
+        },
+        {
+          "peer": "Converter A section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.464785481006395
+        },
+        {
+          "peer": "Converter B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 12.819681731470611
+        },
+        {
+          "peer": "Converter B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 15.504379914623174
+        },
+        {
+          "peer": "Converter B section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 21.749615639767114
+        },
+        {
+          "peer": "FemaleEastJaw",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 19.150165167261704
+        },
+        {
+          "peer": "FemaleGuideBearing",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.581899312472814
+        },
+        {
+          "peer": "FemaleOpposedThreadSpindle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 23.360396968626002
+        },
+        {
+          "peer": "FemaleWestJaw",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 18.51845898343
+        },
+        {
+          "peer": "InstalledPiece291",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 84.72599999999998
+        },
+        {
+          "peer": "InstalledPiece292",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 152.52599999999998
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "as_saved": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -36.3,
+                15.019999999999998,
+                -73.55
+              ],
+              [
+                -31.499999999999996,
+                19.819999999999997,
+                -50.75
+              ]
+            ],
+            "kind": "nominal_contact",
+            "common_mm3": 0,
+            "gap_raw_mm": 0.0
+          }
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldKeeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 126.98599999999998
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 125.21599999999997
+        },
+        {
+          "peer": "Pack A section 01 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 27.076634336647977
+        },
+        {
+          "peer": "Pack A section 02 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 28.119943888593944
+        },
+        {
+          "peer": "Pack B section 01 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 27.04696638910513
+        },
+        {
+          "peer": "Pack B section 02 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.798354956732204
+        },
+        {
+          "peer": "RightBatteryOffsetNut",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 63.01599999999999
+        },
+        {
+          "peer": "SideRStator",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 37.525999999999996
+        },
+        {
+          "peer": "V78XT60Female",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 9.93510964001673
+        },
+        {
+          "peer": "V78XT60Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 56.23488126379
+        },
+        {
+          "peer": "V78XT60MountedDock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 2.479331386630002
+        }
+      ]
+    },
+    {
+      "phase": "D",
+      "stage_station": 3,
+      "stage": "lower extracted pack screws another 10 mm",
+      "screw": "BatteryMountScrew",
+      "translation_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "same_swept_set_forward_and_return": true,
+      "native_exact_service_return": true,
+      "approach_method": "screw envelopes translated through saved legs, unmodeled thread rotation",
+      "swept_bounds_mm": [
+        [
+          -36.25,
+          15.069999999999999,
+          -90.36
+        ],
+        [
+          -31.549999999999997,
+          19.769999999999996,
+          -74.11
+        ]
+      ],
+      "peer_checks": [
+        {
+          "peer": "AxialRightBayFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.525999999999996
+        },
+        {
+          "peer": "Balance_arc",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.445999999999998
+        },
+        {
+          "peer": "Balance_plug",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 32.75728831867
+        },
+        {
+          "peer": "Balance_sleeve",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.046
+        },
+        {
+          "peer": "Balance_straight",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.359581092551153
+        },
+        {
+          "peer": "BatteryMountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 63.29599999999999
+        },
+        {
+          "peer": "BatteryStock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 2.3359999999999994
+        },
+        {
+          "peer": "CNCShield1Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 139.4020125373
+        },
+        {
+          "peer": "CNCShield1KeeperScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 138.44741838269582
+        },
+        {
+          "peer": "CNCShield1KeeperScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 138.44741838269582
+        },
+        {
+          "peer": "CNCShield1MountScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 49.205999999999996
+        },
+        {
+          "peer": "CNCShield1MountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 80.286
+        },
+        {
+          "peer": "CNCShield1OpenTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 96.36042276647
+        },
+        {
+          "peer": "CNCShield1Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 102.15869837219999
+        },
+        {
+          "peer": "CNCShield2Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 118.616
+        },
+        {
+          "peer": "ConnectedTrialFrame",
+          "as_saved": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -36.3,
+                15.019999999999998,
+                -77.05
+              ],
+              [
+                -31.499999999999996,
+                19.819999999999997,
+                -74.06
+              ]
+            ],
+            "kind": "separated",
+            "gap_floor_mm": 0.038000000000000006
+          }
+        },
+        {
+          "peer": "Converter A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 13.252171944712972
+        },
+        {
+          "peer": "Converter A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 15.868030361007017
+        },
+        {
+          "peer": "Converter A section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.464785481006395
+        },
+        {
+          "peer": "Converter B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 12.819681731470611
+        },
+        {
+          "peer": "Converter B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 15.504379914623174
+        },
+        {
+          "peer": "Converter B section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 21.749615639767114
+        },
+        {
+          "peer": "FemaleEastJaw",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 19.150165167261704
+        },
+        {
+          "peer": "FemaleGuideBearing",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.581899312472814
+        },
+        {
+          "peer": "FemaleOpposedThreadSpindle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 23.360396968626002
+        },
+        {
+          "peer": "FemaleWestJaw",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 18.51845898343
+        },
+        {
+          "peer": "InstalledPiece291",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 84.72599999999998
+        },
+        {
+          "peer": "InstalledPiece292",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 152.52599999999998
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 0.5859999999999852
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldKeeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 116.98599999999998
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 115.21599999999997
+        },
+        {
+          "peer": "Pack A section 01 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 27.076634336647977
+        },
+        {
+          "peer": "Pack A section 02 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 28.119943888593944
+        },
+        {
+          "peer": "Pack B section 01 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 27.04696638910513
+        },
+        {
+          "peer": "Pack B section 02 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.798354956732204
+        },
+        {
+          "peer": "RightBatteryOffsetNut",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 63.01599999999999
+        },
+        {
+          "peer": "SideRStator",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 37.525999999999996
+        },
+        {
+          "peer": "V78XT60Female",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 9.93510964001673
+        },
+        {
+          "peer": "V78XT60Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 56.23488126379
+        },
+        {
+          "peer": "V78XT60MountedDock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 2.479331386630002
+        }
+      ]
+    },
+    {
+      "phase": "D",
+      "stage_station": 4,
+      "stage": "park removed pack screws",
+      "screw": "BatteryMountScrew",
+      "translation_mm": [
+        -65.0,
+        0.0,
+        0.0
+      ],
+      "same_swept_set_forward_and_return": true,
+      "native_exact_service_return": true,
+      "approach_method": "screw envelopes translated through saved legs, unmodeled thread rotation",
+      "swept_bounds_mm": [
+        [
+          -101.25,
+          15.069999999999999,
+          -90.36
+        ],
+        [
+          -31.549999999999997,
+          19.769999999999996,
+          -84.11
+        ]
+      ],
+      "peer_checks": [
+        {
+          "peer": "AxialRightBayFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.525999999999996
+        },
+        {
+          "peer": "Balance_arc",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.445999999999998
+        },
+        {
+          "peer": "Balance_plug",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 32.75728831867
+        },
+        {
+          "peer": "Balance_sleeve",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.046
+        },
+        {
+          "peer": "Balance_straight",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 31.359581092551153
+        },
+        {
+          "peer": "BatteryMountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 63.29599999999999
+        },
+        {
+          "peer": "BatteryStock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 12.336
+        },
+        {
+          "peer": "CNCShield1Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 139.4020125373
+        },
+        {
+          "peer": "CNCShield1KeeperScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 138.44741838269582
+        },
+        {
+          "peer": "CNCShield1KeeperScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 138.44741838269582
+        },
+        {
+          "peer": "CNCShield1MountScrew",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 49.205999999999996
+        },
+        {
+          "peer": "CNCShield1MountScrew001",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 80.286
+        },
+        {
+          "peer": "CNCShield1OpenTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 96.36042276647
+        },
+        {
+          "peer": "CNCShield1Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 102.15869837219999
+        },
+        {
+          "peer": "CNCShield2Stock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 118.616
+        },
+        {
+          "peer": "ConnectedTrialFrame",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 7.085999999999999
+        },
+        {
+          "peer": "Converter A section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 13.986000000000006
+        },
+        {
+          "peer": "Converter A section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 15.868030361007017
+        },
+        {
+          "peer": "Converter A section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.464785481006395
+        },
+        {
+          "peer": "Converter B section 01",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 13.986000000000006
+        },
+        {
+          "peer": "Converter B section 02",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 15.504379914623174
+        },
+        {
+          "peer": "Converter B section 03",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 21.749615639767114
+        },
+        {
+          "peer": "FemaleEastJaw",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 19.150165167261704
+        },
+        {
+          "peer": "FemaleGuideBearing",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 22.581899312472814
+        },
+        {
+          "peer": "FemaleOpposedThreadSpindle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 23.360396968626002
+        },
+        {
+          "peer": "FemaleWestJaw",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 18.284909871354046
+        },
+        {
+          "peer": "InstalledPiece291",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 19.725999999999985
+        },
+        {
+          "peer": "InstalledPiece292",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 152.52599999999998
+        },
+        {
+          "peer": "InstalledV79V78BatterySaddle",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 10.585999999999986
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldKeeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 116.98599999999998
+        },
+        {
+          "peer": "InstalledV79V78LowerShieldTray",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 115.21599999999997
+        },
+        {
+          "peer": "Pack A section 01 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 27.076634336647977
+        },
+        {
+          "peer": "Pack A section 02 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 28.119943888593944
+        },
+        {
+          "peer": "Pack B section 01 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 27.04696638910513
+        },
+        {
+          "peer": "Pack B section 02 | tilted route",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 26.798354956732204
+        },
+        {
+          "peer": "RightBatteryOffsetNut",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 63.01599999999999
+        },
+        {
+          "peer": "SideRStator",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 37.525999999999996
+        },
+        {
+          "peer": "V78XT60Female",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 9.93510964001673
+        },
+        {
+          "peer": "V78XT60Keeper",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 0.535999999999988
+        },
+        {
+          "peer": "V78XT60MountedDock",
+          "kind": "guarded_swept_axis_separation",
+          "floor_mm": 10.346000000000005
+        }
+      ]
+    }
+  ]
+}

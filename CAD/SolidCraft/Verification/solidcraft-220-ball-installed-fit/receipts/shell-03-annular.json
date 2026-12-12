@@ -1,0 +1,987 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "results": [
+    {
+      "pair_id": "1248:42001",
+      "pair": [
+        "HandLPart010 circulating",
+        "InstalledPiece291"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -54.23,
+            -53.832499999999996
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.832499999999996,
+            -53.435
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.435,
+            -53.0375
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.0375,
+            -52.64
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -52.64,
+            -52.2425
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -52.2425,
+            -51.845
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -51.845,
+            -51.4475
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -51.4475,
+            -51.05
+          ],
+          "guarded_r_mm": [
+            5.859712545683122,
+            80.48499294904556
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "209:1248",
+      "pair": [
+        "InstalledPiece219",
+        "InstalledPiece291"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -81.625,
+            -77.75
+          ],
+          "guarded_r_mm": [
+            5.476,
+            52.975909984252944
+          ],
+          "shell_band_volume_mm3": 2873.340471827736,
+          "shell_band_vertices": 4,
+          "kind": "annulus_crossing"
+        },
+        {
+          "x_mm": [
+            -77.75,
+            -73.875
+          ],
+          "guarded_r_mm": [
+            5.476,
+            54.91443743623119
+          ],
+          "shell_band_volume_mm3": 182.38581380251412,
+          "shell_band_vertices": 4,
+          "kind": "annulus_crossing"
+        }
+      ],
+      "exact_stations": [
+        {
+          "ShellRoll_deg": 324.469234168,
+          "x_mm": [
+            -81.625,
+            -77.75
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              -81.675,
+              -32.8,
+              -51.984453881792135
+            ],
+            [
+              -77.69999999999996,
+              32.8,
+              46.80599876270668
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996471
+        },
+        {
+          "ShellRoll_deg": 336.469234168,
+          "x_mm": [
+            -81.625,
+            -77.75
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              -81.675,
+              -32.8,
+              -51.984453881792135
+            ],
+            [
+              -77.69999999999996,
+              32.8,
+              46.80599876270668
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996536
+        },
+        {
+          "ShellRoll_deg": 348.469234168,
+          "x_mm": [
+            -81.625,
+            -77.75
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              -81.675,
+              -32.8,
+              -51.984453881792135
+            ],
+            [
+              -77.69999999999996,
+              32.8,
+              46.80599876270668
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996482
+        },
+        {
+          "ShellRoll_deg": 308.870204795,
+          "x_mm": [
+            -77.75,
+            -73.875
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              -77.80000000000005,
+              -32.8,
+              -53.850000000004336
+            ],
+            [
+              -73.825,
+              32.8,
+              48.54216672360402
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996393
+        },
+        {
+          "ShellRoll_deg": 320.870204795,
+          "x_mm": [
+            -77.75,
+            -73.875
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              -77.80000000000005,
+              -32.8,
+              -53.850000000004336
+            ],
+            [
+              -73.825,
+              32.8,
+              48.54216672360402
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996393
+        },
+        {
+          "ShellRoll_deg": 332.870204795,
+          "x_mm": [
+            -77.75,
+            -73.875
+          ],
+          "method": "exact padded common and distance",
+          "crop_bounds_mm": [
+            [
+              -77.80000000000005,
+              -32.8,
+              -53.850000000004336
+            ],
+            [
+              -73.825,
+              32.8,
+              48.54216672360402
+            ]
+          ],
+          "kind": "separated",
+          "gap_floor_mm": 0.038000000000000006,
+          "gap_raw_mm": 0.9999999999996315
+        }
+      ],
+      "kind": "open_shell"
+    },
+    {
+      "pair_id": "1248:1717",
+      "pair": [
+        "InstalledPiece291",
+        "MaleBootClampCap"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -54.93279484881,
+            -53.00838644017375
+          ],
+          "guarded_r_mm": [
+            76.31242327257556,
+            79.99461330608287
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.00838644017375,
+            -51.0839780315375
+          ],
+          "guarded_r_mm": [
+            76.2933184953557,
+            79.9387254847577
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -51.0839780315375,
+            -49.159569622901245
+          ],
+          "guarded_r_mm": [
+            77.6092852591599,
+            79.87887927015692
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -49.159569622901245,
+            -47.235161214265
+          ],
+          "guarded_r_mm": [
+            76.13511743907647,
+            79.81921510814055
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -47.235161214265,
+            -45.31075280562875
+          ],
+          "guarded_r_mm": [
+            76.10363388449784,
+            79.75973340738418
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "1248:1720",
+      "pair": [
+        "InstalledPiece291",
+        "MaleBootClampScrew1"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -54.669327540960005,
+            -54.43182754096
+          ],
+          "guarded_r_mm": [
+            79.22067926674558,
+            80.58002548764166
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -54.43182754096,
+            -54.19432754096
+          ],
+          "guarded_r_mm": [
+            74.1798925928844,
+            80.6654319081008
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -54.19432754096,
+            -53.956827540960006
+          ],
+          "guarded_r_mm": [
+            74.11060083811235,
+            80.70824602770372
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.956827540960006,
+            -53.71932754096
+          ],
+          "guarded_r_mm": [
+            74.09093906364787,
+            80.72156514185669
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.71932754096,
+            -53.48182754096
+          ],
+          "guarded_r_mm": [
+            74.09093906364787,
+            80.72156514185669
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.48182754096,
+            -53.24432754096
+          ],
+          "guarded_r_mm": [
+            74.11060083811235,
+            80.70824602770372
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.24432754096,
+            -53.00682754096
+          ],
+          "guarded_r_mm": [
+            74.1798925928844,
+            80.6654319081008
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.00682754096,
+            -52.76932754096
+          ],
+          "guarded_r_mm": [
+            79.22067926674558,
+            80.58002548764166
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "1248:1726",
+      "pair": [
+        "InstalledPiece291",
+        "MaleEastJaw"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -42.68436759476,
+            -42.242353966764995
+          ],
+          "guarded_r_mm": [
+            117.63646292264268,
+            125.62873533567017
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -42.242353966764995,
+            -41.80034033877
+          ],
+          "guarded_r_mm": [
+            117.62902578194067,
+            125.62522778742029
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -41.80034033877,
+            -41.358326710775
+          ],
+          "guarded_r_mm": [
+            106.62833441594171,
+            125.6173974125485
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -41.358326710775,
+            -40.91631308278
+          ],
+          "guarded_r_mm": [
+            106.62000224172453,
+            125.6095741565441
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -40.91631308278,
+            -40.474299454785
+          ],
+          "guarded_r_mm": [
+            106.61167837538999,
+            125.60175802073753
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -40.474299454785,
+            -40.03228582679
+          ],
+          "guarded_r_mm": [
+            106.6103735426335,
+            125.59394900645842
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -40.03228582679,
+            -39.590272198795006
+          ],
+          "guarded_r_mm": [
+            117.59195486275166,
+            125.58614711503546
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -39.590272198795006,
+            -39.1482585708
+          ],
+          "guarded_r_mm": [
+            117.58864526166414,
+            125.57835234779648
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "1248:1729",
+      "pair": [
+        "InstalledPiece291",
+        "MaleGuideBearing"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -56.94709436068,
+            -54.585379724133745
+          ],
+          "guarded_r_mm": [
+            118.80967000847778,
+            121.34781426656932
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -54.585379724133745,
+            -52.22366508758749
+          ],
+          "guarded_r_mm": [
+            118.76816801380838,
+            139.91836772541598
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -52.22366508758749,
+            -49.86195045104124
+          ],
+          "guarded_r_mm": [
+            118.72688118551774,
+            139.91466518615275
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -49.86195045104124,
+            -47.50023581449499
+          ],
+          "guarded_r_mm": [
+            118.68580974810807,
+            139.87607944993644
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -47.50023581449499,
+            -45.138521177948746
+          ],
+          "guarded_r_mm": [
+            118.64495392522034,
+            139.84233020818655
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -45.138521177948746,
+            -42.77680654140249
+          ],
+          "guarded_r_mm": [
+            118.60431393962871,
+            139.79946139613483
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -42.77680654140249,
+            -40.41509190485624
+          ],
+          "guarded_r_mm": [
+            118.56389001323507,
+            139.7614293819891
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -40.41509190485624,
+            -38.05337726830999
+          ],
+          "guarded_r_mm": [
+            118.52605152803902,
+            121.04957151589154
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "1248:1732",
+      "pair": [
+        "InstalledPiece291",
+        "MaleOpposedThreadSpindle"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -58.180444587341064,
+            -55.58756397888841
+          ],
+          "guarded_r_mm": [
+            121.65707124968571,
+            125.09528786101545
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -55.58756397888841,
+            -52.994683370435766
+          ],
+          "guarded_r_mm": [
+            121.84868248996005,
+            124.72087324295204
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -52.994683370435766,
+            -50.40180276198311
+          ],
+          "guarded_r_mm": [
+            121.80340652768349,
+            124.67408054530144
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -50.40180276198311,
+            -47.80892215353046
+          ],
+          "guarded_r_mm": [
+            121.5093900940213,
+            124.94156091549183
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -47.80892215353046,
+            -45.21604154507781
+          ],
+          "guarded_r_mm": [
+            121.44727699056216,
+            124.87724481914141
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -45.21604154507781,
+            -42.623160936625155
+          ],
+          "guarded_r_mm": [
+            121.66908289212512,
+            124.53518109649785
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -42.623160936625155,
+            -40.03028032817251
+          ],
+          "guarded_r_mm": [
+            121.62481067732776,
+            124.4893750783463
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -40.03028032817251,
+            -37.437399719719856
+          ],
+          "guarded_r_mm": [
+            121.58262388759094,
+            124.44381641496577
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    },
+    {
+      "pair_id": "1248:1735",
+      "pair": [
+        "InstalledPiece291",
+        "MaleWestJaw"
+      ],
+      "shell": "InstalledPiece291",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "tested_annuli": [
+        {
+          "x_mm": [
+            -55.85221305819,
+            -55.410199430195
+          ],
+          "guarded_r_mm": [
+            117.86152134095902,
+            125.86535990624402
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -55.410199430195,
+            -54.9681858022
+          ],
+          "guarded_r_mm": [
+            117.85385696185487,
+            125.8617577112295
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -54.9681858022,
+            -54.526172174204994
+          ],
+          "guarded_r_mm": [
+            106.88035555287435,
+            125.853715875557
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -54.526172174204994,
+            -54.08415854620999
+          ],
+          "guarded_r_mm": [
+            106.8717767807169,
+            125.84568111871772
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -54.08415854620999,
+            -53.64214491821499
+          ],
+          "guarded_r_mm": [
+            106.8632062578769,
+            125.83765344206788
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.64214491821499,
+            -53.200131290219986
+          ],
+          "guarded_r_mm": [
+            106.86186273208693,
+            125.82963284696281
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -53.200131290219986,
+            -52.75811766222499
+          ],
+          "guarded_r_mm": [
+            117.81564919594055,
+            125.82161933475706
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        },
+        {
+          "x_mm": [
+            -52.75811766222499,
+            -52.31610403422999
+          ],
+          "guarded_r_mm": [
+            117.81223776056822,
+            125.81361290680428
+          ],
+          "shell_band_volume_mm3": 0,
+          "shell_band_vertices": 0,
+          "kind": "annulus_disjoint"
+        }
+      ],
+      "exact_stations": [],
+      "kind": "continuous_shell_clear"
+    }
+  ]
+}

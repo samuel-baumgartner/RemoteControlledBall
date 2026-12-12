@@ -1,0 +1,110 @@
+swing    0.0: clear
+swing   20.0: clear
+swing   30.0: clear
+swing   36.0: armxGSwitchA=3.34[45..48,28..32,-21..-19]
+swing  -20.0: clear
+swing  -30.0: clear
+swing  -36.0: armxGSwitchB=3.34[-48..-45,28..32,-21..-19]
+static PendulumFrame x GStriker = 24.66
+  frame                    fix    145.7 g  at (  -0.3,  -10.0,    1.5)
+  caps                     fix     25.0 g  at (  -0.0,   -2.2,   -0.2)
+  side ext + arms          fix      9.4 g  at (   0.0,    0.0,   -9.0)
+  main pinion              fix     11.7 g  at (  54.3,  -45.0,   -9.6)
+  fixed WS gear + screw    fix      1.3 g  at (  -0.0,   39.0,   -0.0)
+  back plug                fix      3.1 g  at (   7.3,  -35.0,  -53.0)
+  main motor               fix    280.0 g  at (  10.4,  -45.1,   -9.2)
+  side motor R             fix    280.0 g  at (  54.6,   -0.0,    0.4)
+  side motor L             fix    280.0 g  at ( -54.6,   -0.0,    0.4)
+  CNC board                fix     40.0 g  at (  -0.0,   -5.0,   41.5)
+  ESP + MPU                fix     13.0 g  at ( -35.0,  -52.0,    9.0)
+  stepdown                 fix     15.0 g  at (   0.0,   38.2,   55.2)
+  switches                 fix      2.0 g  at (   0.0,   30.0,  -17.5)
+  pole bearings (inner)    fix     12.0 g  at (   0.0,   -0.0,    0.0)
+  wires, leads             fix     35.0 g  at (  -0.3,  -10.0,    1.5)
+  battery                  fix     80.0 g  at (   0.0,   11.8,   -3.5)
+  XT60 pair + leads        fix     15.0 g  at (   8.2,   -3.5,  -41.9)
+  back coins               fix      0.0 g  at (  -5.4,  -35.0,  -53.0)
+  WS motor                 arm    280.0 g  at (   0.4,   45.6,  -38.2)
+  WS motor lead            arm      5.0 g  at (   0.4,   45.6,  -38.2)
+  cradle print             arm     12.7 g  at (  -0.0,   42.4,  -24.3)
+  pinion                   arm      0.3 g  at (   0.0,   45.6,  -11.7)
+  M3 screws                arm      3.2 g  at (   0.4,   45.6,  -38.2)
+fixed 1.248 kg S_r 0.77 Y_r -14.42 | arm 0.301 kg S_m 11.31 X_m 0.12 Y_m 13.71 kg mm (arm COM depth 37.6 mm)
+pendulum 1.549 kg | shell 379 g | ball 1.928 kg | rest COM depth 6.28 mm, pitch hang -3.4 deg
+  swing 20: lean 19.3 deg
+  swing 30: lean 28.7 deg
+  swing 36: lean 34.4 deg
+  swing -20: lean -18.1 deg
+  swing -30: lean -27.5 deg
+  swing -36: lean -33.2 deg
+  (at swing 0 the cradle's x offset leans it 0.6 deg)
+frame overhang Ball_v5.FCStd 21098 mm2, this 20178 mm2; cells that grew:
+    cell (-20, 10, -30): +425
+    cell (20, 10, -10): +384
+    cell (-20, 20, -20): +358
+    cell (-20, 20, 10): +292
+    cell (-20, 10, 30): +285
+    cell (-10, -40, -60): +234
+    cell (30, -60, 20): +230
+    cell (30, -50, 30): +230
+    cell (30, 30, 30): +197
+    cell (-10, -30, 0): +138
+    cell (-40, 30, 40): +137
+    cell (20, 20, -10): +118
+    cell (40, 30, -10): +109
+    cell (30, 0, -30): +105
+    cell (-10, -30, -40): +99
+    cell (0, 30, 0): +91
+    cell (20, 10, -40): +89
+    cell (50, 30, -10): +79
+    cell (-10, -10, 0): +77
+    cell (0, -10, -30): +76
+    cell (-10, 0, -40): +76
+    cell (-50, 30, -10): +75
+    cell (20, 10, -30): +72
+    cell (-50, 30, -20): +71
+    cell (-40, 30, 30): +70
+    cell (30, 30, 0): +67
+    cell (-20, 10, 0): +67
+    cell (30, 40, 30): +63
+    cell (10, -50, -30): +59
+    cell (30, 20, 10): +53
+    cell (30, 10, -30): +53
+    cell (-40, 40, 30): +53
+    cell (50, 30, -20): +51
+    cell (30, -10, -30): +51
+    cell (-20, 10, 20): +49
+    cell (-20, 10, -20): +49
+    cell (-10, -50, -50): +48
+    cell (-10, -30, -10): +39
+    cell (-20, 20, 20): +36
+    cell (-10, -30, -30): +34
+    cell (-60, 30, -20): +31
+    cell (30, 30, 10): +31
+    cell (30, 20, -10): +31
+    cell (0, 40, 0): +27
+    cell (40, 30, -20): +22
+    cell (10, 10, -40): +20
+    cell (20, 20, -40): +19
+    cell (20, 0, -40): +18
+    cell (-20, 10, 40): +17
+overhang cradle (build (0, 1, 0)): 123 mm2
+    cell (0, 60, -20): 31
+    cell (-20, 30, -20): 25
+    cell (20, 30, -20): 25
+    cell (10, 60, -20): 7
+    cell (-10, 50, -20): 7
+    cell (-10, 60, -20): 7
+    cell (10, 50, -20): 6
+    cell (-20, 60, -20): 5
+    cell (20, 60, -20): 5
+overhang fixed gear (build (0, 1, 0)): 115 mm2
+    cell (0, 40, 0): 35
+    cell (0, 40, -10): 10
+    cell (-10, 40, 0): 10
+    cell (10, 40, 0): 10
+    cell (0, 40, 10): 10
+    cell (-10, 40, 10): 10
+    cell (10, 40, -10): 10
+    cell (10, 40, 10): 10
+    cell (-10, 40, -10): 10

@@ -1,0 +1,1035 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "service_row": "Service with tilted pack",
+  "stage_entry": {
+    "PackScrewParkX": "65 mm",
+    "SideRServiceIn": "1",
+    "BridgeParkX": "50 mm",
+    "s2_mount_park": "45 mm",
+    "SideRKeeperScrewParkY": "135 mm",
+    "SideRKeeperParkY": "65 mm",
+    "SteckLift": "1",
+    "RightShellWithdrawal": "133 mm",
+    "ConverterTrayDogleg": "0",
+    "Shield1ScrewDrop": "1",
+    "BridgeLower": "9 mm",
+    "Shield1Withdraw": "56 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "SteckScrewDrop": "1",
+    "Shield2Stow": "90 mm",
+    "Shield2Withdraw": "42 mm",
+    "ConverterTrayLift": "0",
+    "WSAxialDriverPark": "0 mm",
+    "SideRServiceY": "24 mm",
+    "PackEscort": "65 mm",
+    "s2_mount_release": "24 mm",
+    "BridgeScrewParkX": "50 mm",
+    "ConverterMountService": "0",
+    "WSPull": "0 mm",
+    "FemaleGripRetract": "0 mm",
+    "SeamWithdrawal": "120.85 mm",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm",
+    "BridgeScrewWithdraw": "30 mm",
+    "WSClampBackoff": "0 mm",
+    "FemaleTilt": "-20 deg",
+    "PackScrewWithdraw": "35 mm",
+    "SideRKeeperScrewExtraZ": "35 mm",
+    "MaleGripRetract": "35 mm",
+    "RightShellDogleg": "0 mm",
+    "SeamTwist": "-22 deg",
+    "SideRServiceDrop": "1",
+    "SideRKeeperScrewDrop": "1",
+    "Mini560MountLeftCenter": "0",
+    "Mini560MountLeftPark": "0",
+    "Mini560MountRightCenter": "0",
+    "Mini560MountRightPark": "0",
+    "Mini560ForkOffsetY": "155 mm",
+    "Mini560ForkOffsetZ": "5 mm",
+    "Mini560ForkScrewOffsetY": "205 mm"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "unthread mounts upward",
+      "controls": {
+        "ConverterMountService": "1"
+      },
+      "moving": [
+        "StepdownMountScrew",
+        "StepdownMountScrew001"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownMountScrew": [
+          -10.65,
+          55.57,
+          41.11119543065537
+        ],
+        "StepdownMountScrew001": [
+          10.65,
+          55.57,
+          41.11119543065537
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownMountScrew": [
+          0.0,
+          0.0,
+          6.900000000000006
+        ],
+        "StepdownMountScrew001": [
+          0.0,
+          0.0,
+          6.900000000000006
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "center left removed mount",
+      "controls": {
+        "Mini560MountLeftCenter": "1"
+      },
+      "moving": [
+        "StepdownMountScrew"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownMountScrew": [
+          1.3302577767789653e-16,
+          55.57,
+          41.11119543065537
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownMountScrew": [
+          10.65,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "park left removed mount",
+      "controls": {
+        "Mini560MountLeftPark": "1"
+      },
+      "moving": [
+        "StepdownMountScrew"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownMountScrew": [
+          1.3302577767789635e-16,
+          55.57,
+          142.21119543065535
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownMountScrew": [
+          -1.7256332301709633e-31,
+          0.0,
+          101.09999999999998
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "center right removed mount",
+      "controls": {
+        "Mini560MountRightCenter": "1"
+      },
+      "moving": [
+        "StepdownMountScrew001"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownMountScrew001": [
+          1.6214481807417998e-16,
+          55.57,
+          41.11119543065537
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownMountScrew001": [
+          -10.65,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "park right removed mount",
+      "controls": {
+        "Mini560MountRightPark": "1"
+      },
+      "moving": [
+        "StepdownMountScrew001"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownMountScrew001": [
+          1.6214481807417892e-16,
+          55.57,
+          132.21119543065535
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownMountScrew001": [
+          -1.0600318413907346e-30,
+          0.0,
+          91.09999999999998
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "conditional G wire release gate (representation)",
+      "controls": {
+        "Mini560ServiceSeparated": "1"
+      },
+      "moving": [],
+      "peers": [],
+      "centers_mm": {},
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "lift supported tray and wire ends",
+      "controls": {
+        "ConverterTrayLift": ".075"
+      },
+      "moving": [
+        "StepdownOpenTray",
+        "StepdownKeeper",
+        "StepdownKeeperScrew",
+        "StepdownKeeperScrew001",
+        "StepdownStock",
+        "Mini560 provisional component envelope",
+        "Mini560 A jacket 01",
+        "Mini560 A jacket 02",
+        "Mini560 A jacket 03",
+        "Mini560 A jacket 04",
+        "Mini560 A jacket 05",
+        "Mini560 A pad exit 01",
+        "Mini560 A pad exit 02",
+        "Mini560 A pad exit 03",
+        "Mini560 B jacket 01",
+        "Mini560 B jacket 02",
+        "Mini560 B jacket 03",
+        "Mini560 B jacket 04",
+        "Mini560 B jacket 05",
+        "Mini560 B pad exit 01",
+        "Mini560 B pad exit 02",
+        "Mini560 B pad exit 03"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownOpenTray": [
+          -4.27559823611692,
+          64.2934264710978,
+          41.87468099846567
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          74.69201904100912,
+          45.472947702200436
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          77.2,
+          46.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          77.2,
+          46.24385364430501
+        ],
+        "StepdownStock": [
+          0.02003166168771449,
+          66.99018938446093,
+          42.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583877,
+          66.98553802856132,
+          45.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          64.05,
+          45.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          64.04194851640324,
+          45.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          63.349999999999994,
+          45.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          62.65805148359675,
+          45.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          62.65,
+          46.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          62.65,
+          46.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          62.65,
+          45.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          62.65,
+          44.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          69.15,
+          45.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          69.3653083692906,
+          45.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          70.545,
+          45.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          71.7246916307094,
+          45.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          71.94000000000003,
+          46.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          71.94,
+          46.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          71.94,
+          45.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          71.94,
+          44.1
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownStock": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 provisional component envelope": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A jacket 01": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A jacket 02": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A jacket 03": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A jacket 04": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A jacket 05": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A pad exit 01": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A pad exit 02": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 A pad exit 03": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B jacket 01": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B jacket 02": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B jacket 03": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B jacket 04": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B jacket 05": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B pad exit 01": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B pad exit 02": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "Mini560 B pad exit 03": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "StepdownKeeper": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "StepdownKeeperScrew": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "StepdownKeeperScrew001": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "StepdownOpenTray": [
+          0.0,
+          0.0,
+          6.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "clear mounting register",
+      "controls": {
+        "ConverterTrayDogleg": "1"
+      },
+      "moving": [
+        "StepdownOpenTray",
+        "StepdownKeeper",
+        "StepdownKeeperScrew",
+        "StepdownKeeperScrew001",
+        "StepdownStock",
+        "Mini560 provisional component envelope",
+        "Mini560 A jacket 01",
+        "Mini560 A jacket 02",
+        "Mini560 A jacket 03",
+        "Mini560 A jacket 04",
+        "Mini560 A jacket 05",
+        "Mini560 A pad exit 01",
+        "Mini560 A pad exit 02",
+        "Mini560 A pad exit 03",
+        "Mini560 B jacket 01",
+        "Mini560 B jacket 02",
+        "Mini560 B jacket 03",
+        "Mini560 B jacket 04",
+        "Mini560 B jacket 05",
+        "Mini560 B pad exit 01",
+        "Mini560 B pad exit 02",
+        "Mini560 B pad exit 03"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownOpenTray": [
+          -4.275598236116921,
+          66.4934264710978,
+          41.87468099846567
+        ],
+        "StepdownKeeper": [
+          1.9495874627150336,
+          76.89201904100912,
+          45.472947702200436
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          46.24385364430501
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          46.24385364430501
+        ],
+        "StepdownStock": [
+          0.020031661687714485,
+          69.19018938446095,
+          42.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.02829794529658337,
+          69.18553802856133,
+          45.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          66.25,
+          45.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          66.24194851640323,
+          45.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          65.55,
+          45.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          64.85805148359675,
+          45.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          64.85,
+          46.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          64.85,
+          46.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          64.85,
+          45.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          64.85,
+          44.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          71.35000000000001,
+          45.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          71.5653083692906,
+          45.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          72.745,
+          45.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          73.9246916307094,
+          45.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          74.14000000000003,
+          46.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          74.14,
+          46.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          74.14,
+          45.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          74.14,
+          44.1
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownStock": [
+          -3.469446951953614e-18,
+          2.200000000000017,
+          0.0
+        ],
+        "Mini560 provisional component envelope": [
+          5.065392549852277e-16,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 A jacket 01": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 A jacket 02": [
+          0.0,
+          2.1999999999999886,
+          0.0
+        ],
+        "Mini560 A jacket 03": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 A jacket 04": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 A jacket 05": [
+          0.0,
+          2.1999999999999957,
+          0.0
+        ],
+        "Mini560 A pad exit 01": [
+          0.0,
+          2.1999999999999957,
+          0.0
+        ],
+        "Mini560 A pad exit 02": [
+          0.0,
+          2.1999999999999957,
+          0.0
+        ],
+        "Mini560 A pad exit 03": [
+          0.0,
+          2.1999999999999957,
+          0.0
+        ],
+        "Mini560 B jacket 01": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B jacket 02": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B jacket 03": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B jacket 04": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B jacket 05": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B pad exit 01": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B pad exit 02": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "Mini560 B pad exit 03": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "StepdownKeeper": [
+          -4.440892098500626e-16,
+          2.200000000000003,
+          0.0
+        ],
+        "StepdownKeeperScrew": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "StepdownKeeperScrew001": [
+          0.0,
+          2.200000000000003,
+          0.0
+        ],
+        "StepdownOpenTray": [
+          -8.881784197001252e-16,
+          2.200000000000003,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "carry to exposed service support",
+      "controls": {
+        "ConverterTrayLift": "1"
+      },
+      "moving": [
+        "StepdownOpenTray",
+        "StepdownKeeper",
+        "StepdownKeeperScrew",
+        "StepdownKeeperScrew001",
+        "StepdownStock",
+        "Mini560 provisional component envelope",
+        "Mini560 A jacket 01",
+        "Mini560 A jacket 02",
+        "Mini560 A jacket 03",
+        "Mini560 A jacket 04",
+        "Mini560 A jacket 05",
+        "Mini560 A pad exit 01",
+        "Mini560 A pad exit 02",
+        "Mini560 A pad exit 03",
+        "Mini560 B jacket 01",
+        "Mini560 B jacket 02",
+        "Mini560 B jacket 03",
+        "Mini560 B jacket 04",
+        "Mini560 B jacket 05",
+        "Mini560 B pad exit 01",
+        "Mini560 B pad exit 02",
+        "Mini560 B pad exit 03"
+      ],
+      "peers": [],
+      "centers_mm": {
+        "StepdownOpenTray": [
+          -4.275598236116929,
+          66.49342647109782,
+          115.87468099846566
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          76.89201904100912,
+          119.47294770220044
+        ],
+        "StepdownKeeperScrew": [
+          -16.25,
+          79.4,
+          120.24385364430502
+        ],
+        "StepdownKeeperScrew001": [
+          16.25,
+          79.4,
+          120.24385364430502
+        ],
+        "StepdownStock": [
+          0.020031661687714548,
+          69.19018938446095,
+          116.8
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583454,
+          69.18553802856133,
+          119.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          66.25,
+          119.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          66.24194851640323,
+          119.50287552985598
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          65.55,
+          119.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          64.85805148359675,
+          119.99712447014402
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          64.85,
+          120.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          64.85,
+          120.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297359,
+          64.85,
+          119.49837281270264
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          64.85,
+          118.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          71.35000000000001,
+          119.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          71.5653083692906,
+          119.53858572926354
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          72.745,
+          119.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          73.9246916307094,
+          119.96141427073646
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          74.14000000000003,
+          120.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          74.14,
+          120.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297358,
+          74.14,
+          119.49837281270264
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          74.14,
+          118.10000000000001
+        ]
+      },
+      "native_changed_mm": {
+        "StepdownStock": [
+          6.245004513516506e-17,
+          0.0,
+          74.0
+        ],
+        "Mini560 provisional component envelope": [
+          -8.326672684688674e-17,
+          0.0,
+          74.0
+        ],
+        "Mini560 A jacket 01": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 A jacket 02": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 A jacket 03": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 A jacket 04": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 A jacket 05": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 A pad exit 01": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 A pad exit 02": [
+          -1.7763568394002505e-15,
+          0.0,
+          74.0
+        ],
+        "Mini560 A pad exit 03": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B jacket 01": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B jacket 02": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B jacket 03": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B jacket 04": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B jacket 05": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B pad exit 01": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "Mini560 B pad exit 02": [
+          -1.7763568394002505e-15,
+          0.0,
+          74.0
+        ],
+        "Mini560 B pad exit 03": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "StepdownKeeper": [
+          4.440892098500626e-16,
+          0.0,
+          74.0
+        ],
+        "StepdownKeeperScrew": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "StepdownKeeperScrew001": [
+          0.0,
+          0.0,
+          74.0
+        ],
+        "StepdownOpenTray": [
+          -7.993605777301127e-15,
+          1.4210854715202004e-14,
+          74.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {}
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "ConverterTrayLift": ".075"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "ConverterTrayDogleg": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "ConverterTrayLift": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560ServiceSeparated": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560MountRightPark": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560MountRightCenter": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560MountLeftPark": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560MountLeftCenter": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "ConverterMountService": "0"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

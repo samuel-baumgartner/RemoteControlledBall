@@ -1,0 +1,54 @@
+{
+  "scope": "Historical prototypes and invalid audit approaches retained; nonecountascurrentclearance. Canonical CAD unchanged during development.",
+  "jobs": [
+    {
+      "job": "20261103T150610-ba12c89f8f0b",
+      "result": "prototypefailed",
+      "reason": "Unslotted broad roof intercepted soldertabs; wideningrootdeformationclearance needed."
+    },
+    {
+      "job": "20261103T150708-e7b1e3159119",
+      "result": "prototypeclear",
+      "reason": "Correctedroofslot,18entry/capturepairs pass; later finalsaved-materialaudit supersedes."
+    },
+    {
+      "job": "20261103T150828-98de600361b1",
+      "result": "builderdiagnostic",
+      "reason": "Strict BREPexportbytes changed due1e-14 serializationroundoff after recompute; no geometricdifferentretainedshape. Final savedZIPs independently byte-identical for all40unchangedphysicalparts."
+    },
+    {
+      "job": "20261103T152140-33e7db7ded25",
+      "result": "invalidreleaseaudit",
+      "reason": "Oversizedreleasebox includednonleafrim; final usesexactactualmaterial intersectedwithnominalleaf."
+    },
+    {
+      "job": "20261103T153019-0946091536d9",
+      "result": "invalidtoolapproachanddeltaAPI",
+      "reason": "Straight\u2212Y cleanup clippedoldrim; finalLapproachfrombelowpassed. Actualrelease/battery/mainentrypass."
+    },
+    {
+      "job": "20261103T153841-c55310396d3c",
+      "result": "completedassembly_then_delta_API_error",
+      "reason": "All8assemblybatchpass; lateremptyBooleanoperation raised. Rawreport preserved asevidence/core_raw.json; independentdelta.json completesproof."
+    },
+    {
+      "job": "20261103T153857-e34542d85740",
+      "result": "failedwireloading",
+      "reason": "AdaptedV9Ylanes clippedoneleadaboveV7portceiling. FinalusesXlanesinport andZ-separatedexternalbridge."
+    },
+    {
+      "job": "20261103T154903-b843892c1d34",
+      "result": "failedwireloading",
+      "reason": "X-separateddiagonalSbridge let3.2mmenvelopesoverlap; finaladds3.5mmZlaneseparationafterexternalexit."
+    }
+  ],
+  "remote_results": "Each exact job output/log retained in sharedremote-work job; fetched localresults remain under ~/.local/state/provincia-remote/results/RemoteControlledBall-3f03a665/.",
+  "accepted_final": {
+    "build": "20261103T151724-733e5df74f2f",
+    "assemblycompletedstages": "20261103T153841-c55310396d3c",
+    "delta": "20261103T155006-0839cbd2b562",
+    "loading": "20261103T155033-45a02edbcad0",
+    "wire": "20261103T153111-ae2d4f892cb0",
+    "print": "20261103T152614-bff1e33b361b"
+  }
+}

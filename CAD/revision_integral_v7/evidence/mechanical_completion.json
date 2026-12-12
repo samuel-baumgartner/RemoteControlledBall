@@ -1,0 +1,335 @@
+{
+  "ready": true,
+  "candidate_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+  "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075",
+  "completed_core_batches": {
+    "all_physical_static": 861,
+    "actual_release_clear_at_seated_plug": 5,
+    "complete_stock_mated_plug_entry_from_below": 403,
+    "stock_connector_six_direction_capture": 6,
+    "two_actual_3mm_leads_through_open_upper_window": 62,
+    "support_and_release_tool_corridors": 332,
+    "shifted_pack_entry_actual_rooted_bay_release": 336,
+    "main_motor_and_tested_pressfit_pinion_entry": 377
+  },
+  "raw_core_scope": "Eight completed assembly/static/tool batches; later construction-delta code in original monolithic run raised on a zero Boolean. Rawreadyfalse preserved. Independent delta.json supersedes only that unfinished stage.",
+  "delta_proof": {
+    "bounds": [
+      -31,
+      21,
+      -20,
+      19.2,
+      -130,
+      6.2
+    ],
+    "changed_generated_features": [
+      {
+        "name": "GMainLatchHooks",
+        "kind": "MainLatchHooks",
+        "bounds": [
+          -33.05,
+          33.05,
+          -63.574520188838214,
+          77.0,
+          -86.7,
+          58.219010776198736
+        ],
+        "material_delta_solids": [
+          {
+            "sign": "added",
+            "volume": 17.12528023648701,
+            "bounds": [
+              5.13429728781178,
+              5.856486957544542,
+              2.6499999999999995,
+              14.25,
+              -86.7,
+              -83.95
+            ]
+          },
+          {
+            "sign": "removed",
+            "volume": 17.12528023648701,
+            "bounds": [
+              4.03429728781178,
+              5.13429728781178,
+              2.6499999999999995,
+              14.25,
+              -86.7,
+              -83.95
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GWebSled",
+        "kind": "WebSled",
+        "bounds": [
+          -32.400000000000006,
+          32.400000000000006,
+          -2.3,
+          19.099999999999998,
+          -7.0,
+          6.0
+        ],
+        "material_delta_solids": [
+          {
+            "sign": "added",
+            "volume": 13.743269415014373,
+            "bounds": [
+              6.63429728781178,
+              7.35648695754454,
+              17.2,
+              19.099999999999998,
+              -7.0,
+              6.0
+            ]
+          },
+          {
+            "sign": "added",
+            "volume": 42.248095679366465,
+            "bounds": [
+              -26.86570271218822,
+              -26.14351304245546,
+              -2.3,
+              17.2,
+              -1.5,
+              1.5
+            ]
+          },
+          {
+            "sign": "removed",
+            "volume": 42.24809567936655,
+            "bounds": [
+              6.13429728781178,
+              6.856486957544542,
+              -2.3,
+              17.2,
+              -1.5,
+              1.5
+            ]
+          },
+          {
+            "sign": "removed",
+            "volume": 13.743269415014423,
+            "bounds": [
+              -27.36570271218822,
+              -26.64351304245546,
+              17.2,
+              19.099999999999998,
+              -7.0,
+              6.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GSledBlock",
+        "kind": "SledBlock",
+        "bounds": [
+          -27.36570271218822,
+          7.356486957544542,
+          -3.0999999999999996,
+          19.099999999999998,
+          -86.9,
+          6.0
+        ],
+        "material_delta_solids": [
+          {
+            "sign": "added",
+            "volume": 1306.1739023687624,
+            "bounds": [
+              6.63429728781178,
+              7.356486957544542,
+              -3.0999999999999996,
+              19.099999999999998,
+              -86.9,
+              6.0
+            ]
+          },
+          {
+            "sign": "removed",
+            "volume": 1306.1739023687637,
+            "bounds": [
+              -27.36570271218822,
+              -26.64351304245546,
+              -3.0999999999999996,
+              19.099999999999998,
+              -86.9,
+              6.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GSledChannel",
+        "kind": "SledChannel",
+        "bounds": [
+          -70.26933695081277,
+          70.26951468533365,
+          -13.4,
+          83.0,
+          -106.9,
+          46.598222182617306
+        ],
+        "material_delta_solids": [
+          {
+            "sign": "added",
+            "volume": 1287.259754918462,
+            "bounds": [
+              5.03429728781178,
+              5.756486957544542,
+              -0.7,
+              17.599999999999998,
+              -106.9,
+              -8.099999999999994
+            ]
+          },
+          {
+            "sign": "added",
+            "volume": 9.244027772579372,
+            "bounds": [
+              6.734297287811781,
+              7.456486957544543,
+              14.45,
+              15.25,
+              -87.9,
+              -71.9
+            ]
+          },
+          {
+            "sign": "added",
+            "volume": 9.244027772579361,
+            "bounds": [
+              6.734297287811781,
+              7.456486957544543,
+              1.6499999999999992,
+              2.4499999999999993,
+              -87.9,
+              -71.9
+            ]
+          },
+          {
+            "sign": "removed",
+            "volume": 1305.7478104636248,
+            "bounds": [
+              -25.765702712188222,
+              -25.04351304245546,
+              -0.7,
+              17.599999999999998,
+              -106.9,
+              -8.099999999999994
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GESPEntryLeaf",
+        "kind": "ESPLeaf",
+        "bounds": [
+          -24.1,
+          -20.599999999999998,
+          -54.60000000000001,
+          -47.00000000000001,
+          22.249999999999996,
+          39.05
+        ],
+        "material_delta_solids": []
+      },
+      {
+        "name": "GPCBLeftBypass",
+        "kind": "PCBLeftBypass",
+        "bounds": [
+          -33.0,
+          -30.4,
+          16.0,
+          25.0,
+          21.0,
+          51.4
+        ],
+        "material_delta_solids": []
+      }
+    ],
+    "invariant_generated_features": [
+      "GBayonetSlotsR",
+      "GBayonetSlotsL",
+      "GCapLugsR",
+      "GCapLugsL",
+      "GMainLatchCuts",
+      "GWebMain",
+      "GElectronicsTrays",
+      "GCaseOuter",
+      "GRack",
+      "GCaseCavity",
+      "GMainBore",
+      "GBoard_cnc",
+      "GBoard_steck",
+      "GBoard_stepdown",
+      "GFree_cnc",
+      "GFree_steck",
+      "GFree_stepdown",
+      "GCaseSnap",
+      "GWSHub",
+      "GWSBore",
+      "GPinionPass",
+      "GJointSweep",
+      "GSideExtR",
+      "GExtPocketR",
+      "GSideExtL",
+      "GExtPocketL",
+      "GJointCollar",
+      "GJointLugs",
+      "GJointBore",
+      "GArmR",
+      "GArmL",
+      "GEndstopCuts",
+      "GStriker",
+      "GSwitchA",
+      "GSwitchB",
+      "GCableRibs",
+      "GCableCuts",
+      "GSwitchHolderA",
+      "GSwitchHolderB",
+      "GCoins",
+      "GXT60",
+      "GArmPlateR",
+      "GArmPlateL",
+      "GArmGearR",
+      "GArmGearL",
+      "GArmPinionR",
+      "GArmPinionL",
+      "GArmSaddle",
+      "GArmDriveCut",
+      "GArmLidR",
+      "GArmLidL",
+      "GPoleAdapterR",
+      "GPoleAdapterL",
+      "GAxleClampR",
+      "GAxleClampL",
+      "GArmSpacerR",
+      "GArmSpacerL",
+      "GCoinRetainer0",
+      "GCoinRetainer1",
+      "GCapFrameMounts",
+      "GMainForkAnchors",
+      "GLidCounterfaces",
+      "GPCBBridges",
+      "GSmallMountCutters",
+      "GCNCEntryLeaf",
+      "GSwitchKeeperA",
+      "GSwitchKeeperB",
+      "GWSRetainerClip"
+    ],
+    "axially_separated_dynamic_parts": [
+      "GArmGearR",
+      "GArmGearL",
+      "GSideExtR",
+      "GSideExtL",
+      "GArmR",
+      "GArmL",
+      "MainGear"
+    ]
+  },
+  "inherited_full_motion": "../revision_layout_v7/evidence/final/audit/layout_audit.json",
+  "scope": "Retained physical interfaces byte-identical except shifted Battery and locally changed Frame. Prior exact full-motion evidence applies to unchanged material; changed construction material is bounded away from all rotating envelopes."
+}

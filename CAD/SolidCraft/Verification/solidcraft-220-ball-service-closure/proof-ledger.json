@@ -1,0 +1,153 @@
+{
+  "schema": "rcball/solidcraft-service-closure/1",
+  "native_archive": "internal/Ø220-Ball.sc",
+  "native_archive_sha256": "df6a5ed085dc9e08b197fc7a1a3fafc2ba24567ddf3846b85c9cd8bbf9c00c79",
+  "source_archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "host": "pop-os",
+  "solidcraft_cli": "0.51.2",
+  "disposition": "Internal CAD checkpoint. Complete belt and connected converter service remain open.",
+  "configuration": {
+    "rows": [
+      "Operating",
+      "Service",
+      "Service with tilted pack"
+    ],
+    "active_hand_belts_per_side": 1,
+    "whole_native_default_live_bodies": 563,
+    "signed_drives": [
+      "ShellRoll",
+      "HandLInput",
+      "HandRInput",
+      "SideLInput",
+      "SideRInput",
+      "PitchLInput",
+      "PitchRInput",
+      "WS"
+    ],
+    "Mini560_nominal_dimensions_mm": [
+      33,
+      18
+    ],
+    "installed_fastener_inventory_preserved": 54,
+    "battery_centerline_each_mm": 80,
+    "wire_bends_preserved": 24,
+    "all_rows_reopened_edited_and_restored": "receipts/native-modes.json",
+    "whole_saved_default": "receipts/full-standalone.json",
+    "named_source_control_bindings": "receipts/stage-controls.json",
+    "final_native_replays": [
+      "receipts/service-G.json",
+      "receipts/service-H.json"
+    ]
+  },
+  "HandL": {
+    "anchor": {
+      "status": "Reversible local indexed nominal CAD withdrawal qualified",
+      "positive_Y_withdrawal_mm": 30.0,
+      "head_diameter_mm": 4.96,
+      "bearing_annulus_mm2": 12.253467986061603,
+      "carrier_underhead_reaction_mm2": 10.220404009776278,
+      "guarded_head_corridor_mm": 0.009999999999999232,
+      "belt_axis_clearance_mm": 0.04000000000000625,
+      "old_positive_belt_overlap_mm3": 0.006583054783206665,
+      "geometry": "geometry/HandLAnchorScrew001.step",
+      "evidence": [
+        "receipts/HandL-anchor-clearance.json",
+        "receipts/native-anchor-exact.json"
+      ]
+    },
+    "closed_belt": {
+      "status": "Open. A permanent connected-frame loop links the closed belt.",
+      "absolute_linking_number": 1,
+      "exact_fixed_curve_minimum_belt_distance_mm": 0.35374480652397033,
+      "co_moved_packet_exact_frame_stop_mm3": 42.636575494811105,
+      "minimum_next_CAD_work": "Identify a complete cut set for the linked frame region and design a keyed, retained web closure with bilateral structural reactions. Preserve bearing, flange and timed gear datums and prove supported forward and reverse.",
+      "witness": "geometry/HandLFrameLinkingCurve.brep",
+      "keyed_insert_trial": {
+        "removed_ground_mm3": 73.08289700651949,
+        "insert_material_mm3": 71.35750000000013,
+        "positive_seating_and_bilateral_shear_witnesses": true,
+        "retained_frame_withdrawal_cover_common_mm3": 179.73388989033705,
+        "alternate_frame_linking_number": 1,
+        "alternate_material_curve_length_mm": 112.0,
+        "exact_second_witness": "geometry/HandLAlternateLinkAfterTrialPocket.brep",
+        "captivity": "The existing anchor sits outside the stepped key. A qualified reaction lug and access would be required."
+      },
+      "evidence": [
+        "receipts/HandL-grounding-topology.json",
+        "receipts/HandL-supported-packet.json",
+        "receipts/HandL-keyed-bridge-trial.json"
+      ]
+    }
+  },
+  "Mini560": {
+    "status": "Continuous connected service open. The source conditional separated operation is retained.",
+    "fixed_male_full_Z80_minimum_free_chord_shortfall_mm": {
+      "A": 30.084767830274842,
+      "B": 37.03860063669157
+    },
+    "alternative_terminal_xyz_delta_mm": [
+      0.0,
+      50.2,
+      10.0
+    ],
+    "minimum_radius_lower_bound_mm": 112.29412273133376,
+    "rigid_side_leg_inventory_bound_mm": 1.3002854551870087,
+    "rigid_stage_H_minimum_clearance_mm": 1.649999999998208,
+    "rigid_stage_H_pairs_checked": 704,
+    "R8_fixed_male_B_minimum_extra_flexible_mm": 3.480208890364878,
+    "constant_stock_reserve_trial": {
+      "B_extra_mm": 6.0,
+      "B_total_centerline_mm": 161.83154143441237,
+      "minimum_WS_stow_bound_mm": 0.024688171590540264,
+      "physical_shell_stow_cover": true,
+      "G_checked_stations": 7,
+      "first_lift_cross_lane_padded_common_mm3": 0.20659896475202688,
+      "terminal_B05_held_minimum_shortfall_mm": 1.9635101275833335,
+      "terminal_H_wire_stops": 0,
+      "stow_geometry": "geometry/Mini560-B-R8-StowTrial.brep",
+      "evidence": [
+        "receipts/Mini560-B-reserve-installed.json",
+        "receipts/Mini560-B-reserve-trial.json"
+      ]
+    },
+    "minimum_next_CAD_work": "Support the tray at the shorter external park and model fixed-guide release and two constant-length R8+ service loops. Verify the closed shell, WS stow, and forward and reverse with soldered leads.",
+    "optional_real_electrical_release_requirements": [
+      "Keyed two-pole polarized hardware rated for input continuous and peak current at enclosed temperature.",
+      "Independently restrained fixed and moving halves, strain relief for both leads and an accessible de-energized disconnect.",
+      "Place the hardware envelope and supports outside the two Ø3.90 mm wire channels and all tray and Stage H swept interference. Verify actual current, contact isolation, clearances and reaction."
+    ],
+    "evidence": [
+      "receipts/Mini560-short-exits.json",
+      "receipts/selected-service-positive-controls.json"
+    ]
+  },
+  "WS_switch": {
+    "status": "Generic 6 mm housing's nominal CAD travel pocket is landed for both switches.",
+    "stroke_mm": 0.39,
+    "signed_domain_deg": [
+      -90.0,
+      90.0
+    ],
+    "pocket_diameter_mm": 3.34,
+    "minimum_guarded_stroke_clearance_mm": 0.019997999999993965,
+    "housing_keeper_clearance_mm": 0.25,
+    "nominal_cradle_endpoint_contact": true,
+    "evidence": "receipts/WS-switch-guides.json"
+  },
+  "remaining_peer_census": {
+    "source_unresolved_moving_envelopes": 4012,
+    "source_unresolved_invariant_pairs": 1014,
+    "candidate_scopes_advanced": [
+      "HandL local removable anchor",
+      "Two WS modeled housing-to-plunger paths",
+      "Rigid scoped alternative Mini560 and Stage H corridor"
+    ],
+    "fully_qualified_combined_operation": false
+  },
+  "hardware_unresolved": [
+    "XD60/XT60 electrical release, downstream Steck and Mini560 output handling, solder and strain relief",
+    "PCB outline, pin/polarity, print and bearing fit, thread access and retention",
+    "Generic switch actual compression force, switching repeatability and loads",
+    "Chassis and fixture loads, fastening torque, deflection and fatigue"
+  ]
+}

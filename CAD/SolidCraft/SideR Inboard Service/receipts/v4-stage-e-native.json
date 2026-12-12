@@ -1,0 +1,1119 @@
+{
+  "native_model_sha256": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8",
+  "preset": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm",
+    "Shield2Withdraw": "42 mm",
+    "BridgeScrewWithdraw": "8 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Stow": "90 mm",
+    "MaleGripRetract": "35 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "FemaleTilt": "-20 deg",
+    "Shield1ScrewDrop": "1",
+    "Shield1Withdraw": "56 mm",
+    "PackScrewWithdraw": "25 mm",
+    "PackEscort": "65 mm",
+    "SideRKeeperScrewDrop": "1",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm"
+  },
+  "poses": [
+    {
+      "label": "E staged",
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 1593.806635,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02223015431632944,
+            "from": [
+              6.0,
+              -6.564197959661953,
+              -6.477717586443044
+            ],
+            "to": [
+              6.0,
+              -6.548478867261402,
+              -6.461998493115795
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E approach 2mm",
+      "translation_mm": [
+        -2,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 1117.628735,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.022142694324355085,
+            "from": [
+              4.0,
+              -6.553593580124172,
+              -6.488321965980825
+            ],
+            "to": [
+              4.0,
+              -6.53793632926249,
+              -6.472664718221522
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E approach 4mm",
+      "translation_mm": [
+        -4,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 1331.015886,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02214269451377407,
+            "from": [
+              4.0,
+              -6.5535936052708905,
+              -6.488321940834112
+            ],
+            "to": [
+              4.0,
+              -6.537936355826458,
+              -6.472664691389681
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E last measured clear landmark",
+      "translation_mm": [
+        -5.4,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 1001.8837730000001,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02214269451377407,
+            "from": [
+              4.0,
+              -6.5535936052708905,
+              -6.488321940834112
+            ],
+            "to": [
+              4.0,
+              -6.537936355826458,
+              -6.472664691389681
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E exact reproduced stop",
+      "translation_mm": [
+        -6.4,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 1297.5806269999998,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [
+          {
+            "a": "SideRStator",
+            "area_mm2": 815.7779999998287,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                0.5300000000000011,
+                -2.938701828919001,
+                -24.0
+              ],
+              "min": [
+                0.0,
+                -45.23870182891,
+                -33.0
+              ]
+            },
+            "center": [
+              0.26500000000000057,
+              -24.088701828914502,
+              -28.5
+            ],
+            "volume_mm3": 201.7709999999575
+          }
+        ],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E return from last clear landmark",
+      "translation_mm": [
+        -5.4,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 5.950126,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02214269451377407,
+            "from": [
+              4.0,
+              -6.5535936052708905,
+              -6.488321940834112
+            ],
+            "to": [
+              4.0,
+              -6.537936355826458,
+              -6.472664691389681
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E return -4mm",
+      "translation_mm": [
+        -4,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 32.707730999999995,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02214269451377407,
+            "from": [
+              4.0,
+              -6.5535936052708905,
+              -6.488321940834112
+            ],
+            "to": [
+              4.0,
+              -6.537936355826458,
+              -6.472664691389681
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E return seated",
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 27.816586,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02223015431632944,
+            "from": [
+              6.0,
+              -6.564197959661953,
+              -6.477717586443044
+            ],
+            "to": [
+              6.0,
+              -6.548478867261402,
+              -6.461998493115795
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E counterfactual disengaged",
+      "translation_mm": [
+        -8,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 556.977544,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999993,
+            "from": [
+              10.0,
+              -14.08870182891,
+              -5.603213717186
+            ],
+            "to": [
+              10.0,
+              -14.08870182891,
+              -5.403213717186
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [
+          {
+            "a": "SideRStator",
+            "area_mm2": 815.7779999998287,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                0.5300000000000011,
+                -2.938701828919001,
+                -24.0
+              ],
+              "min": [
+                0.0,
+                -45.23870182891,
+                -33.0
+              ]
+            },
+            "center": [
+              0.26500000000000057,
+              -24.088701828914502,
+              -28.5
+            ],
+            "volume_mm3": 201.7709999999575
+          }
+        ],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E counterfactual drop 3mm",
+      "translation_mm": [
+        -8,
+        0,
+        -3
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 477.584014,
+        "near": [],
+        "nearest": {},
+        "overlaps": [
+          {
+            "a": "SideRRotor",
+            "area_mm2": 84.05382734331329,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                53.650000000000006,
+                -21.612870801951985,
+                -30.1
+              ],
+              "min": [
+                48.045,
+                -26.564532855868002,
+                -32.25321371718
+              ]
+            },
+            "center": [
+              50.8475,
+              -24.08870182891,
+              -31.00396321213734
+            ],
+            "volume_mm3": 45.33953119294797
+          },
+          {
+            "a": "SideRStator",
+            "area_mm2": 815.7779999998286,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                0.5300000000000011,
+                -2.938701828919001,
+                -24.0
+              ],
+              "min": [
+                0.0,
+                -45.23870182891,
+                -33.0
+              ]
+            },
+            "center": [
+              0.26500000000000057,
+              -24.088701828914502,
+              -28.5
+            ],
+            "volume_mm3": 201.7709999999575
+          }
+        ],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E counterfactual drop 6mm",
+      "translation_mm": [
+        -8,
+        0,
+        -6
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 554.544811,
+        "near": [],
+        "nearest": {},
+        "overlaps": [
+          {
+            "a": "SideRRotor",
+            "area_mm2": 161.35966918619474,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                57.550000000000004,
+                -21.58870182890998,
+                -30.75321371717999
+              ],
+              "min": [
+                48.04499999999999,
+                -26.588701828910008,
+                -35.25321371718004
+              ]
+            },
+            "center": [
+              51.306791796932046,
+              -24.08870182891,
+              -33.04529310793584
+            ],
+            "volume_mm3": 115.48720024930601
+          },
+          {
+            "a": "SideRStator",
+            "area_mm2": 815.7779999998287,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                0.5300000000000011,
+                -2.938701828919001,
+                -24.0
+              ],
+              "min": [
+                0.0,
+                -45.23870182891,
+                -33.0
+              ]
+            },
+            "center": [
+              0.26500000000000057,
+              -24.088701828914502,
+              -28.5
+            ],
+            "volume_mm3": 201.7709999999575
+          }
+        ],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E counterfactual terminal",
+      "translation_mm": [
+        -8,
+        0,
+        -120
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 44.476625999999996,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 4,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E counterfactual terminal reverse to stop",
+      "translation_mm": [
+        -8,
+        0,
+        -3
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 22.434757,
+        "near": [],
+        "nearest": {},
+        "overlaps": [
+          {
+            "a": "SideRRotor",
+            "area_mm2": 84.05382734331329,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                53.650000000000006,
+                -21.612870801951985,
+                -30.1
+              ],
+              "min": [
+                48.045,
+                -26.564532855868002,
+                -32.25321371718
+              ]
+            },
+            "center": [
+              50.8475,
+              -24.08870182891,
+              -31.00396321213734
+            ],
+            "volume_mm3": 45.33953119294797
+          },
+          {
+            "a": "SideRStator",
+            "area_mm2": 815.7779999998286,
+            "b": "AxialRightBayFrame",
+            "bbox": {
+              "max": [
+                0.5300000000000011,
+                -2.938701828919001,
+                -24.0
+              ],
+              "min": [
+                0.0,
+                -45.23870182891,
+                -33.0
+              ]
+            },
+            "center": [
+              0.26500000000000057,
+              -24.088701828914502,
+              -28.5
+            ],
+            "volume_mm3": 201.7709999999575
+          }
+        ],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "label": "E counterfactual reset",
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "clearance": {
+        "bodies": 2,
+        "ms": 22.224052,
+        "near": [
+          {
+            "a": "SideRStator",
+            "b": "AxialRightBayFrame",
+            "distance_mm": 0.02223015431632944,
+            "from": [
+              6.0,
+              -6.564197959661953,
+              -6.477717586443044
+            ],
+            "to": [
+              6.0,
+              -6.548478867261402,
+              -6.461998493115795
+            ]
+          },
+          {
+            "a": "SideRStator",
+            "b": "InstalledPiece218",
+            "distance_mm": 0.1999999999999984,
+            "from": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.603213717186
+            ],
+            "to": [
+              38.49999999999681,
+              -35.62036188652217,
+              -5.403213717186001
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 1,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    }
+  ],
+  "scope": "Both motor solids, actual frame and cover. Shaft and case are supported together.",
+  "installed": {
+    "SideRRotor": {
+      "area_mm2": 365.22203700540524,
+      "bbox": {
+        "max": [
+          69.00000000000001,
+          -21.588701828909997,
+          -24.25321371718
+        ],
+        "min": [
+          48.0,
+          -26.588701828910004,
+          -29.25321371718
+        ]
+      },
+      "center_of_mass": [
+        58.42996192102953,
+        -24.08870182891,
+        -26.856021209294095
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 9,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 4
+      },
+      "faces": 5,
+      "kernel": {
+        "edges": 9,
+        "faces": 5,
+        "shells": 1,
+        "vertices": 6
+      },
+      "mass_g": 0.5081828077472965,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideRRotor",
+      "notes": [],
+      "vertices": 6,
+      "volume_mm3": 393.9401610444159
+    },
+    "SideRStator": {
+      "area_mm2": 10346.873438792532,
+      "bbox": {
+        "max": [
+          48.0,
+          -2.938701828919,
+          -5.603213717186
+        ],
+        "min": [
+          6.0,
+          -45.23870182891,
+          -55.90321371718
+        ]
+      },
+      "center_of_mass": [
+        25.772772652714444,
+        -24.088701828914363,
+        -27.18325655460757
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 39,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 15
+      },
+      "faces": 16,
+      "kernel": {
+        "edges": 39,
+        "faces": 16,
+        "shells": 1,
+        "vertices": 26
+      },
+      "mass_g": 91.90705204321475,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideRStator",
+      "notes": [],
+      "vertices": 26,
+      "volume_mm3": 71245.77677768585
+    },
+    "SideRBottomKeeper": {
+      "area_mm2": 1996.5690296163611,
+      "bbox": {
+        "max": [
+          6.99,
+          4.08,
+          -22.4
+        ],
+        "min": [
+          0.73,
+          -52.230000000000004,
+          -36.400000000000006
+        ]
+      },
+      "center_of_mass": [
+        4.130086179762853,
+        -24.0161243893458,
+        -29.679758176209265
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 42,
+      "face_types": {
+        "cylinder": 8,
+        "plane": 12
+      },
+      "faces": 20,
+      "kernel": {
+        "edges": 46,
+        "faces": 20,
+        "shells": 1,
+        "vertices": 32
+      },
+      "mass_g": 2.8998384870734406,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideRBottomKeeper",
+      "notes": [],
+      "vertices": 28,
+      "volume_mm3": 2247.9368116848377
+    },
+    "SideRBottomKeeperM3_1": {
+      "area_mm2": 173.63742847509286,
+      "bbox": {
+        "max": [
+          6.510000000000001,
+          -46.449999999999996,
+          -23.999999999999996
+        ],
+        "min": [
+          1.21,
+          -51.75,
+          -36.330000000000005
+        ]
+      },
+      "center_of_mass": [
+        3.86,
+        -49.1,
+        -31.98297180991052
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.1233773415443463,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideRBottomKeeperM3_1",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 95.64135003437698
+    },
+    "SideRBottomKeeperM3_2": {
+      "area_mm2": 173.63742847509067,
+      "bbox": {
+        "max": [
+          6.510000000000001,
+          3.6,
+          -23.999999999999996
+        ],
+        "min": [
+          1.21,
+          -1.7,
+          -36.330000000000005
+        ]
+      },
+      "center_of_mass": [
+        3.8599999999999994,
+        0.95,
+        -31.982971809910524
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 11
+      },
+      "faces": 14,
+      "kernel": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 0.1233773415443463,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideRBottomKeeperM3_2",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 95.64135003437698
+    },
+    "InstalledPiece218": {
+      "area_mm2": 9959.545679454612,
+      "bbox": {
+        "max": [
+          48.0,
+          -0.438701828919,
+          10.600000000013594
+        ],
+        "min": [
+          3.5,
+          -48.73870182891,
+          -11.60321371718
+        ]
+      },
+      "center_of_mass": [
+        27.170748553255493,
+        -22.900581355260844,
+        1.8368125553293044
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 354,
+      "face_types": {
+        "cylinder": 3,
+        "plane": 119
+      },
+      "faces": 122,
+      "kernel": {
+        "edges": 358,
+        "faces": 122,
+        "shells": 1,
+        "vertices": 240
+      },
+      "mass_g": 19.408351846873874,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece218",
+      "notes": [],
+      "vertices": 236,
+      "volume_mm3": 15045.233989824706
+    },
+    "InstalledPiece220": {
+      "area_mm2": 1316.8192866191011,
+      "bbox": {
+        "max": [
+          74.00000000000001,
+          -17.08870182891,
+          -19.75321371718
+        ],
+        "min": [
+          61.99999999999999,
+          -31.08870182891,
+          -33.75321371718001
+        ]
+      },
+      "center_of_mass": [
+        67.68442315544654,
+        -24.08870182891399,
+        -26.725853323612235
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 1139,
+      "face_types": {
+        "cone": 1,
+        "cylinder": 33,
+        "plane": 350
+      },
+      "faces": 384,
+      "kernel": {
+        "edges": 1140,
+        "faces": 384,
+        "shells": 1,
+        "vertices": 760
+      },
+      "mass_g": 1.4024074803843423,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece220",
+      "notes": [],
+      "vertices": 759,
+      "volume_mm3": 1087.1375816932887
+    },
+    "AxialRightBayFrame": {
+      "area_mm2": 26505.866300796868,
+      "bbox": {
+        "max": [
+          76.70000000000002,
+          30.0,
+          61.08803353936
+        ],
+        "min": [
+          0.0,
+          -87.25,
+          -77.0
+        ]
+      },
+      "center_of_mass": [
+        38.54757530109959,
+        -8.489540552751428,
+        -14.787101479792305
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 1005,
+      "face_types": {
+        "cylinder": 50,
+        "plane": 303
+      },
+      "faces": 353,
+      "kernel": {
+        "edges": 1017,
+        "faces": 353,
+        "shells": 1,
+        "vertices": 682
+      },
+      "mass_g": 51.73104156373722,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "AxialRightBayFrame",
+      "notes": [],
+      "vertices": 670,
+      "volume_mm3": 40101.58260754823
+    }
+  },
+  "exported_step_hashes": {
+    "AxialRightBayFrame": "add12e7e6439e1c9ad885434f5eaac8db2d58544aadc2d0cd3392eeb7df099d1",
+    "SideRStator": "285edd9fdd14bb18a0836b9a9dd82ad77ef8d6fe477bb040ca665bb827a0cbf8",
+    "SideRRotor": "11671a8cf41ed068a78153df37772db095363d2c4c9d1a5d6594e8a1cec22cc6",
+    "InstalledPiece218": "ad75e763a0e7418cfd9f07b29c17013aa62a96b310dd337d56ba5046aac790a0",
+    "InstalledPiece220": "d14c2e384d3677da2a55e598a5d30f29838b84c718a40976a81aeabe4e1bc41f"
+  },
+  "staging_checkpoint_native_model_is_still_intact": true,
+  "restored": true,
+  "readback_origin_sha256": "e489689b14a18b7bcfbd581be0b2e58a8b7955b0d199e1ee5d49533bd6e0cba4",
+  "binding": "All involved stock, active transforms and evaluated wire laws agree at the documented poses. See scope-binding.json."
+}

@@ -1,0 +1,23 @@
+{
+  "trimesh": "4.9.0",
+  "parts": [
+    {
+      "file": "CAD/validation_common/xt60_gate/XT60Gate_Zup.stl",
+      "sha256": "3eaa47f1eb01154af103ede18c3d233d70d34a75b2a21a1c5f30f6310336cf4e",
+      "vertices": 296,
+      "faces": 588,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 289.83985061635116,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    }
+  ],
+  "checker_sha256": "169663fab38e832b904b6a5d489b9b3c3be89b7030ae15519cab3cf2250cfef5",
+  "passed": true,
+  "scope": "Exact mesh topology and bed position; excludes triangle self-intersections, strength and support access."
+}

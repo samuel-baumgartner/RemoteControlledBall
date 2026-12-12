@@ -1,0 +1,161 @@
+{
+  "model_sha256": "002fad10dfb6907c4108b477f38587f1afd048321d239c5114d3218f6282664e",
+  "generator_sha256": "e789bdeda06e7737a0f1c12f01425ea0793cbac9509d2a4520af85655ed1eb60",
+  "scope": "Reviewed support locations in actual bed orientations; corridor checks bound geometric access. Printed strength, adhesion, bridge quality and real support removal require physical test. No unsupported floating tip is claimed to print itself.",
+  "layer_audits": {
+    "root_15_parts": "20261031T235408-6a893988def6",
+    "root_21_parts": "20261101T000134 (frame required exact mesh rebed; corrected in 000445)",
+    "complete28_printkit": "20261101T000717-97bf9ce6b974"
+  },
+  "access_audit": {
+    "job": "20261101T000023-0aefece5965d",
+    "ready": true,
+    "pairs": 1914
+  },
+  "parts": {
+    "PendulumFrame": {
+      "orientation": "x-up",
+      "supports_required": true,
+      "locations": [
+        "Main motor roof and transverse snap-lip support",
+        "Main pinion U-fork and diagonal frontwall beam",
+        "Direct upper PCB posts/top bridges",
+        "External open-peg platforms and exposed peg head necks"
+      ],
+      "removal_access": "Remove supports before motors, boards and cradle. Motor hatches, angled main entry and front cradle bay remain fully open; PCB posts end atY18.6 ahead of the cradle. The peg neck grooves are external,1.8mm tall and0.7mm deep, accessible radially with a sub1mm flat pick after removing the strap.",
+      "closed_captive_support": false,
+      "limitations": "Does not assert this complex frame is support-free; slicer-generated supports must remain reachable from these open faces."
+    },
+    "BatteryCase": {
+      "orientation": "back face down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 8,
+      "locations": [
+        "Closed coin floors above full rear loading bores",
+        "WS fork front bridge"
+      ],
+      "removal_access": "Coin-floor supports withdraw straight\u2212Y through19mm proved corridors in19.75mm bores, before coins/covers. Fork supports are exposed from front/below through10.4mm open U-mouth and side bridge openings before motor insertion.",
+      "measured_coin_corridor_common_mm3": 0.0,
+      "closed_captive_support": false
+    },
+    "CapR": {
+      "orientation": "outer axial face down",
+      "supports_required": true,
+      "flagged_islands": 2,
+      "flagged_overhang_layers": 3,
+      "removal_access": "Supports are beneath exposed broad cap face and external catch roots. Notches open radially10mm wide and2.3mm axially; no closed screw holes or captive ring. Remove supports while cap is loose.",
+      "release_tool_diameter_mm": 2.0,
+      "closed_captive_support": false
+    },
+    "GArmLidR": {
+      "orientation": "outer flange down",
+      "supports_required": true,
+      "flagged_overhang_layers": 43,
+      "removal_access": "Open fork roof supports withdraw through full9.6mm mouth; all brace faces remain external before clipping lid.",
+      "closed_captive_support": false
+    },
+    "GSideExtR": {
+      "orientation": "tip down,\u2212Xup",
+      "supports_required": true,
+      "flagged_overhang_layers": 4,
+      "removal_access": "Only exposed external bearing/hex shoulders require support. Blind D socket opens upward; its tapered floor grows upward into the open bore and has no support roof.",
+      "closed_captive_support": false
+    },
+    "CapL": {
+      "orientation": "outer axial face down",
+      "supports_required": true,
+      "flagged_islands": 2,
+      "flagged_overhang_layers": 3,
+      "removal_access": "Supports are beneath exposed broad cap face and external catch roots. Notches open radially10mm wide and2.3mm axially; no closed screw holes or captive ring. Remove supports while cap is loose.",
+      "release_tool_diameter_mm": 2.0,
+      "closed_captive_support": false
+    },
+    "GArmLidL": {
+      "orientation": "outer flange down",
+      "supports_required": true,
+      "flagged_overhang_layers": 12,
+      "removal_access": "Open fork roof supports withdraw through full9.6mm mouth; all brace faces remain external before clipping lid.",
+      "closed_captive_support": false
+    },
+    "GSideExtL": {
+      "orientation": "tip down,\u2212Xup",
+      "supports_required": true,
+      "flagged_overhang_layers": 4,
+      "removal_access": "Only exposed external bearing/hex shoulders require support. Blind D socket opens upward; its tapered floor grows upward into the open bore and has no support roof.",
+      "closed_captive_support": false
+    },
+    "GCoinRetainer0": {
+      "orientation": "disk down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 1,
+      "location": "0.4mm inward reach of the exterior finger ridge",
+      "removal_access": "Use a calibrated short bridge or tiny removable support under each exposed finger hook. Fingers are8.2mm long with an open cup-size center; no buried roof. Remove all support before snapping over cup.",
+      "closed_captive_support": false,
+      "limitations": "Bridge success and snap flex are material/printer dependent."
+    },
+    "GCoinRetainer1": {
+      "orientation": "disk down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 1,
+      "location": "0.4mm inward reach of the exterior finger ridge",
+      "removal_access": "Use a calibrated short bridge or tiny removable support under each exposed finger hook. Fingers are8.2mm long with an open cup-size center; no buried roof. Remove all support before snapping over cup.",
+      "closed_captive_support": false,
+      "limitations": "Bridge success and snap flex are material/printer dependent."
+    },
+    "WSGearPrint": {
+      "orientation": "inboard gear face down,+Yup",
+      "supports_required": true,
+      "flagged_overhang_layers": 1,
+      "location": "Round-to-D bore transition near inboard face",
+      "removal_access": "Short bridge at the5.2mm open shaft bore. Any generated support withdraws through the inboard round mouth before placing on the motor; D bore continues through whole hub. The external waist return ramp grows45degrees from existing core.",
+      "closed_captive_support": false
+    },
+    "GArmPlateR": {
+      "orientation": "back gear face down,+Yup",
+      "supports_required": true,
+      "location": "Existing split-snap ridge at front of the through D bore",
+      "removal_access": "Support below the ridge withdraws straight\u2212Y through the full rearDopening, without passing through the smaller front ridge throat. Printed slit remains open. The complete-kit job verifies the rearD-shaped extraction corridor stops before and clears the ridge.",
+      "closed_captive_support": false
+    },
+    "MainGear": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmPinionR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmPinionL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmGearR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmGearL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmKeeperR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GArmKeeperL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GWinderKeeperR": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GWinderKeeperL": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    },
+    "GWinderKeeperMain": {
+      "supports_required": false,
+      "scope": "Independent layer audit reports no islands or overhangs in supplied actual orientation; this does not prove adhesion or physical strength."
+    }
+  }
+}

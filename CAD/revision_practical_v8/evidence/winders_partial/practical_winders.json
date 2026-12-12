@@ -1,0 +1,2928 @@
+{
+  "ready": false,
+  "candidate_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+  "generator_sha256": "05efb6b106b1e5fab22c8c78a1f8ed2553a7bd1b2bc54a5679cd71139cd72f35",
+  "helper_sha256": "c6b843b4bde3d89802e06b3df75864f016e1feaae6b23b8516f39bfbe8951c94",
+  "spools": [
+    {
+      "name": "R",
+      "coordinate_frame": "world",
+      "rigid_roof_rotation_deg": 0.0,
+      "core_radius_mm": 3.0,
+      "flare_mm": 7.0,
+      "continuous_cap_width_mm": 20.0,
+      "cap_thickness_mm": 1.5,
+      "straight_span_mm": 16.0,
+      "full_working_height_mm": 5.0,
+      "usable_rounded_band_height_mm": 4.6,
+      "wire_OD_mm": 2.0,
+      "wire_clearance_envelope_OD_mm": 2.2,
+      "wire_centres_above_floor_mm": [
+        1.3,
+        3.7
+      ],
+      "full_working_body_missing_mm3": 0.0,
+      "diagnostic_extra_rectangular_band_Frame_common_mm3": 0.0,
+      "rounded_band_volume_error_mm3": 5.684341886080801e-13,
+      "wraps": [
+        {
+          "level": 1.3,
+          "length_mm": 59.01769682087221,
+          "outside_rounded_band_mm3": 0.0,
+          "pipe_volume_error_mm3": -1.4210854715202004e-13
+        },
+        {
+          "level": 3.7,
+          "length_mm": 59.01769682087221,
+          "outside_rounded_band_mm3": 0.0,
+          "pipe_volume_error_mm3": -1.4210854715202004e-13
+        }
+      ]
+    },
+    {
+      "name": "L",
+      "coordinate_frame": "world",
+      "rigid_roof_rotation_deg": 0.0,
+      "core_radius_mm": 3.0,
+      "flare_mm": 7.0,
+      "continuous_cap_width_mm": 20.0,
+      "cap_thickness_mm": 1.5,
+      "straight_span_mm": 16.0,
+      "full_working_height_mm": 5.0,
+      "usable_rounded_band_height_mm": 4.6,
+      "wire_OD_mm": 2.0,
+      "wire_clearance_envelope_OD_mm": 2.2,
+      "wire_centres_above_floor_mm": [
+        1.3,
+        3.7
+      ],
+      "full_working_body_missing_mm3": 0.0,
+      "diagnostic_extra_rectangular_band_Frame_common_mm3": 0.0,
+      "rounded_band_volume_error_mm3": 5.684341886080801e-13,
+      "wraps": [
+        {
+          "level": 1.3,
+          "length_mm": 59.01769682087221,
+          "outside_rounded_band_mm3": 0.0,
+          "pipe_volume_error_mm3": -1.4210854715202004e-13
+        },
+        {
+          "level": 3.7,
+          "length_mm": 59.01769682087221,
+          "outside_rounded_band_mm3": 0.0,
+          "pipe_volume_error_mm3": -1.4210854715202004e-13
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "coordinate_frame": "main-holder raw coordinates then exact rigid X rotation",
+      "rigid_roof_rotation_deg": -40.0,
+      "core_radius_mm": 3.0,
+      "flare_mm": 7.0,
+      "continuous_cap_width_mm": 20.0,
+      "cap_thickness_mm": 1.5,
+      "straight_span_mm": 12.0,
+      "full_working_height_mm": 5.0,
+      "usable_rounded_band_height_mm": 4.6,
+      "wire_OD_mm": 2.0,
+      "wire_clearance_envelope_OD_mm": 2.2,
+      "wire_centres_above_floor_mm": [
+        1.3,
+        3.7
+      ],
+      "full_working_body_missing_mm3": 0.0,
+      "diagnostic_extra_rectangular_band_Frame_common_mm3": 0.0,
+      "rounded_band_volume_error_mm3": 6.252776074688882e-13,
+      "wraps": [
+        {
+          "level": 1.3,
+          "length_mm": 51.01769682087223,
+          "outside_rounded_band_mm3": 0.0,
+          "pipe_volume_error_mm3": -1.7053025658242404e-13
+        },
+        {
+          "level": 3.7,
+          "length_mm": 51.01769682087223,
+          "outside_rounded_band_mm3": 0.0,
+          "pipe_volume_error_mm3": -1.7053025658242404e-13
+        }
+      ]
+    }
+  ],
+  "batches": {
+    "full_working_bodies_rounded_bands_and_actual_2mm_wraps_all_stock": {
+      "passed": true,
+      "pair_count": 369,
+      "rows": [
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolR",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "continuousRoundedBandR",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR1.3",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireR3.7",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolL",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "continuousRoundedBandL",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL1.3",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireL3.7",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "completeWorkingSpoolMain",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "continuousRoundedBandMain",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain1.3",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GPoleAdapterR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GCoinRetainerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "ShellRightJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "PoleBearingR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GOutputSpacerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GPoleAdapterL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "ShellLeftJ",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GCoinRetainerL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GOutputSpacerR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "PoleBearingL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "actual2mmWireMain3.7",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": [],
+      "capture": false
+    },
+    "actual_transformed_2mm_wire_and1p3_pick_open_lay_in": {
+      "passed": true,
+      "pair_count": 54,
+      "rows": [
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR0.65",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInR1.1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL0.65",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain0.65",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": [],
+      "capture": false
+    },
+    "lay_in_reaches_actual_wire_material": {
+      "passed": true,
+      "pair_count": 3,
+      "rows": [
+        {
+          "a": "openLayInR1.1",
+          "b": "actual2mmWireR1.3",
+          "volume": 3.54933244810758,
+          "bounds": [
+            49.799999699999994,
+            50.9,
+            17.649999999999984,
+            19.850000000000016,
+            44.199999999999996,
+            46.4
+          ]
+        },
+        {
+          "a": "openLayInL1.1",
+          "b": "actual2mmWireL1.3",
+          "volume": 3.549332448107517,
+          "bounds": [
+            -50.9,
+            -49.799999699999994,
+            17.649999999999984,
+            19.850000000000016,
+            44.199999999999996,
+            46.4
+          ]
+        },
+        {
+          "a": "openLayInMain1.1",
+          "b": "actual2mmWireMain1.3",
+          "volume": 3.440115284469094,
+          "bounds": [
+            -1.1906314203216501,
+            1.1906314203216544,
+            25.877088909083447,
+            28.11620236830259,
+            29.353702246345634,
+            31.73124103733299
+          ]
+        }
+      ],
+      "hits": [],
+      "capture": true
+    }
+  },
+  "unresolved": [],
+  "rounded_band_method": "Sweep the complete2.2mm oval tube continuously through centre heights1.3..3.7; rounded top/bottom plus full radial3.2..5.4 middle strip. Contains every2mm wire position through the band with0.1mm clearance. Extra rectangular corner occupancy is diagnostic only."
+}

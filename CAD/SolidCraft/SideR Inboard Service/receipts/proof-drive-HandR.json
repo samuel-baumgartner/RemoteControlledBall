@@ -1,0 +1,1061 @@
+{
+  "native_model_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "projection_sha256": "eafe4dfcdfaf190af4220504620b43eb4289e6e55608cdf74298d13cd1487729",
+  "named_readback_colors": {
+    "HandRPart001": {
+      "name": "Right Hand",
+      "color": [
+        127,
+        108,
+        156
+      ],
+      "opacity": 1
+    },
+    "HandRPart005": {
+      "name": "Right Hand",
+      "color": [
+        127,
+        108,
+        156
+      ],
+      "opacity": 1
+    },
+    "HandRPart009": {
+      "name": "Right Hand",
+      "color": [
+        127,
+        108,
+        156
+      ],
+      "opacity": 1
+    },
+    "InstalledPiece012": {
+      "name": "Chassis",
+      "color": [
+        94,
+        119,
+        139
+      ],
+      "opacity": 1
+    }
+  },
+  "cases": {
+    "HandRInput 7°": {
+      "state": {
+        "HandRInput": 7
+      },
+      "bodies": {
+        "InstalledPiece012": {
+          "area_mm2": 1784.444217695354,
+          "bbox": {
+            "max": [
+              108.0000000000001,
+              5.799999999999999,
+              5.799999999999999
+            ],
+            "min": [
+              61.17999999999999,
+              -5.799999999999999,
+              -5.799999999999999
+            ]
+          },
+          "center_of_mass": [
+            93.56364233243269,
+            0.007457726263270524,
+            -0.010996972878080031
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 45,
+          "face_types": {
+            "cylinder": 8,
+            "plane": 13
+          },
+          "faces": 21,
+          "kernel": {
+            "edges": 51,
+            "faces": 22,
+            "shells": 1,
+            "vertices": 35
+          },
+          "mass_g": 1.001771545299006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece012",
+          "notes": [],
+          "vertices": 30,
+          "volume_mm3": 776.5670893790743
+        },
+        "HandRPart005": {
+          "area_mm2": 374.30174685774307,
+          "bbox": {
+            "max": [
+              61.00000000000001,
+              29.521674721031964,
+              69.30723755138547
+            ],
+            "min": [
+              40.0,
+              24.421674721031962,
+              64.20723755138545
+            ]
+          },
+          "center_of_mass": [
+            50.464638218010194,
+            26.954337791257178,
+            66.83688804643661
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5344992604481436,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart005",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 414.34051197530505
+        },
+        "HandRPart009": {
+          "area_mm2": 410.85932279370684,
+          "bbox": {
+            "max": [
+              54.300000000000004,
+              33.25787158300802,
+              73.04343441336252
+            ],
+            "min": [
+              50.959999999999994,
+              20.685477859054906,
+              60.471040689408404
+            ]
+          },
+          "center_of_mass": [
+            52.63,
+            26.975712903053157,
+            66.73868506248975
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 366,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 123
+          },
+          "faces": 124,
+          "kernel": {
+            "edges": 369,
+            "faces": 125,
+            "shells": 1,
+            "vertices": 246
+          },
+          "mass_g": 0.39996598308317166,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart009",
+          "notes": [],
+          "vertices": 244,
+          "volume_mm3": 310.05114967687723
+        },
+        "HandRPart001": {
+          "area_mm2": 5540.92372260043,
+          "bbox": {
+            "max": [
+              27.5,
+              53.015387870839,
+              92.800950705264
+            ],
+            "min": [
+              12.5,
+              0.927961557948,
+              40.713524392372
+            ]
+          },
+          "center_of_mass": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 24,
+          "face_types": {
+            "plane": 10
+          },
+          "faces": 10,
+          "kernel": {
+            "edges": 24,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 16
+          },
+          "mass_g": 31.210388999990545,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart001",
+          "notes": [],
+          "vertices": 16,
+          "volume_mm3": 24194.099999992668
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "HandRInput": 7.0
+        },
+        "errors": [],
+        "recomputed": 5,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "HandRPart005": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                26.9716747259457,
+                66.7572375288087
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            50.464638218010194,
+            26.954337791257178,
+            66.8368880464366
+          ],
+          "measured_world_center_mm": [
+            50.464638218010194,
+            26.954337791257178,
+            66.83688804643661
+          ],
+          "centroid_error_mm": 1.4210854715202004e-14,
+          "measured_centroid_displacement_mm": 0.009952802593486128,
+          "measured_neutral_volume_delta_mm3": 5.684341886080801e-13
+        },
+        "HandRPart009": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                26.9716747259457,
+                66.7572375288087
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            52.63,
+            26.97571290305316,
+            66.73868506248975
+          ],
+          "measured_world_center_mm": [
+            52.63,
+            26.975712903053157,
+            66.73868506248975
+          ],
+          "centroid_error_mm": 3.552713678800501e-15,
+          "measured_centroid_displacement_mm": 0.002318240237399229,
+          "measured_neutral_volume_delta_mm3": 6.252776074688882e-13
+        },
+        "HandRPart001": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "measured_world_center_mm": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece012": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            93.56364233243269,
+            0.00745772626327048,
+            -0.01099697287808025
+          ],
+          "measured_world_center_mm": [
+            93.56364233243269,
+            0.007457726263270524,
+            -0.010996972878080031
+          ],
+          "centroid_error_mm": 2.2300644519634107e-16,
+          "measured_centroid_displacement_mm": 0.0016223347857340419,
+          "measured_neutral_volume_delta_mm3": 4.547473508864641e-13
+        }
+      }
+    },
+    "HandRInput -13°": {
+      "state": {
+        "HandRInput": -13
+      },
+      "bodies": {
+        "InstalledPiece012": {
+          "area_mm2": 1784.444217695354,
+          "bbox": {
+            "max": [
+              108.0000000000001,
+              5.800000000000001,
+              5.800000000000001
+            ],
+            "min": [
+              61.17999999999999,
+              -5.800000000000001,
+              -5.800000000000001
+            ]
+          },
+          "center_of_mass": [
+            93.56364233243269,
+            0.003246784097527132,
+            -0.012884466869962391
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 45,
+          "face_types": {
+            "cylinder": 8,
+            "plane": 13
+          },
+          "faces": 21,
+          "kernel": {
+            "edges": 51,
+            "faces": 22,
+            "shells": 1,
+            "vertices": 35
+          },
+          "mass_g": 1.0017715452990064,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece012",
+          "notes": [],
+          "vertices": 30,
+          "volume_mm3": 776.5670893790747
+        },
+        "HandRPart005": {
+          "area_mm2": 374.301746857743,
+          "bbox": {
+            "max": [
+              61.00000000000001,
+              29.52167472905,
+              69.30723755170452
+            ],
+            "min": [
+              40.0,
+              24.421674729050007,
+              64.20723755170452
+            ]
+          },
+          "center_of_mass": [
+            50.464638218010194,
+            26.98262541780691,
+            66.83801411335243
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5344992604481428,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart005",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 414.3405119753045
+        },
+        "HandRPart009": {
+          "area_mm2": 410.85932279370695,
+          "bbox": {
+            "max": [
+              54.300000000000004,
+              33.256915034347614,
+              73.04247785700309
+            ],
+            "min": [
+              50.959999999999994,
+              20.686434423751404,
+              60.47199724640592
+            ]
+          },
+          "center_of_mass": [
+            52.63,
+            26.96912405398555,
+            66.73842277519834
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 366,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 123
+          },
+          "faces": 124,
+          "kernel": {
+            "edges": 369,
+            "faces": 125,
+            "shells": 1,
+            "vertices": 246
+          },
+          "mass_g": 0.39996598308317244,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart009",
+          "notes": [],
+          "vertices": 244,
+          "volume_mm3": 310.05114967687786
+        },
+        "HandRPart001": {
+          "area_mm2": 5540.92372260043,
+          "bbox": {
+            "max": [
+              27.5,
+              53.015387870839,
+              92.800950705264
+            ],
+            "min": [
+              12.5,
+              0.927961557948,
+              40.713524392372
+            ]
+          },
+          "center_of_mass": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 24,
+          "face_types": {
+            "plane": 10
+          },
+          "faces": 10,
+          "kernel": {
+            "edges": 24,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 16
+          },
+          "mass_g": 31.210388999990545,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart001",
+          "notes": [],
+          "vertices": 16,
+          "volume_mm3": 24194.099999992668
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "HandRInput": -13.0
+        },
+        "errors": [],
+        "recomputed": 5,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "HandRPart005": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                26.9716747259457,
+                66.7572375288087
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -13.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            50.464638218010194,
+            26.982625417806908,
+            66.83801411335241
+          ],
+          "measured_world_center_mm": [
+            50.464638218010194,
+            26.98262541780691,
+            66.83801411335243
+          ],
+          "centroid_error_mm": 1.464821375527116e-14,
+          "measured_centroid_displacement_mm": 0.01845562970326529,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "HandRPart009": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                26.9716747259457,
+                66.7572375288087
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -13.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            52.63,
+            26.969124053985553,
+            66.73842277519833
+          ],
+          "measured_world_center_mm": [
+            52.63,
+            26.96912405398555,
+            66.73842277519834
+          ],
+          "centroid_error_mm": 1.464821375527116e-14,
+          "measured_centroid_displacement_mm": 0.0042987473109054285,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "HandRPart001": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "measured_world_center_mm": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece012": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -13.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            93.56364233243269,
+            0.0032467840975270385,
+            -0.012884466869962159
+          ],
+          "measured_world_center_mm": [
+            93.56364233243269,
+            0.003246784097527132,
+            -0.012884466869962391
+          ],
+          "centroid_error_mm": 2.506180167332922e-16,
+          "measured_centroid_displacement_mm": 0.0030083194938297264,
+          "measured_neutral_volume_delta_mm3": 1.1368683772161603e-13
+        }
+      }
+    },
+    "return to installed index": {
+      "state": {
+        "HandRInput": 0
+      },
+      "bodies": {
+        "InstalledPiece012": {
+          "area_mm2": 1784.444217695354,
+          "bbox": {
+            "max": [
+              108.0000000000001,
+              5.8,
+              5.8
+            ],
+            "min": [
+              61.17999999999999,
+              -5.8,
+              -5.8
+            ]
+          },
+          "center_of_mass": [
+            93.56364233243269,
+            0.0060619436385076775,
+            -0.011823871312842644
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 45,
+          "face_types": {
+            "cylinder": 8,
+            "plane": 13
+          },
+          "faces": 21,
+          "kernel": {
+            "edges": 51,
+            "faces": 22,
+            "shells": 1,
+            "vertices": 35
+          },
+          "mass_g": 1.0017715452990064,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece012",
+          "notes": [],
+          "vertices": 30,
+          "volume_mm3": 776.5670893790748
+        },
+        "HandRPart005": {
+          "area_mm2": 374.3017468577431,
+          "bbox": {
+            "max": [
+              61.00000000000001,
+              29.521674723820002,
+              69.30723755181602
+            ],
+            "min": [
+              39.99999999999999,
+              24.421674723820004,
+              64.207237551816
+            ]
+          },
+          "center_of_mass": [
+            50.464638218010194,
+            26.964173974424543,
+            66.83840718440366
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5344992604481428,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart005",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 414.3405119753045
+        },
+        "HandRPart009": {
+          "area_mm2": 410.8593227937068,
+          "bbox": {
+            "max": [
+              54.3,
+              33.256856723943,
+              73.042419551939
+            ],
+            "min": [
+              50.959999999999994,
+              20.686492723696,
+              60.472055551692
+            ]
+          },
+          "center_of_mass": [
+            52.63,
+            26.97342182620452,
+            66.73833121976773
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 366,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 123
+          },
+          "faces": 124,
+          "kernel": {
+            "edges": 369,
+            "faces": 125,
+            "shells": 1,
+            "vertices": 246
+          },
+          "mass_g": 0.39996598308317244,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart009",
+          "notes": [],
+          "vertices": 244,
+          "volume_mm3": 310.05114967687786
+        },
+        "HandRPart001": {
+          "area_mm2": 5540.92372260043,
+          "bbox": {
+            "max": [
+              27.5,
+              53.015387870839,
+              92.800950705264
+            ],
+            "min": [
+              12.5,
+              0.927961557948,
+              40.713524392372
+            ]
+          },
+          "center_of_mass": [
+            20.0,
+            26.971674714393327,
+            66.75723754881821
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 24,
+          "face_types": {
+            "plane": 10
+          },
+          "faces": 10,
+          "kernel": {
+            "edges": 24,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 16
+          },
+          "mass_g": 31.210388999990545,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRPart001",
+          "notes": [],
+          "vertices": 16,
+          "volume_mm3": 24194.099999992668
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "HandRInput": 0.0
+        },
+        "errors": [],
+        "recomputed": 0,
+        "restored": 5
+      },
+      "translation_parity": {
+        "HandRPart001": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "HandRPart005": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "HandRPart009": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "InstalledPiece012": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        }
+      }
+    }
+  },
+  "reopen": {
+    "body_ids": [
+      "InstalledPiece012",
+      "HandRPart005",
+      "HandRPart009",
+      "HandRPart001"
+    ],
+    "timeline_errors": [],
+    "parameter_errors": []
+  },
+  "native_reopened_appearances": {
+    "bodies": {
+      "HandRPart001": {
+        "color": "#7f6c9c",
+        "name": "Right Hand",
+        "opacity": 1.0
+      },
+      "HandRPart005": {
+        "color": "#7f6c9c",
+        "name": "Right Hand",
+        "opacity": 1.0
+      },
+      "HandRPart009": {
+        "color": "#7f6c9c",
+        "name": "Right Hand",
+        "opacity": 1.0
+      },
+      "InstalledPiece012": {
+        "color": "#5e778b",
+        "name": "Chassis",
+        "opacity": 1.0
+      }
+    },
+    "components": [],
+    "faces": [],
+    "in_design": [
+      {
+        "bodies": [
+          "HandRPart001",
+          "HandRPart005",
+          "HandRPart009"
+        ],
+        "color": "#7f6c9c",
+        "components": [],
+        "faces": [],
+        "name": "Right Hand",
+        "opacity": 1.0
+      },
+      {
+        "bodies": [
+          "InstalledPiece012"
+        ],
+        "color": "#5e778b",
+        "components": [],
+        "faces": [],
+        "name": "Chassis",
+        "opacity": 1.0
+      }
+    ]
+  },
+  "neutral_metrics": {
+    "InstalledPiece012": {
+      "area_mm2": 1784.444217695354,
+      "bbox": {
+        "max": [
+          108.0000000000001,
+          5.8,
+          5.8
+        ],
+        "min": [
+          61.17999999999999,
+          -5.8,
+          -5.8
+        ]
+      },
+      "center_of_mass": [
+        93.56364233243269,
+        0.0060619436385076775,
+        -0.011823871312842644
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 45,
+      "face_types": {
+        "cylinder": 8,
+        "plane": 13
+      },
+      "faces": 21,
+      "kernel": {
+        "edges": 51,
+        "faces": 22,
+        "shells": 1,
+        "vertices": 35
+      },
+      "mass_g": 1.0017715452990064,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece012",
+      "notes": [],
+      "vertices": 30,
+      "volume_mm3": 776.5670893790748
+    },
+    "HandRPart005": {
+      "area_mm2": 374.3017468577431,
+      "bbox": {
+        "max": [
+          61.00000000000001,
+          29.521674723820002,
+          69.30723755181602
+        ],
+        "min": [
+          39.99999999999999,
+          24.421674723820004,
+          64.207237551816
+        ]
+      },
+      "center_of_mass": [
+        50.464638218010194,
+        26.964173974424543,
+        66.83840718440366
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 9,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 4
+      },
+      "faces": 5,
+      "kernel": {
+        "edges": 9,
+        "faces": 5,
+        "shells": 1,
+        "vertices": 6
+      },
+      "mass_g": 0.5344992604481428,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "HandRPart005",
+      "notes": [],
+      "vertices": 6,
+      "volume_mm3": 414.3405119753045
+    },
+    "HandRPart009": {
+      "area_mm2": 410.8593227937068,
+      "bbox": {
+        "max": [
+          54.3,
+          33.256856723943,
+          73.042419551939
+        ],
+        "min": [
+          50.959999999999994,
+          20.686492723696,
+          60.472055551692
+        ]
+      },
+      "center_of_mass": [
+        52.63,
+        26.97342182620452,
+        66.73833121976773
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 366,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 123
+      },
+      "faces": 124,
+      "kernel": {
+        "edges": 369,
+        "faces": 125,
+        "shells": 1,
+        "vertices": 246
+      },
+      "mass_g": 0.39996598308317244,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "HandRPart009",
+      "notes": [],
+      "vertices": 244,
+      "volume_mm3": 310.05114967687786
+    },
+    "HandRPart001": {
+      "area_mm2": 5540.92372260043,
+      "bbox": {
+        "max": [
+          27.5,
+          53.015387870839,
+          92.800950705264
+        ],
+        "min": [
+          12.5,
+          0.927961557948,
+          40.713524392372
+        ]
+      },
+      "center_of_mass": [
+        20.0,
+        26.971674714393327,
+        66.75723754881821
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 24,
+      "face_types": {
+        "plane": 10
+      },
+      "faces": 10,
+      "kernel": {
+        "edges": 24,
+        "faces": 10,
+        "shells": 1,
+        "vertices": 16
+      },
+      "mass_g": 31.210388999990545,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "HandRPart001",
+      "notes": [],
+      "vertices": 16,
+      "volume_mm3": 24194.099999992668
+    }
+  }
+}

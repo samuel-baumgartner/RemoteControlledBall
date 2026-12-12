@@ -1,0 +1,1045 @@
+{
+  "native_model_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "projection_sha256": "7b01b10b718d9e07ba5c1c01e43b764444c30ef27f70dd816631a8425ba01501",
+  "named_readback_colors": {
+    "InstalledPiece216": {
+      "name": "Arms",
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "opacity": 1
+    },
+    "InstalledPiece219": {
+      "name": "Chassis",
+      "color": [
+        94,
+        119,
+        139
+      ],
+      "opacity": 1
+    },
+    "SideLRotor": {
+      "name": "Arms",
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "opacity": 1
+    },
+    "SideLStator": {
+      "name": "Arms",
+      "color": [
+        110,
+        147,
+        158
+      ],
+      "opacity": 1
+    }
+  },
+  "cases": {
+    "SideLInput 7°": {
+      "state": {
+        "SideLInput": 7
+      },
+      "bodies": {
+        "SideLRotor": {
+          "area_mm2": 365.222037005405,
+          "bbox": {
+            "max": [
+              -47.99999999999999,
+              -21.58870182891082,
+              -24.25321371717896
+            ],
+            "min": [
+              -69.00000000000001,
+              -26.588701828910825,
+              -29.25321371717896
+            ]
+          },
+          "center_of_mass": [
+            -58.42996192102954,
+            -24.076172747349748,
+            -26.8552548978367
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5081828077472963,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideLRotor",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 393.94016104441573
+        },
+        "SideLStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              -6.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              -48.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideLStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece219": {
+          "area_mm2": 9161.162641782945,
+          "bbox": {
+            "max": [
+              -54.5,
+              32.75,
+              49.791204829279
+            ],
+            "min": [
+              -85.50000000000001,
+              -32.75,
+              -55.3
+            ]
+          },
+          "center_of_mass": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 4,
+            "plane": 26,
+            "sphere": 2
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 95,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 66
+          },
+          "mass_g": 10.313118543103768,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece219",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 7994.665537289743
+        },
+        "InstalledPiece216": {
+          "area_mm2": 22146.07030866763,
+          "bbox": {
+            "max": [
+              -65.99999999999999,
+              46.2,
+              46.2
+            ],
+            "min": [
+              -77.25,
+              -46.20000000000001,
+              -46.2
+            ]
+          },
+          "center_of_mass": [
+            -73.1333858266819,
+            -0.0009732689430520199,
+            -0.00035281035657507817
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 7599,
+          "face_types": {
+            "cylinder": 5,
+            "plane": 2536
+          },
+          "faces": 2541,
+          "kernel": {
+            "edges": 7600,
+            "faces": 2541,
+            "shells": 1,
+            "vertices": 5067
+          },
+          "mass_g": 31.752501669317578,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece216",
+          "notes": [],
+          "vertices": 5066,
+          "volume_mm3": 24614.342379315953
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "SideLInput": 7.0
+        },
+        "errors": [],
+        "recomputed": 2,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "SideLRotor": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                -24.0887018289189,
+                -26.7532137171862
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -58.42996192102954,
+            -24.076172747349748,
+            -26.8552548978367
+          ],
+          "measured_world_center_mm": [
+            -58.42996192102954,
+            -24.076172747349748,
+            -26.8552548978367
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.012552494492856536,
+          "measured_neutral_volume_delta_mm3": 1.1368683772161603e-13
+        },
+        "InstalledPiece219": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "measured_world_center_mm": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "SideLStator": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "measured_world_center_mm": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece216": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 1.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -73.1333858266819,
+            -0.0009732689430742361,
+            -0.00035281035658392103
+          ],
+          "measured_world_center_mm": [
+            -73.1333858266819,
+            -0.0009732689430520199,
+            -0.00035281035657507817
+          ],
+          "centroid_error_mm": 2.3911386421927076e-14,
+          "measured_centroid_displacement_mm": 1.806816548204608e-05,
+          "measured_neutral_volume_delta_mm3": 6.184563972055912e-11
+        }
+      }
+    },
+    "SideLInput -13°": {
+      "state": {
+        "SideLInput": -13
+      },
+      "bodies": {
+        "SideLRotor": {
+          "area_mm2": 365.22203700540524,
+          "bbox": {
+            "max": [
+              -47.99999999999999,
+              -21.58870182890883,
+              -24.25321371718216
+            ],
+            "min": [
+              -69.0,
+              -26.58870182890883,
+              -29.253213717182163
+            ]
+          },
+          "center_of_mass": [
+            -58.42996192102954,
+            -24.111828482654346,
+            -26.85338625993378
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5081828077472964,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideLRotor",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 393.9401610444158
+        },
+        "SideLStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              -6.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              -48.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideLStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece219": {
+          "area_mm2": 9161.162641782945,
+          "bbox": {
+            "max": [
+              -54.5,
+              32.75,
+              49.791204829279
+            ],
+            "min": [
+              -85.50000000000001,
+              -32.75,
+              -55.3
+            ]
+          },
+          "center_of_mass": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 4,
+            "plane": 26,
+            "sphere": 2
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 95,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 66
+          },
+          "mass_g": 10.313118543103768,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece219",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 7994.665537289743
+        },
+        "InstalledPiece216": {
+          "area_mm2": 22146.070308667622,
+          "bbox": {
+            "max": [
+              -66.0,
+              46.2,
+              46.20000000000001
+            ],
+            "min": [
+              -77.25,
+              -46.2,
+              -46.2
+            ]
+          },
+          "center_of_mass": [
+            -73.1333858266819,
+            -0.000989645237788392,
+            -0.000303858333013635
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 7599,
+          "face_types": {
+            "cylinder": 5,
+            "plane": 2536
+          },
+          "faces": 2541,
+          "kernel": {
+            "edges": 7600,
+            "faces": 2541,
+            "shells": 1,
+            "vertices": 5067
+          },
+          "mass_g": 31.752501669317393,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece216",
+          "notes": [],
+          "vertices": 5066,
+          "volume_mm3": 24614.342379315807
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "SideLInput": -13.0
+        },
+        "errors": [],
+        "recomputed": 2,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "SideLRotor": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                -24.0887018289189,
+                -26.7532137171862
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -13.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -58.42996192102954,
+            -24.11182848265435,
+            -26.853386259933778
+          ],
+          "measured_world_center_mm": [
+            -58.42996192102954,
+            -24.111828482654346,
+            -26.85338625993378
+          ],
+          "centroid_error_mm": 5.0242958677880805e-15,
+          "measured_centroid_displacement_mm": 0.02327627701206224,
+          "measured_neutral_volume_delta_mm3": 5.684341886080802e-14
+        },
+        "InstalledPiece219": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "measured_world_center_mm": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "SideLStator": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "measured_world_center_mm": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece216": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -1.8571428571428572
+            }
+          ],
+          "predicted_world_center_mm": [
+            -73.1333858266819,
+            -0.0009896452377970105,
+            -0.00030385833306232116
+          ],
+          "measured_world_center_mm": [
+            -73.1333858266819,
+            -0.000989645237788392,
+            -0.000303858333013635
+          ],
+          "centroid_error_mm": 4.944310570023346e-14,
+          "measured_centroid_displacement_mm": 3.355412150755385e-05,
+          "measured_neutral_volume_delta_mm3": 2.0736479200422764e-10
+        }
+      }
+    },
+    "return to installed index": {
+      "state": {
+        "SideLInput": 0
+      },
+      "bodies": {
+        "SideLRotor": {
+          "area_mm2": 365.2220370054051,
+          "bbox": {
+            "max": [
+              -48.0,
+              -21.588701828909997,
+              -24.25321371718
+            ],
+            "min": [
+              -69.00000000000001,
+              -26.588701828910004,
+              -29.25321371718
+            ]
+          },
+          "center_of_mass": [
+            -58.42996192102954,
+            -24.08870182891,
+            -26.856021209294095
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5081828077472965,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideLRotor",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 393.94016104441585
+        },
+        "SideLStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              -6.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              -48.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            -25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideLStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece219": {
+          "area_mm2": 9161.162641782945,
+          "bbox": {
+            "max": [
+              -54.5,
+              32.75,
+              49.791204829279
+            ],
+            "min": [
+              -85.50000000000001,
+              -32.75,
+              -55.3
+            ]
+          },
+          "center_of_mass": [
+            -77.18205284697672,
+            1.8899493460823404,
+            -0.5064104010181523
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 87,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 4,
+            "plane": 26,
+            "sphere": 2
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 95,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 66
+          },
+          "mass_g": 10.313118543103768,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece219",
+          "notes": [],
+          "vertices": 58,
+          "volume_mm3": 7994.665537289743
+        },
+        "InstalledPiece216": {
+          "area_mm2": 22146.07030866762,
+          "bbox": {
+            "max": [
+              -66.0,
+              46.2,
+              46.20000000000001
+            ],
+            "min": [
+              -77.25,
+              -46.2,
+              -46.2
+            ]
+          },
+          "center_of_mass": [
+            -73.1333858266819,
+            -0.0009792780992384574,
+            -0.00033577073669042106
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 7599,
+          "face_types": {
+            "cylinder": 5,
+            "plane": 2536
+          },
+          "faces": 2541,
+          "kernel": {
+            "edges": 7600,
+            "faces": 2541,
+            "shells": 1,
+            "vertices": 5067
+          },
+          "mass_g": 31.75250166931766,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece216",
+          "notes": [],
+          "vertices": 5066,
+          "volume_mm3": 24614.342379316015
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "SideLInput": 0.0
+        },
+        "errors": [],
+        "recomputed": 0,
+        "restored": 2
+      },
+      "translation_parity": {
+        "InstalledPiece216": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "InstalledPiece219": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "SideLRotor": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "SideLStator": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        }
+      }
+    }
+  },
+  "reopen": {
+    "body_ids": [
+      "SideLRotor",
+      "SideLStator",
+      "InstalledPiece219",
+      "InstalledPiece216"
+    ],
+    "timeline_errors": [],
+    "parameter_errors": []
+  },
+  "native_reopened_appearances": {
+    "bodies": {
+      "InstalledPiece216": {
+        "color": "#6e939e",
+        "name": "Arms",
+        "opacity": 1.0
+      },
+      "InstalledPiece219": {
+        "color": "#5e778b",
+        "name": "Chassis",
+        "opacity": 1.0
+      },
+      "SideLRotor": {
+        "color": "#6e939e",
+        "name": "Arms",
+        "opacity": 1.0
+      },
+      "SideLStator": {
+        "color": "#6e939e",
+        "name": "Arms",
+        "opacity": 1.0
+      }
+    },
+    "components": [],
+    "faces": [],
+    "in_design": [
+      {
+        "bodies": [
+          "InstalledPiece216",
+          "SideLRotor",
+          "SideLStator"
+        ],
+        "color": "#6e939e",
+        "components": [],
+        "faces": [],
+        "name": "Arms",
+        "opacity": 1.0
+      },
+      {
+        "bodies": [
+          "InstalledPiece219"
+        ],
+        "color": "#5e778b",
+        "components": [],
+        "faces": [],
+        "name": "Chassis",
+        "opacity": 1.0
+      }
+    ]
+  },
+  "neutral_metrics": {
+    "SideLRotor": {
+      "area_mm2": 365.2220370054051,
+      "bbox": {
+        "max": [
+          -48.0,
+          -21.588701828909997,
+          -24.25321371718
+        ],
+        "min": [
+          -69.00000000000001,
+          -26.588701828910004,
+          -29.25321371718
+        ]
+      },
+      "center_of_mass": [
+        -58.42996192102954,
+        -24.08870182891,
+        -26.856021209294095
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 9,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 4
+      },
+      "faces": 5,
+      "kernel": {
+        "edges": 9,
+        "faces": 5,
+        "shells": 1,
+        "vertices": 6
+      },
+      "mass_g": 0.5081828077472965,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideLRotor",
+      "notes": [],
+      "vertices": 6,
+      "volume_mm3": 393.94016104441585
+    },
+    "SideLStator": {
+      "area_mm2": 10346.873438792532,
+      "bbox": {
+        "max": [
+          -6.0,
+          -2.938701828919,
+          -5.603213717186
+        ],
+        "min": [
+          -48.0,
+          -45.23870182891,
+          -55.90321371718
+        ]
+      },
+      "center_of_mass": [
+        -25.772772652714444,
+        -24.088701828914363,
+        -27.18325655460757
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 39,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 15
+      },
+      "faces": 16,
+      "kernel": {
+        "edges": 39,
+        "faces": 16,
+        "shells": 1,
+        "vertices": 26
+      },
+      "mass_g": 91.90705204321475,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "SideLStator",
+      "notes": [],
+      "vertices": 26,
+      "volume_mm3": 71245.77677768585
+    },
+    "InstalledPiece219": {
+      "area_mm2": 9161.162641782945,
+      "bbox": {
+        "max": [
+          -54.5,
+          32.75,
+          49.791204829279
+        ],
+        "min": [
+          -85.50000000000001,
+          -32.75,
+          -55.3
+        ]
+      },
+      "center_of_mass": [
+        -77.18205284697672,
+        1.8899493460823404,
+        -0.5064104010181523
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 87,
+      "face_types": {
+        "cone": 1,
+        "cylinder": 4,
+        "plane": 26,
+        "sphere": 2
+      },
+      "faces": 33,
+      "kernel": {
+        "edges": 95,
+        "faces": 33,
+        "shells": 1,
+        "vertices": 66
+      },
+      "mass_g": 10.313118543103768,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece219",
+      "notes": [],
+      "vertices": 58,
+      "volume_mm3": 7994.665537289743
+    },
+    "InstalledPiece216": {
+      "area_mm2": 22146.07030866762,
+      "bbox": {
+        "max": [
+          -66.0,
+          46.2,
+          46.20000000000001
+        ],
+        "min": [
+          -77.25,
+          -46.2,
+          -46.2
+        ]
+      },
+      "center_of_mass": [
+        -73.1333858266819,
+        -0.0009792780992384574,
+        -0.00033577073669042106
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 7599,
+      "face_types": {
+        "cylinder": 5,
+        "plane": 2536
+      },
+      "faces": 2541,
+      "kernel": {
+        "edges": 7600,
+        "faces": 2541,
+        "shells": 1,
+        "vertices": 5067
+      },
+      "mass_g": 31.75250166931766,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece216",
+      "notes": [],
+      "vertices": 5066,
+      "volume_mm3": 24614.342379316015
+    }
+  }
+}

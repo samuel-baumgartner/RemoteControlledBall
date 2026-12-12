@@ -1,0 +1,90 @@
+{
+  "archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "blocked_pose_inhibited": true,
+  "premature_fork_addition": {
+    "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+    "exact": [
+      {
+        "pair": [
+          "WSServiceFork",
+          "StepdownOpenTray"
+        ],
+        "native": {
+          "bodies": 1,
+          "ms": 2233.328337,
+          "near": [],
+          "nearest": {},
+          "overlaps": [
+            {
+              "a": "StepdownOpenTray",
+              "area_mm2": 767.1551353543053,
+              "b": "WSServiceFork",
+              "bbox": {
+                "max": [
+                  14.9,
+                  76.04,
+                  35.95000000000001
+                ],
+                "min": [
+                  -14.9,
+                  53.7,
+                  32.59999999999993
+                ]
+              },
+              "center": [
+                0.007356583077103851,
+                59.37387848859994,
+                34.98670367120373
+              ],
+              "volume_mm3": 392.59871380555654
+            }
+          ],
+          "pairs_checked": 1,
+          "pairs_pruned": 0,
+          "pairs_reused": 0,
+          "truncated": false,
+          "unchecked": []
+        }
+      },
+      {
+        "pair": [
+          "WSServiceFork",
+          "StepdownStock"
+        ],
+        "native": {
+          "bodies": 1,
+          "ms": 58.642288,
+          "near": [
+            {
+              "a": "StepdownStock",
+              "b": "WSServiceFork",
+              "distance_mm": 0.04999999999999716,
+              "from": [
+                9.417810673936941,
+                58.0,
+                36.0
+              ],
+              "to": [
+                9.417810674402602,
+                58.0,
+                35.95
+              ]
+            }
+          ],
+          "nearest": {},
+          "overlaps": [],
+          "pairs_checked": 1,
+          "pairs_pruned": 0,
+          "pairs_reused": 0,
+          "truncated": false,
+          "unchecked": []
+        }
+      }
+    ]
+  },
+  "after_G_fork_addition": {
+    "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+    "exact": []
+  },
+  "neutral_restored_exactly": true
+}

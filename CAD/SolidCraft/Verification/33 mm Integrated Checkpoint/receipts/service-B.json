@@ -1,0 +1,314 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service",
+  "stage_entry": {
+    "SteckScrewDrop": "0",
+    "SideRKeeperScrewParkY": "0 mm",
+    "PackEscort": "0 mm",
+    "s2_mount_release": "0 mm",
+    "SideRPinionPark": "0 mm",
+    "SideRKeeperScrewExtraZ": "0 mm",
+    "Shield1Withdraw": "0 mm",
+    "SeamTwist": "-22 deg",
+    "s2_mount_park": "0 mm",
+    "SideRServiceY": "0 mm",
+    "ConverterMountService": "0",
+    "RightShellDogleg": "0 mm",
+    "PackScrewParkX": "0 mm",
+    "WSAxialDriverPark": "0 mm",
+    "ConverterTrayLift": "0",
+    "WSPull": "0 mm",
+    "SeamWithdrawal": "120.85 mm",
+    "FemaleTilt": "0 deg",
+    "Shield1ScrewDrop": "0",
+    "ConverterTrayDogleg": "0",
+    "FemaleGripRetract": "35 mm",
+    "SteckLift": "0",
+    "FemaleAxialUnplug": "0 mm",
+    "WSClampBackoff": "0 mm",
+    "MaleGripRetract": "35 mm",
+    "Shield2Withdraw": "0 mm",
+    "SideRServiceIn": "0",
+    "BridgeScrewParkX": "0 mm",
+    "Shield2Stow": "0 mm",
+    "SideRKeeperScrewDrop": "0",
+    "RightShellWithdrawal": "133 mm",
+    "SideRKeeperDrop": "0",
+    "BridgeParkX": "0 mm",
+    "SideRKeeperParkY": "0 mm",
+    "PackScrewWithdraw": "0 mm",
+    "BridgeScrewWithdraw": "0 mm",
+    "BridgeLower": "0 mm",
+    "SideRServiceDrop": "0"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "unthread shield mounts",
+      "controls": {
+        "s2_mount_release": "24 mm"
+      },
+      "moving": [
+        "CNCShield2MountScrew",
+        "CNCShield2MountScrew001"
+      ],
+      "peers": [
+        "InstalledV79V78LowerShieldTray",
+        "CNCShield2Stock"
+      ],
+      "centers_mm": {
+        "CNCShield2MountScrew": [
+          -23.4,
+          37.63,
+          -98.33967022063115
+        ],
+        "CNCShield2MountScrew001": [
+          23.4,
+          37.63,
+          -98.33967022063115
+        ]
+      },
+      "native_changed_mm": {
+        "CNCShield2MountScrew": [
+          0.0,
+          0.0,
+          -24.0
+        ],
+        "CNCShield2MountScrew001": [
+          0.0,
+          0.0,
+          -24.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "park both shield mounts",
+      "controls": {
+        "s2_mount_park": "45 mm"
+      },
+      "moving": [
+        "CNCShield2MountScrew",
+        "CNCShield2MountScrew001"
+      ],
+      "peers": [
+        "InstalledV79V78LowerShieldTray",
+        "CNCShield2Stock"
+      ],
+      "centers_mm": {
+        "CNCShield2MountScrew": [
+          -68.4,
+          37.63,
+          -98.33967022063115
+        ],
+        "CNCShield2MountScrew001": [
+          68.39999999999999,
+          37.63,
+          -98.33967022063115
+        ]
+      },
+      "native_changed_mm": {
+        "CNCShield2MountScrew": [
+          -45.00000000000001,
+          0.0,
+          0.0
+        ],
+        "CNCShield2MountScrew001": [
+          44.99999999999999,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "lower loaded Shield 2",
+      "controls": {
+        "Shield2Withdraw": "42 mm"
+      },
+      "moving": [
+        "InstalledV79V78LowerShieldTray",
+        "CNCShield2Stock",
+        "InstalledV79V78LowerShieldKeeper",
+        "CNCShield2KeeperScrew",
+        "CNCShield2KeeperScrew001"
+      ],
+      "peers": [
+        "BatteryStock",
+        "InstalledV79V78BatterySaddle",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -116.9898775566882
+        ],
+        "CNCShield2Stock": [
+          7.079621757120272e-15,
+          -4.5549459214451564e-15,
+          -123.86641726392061
+        ],
+        "InstalledV79V78LowerShieldKeeper": [
+          5.8480926873528875e-15,
+          -35.79034533515703,
+          -122.31020271835793
+        ],
+        "CNCShield2KeeperScrew": [
+          -23.4,
+          -35.9,
+          -117.8554115488082
+        ],
+        "CNCShield2KeeperScrew001": [
+          23.4,
+          -35.9,
+          -117.8554115488082
+        ]
+      },
+      "native_changed_mm": {
+        "CNCShield2KeeperScrew": [
+          0.0,
+          0.0,
+          -42.0
+        ],
+        "CNCShield2KeeperScrew001": [
+          0.0,
+          0.0,
+          -42.0
+        ],
+        "CNCShield2Stock": [
+          4.642049526962751e-17,
+          2.2384586461687297e-16,
+          -42.0
+        ],
+        "InstalledV79V78LowerShieldKeeper": [
+          0.0,
+          0.0,
+          -42.0
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          0.0,
+          0.0,
+          -42.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "deep stow Shield 2",
+      "controls": {
+        "Shield2Stow": "90 mm"
+      },
+      "moving": [
+        "InstalledV79V78LowerShieldTray",
+        "CNCShield2Stock",
+        "InstalledV79V78LowerShieldKeeper",
+        "CNCShield2KeeperScrew",
+        "CNCShield2KeeperScrew001"
+      ],
+      "peers": [
+        "BatteryStock",
+        "InstalledV79V78BatterySaddle",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "InstalledV79V78LowerShieldTray": [
+          -6.1641613320680006e-15,
+          1.8346669905151423,
+          -206.9898775566882
+        ],
+        "CNCShield2Stock": [
+          7.079621757120272e-15,
+          -4.5549459214451564e-15,
+          -213.86641726392062
+        ],
+        "InstalledV79V78LowerShieldKeeper": [
+          5.848092687352895e-15,
+          -35.79034533515703,
+          -212.31020271835794
+        ],
+        "CNCShield2KeeperScrew": [
+          -23.4,
+          -35.9,
+          -207.8554115488082
+        ],
+        "CNCShield2KeeperScrew001": [
+          23.4,
+          -35.9,
+          -207.8554115488082
+        ]
+      },
+      "native_changed_mm": {
+        "CNCShield2KeeperScrew": [
+          0.0,
+          0.0,
+          -90.0
+        ],
+        "CNCShield2KeeperScrew001": [
+          0.0,
+          0.0,
+          -90.0
+        ],
+        "CNCShield2Stock": [
+          0.0,
+          0.0,
+          -90.00000000000001
+        ],
+        "InstalledV79V78LowerShieldKeeper": [
+          7.099748146989106e-30,
+          0.0,
+          -90.00000000000001
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          2.1255016701244152e-15,
+          -1.3322676295501878e-15,
+          -90.00000000000001
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "Shield2Stow": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Shield2Withdraw": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "s2_mount_park": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "s2_mount_release": "0 mm"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

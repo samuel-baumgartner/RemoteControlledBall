@@ -1,0 +1,648 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service",
+  "stage_entry": {
+    "SeamWithdrawal": "120.85 mm",
+    "SideRServiceIn": "0",
+    "SideRServiceY": "0 mm",
+    "RightShellWithdrawal": "133 mm",
+    "SideRPinionPark": "0 mm",
+    "SideRKeeperDrop": "0",
+    "BridgeParkX": "0 mm",
+    "WSAxialDriverPark": "0 mm",
+    "s2_mount_park": "45 mm",
+    "RightShellDogleg": "0 mm",
+    "BridgeLower": "0 mm",
+    "SideRKeeperScrewDrop": "0",
+    "PackScrewWithdraw": "0 mm",
+    "FemaleAxialUnplug": "0 mm",
+    "ConverterTrayDogleg": "0",
+    "Shield1ScrewDrop": "0",
+    "ConverterMountService": "0",
+    "SideRKeeperScrewExtraZ": "0 mm",
+    "WSPull": "0 mm",
+    "SideRServiceDrop": "0",
+    "SideRKeeperParkY": "0 mm",
+    "FemaleTilt": "0 deg",
+    "ConverterTrayLift": "0",
+    "SteckLift": "0",
+    "PackScrewParkX": "0 mm",
+    "s2_mount_release": "24 mm",
+    "WSClampBackoff": "0 mm",
+    "PackEscort": "0 mm",
+    "FemaleGripRetract": "35 mm",
+    "BridgeScrewParkX": "0 mm",
+    "SteckScrewDrop": "0",
+    "Shield2Withdraw": "42 mm",
+    "MaleGripRetract": "35 mm",
+    "BridgeScrewWithdraw": "0 mm",
+    "Shield1Withdraw": "0 mm",
+    "Shield2Stow": "90 mm",
+    "SeamTwist": "-22 deg",
+    "SideRKeeperScrewParkY": "0 mm"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "release bridge screws",
+      "controls": {
+        "BridgeScrewWithdraw": "30 mm"
+      },
+      "moving": [
+        "OutboardBridgeScrew1",
+        "OutboardBridgeScrew2"
+      ],
+      "peers": [
+        "V78XT60MountedDock",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "OutboardBridgeScrew1": [
+          -59.24315425562,
+          5.155160485072001,
+          -100.8411011141659
+        ],
+        "OutboardBridgeScrew2": [
+          -58.7304441736,
+          12.487256254482,
+          -100.8411011141659
+        ]
+      },
+      "native_changed_mm": {
+        "OutboardBridgeScrew1": [
+          0.0,
+          8.881784197001252e-16,
+          -30.0
+        ],
+        "OutboardBridgeScrew2": [
+          0.0,
+          0.0,
+          -30.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "park both bridge screws",
+      "controls": {
+        "BridgeScrewParkX": "50 mm"
+      },
+      "moving": [
+        "OutboardBridgeScrew1",
+        "OutboardBridgeScrew2"
+      ],
+      "peers": [
+        "V78XT60MountedDock",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "OutboardBridgeScrew1": [
+          -109.24315425562,
+          5.155160485071999,
+          -100.8411011141659
+        ],
+        "OutboardBridgeScrew2": [
+          -108.7304441736,
+          12.487256254482,
+          -100.8411011141659
+        ]
+      },
+      "native_changed_mm": {
+        "OutboardBridgeScrew1": [
+          -50.0,
+          -1.7763568394002505e-15,
+          0.0
+        ],
+        "OutboardBridgeScrew2": [
+          -50.00000000000001,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "lower supported bridge",
+      "controls": {
+        "BridgeLower": "9 mm"
+      },
+      "moving": [
+        "V78XT60Keeper"
+      ],
+      "peers": [
+        "OutboardBridgeScrew1",
+        "OutboardBridgeScrew2",
+        "V78XT60Male",
+        "V78XT60Female"
+      ],
+      "centers_mm": {
+        "V78XT60Keeper": [
+          -53.77062658216756,
+          10.658189990347553,
+          -82.10945928335376
+        ]
+      },
+      "native_changed_mm": {
+        "V78XT60Keeper": [
+          0.0,
+          0.0,
+          -9.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "park the supported bridge",
+      "controls": {
+        "BridgeParkX": "50 mm"
+      },
+      "moving": [
+        "V78XT60Keeper"
+      ],
+      "peers": [
+        "OutboardBridgeScrew1",
+        "OutboardBridgeScrew2",
+        "V78XT60Female"
+      ],
+      "centers_mm": {
+        "V78XT60Keeper": [
+          -103.77062658216757,
+          10.658189990347559,
+          -82.10945928335376
+        ]
+      },
+      "native_changed_mm": {
+        "V78XT60Keeper": [
+          -50.00000000000001,
+          5.329070518200751e-15,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "seat male holder",
+      "controls": {
+        "MaleGripRetract": "0 mm"
+      },
+      "moving": [
+        "MaleEastJaw",
+        "MaleWestJaw"
+      ],
+      "peers": [
+        "V78XT60Male",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "MaleEastJaw": [
+          -40.916313082783574,
+          29.987234353874882,
+          -79.48398053074135
+        ],
+        "MaleWestJaw": [
+          -54.08415854621355,
+          30.908019807297784,
+          -79.48398053074057
+        ]
+      },
+      "native_changed_mm": {
+        "MaleEastJaw": [
+          0.0,
+          0.0,
+          34.999999999999986
+        ],
+        "MaleWestJaw": [
+          0.0,
+          0.0,
+          35.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "MaleEastJaw",
+              "V78XT60Male"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 15.220875,
+              "near": [
+                {
+                  "a": "V78XT60Male",
+                  "b": "MaleEastJaw",
+                  "distance_mm": 0.0,
+                  "from": [
+                    -41.60204710512,
+                    28.782133175297,
+                    -71.3
+                  ],
+                  "to": [
+                    -41.60204710512,
+                    28.782133175297,
+                    -71.3
+                  ]
+                }
+              ],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "MaleWestJaw",
+              "V78XT60Male"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 14.578819,
+              "near": [
+                {
+                  "a": "V78XT60Male",
+                  "b": "MaleWestJaw",
+                  "distance_mm": 0.0,
+                  "from": [
+                    -53.39842452387999,
+                    32.11312098587618,
+                    -71.3
+                  ],
+                  "to": [
+                    -53.39842452387999,
+                    32.11312098587618,
+                    -71.3
+                  ]
+                }
+              ],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "seat female holder",
+      "controls": {
+        "FemaleGripRetract": "0 mm"
+      },
+      "moving": [
+        "FemaleEastJaw",
+        "FemaleWestJaw"
+      ],
+      "peers": [
+        "V78XT60Female",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "FemaleEastJaw": [
+          -43.04388553197668,
+          -0.4384691790496387,
+          -79.68398053074897
+        ],
+        "FemaleWestJaw": [
+          -56.211730995406676,
+          0.482316274373009,
+          -79.68398053074904
+        ]
+      },
+      "native_changed_mm": {
+        "FemaleEastJaw": [
+          0.0,
+          -5.551115123125783e-17,
+          35.0
+        ],
+        "FemaleWestJaw": [
+          0.0,
+          0.0,
+          34.999999999999986
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "FemaleEastJaw",
+              "V78XT60Female"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 14.634163000000001,
+              "near": [
+                {
+                  "a": "V78XT60Female",
+                  "b": "FemaleEastJaw",
+                  "distance_mm": 0.0,
+                  "from": [
+                    -43.55522836995099,
+                    0.8503397680220683,
+                    -70.71052631578995
+                  ],
+                  "to": [
+                    -43.555228369949674,
+                    0.8503397680219765,
+                    -70.71052631578995
+                  ]
+                }
+              ],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "FemaleWestJaw",
+              "V78XT60Female"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 13.560106000000001,
+              "near": [
+                {
+                  "a": "V78XT60Female",
+                  "b": "FemaleWestJaw",
+                  "distance_mm": 0.0,
+                  "from": [
+                    -55.70038815743076,
+                    -0.8064926726977628,
+                    -71.5
+                  ],
+                  "to": [
+                    -55.70038815743076,
+                    -0.8064926726977628,
+                    -71.5
+                  ]
+                }
+              ],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "axial housing release",
+      "controls": {
+        "FemaleAxialUnplug": "5 mm"
+      },
+      "moving": [
+        "V78XT60Female"
+      ],
+      "peers": [
+        "V78XT60Male",
+        "V78XT60MountedDock",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "V78XT60Female": [
+          -49.83443812466908,
+          -2.933019504140517,
+          -68.55967584191215
+        ]
+      },
+      "native_changed_mm": {
+        "V78XT60Female": [
+          -0.34878249999999866,
+          -4.9878205,
+          0.0
+        ],
+        "FemaleEastJaw": [
+          -0.34878249999999866,
+          -4.987820500000001,
+          0.0
+        ],
+        "FemaleWestJaw": [
+          -0.34878249999999866,
+          -4.987820499999999,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "V78XT60Female",
+              "V78XT60MountedDock"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 148.439509,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "tilt after physical release gate",
+      "controls": {
+        "FemaleTilt": "-20 deg"
+      },
+      "moving": [
+        "V78XT60Female"
+      ],
+      "peers": [
+        "V78XT60Male",
+        "V78XT60MountedDock",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "V78XT60Female": [
+          -49.83443812466908,
+          -3.1979642654393703,
+          -69.94290056604497
+        ]
+      },
+      "native_changed_mm": {
+        "V78XT60Female": [
+          0.0,
+          -0.26494476129885314,
+          -1.3832247241328162
+        ],
+        "FemaleEastJaw": [
+          0.0,
+          -3.9193184554518004,
+          0.14040155980198676
+        ],
+        "FemaleWestJaw": [
+          -7.105427357601002e-15,
+          -3.974848612966192,
+          -0.17452561294977897
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "V78XT60Female",
+              "V78XT60MountedDock"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 4.995378,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "park male holder",
+      "controls": {
+        "MaleGripRetract": "35 mm"
+      },
+      "moving": [
+        "MaleEastJaw",
+        "MaleWestJaw"
+      ],
+      "peers": [
+        "V78XT60Male",
+        "V78XT60Keeper"
+      ],
+      "centers_mm": {
+        "MaleEastJaw": [
+          -40.916313082783574,
+          29.987234353874882,
+          -114.48398053074133
+        ],
+        "MaleWestJaw": [
+          -54.08415854621355,
+          30.908019807297784,
+          -114.48398053074057
+        ]
+      },
+      "native_changed_mm": {
+        "MaleEastJaw": [
+          0.0,
+          0.0,
+          -34.999999999999986
+        ],
+        "MaleWestJaw": [
+          0.0,
+          0.0,
+          -35.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "MaleGripRetract": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "FemaleTilt": "0 deg"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "FemaleAxialUnplug": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "FemaleGripRetract": "35 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "MaleGripRetract": "35 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BridgeParkX": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BridgeLower": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BridgeScrewParkX": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BridgeScrewWithdraw": "0 mm"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

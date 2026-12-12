@@ -1,0 +1,95 @@
+{
+  "datum": "Neutral V4 world XYZ in mm. Mechanical drive inputs start indexed at zero. Change one leg at a time on support.",
+  "primary_native_model": "Ø220-Combined-V5-SideR-INBOARD.sc",
+  "forward": [
+    {
+      "stage": "A",
+      "order": "Support the two shells and concentric arm stacks on the existing V2 stands. Use the original screwless seam and support handoffs.",
+      "controls": "Left −22° and −X120.85 mm. Right +X133 mm via the original 0.40 mm dogleg.",
+      "receipt": "V4 named support and shell replays, plus V5 seam keep-out comparison"
+    },
+    {
+      "stage": "B",
+      "order": "Support Shield 2, clear both stock mount screws and carry the board, tray, keeper and keeper screws together.",
+      "controls": "Shield2Withdraw 42 mm, then Shield2Stow 90 mm. Hold the package at −Z132 mm.",
+      "receipt": "Unchanged V4 stock and continuous stow envelope"
+    },
+    {
+      "stage": "C",
+      "order": "Keep the battery seated. Preserve the two fixed dock pilots and both male cap screws. Release both bridge screws, lower the supported bridge by 9 mm and hold both connector housings. Verify continuity loss and complete separation of both real electrical contacts.",
+      "controls": "Pull the female 5 mm on its keyed axis. After the physical release gate, rotate it −20° about world X. Keep the female holder and reserve on support.",
+      "receipt": "V4 connector geometry and analytical flex receipts. Electrical release open."
+    },
+    {
+      "stage": "D",
+      "order": "With the disconnected female on its holder and Shield 2 at its deep stow, bring the stocked Shield 1 to its parked location. Release both supported pack mounts with the right nut captured.",
+      "controls": "Shield 1 −Y56/−Z56 mm. PackEscort 65 mm. Carry the pack, saddle, female, holder, reserve and both 80 mm leads together.",
+      "receipt": "V4 battery path and jacket interval certificate. V5 added web also clears the Shield 1 stroke."
+    },
+    {
+      "stage": "E",
+      "order": "Keep the shoulder, Hand and Pitch output stacks seated. Fix the phase of the stock SideR D shaft. Support the case, keeper, original screws and pinion by the external fixtures before their respective releases.",
+      "substeps": [
+        {
+          "step": "E1",
+          "motion": "Raise the front cradle +Z16 mm. The front section is at X≥7.20 mm, outside both stock screw envelopes and 0.21 mm beyond the keeper during its lower stroke."
+        },
+        {
+          "step": "E2",
+          "motion": "Use a straight 2.0 mm AF driver on each keeper socket. Lower both screws −Z18 mm, then another −Z35 mm. Carry them +Y135 mm to the tray.",
+          "controls": {"SideRKeeperScrewDrop": "1", "SideRKeeperScrewExtraZ": "35 mm", "SideRKeeperScrewParkY": "135 mm"}
+        },
+        {
+          "step": "E3",
+          "motion": "Lower the supported stock keeper −Z48 mm and park it +Y65 mm. Raise the rear reaction block +Z16 mm on the same guided support before retracting the motor.",
+          "controls": {"SideRKeeperDrop": "1", "SideRKeeperParkY": "65 mm"}
+        },
+        {
+          "step": "E4",
+          "motion": "Raise the 1.50 mm fork +Z26 mm into the stock 1.80 mm pinion groove. Keep the fork seated and pull the complete pinion −X8.2 mm along the indexed D shaft. The shoulder gear stays fixed. Retract the supported motor and attached rotor −X4 mm while the pinion and fork hold their X station.",
+          "controls": {"SideRPinionPark": "8.2 mm", "SideRServiceIn": "1"}
+        },
+        {
+          "step": "E5",
+          "motion": "Together, move the stator, attached rotor, pinion, fork and both cradle blocks −Z55 mm, −Y24 mm around the battery, then another −Z65 mm.",
+          "control_order": [{"SideRServiceDrop": "55/120"}, {"SideRServiceY": "24 mm"}, {"SideRServiceDrop": "1"}]
+        },
+        {
+          "step": "E6 optional",
+          "motion": "At the terminal drop, carry the supported SideR packet +X110 mm to the outside bench tray. Before the later loaded-bay branch, set the independent pinion hold so the parked pinion stays world stationary.",
+          "control_order": [{"SideRBenchEscort": "110 mm"}, {"SideRPinionDetached": "1"}]
+        }
+      ],
+      "receipt": "receipts/inboard-service.json and receipts/inboard-native-readback.json"
+    },
+    {
+      "stage": "F",
+      "order": "Release and support Steck wiring. Drop both tray screws along the original −Z16 mm axis and lift the five-member Steck packet.",
+      "controls": "SteckScrewDrop 1, SteckLift 1 gives +Z55 mm. The original installed shift remains −Y11 mm.",
+      "receipt": "V3 complete rigid stock lift and V5 nine downstream landmark poses"
+    },
+    {
+      "stage": "G",
+      "order": "Release converter wiring from the guide and populated-board terminations. Support the board and release both tray screws.",
+      "controls": "Board +Y60 mm, then tray +Z6 mm, +Y2.2 mm and +Z74 mm.",
+      "receipt": "Conditional saved V5 rigid result, with the terminations and guide physically open"
+    },
+    {
+      "stage": "H",
+      "order": "Index and support the original WS fork and spindle. Use the pinned stock W/S tooling and clamp sequence.",
+      "controls": "Clamp +Y3.6 mm, then support the 15-member packet through +Y110 mm.",
+      "receipt": "Conditional saved V5 landmark sequence. Combined active W/S clearance and mixed-drive validation remain open."
+    }
+  ],
+  "reverse": [
+    "Return H, G and F from their staged positions on support. Restore W/S clamp and indexed supports, converter guide and wiring, and Steck mounts under the hardware gates.",
+    "If the outside bench tray was used, reverse +X110 mm with the right bay already home, then reset SideRPinionDetached to 0.",
+    "Raise the SideR packet +Z65 mm, shift it +Y24 mm, then raise +Z55 mm while the battery stays at the D park. Move the motor and rotor +X4 mm inside the held pinion, then advance the D-indexed pinion +X8.2 mm and withdraw its fork −Z26 mm.",
+    "Lower the rear case reaction block −Z16 mm. Return the keeper −Y65/+Z48 mm on support. Return both screws −Y135/+Z35/+Z18 mm in reverse and fasten using the indexed 2.0 mm AF driver. Lower the front cradle −Z16 mm once loads are transferred.",
+    "Return the supported D pack and secure its two mounts before raising Shield 1. Use both holders to level the female, mate along the keyed axis, restore both bridge screws and return Shield 2 +Z90 then +Z42 mm. Restore the V2 supports and shell index."
+  ],
+  "optional_bench_branch": {
+    "motions": "Preserve supported +X16/−Z100/−Y180 mm bay transport and the sealed Main/Hand/Pitch detached-bench order.",
+    "remaining_preparation": "The separate original right shoulder removal branch still needs a release for the right Hand upper-jaw M1.2 screws and indexed jaw. See the exact axial and lateral peer stops in receipts/shoulder-prep.json. It is outside the inboard SideR route."
+  }
+}

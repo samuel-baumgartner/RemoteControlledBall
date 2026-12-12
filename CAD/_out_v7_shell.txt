@@ -1,0 +1,56 @@
+retargeted module=ballgen6 -> ballgen7 on 56 features
+  side angle 40.0 main 48.13 ring 0.00
+  side angle 42.5 main 9.16 ring 0.00
+  side angle 45.0 main 0.00 ring 0.00
+  side angle 47.5 main 0.00 ring 0.00
+  side angle 50.0 main 0.00 ring 0.00
+  side angle 52.5 main 0.00 ring 0.00
+  side angle 55.0 main 0.00 ring 0.00
+  side angle 57.5 main 0.00 ring 0.00
+  side angle 60.0 main 0.00 ring 0.00
+  side angle 62.5 main 0.00 ring 0.00
+  side angle 65.0 main 0.00 ring 0.00
+  side angle 67.5 main 0.00 ring 0.00
+  side angle 70.0 main 0.00 ring 0.00
+  side angle 72.5 main 0.00 ring 0.00
+  side angle 75.0 main 0.00 ring 0.00
+  side angle 77.5 main 0.00 ring 0.00
+  side angle 80.0 main 0.00 ring 0.00
+  side angle 82.5 main 0.00 ring 0.00
+shell params restored; pinion_teeth 20; arm_motor_x 19.20
+side motor axis y -25.46 z -25.46 (45.0 deg below -y); arm pinion phase 5.50
+added GPoleAdapterR
+added GPoleAdapterL
+recomputing (67 s)
+recompute 140 s; invalid []
+pinion 20T on 60T internal ring, centre distance 40.00 mm, tooth x 59.50..65.50 (printed band 59.50..65.50)
+main motor, pinion and frame follow main_motor_radius; the ring band was not moved
+pinion phase 3.000 deg, mesh volume 0.000 mm3, gap 0.100 mm
+bearing stack: seat x 89.00..94.00 od 24.0, 608 x 86.50..94.00 od 22.0
+  GPoleAdapterR: x 86.50..94.00 vol 1010 valid True
+  PoleBearingR: x 86.50..94.00 vol 2474 valid True
+  GSideExtR: x 77.10..107.00 vol 1172 valid True
+  CapR: x 74.50..85.50 vol 13754 valid True
+  GArmR: x 99.50..110.00 vol 4342 valid True
+comparing shells to v2 (193 s)
+  ShellLeftJ: vol v7 176153.70 v2 176153.70 dV 0.000 sym 0.000 bbox d 0.0000 max dev 0.0000 mm (66+66 samples)
+  ShellRightJ: vol v7 229737.56 v2 229737.56 dV -0.000 sym 0.000 bbox d 0.0000 max dev 0.0000 mm (82+82 samples)
+--- static vs shell ---
+--- static mechanism ---
+HIT self PendulumFrame x MainMotor = 21.86 [-3.0..-0.1, -10.7..-5.7, 41.5..46.1]
+HIT self PendulumFrame x GBoard_cnc = 650.97 [-12.8..16.4, -32.0..10.0, 57.4..68.8]
+HIT self PendulumFrame x GBoard_steck = 152.09 [-46.0..-24.0, -49.7..-48.3, -19.9..8.2]
+HIT self GSideExtR x GArmR = 0.28 [100.7..101.1, -1.9..1.9, -1.8..1.8]
+HIT self GSideExtL x GArmL = 0.28 [-101.1..-100.7, -1.9..1.9, -1.8..1.8]
+HIT self GArmLidL x GBoard_steck = 68.78 [-46.0..-24.0, -49.4..-48.3, 5.5..10.6]
+HIT self BatteryCase x WSMotor = 4.69 [-21.2..21.1, 38.3..47.7, -54.2..-54.1]
+HIT self BatteryCase x GBoard_stepdown = 3.32 [-31.9..31.9, 43.3..45.4, 42.2..43.3]
+HIT self WSMotor x WSGearPrint = 5.26 [-0.8..1.7, 71.3..80.0, -31.1..-30.5]
+main pinion vs ring dist 0.100
+--- weight-shift swing vs shell ---
+  swing  -90: clear
+  swing  -45: clear
+  swing    0: clear
+  swing   45: clear
+  swing   90: clear
+done 2201 s

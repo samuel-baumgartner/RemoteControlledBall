@@ -1,0 +1,280 @@
+{
+  "archive_sha256": "6c6e1707cfeb6113492d389c2c5df8e5044ce59f46a378c9f5e7c1e89b8fe4f5",
+  "service_row": "Service with tilted pack",
+  "stage_entry": {
+    "PackScrewParkX": "65 mm",
+    "SideRServiceIn": "1",
+    "BridgeParkX": "50 mm",
+    "s2_mount_park": "45 mm",
+    "SideRKeeperScrewParkY": "135 mm",
+    "SideRKeeperParkY": "65 mm",
+    "SteckLift": "1",
+    "RightShellWithdrawal": "133 mm",
+    "ConverterTrayDogleg": "1",
+    "Shield1ScrewDrop": "1",
+    "BridgeLower": "9 mm",
+    "Shield1Withdraw": "56 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "SteckScrewDrop": "1",
+    "Shield2Stow": "90 mm",
+    "Shield2Withdraw": "42 mm",
+    "ConverterTrayLift": "1",
+    "WSAxialDriverPark": "260 mm",
+    "SideRServiceY": "24 mm",
+    "PackEscort": "65 mm",
+    "s2_mount_release": "24 mm",
+    "BridgeScrewParkX": "50 mm",
+    "ConverterMountService": "1",
+    "WSPull": "110 mm",
+    "FemaleGripRetract": "0 mm",
+    "SeamWithdrawal": "120.85 mm",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm",
+    "BridgeScrewWithdraw": "30 mm",
+    "WSClampBackoff": "3.6 mm",
+    "FemaleTilt": "-20 deg",
+    "PackScrewWithdraw": "35 mm",
+    "SideRKeeperScrewExtraZ": "35 mm",
+    "MaleGripRetract": "35 mm",
+    "RightShellDogleg": "0 mm",
+    "SeamTwist": "-22 deg",
+    "SideRServiceDrop": "1",
+    "SideRKeeperScrewDrop": "1",
+    "Mini560MountLeftCenter": "1",
+    "Mini560MountLeftPark": "1",
+    "Mini560MountRightCenter": "1",
+    "Mini560MountRightPark": "1",
+    "Mini560ForkOffsetY": "0 mm",
+    "Mini560ForkOffsetZ": "0 mm",
+    "Mini560ForkScrewOffsetY": "0 mm",
+    "Mini560ServiceSeparated": "1"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "fork approach at +Z5",
+      "controls": {
+        "Mini560ForkOffsetY": "0 mm"
+      },
+      "moving": [
+        "WSServiceFork"
+      ],
+      "peers": [
+        "StepdownOpenTray",
+        "StepdownStock"
+      ],
+      "centers_mm": {
+        "WSServiceFork": [
+          0.00045037495099298333,
+          197.57695849239693,
+          -15.020164883155669
+        ]
+      },
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "fork to pickup datum",
+      "controls": {
+        "Mini560ForkOffsetZ": "0 mm"
+      },
+      "moving": [
+        "WSServiceFork"
+      ],
+      "peers": [
+        "StepdownOpenTray",
+        "StepdownStock"
+      ],
+      "centers_mm": {
+        "WSServiceFork": [
+          0.00045037495099298333,
+          197.57695849239693,
+          -15.020164883155669
+        ]
+      },
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "fork screws through pickup tunnels",
+      "controls": {
+        "Mini560ForkScrewOffsetY": "0 mm"
+      },
+      "moving": [
+        "WSForkScrew1",
+        "WSForkScrew2"
+      ],
+      "peers": [
+        "StepdownOpenTray",
+        "StepdownStock"
+      ],
+      "centers_mm": {
+        "WSForkScrew1": [
+          -16.9999999999999,
+          175.4189128378476,
+          -41.00000000000029
+        ],
+        "WSForkScrew2": [
+          17.0000000000001,
+          175.4189128378476,
+          -41.00000000000029
+        ]
+      },
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "WS clamp backoff",
+      "controls": {
+        "WSClampBackoff": "3.6 mm"
+      },
+      "moving": [
+        "WSAxialClamp"
+      ],
+      "peers": [
+        "StepdownOpenTray",
+        "StepdownStock"
+      ],
+      "centers_mm": {
+        "WSAxialClamp": [
+          -7.173544745772671e-17,
+          162.65342764198678,
+          -1.1289142906693236e-17
+        ]
+      },
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "WS driver park",
+      "controls": {
+        "WSAxialDriverPark": "260 mm"
+      },
+      "moving": [
+        "WSAxialDriver solid 1",
+        "WSAxialDriver solid 2",
+        "WSAxialDriver solid 3"
+      ],
+      "peers": [
+        "StepdownOpenTray",
+        "StepdownStock"
+      ],
+      "centers_mm": {
+        "WSAxialDriver solid 1": [
+          1.2729281682724708e-17,
+          344.3,
+          -2.8640883806354254e-17
+        ],
+        "WSAxialDriver solid 2": [
+          5.832345135450006e-17,
+          376.8,
+          3.1000696160629944e-17
+        ],
+        "WSAxialDriver solid 3": [
+          -1.2530347775541107e-16,
+          427.8,
+          1.0759206305067207e-16
+        ]
+      },
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "withdraw supported WS packet",
+      "controls": {
+        "WSPull": "110 mm"
+      },
+      "moving": [
+        "InstalledPiece181",
+        "InstalledPiece327",
+        "WSServiceFork"
+      ],
+      "peers": [
+        "StepdownOpenTray",
+        "StepdownStock"
+      ],
+      "centers_mm": {
+        "InstalledPiece181": [
+          0.005610180457649968,
+          177.2976076982334,
+          1.5590707167182996
+        ],
+        "InstalledPiece327": [
+          0.051684457818781775,
+          155.08193367290067,
+          -15.401761462560952
+        ],
+        "WSServiceFork": [
+          0.00045037495099298333,
+          197.57695849239693,
+          -15.020164883155669
+        ]
+      },
+      "native_changed_mm": {},
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "WSPull": "110 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "WSAxialDriverPark": "260 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "WSClampBackoff": "3.6 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560ForkScrewOffsetY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560ForkOffsetZ": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "Mini560ForkOffsetY": "0 mm"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

@@ -1,0 +1,27 @@
+{
+  "file": "Ball_v6_A2.FCStd",
+  "out": "_out_rc_a2.txt",
+  "set": {
+    "swing_overshoot": [
+      "App::PropertyAngle",
+      2.0
+    ],
+    "swing_max_neg": [
+      "App::PropertyAngle",
+      36.0
+    ],
+    "ws_switch_tilt": [
+      "App::PropertyAngle",
+      0.0,
+      "Flat cradle side wall is the end-stop striker (no wedge pads)"
+    ],
+    "ws_cheek_depth": [
+      "App::PropertyLength",
+      29.5
+    ],
+    "ws_switch_z": [
+      "App::PropertyDistance",
+      -44.0
+    ]
+  }
+}

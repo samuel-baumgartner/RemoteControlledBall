@@ -1,0 +1,846 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service with tilted pack",
+  "stage_entry": {
+    "BridgeParkX": "50 mm",
+    "RightShellWithdrawal": "133 mm",
+    "SideRServiceIn": "0",
+    "SideRKeeperParkY": "0 mm",
+    "SideRServiceY": "0 mm",
+    "SteckScrewDrop": "0",
+    "Shield1ScrewDrop": "1",
+    "SeamTwist": "-22 deg",
+    "SeamWithdrawal": "120.85 mm",
+    "Shield2Withdraw": "42 mm",
+    "s2_mount_park": "45 mm",
+    "ConverterTrayDogleg": "0",
+    "FemaleTilt": "-20 deg",
+    "Shield2Stow": "90 mm",
+    "ConverterTrayLift": "0",
+    "PackScrewParkX": "65 mm",
+    "WSClampBackoff": "0 mm",
+    "SideRKeeperDrop": "0",
+    "WSAxialDriverPark": "0 mm",
+    "WSPull": "0 mm",
+    "PackEscort": "65 mm",
+    "SteckLift": "0",
+    "SideRPinionPark": "0 mm",
+    "ConverterMountService": "0",
+    "Shield1Withdraw": "56 mm",
+    "SideRKeeperScrewParkY": "0 mm",
+    "SideRKeeperScrewExtraZ": "0 mm",
+    "s2_mount_release": "24 mm",
+    "RightShellDogleg": "0 mm",
+    "BridgeScrewParkX": "50 mm",
+    "BridgeScrewWithdraw": "30 mm",
+    "FemaleGripRetract": "0 mm",
+    "MaleGripRetract": "35 mm",
+    "BridgeLower": "9 mm",
+    "SideRServiceDrop": "0",
+    "PackScrewWithdraw": "35 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "SideRKeeperScrewDrop": "0"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "release keeper screws",
+      "controls": {
+        "SideRKeeperScrewDrop": "1"
+      },
+      "moving": [
+        "SideRBottomKeeperM3_1",
+        "SideRBottomKeeperM3_2"
+      ],
+      "peers": [
+        "SideRBottomKeeper",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "SideRBottomKeeperM3_1": [
+          3.86,
+          -49.1,
+          -49.982971809910524
+        ],
+        "SideRBottomKeeperM3_2": [
+          3.8599999999999994,
+          0.95,
+          -49.982971809910524
+        ]
+      },
+      "native_changed_mm": {
+        "SideRBottomKeeperM3_1": [
+          0.0,
+          0.0,
+          -18.000000000000004
+        ],
+        "SideRBottomKeeperM3_2": [
+          0.0,
+          0.0,
+          -18.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRBottomKeeperM3_1",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 88.655365,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "SideRBottomKeeperM3_2",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 12.962174,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "lower keeper screws further",
+      "controls": {
+        "SideRKeeperScrewExtraZ": "35 mm"
+      },
+      "moving": [
+        "SideRBottomKeeperM3_1",
+        "SideRBottomKeeperM3_2"
+      ],
+      "peers": [
+        "SideRBottomKeeper",
+        "AxialRightBayFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRBottomKeeperM3_1": [
+          3.86,
+          -49.1,
+          -84.98297180991052
+        ],
+        "SideRBottomKeeperM3_2": [
+          3.8600000000000003,
+          0.9500000000000001,
+          -84.98297180991052
+        ]
+      },
+      "native_changed_mm": {
+        "SideRBottomKeeperM3_1": [
+          0.0,
+          0.0,
+          -35.0
+        ],
+        "SideRBottomKeeperM3_2": [
+          8.881784197001252e-16,
+          1.1102230246251565e-16,
+          -35.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRBottomKeeperM3_1",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 12.238235,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "SideRBottomKeeperM3_2",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 12.030245,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "park keeper screws",
+      "controls": {
+        "SideRKeeperScrewParkY": "135 mm"
+      },
+      "moving": [
+        "SideRBottomKeeperM3_1",
+        "SideRBottomKeeperM3_2"
+      ],
+      "peers": [
+        "SideRBottomKeeper",
+        "AxialRightBayFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRBottomKeeperM3_1": [
+          3.8599999999999994,
+          85.89999999999999,
+          -84.98297180991052
+        ],
+        "SideRBottomKeeperM3_2": [
+          3.86,
+          135.95,
+          -84.98297180991052
+        ]
+      },
+      "native_changed_mm": {
+        "SideRBottomKeeperM3_1": [
+          -4.440892098500626e-16,
+          135.0,
+          0.0
+        ],
+        "SideRBottomKeeperM3_2": [
+          -4.440892098500626e-16,
+          135.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "lower supported keeper",
+      "controls": {
+        "SideRKeeperDrop": "1"
+      },
+      "moving": [
+        "SideRBottomKeeper"
+      ],
+      "peers": [
+        "SideRStator",
+        "SideRRotor",
+        "AxialRightBayFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRBottomKeeper": [
+          4.130086179762853,
+          -24.0161243893458,
+          -77.67975817620928
+        ]
+      },
+      "native_changed_mm": {
+        "SideRBottomKeeper": [
+          0.0,
+          0.0,
+          -48.000000000000014
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRBottomKeeper",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 16.346507,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "park keeper",
+      "controls": {
+        "SideRKeeperParkY": "65 mm"
+      },
+      "moving": [
+        "SideRBottomKeeper"
+      ],
+      "peers": [
+        "SideRStator",
+        "SideRRotor",
+        "AxialRightBayFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRBottomKeeper": [
+          4.130086179762854,
+          40.9838756106542,
+          -77.67975817620928
+        ]
+      },
+      "native_changed_mm": {
+        "SideRBottomKeeper": [
+          8.881784197001252e-16,
+          65.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRBottomKeeper",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 13.970998,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "park D-indexed pinion",
+      "controls": {
+        "SideRPinionPark": "8.2 mm"
+      },
+      "moving": [
+        "InstalledPiece220"
+      ],
+      "peers": [
+        "InstalledPiece224",
+        "SideRRotor",
+        "AxialRightBayFrame"
+      ],
+      "centers_mm": {
+        "InstalledPiece220": [
+          59.48442315544653,
+          -24.08870182891399,
+          -26.725853323612235
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece220": [
+          -8.20000000000001,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "InstalledPiece220",
+              "SideRRotor"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 64.632807,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "InstalledPiece220",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 1321.2288290000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "retract supported motor",
+      "controls": {
+        "SideRServiceIn": "1"
+      },
+      "moving": [
+        "SideRStator",
+        "SideRRotor"
+      ],
+      "peers": [
+        "InstalledPiece220",
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRStator": [
+          21.772772652714448,
+          -24.088701828914363,
+          -27.18325655460757
+        ],
+        "SideRRotor": [
+          54.42996192102954,
+          -24.08870182891,
+          -26.856021209294095
+        ]
+      },
+      "native_changed_mm": {
+        "SideRRotor": [
+          -3.999999999999993,
+          0.0,
+          0.0
+        ],
+        "SideRStator": [
+          -3.9999999999999964,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRStator",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 295.289215,
+              "near": [
+                {
+                  "a": "SideRStator",
+                  "b": "AxialRightBayFrame",
+                  "distance_mm": 0.02214269451377407,
+                  "from": [
+                    4.0,
+                    -6.5535936052708905,
+                    -6.488321940834112
+                  ],
+                  "to": [
+                    4.0,
+                    -6.537936355826458,
+                    -6.472664691389681
+                  ]
+                }
+              ],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "SideRRotor",
+              "InstalledPiece220"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 16.392885,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "SideRRotor",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 5.510675,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "first supported drop",
+      "controls": {
+        "SideRServiceDrop": "55/120"
+      },
+      "moving": [
+        "SideRStator",
+        "SideRRotor",
+        "InstalledPiece220"
+      ],
+      "peers": [
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRStator": [
+          21.772772652714444,
+          -24.088701828914367,
+          -82.18325655460757
+        ],
+        "SideRRotor": [
+          54.42996192102953,
+          -24.08870182891,
+          -81.8560212092941
+        ],
+        "InstalledPiece220": [
+          59.48442315544653,
+          -24.08870182891399,
+          -81.72585332361224
+        ]
+      },
+      "native_changed_mm": {
+        "SideRRotor": [
+          -7.105427357601002e-15,
+          0.0,
+          -55.0
+        ],
+        "SideRStator": [
+          -3.552713678800501e-15,
+          -3.552713678800501e-15,
+          -55.0
+        ],
+        "InstalledPiece220": [
+          0.0,
+          0.0,
+          -55.00000000000001
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRStator",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 8.573215000000001,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "InstalledPiece220",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 56.930568,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "bypass battery",
+      "controls": {
+        "SideRServiceY": "24 mm"
+      },
+      "moving": [
+        "SideRStator",
+        "SideRRotor",
+        "InstalledPiece220"
+      ],
+      "peers": [
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRStator": [
+          21.772772652714444,
+          -48.08870182891436,
+          -82.18325655460757
+        ],
+        "SideRRotor": [
+          54.42996192102953,
+          -48.088701828910004,
+          -81.8560212092941
+        ],
+        "InstalledPiece220": [
+          59.48442315544652,
+          -48.08870182891399,
+          -81.72585332361224
+        ]
+      },
+      "native_changed_mm": {
+        "SideRRotor": [
+          0.0,
+          -24.000000000000004,
+          0.0
+        ],
+        "SideRStator": [
+          0.0,
+          -23.999999999999993,
+          0.0
+        ],
+        "InstalledPiece220": [
+          -7.105427357601002e-15,
+          -24.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": [
+          {
+            "pair": [
+              "SideRStator",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 7.535086,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          },
+          {
+            "pair": [
+              "InstalledPiece220",
+              "AxialRightBayFrame"
+            ],
+            "native": {
+              "bodies": 1,
+              "ms": 53.866265000000006,
+              "near": [],
+              "nearest": {},
+              "overlaps": [],
+              "pairs_checked": 1,
+              "pairs_pruned": 0,
+              "pairs_reused": 0,
+              "truncated": false,
+              "unchecked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "terminal supported drop",
+      "controls": {
+        "SideRServiceDrop": "1"
+      },
+      "moving": [
+        "SideRStator",
+        "SideRRotor",
+        "InstalledPiece220"
+      ],
+      "peers": [
+        "AxialRightBayFrame",
+        "ConnectedTrialFrame",
+        "BatteryStock"
+      ],
+      "centers_mm": {
+        "SideRStator": [
+          21.772772652714444,
+          -48.08870182891436,
+          -147.18325655460757
+        ],
+        "SideRRotor": [
+          54.42996192102954,
+          -48.088701828910004,
+          -146.85602120929408
+        ],
+        "InstalledPiece220": [
+          59.48442315544653,
+          -48.08870182891399,
+          -146.72585332361223
+        ]
+      },
+      "native_changed_mm": {
+        "SideRRotor": [
+          7.105427357601002e-15,
+          0.0,
+          -64.99999999999999
+        ],
+        "SideRStator": [
+          0.0,
+          0.0,
+          -65.0
+        ],
+        "InstalledPiece220": [
+          7.105427357601002e-15,
+          0.0,
+          -64.99999999999999
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "SideRServiceDrop": "55/120"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRServiceY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRServiceDrop": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRServiceIn": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRPinionPark": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRKeeperParkY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRKeeperDrop": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRKeeperScrewParkY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRKeeperScrewExtraZ": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRKeeperScrewDrop": "0"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

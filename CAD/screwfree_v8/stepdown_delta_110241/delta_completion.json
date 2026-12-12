@@ -1,0 +1,70 @@
+{
+  "ready": true,
+  "scope": "Focused mechanical delta audit only; parent owns final UI/printing/release gate. Existing operating rows remain OLD observations with monotonic material-removal proof, not new measurements.",
+  "input_sha256": "b3f0fba3e83726d51b83086822b3744c9eb7bf320f942fff9606d1c9b60939c7",
+  "generator_sha256": "b9ae1599ee096a8d11cabf921bbdf21ebb5de74d182483f538ed388782e5a453",
+  "helper_sha256": "d6f6ffb539641bc32e28957cdc54276501c0498e729918cb5d6dc352cd706b15",
+  "gates": {
+    "metadata_and_motion_laws_invariant": true,
+    "all56nonFrame_geometry_proven": true,
+    "all_batches_complete": true,
+    "54fixed_capture_cases": true,
+    "24side_cases": true,
+    "6main_cases": true,
+    "8torque_cases": true,
+    "78WSorbit_cases": true,
+    "input_unchanged": true,
+    "actual_saved_frame_equals_old_material_removal": true,
+    "all_physical_capture_path_checks_pass": true,
+    "CNC_all5_releasedFrames_connected": true,
+    "identical_candidate_and_generator": true
+  },
+  "raw_new_pair_count": 974,
+  "physical_unresolved": [],
+  "superseded_measurement_diagnostics": [
+    {
+      "invalid_frame_subset": {
+        "old_volume": 290488.73797506833,
+        "new_volume": 290473.74239479157,
+        "common_mm3": 290473.74540339265,
+        "new_material_mm3": -0.0030086010810919106,
+        "removed_material_mm3": 14.992571675684303,
+        "tolerance_mm3": 0.001,
+        "expected_removed_mm3": 14.99558,
+        "old_material_in_declared_cutter_mm3": 15.004000000000243
+      }
+    },
+    {
+      "removed_region_mismatch": 0.011428324315939875
+    }
+  ],
+  "superseded_method_reason": "Computing set-difference volume by subtraction from a huge coincident curved common introduced an impossible positive common overshoot. Direct set cuts instead establish zero symmetric difference between actual NEW Frame and exact OLD Frame.cut(the only declared cutter). Old failed report and all raw values are preserved. No absolute value or collision waiver was applied.",
+  "frame_cut_removed_mm3": 14.995580276765395,
+  "direct_new_minus_expected_mm3": 0.0,
+  "direct_expected_minus_new_mm3": 0.0,
+  "source_report_hashes": {
+    "v8_stepdown_delta_audit.json": "bdb68862f1d59050ec7cfa9cfcebac0be3e6d6db6a51deb86ba3963bf9e87cca",
+    "cnc_release_delta.json": "fa3600a7819d1318f306ea69e1429a66ea56df784c46fccce663bcc58f2a5ce9",
+    "frame_cut_certificate.json": "bce5c751dd6f970af17a4014212a054642aad9c0fd4e2a3a4a12c5e81c1ce22d"
+  },
+  "jobs": {
+    "v8_stepdown_delta_audit.json": "20261101T110241-46c218968598",
+    "cnc_release_delta.json": "20261101T110347-a4c44bbf57e3",
+    "frame_cut_certificate.json": "20261101T110440-6eff809db545"
+  },
+  "prior_clearance_evidence": {
+    "path": "screwfree_v8/audit_completed_095939/v8_finished_exact_audit.json",
+    "sha256": "c9934bc205b9c8e2df7a015ef6ad5ced900c301be2599a646e58354ad0d9a01a",
+    "old_measurements_not_repeated": true,
+    "old_active_batches": 376,
+    "old_active_raw_pairs": 36234,
+    "source_prefix_equal": true,
+    "conditions": "All56nonFrame geometry and all placements/groups/expressions/Params/Motion invariant; dynamic source prefix unchanged. NewFrame is material subset of old. Therefore intersections of any unchanged transformed body with newFrame cannot increase. Positive captures remeasured separately; old raw numbers remain old observations."
+  },
+  "prior_ESP_Battery_stock_paths": {
+    "sha256": "461725e0ddef957281ce7de8369831579038c101d3c9d30c6542c440398a7ca0",
+    "path": "screwfree_v8/stock_paths_readonly_102131/v8_existing_mounts_readonly.json",
+    "old_measurements_not_repeated": true,
+    "proof": "ESP uses undeformed Frame: subset certificate preserves its old clear path. Battery release ROI is disjoint from new removal cutter, so identical leaf deformation with material-removal-only stationary frame preserves old stock/tool clearances."
+  }
+}

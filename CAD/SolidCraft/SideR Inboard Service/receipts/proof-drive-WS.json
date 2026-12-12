@@ -1,0 +1,1436 @@
+{
+  "native_model_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "projection_sha256": "394085d8ae174c2951cd368d5e5062570952af207b09458f7789aa5b564e9880",
+  "named_readback_colors": {
+    "IndexedMotorShaft004": {
+      "name": "WS",
+      "color": [
+        126,
+        155,
+        90
+      ],
+      "opacity": 1
+    },
+    "InstalledPiece181": {
+      "name": "WS",
+      "color": [
+        126,
+        155,
+        90
+      ],
+      "opacity": 1
+    },
+    "InstalledPiece325": {
+      "name": "WS",
+      "color": [
+        126,
+        155,
+        90
+      ],
+      "opacity": 1
+    },
+    "InstalledPiece326": {
+      "name": "WS",
+      "color": [
+        126,
+        155,
+        90
+      ],
+      "opacity": 1
+    }
+  },
+  "cases": {
+    "WS -90°": {
+      "state": {
+        "WS": -90
+      },
+      "bodies": {
+        "IndexedMotorShaft004": {
+          "area_mm2": 385.3521060925466,
+          "bbox": {
+            "max": [
+              35.5,
+              82.50000000000001,
+              2.499999999999998
+            ],
+            "min": [
+              30.5,
+              61.49999999999999,
+              -2.500000000000004
+            ]
+          },
+          "center_of_mass": [
+            32.938262044113394,
+            71.74276980386001,
+            0.08497500628916953
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "cylinder": 2,
+            "plane": 5
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 12,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 0.49740617526149494,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "IndexedMotorShaft004",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 385.58618237325186
+        },
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594744,
+          "bbox": {
+            "max": [
+              62.15,
+              61.5,
+              21.15
+            ],
+            "min": [
+              11.849999999999998,
+              19.5,
+              -21.150000000000002
+            ]
+          },
+          "center_of_mass": [
+            33.42059872932891,
+            39.27227254580614,
+            -2.617978750552036e-15
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.97072954324706,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.5267777109
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "InstalledPiece326": {
+          "area_mm2": 1216.6222694914147,
+          "bbox": {
+            "max": [
+              41.45048805979764,
+              74.70000000000002,
+              8.424358771327705
+            ],
+            "min": [
+              24.664058360679395,
+              64.49999999999996,
+              -8.435656354406776
+            ]
+          },
+          "center_of_mass": [
+            33.01231050328575,
+            68.81840862538357,
+            -0.016943954163152926
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 470,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 64,
+            "other": 60,
+            "plane": 36
+          },
+          "faces": 161,
+          "kernel": {
+            "edges": 470,
+            "faces": 161,
+            "shells": 1,
+            "vertices": 313
+          },
+          "mass_g": 1.5114486056169634,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece326",
+          "notes": [],
+          "vertices": 313,
+          "volume_mm3": 1171.665585749584
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "WS": -90.0
+        },
+        "errors": [],
+        "recomputed": 5,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "IndexedMotorShaft004": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                -33.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": -306.0
+            },
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": -90.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            32.938262044113394,
+            71.74276980386001,
+            0.0849750062891697
+          ],
+          "measured_world_center_mm": [
+            32.938262044113394,
+            71.74276980386001,
+            0.08497500628916953
+          ],
+          "centroid_error_mm": 1.6653345369377348e-16,
+          "measured_centroid_displacement_mm": 46.61121707213599,
+          "measured_neutral_volume_delta_mm3": 2.2737367544323206e-13
+        },
+        "InstalledPiece326": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                -33.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": -306.0
+            },
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": -90.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            33.012310503285754,
+            68.81840862538357,
+            -0.016943954163153186
+          ],
+          "measured_world_center_mm": [
+            33.01231050328575,
+            68.81840862538357,
+            -0.016943954163152926
+          ],
+          "centroid_error_mm": 7.110190321556247e-15,
+          "measured_centroid_displacement_mm": 46.68058114263567,
+          "measured_neutral_volume_delta_mm3": 6.821210263296962e-13
+        },
+        "InstalledPiece325": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": -90.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            33.42059872932891,
+            39.272272545806146,
+            -2.297377761515306e-15
+          ],
+          "measured_world_center_mm": [
+            33.42059872932891,
+            39.27227254580614,
+            -2.617978750552036e-15
+          ],
+          "centroid_error_mm": 7.11265653102384e-15,
+          "measured_centroid_displacement_mm": 47.26386398564597,
+          "measured_neutral_volume_delta_mm3": 2.9103830456733704e-11
+        },
+        "InstalledPiece181": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "measured_world_center_mm": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        }
+      }
+    },
+    "WS 7°": {
+      "state": {
+        "WS": 7
+      },
+      "bodies": {
+        "IndexedMotorShaft004": {
+          "area_mm2": 385.35210609254676,
+          "bbox": {
+            "max": [
+              -1.5216883323698664,
+              82.50000000000001,
+              -30.254023004163624
+            ],
+            "min": [
+              -6.521688332369866,
+              61.49999999999999,
+              -35.25402300416363
+            ]
+          },
+          "center_of_mass": [
+            -3.967905969372265,
+            71.74276980386001,
+            -32.66380225088981
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "cylinder": 2,
+            "plane": 5
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 12,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 0.49740617526149516,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "IndexedMotorShaft004",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 385.58618237325203
+        },
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594745,
+          "bbox": {
+            "max": [
+              19.54819938786296,
+              61.50000000000001,
+              -9.184135283930797
+            ],
+            "min": [
+              -27.591576052602697,
+              19.5,
+              -62.673885006089854
+            ]
+          },
+          "center_of_mass": [
+            -4.072946423350219,
+            39.27227254580614,
+            -33.171486654344264
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.9707295432471,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.52677771093
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "InstalledPiece326": {
+          "area_mm2": 1216.6222694914147,
+          "bbox": {
+            "max": [
+              4.411042327789259,
+              74.7,
+              -24.424010377907884
+            ],
+            "min": [
+              -12.449375815554411,
+              64.49999999999996,
+              -41.204732073293904
+            ]
+          },
+          "center_of_mass": [
+            -4.032412496255523,
+            68.81840862538357,
+            -32.77201295643663
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 470,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 64,
+            "other": 60,
+            "plane": 36
+          },
+          "faces": 161,
+          "kernel": {
+            "edges": 470,
+            "faces": 161,
+            "shells": 1,
+            "vertices": 313
+          },
+          "mass_g": 1.5114486056169636,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece326",
+          "notes": [],
+          "vertices": 313,
+          "volume_mm3": 1171.6655857495841
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "WS": 7.0
+        },
+        "errors": [],
+        "recomputed": 5,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "IndexedMotorShaft004": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                -33.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 23.8
+            },
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -3.9679059693722643,
+            71.74276980386001,
+            -32.6638022508898
+          ],
+          "measured_world_center_mm": [
+            -3.967905969372265,
+            71.74276980386001,
+            -32.66380225088981
+          ],
+          "centroid_error_mm": 7.160723346098895e-15,
+          "measured_centroid_displacement_mm": 3.9746338261418703,
+          "measured_neutral_volume_delta_mm3": 5.684341886080802e-14
+        },
+        "InstalledPiece326": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                -33.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 23.8
+            },
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -4.032412496255524,
+            68.81840862538357,
+            -32.77201295643663
+          ],
+          "measured_world_center_mm": [
+            -4.032412496255523,
+            68.81840862538357,
+            -32.77201295643663
+          ],
+          "centroid_error_mm": 8.881784197001252e-16,
+          "measured_centroid_displacement_mm": 4.040088754495249,
+          "measured_neutral_volume_delta_mm3": 4.547473508864641e-13
+        },
+        "InstalledPiece325": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -4.07294642335022,
+            39.272272545806146,
+            -33.171486654344264
+          ],
+          "measured_world_center_mm": [
+            -4.072946423350219,
+            39.27227254580614,
+            -33.171486654344264
+          ],
+          "centroid_error_mm": 7.160723346098895e-15,
+          "measured_centroid_displacement_mm": 4.0805574856120455,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece181": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "measured_world_center_mm": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        }
+      }
+    },
+    "WS 90°": {
+      "state": {
+        "WS": 90
+      },
+      "bodies": {
+        "IndexedMotorShaft004": {
+          "area_mm2": 385.3521060925466,
+          "bbox": {
+            "max": [
+              -30.499999999999996,
+              82.50000000000001,
+              2.499999999999998
+            ],
+            "min": [
+              -35.5,
+              61.49999999999999,
+              -2.5000000000000036
+            ]
+          },
+          "center_of_mass": [
+            -32.938262044113394,
+            71.74276980386001,
+            0.08497500628916961
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "cylinder": 2,
+            "plane": 5
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 12,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 0.49740617526149505,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "IndexedMotorShaft004",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 385.586182373252
+        },
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594744,
+          "bbox": {
+            "max": [
+              -11.849999999999998,
+              61.5,
+              21.15
+            ],
+            "min": [
+              -62.15,
+              19.5,
+              -21.150000000000002
+            ]
+          },
+          "center_of_mass": [
+            -33.42059872932891,
+            39.27227254580614,
+            -1.8636489668794268e-15
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.97072954324706,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.5267777109
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "InstalledPiece326": {
+          "area_mm2": 1216.622269491414,
+          "bbox": {
+            "max": [
+              -24.54951194105519,
+              74.7,
+              8.424358773471823
+            ],
+            "min": [
+              -41.33594163729545,
+              64.49999999999996,
+              -8.435656354500404
+            ]
+          },
+          "center_of_mass": [
+            -33.01231050329406,
+            68.81840862538357,
+            -0.0169439541571089
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 470,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 64,
+            "other": 60,
+            "plane": 36
+          },
+          "faces": 161,
+          "kernel": {
+            "edges": 470,
+            "faces": 161,
+            "shells": 1,
+            "vertices": 313
+          },
+          "mass_g": 1.5114486056169634,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece326",
+          "notes": [],
+          "vertices": 313,
+          "volume_mm3": 1171.665585749584
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "WS": 90.0
+        },
+        "errors": [],
+        "recomputed": 5,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "IndexedMotorShaft004": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                -33.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 306.0
+            },
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 90.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -32.938262044113394,
+            71.74276980386001,
+            0.08497500628916983
+          ],
+          "measured_world_center_mm": [
+            -32.938262044113394,
+            71.74276980386001,
+            0.08497500628916961
+          ],
+          "centroid_error_mm": 2.220446049250313e-16,
+          "measured_centroid_displacement_mm": 46.61121707213599,
+          "measured_neutral_volume_delta_mm3": 1.1368683772161603e-13
+        },
+        "InstalledPiece326": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                -33.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 306.0
+            },
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 90.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -33.01231050329407,
+            68.81840862538357,
+            -0.016943954157113816
+          ],
+          "measured_world_center_mm": [
+            -33.01231050329406,
+            68.81840862538357,
+            -0.0169439541571089
+          ],
+          "centroid_error_mm": 8.640380930393384e-15,
+          "measured_centroid_displacement_mm": 46.68058114263855,
+          "measured_neutral_volume_delta_mm3": 6.821210263296962e-13
+        },
+        "InstalledPiece325": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "angle_deg": 90.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -33.42059872932891,
+            39.272272545806146,
+            -1.7954651644307687e-15
+          ],
+          "measured_world_center_mm": [
+            -33.42059872932891,
+            39.27227254580614,
+            -1.8636489668794268e-15
+          ],
+          "centroid_error_mm": 7.105754496537374e-15,
+          "measured_centroid_displacement_mm": 47.26386398564597,
+          "measured_neutral_volume_delta_mm3": 2.9103830456733704e-11
+        },
+        "InstalledPiece181": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "measured_world_center_mm": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        }
+      }
+    },
+    "return to installed index": {
+      "state": {
+        "WS": 0
+      },
+      "bodies": {
+        "IndexedMotorShaft004": {
+          "area_mm2": 385.3521060925469,
+          "bbox": {
+            "max": [
+              2.5,
+              82.50000000000001,
+              -30.499999999999996
+            ],
+            "min": [
+              -2.5,
+              61.49999999999999,
+              -35.5
+            ]
+          },
+          "center_of_mass": [
+            -1.200763720957186e-16,
+            71.74276980386001,
+            -32.89496511583811
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "cylinder": 2,
+            "plane": 5
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 12,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 0.4974061752614952,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "IndexedMotorShaft004",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 385.5861823732521
+        },
+        "InstalledPiece325": {
+          "area_mm2": 10844.36759594744,
+          "bbox": {
+            "max": [
+              21.15,
+              61.5,
+              -11.85
+            ],
+            "min": [
+              -21.15,
+              19.5,
+              -62.15
+            ]
+          },
+          "center_of_mass": [
+            -2.5095629854226853e-16,
+            39.272272545806146,
+            -33.42059872932891
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 27,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 11
+          },
+          "faces": 12,
+          "kernel": {
+            "edges": 27,
+            "faces": 12,
+            "shells": 1,
+            "vertices": 18
+          },
+          "mass_g": 93.9707295432471,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece325",
+          "notes": [],
+          "vertices": 18,
+          "volume_mm3": 72845.52677771093
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "InstalledPiece326": {
+          "area_mm2": 1216.6222694914143,
+          "bbox": {
+            "max": [
+              8.335941639086752,
+              74.7,
+              -24.564343644995482
+            ],
+            "min": [
+              -8.450488058090306,
+              64.49999999999997,
+              -41.424358771
+            ]
+          },
+          "center_of_mass": [
+            -5.137397451893122e-12,
+            68.81840862538357,
+            -33.02094387914956
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 470,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 64,
+            "other": 60,
+            "plane": 36
+          },
+          "faces": 161,
+          "kernel": {
+            "edges": 470,
+            "faces": 161,
+            "shells": 1,
+            "vertices": 313
+          },
+          "mass_g": 1.5114486056169643,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece326",
+          "notes": [],
+          "vertices": 313,
+          "volume_mm3": 1171.6655857495846
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "WS": 0.0
+        },
+        "errors": [],
+        "recomputed": 0,
+        "restored": 5
+      },
+      "translation_parity": {
+        "IndexedMotorShaft004": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "InstalledPiece181": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "InstalledPiece325": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "InstalledPiece326": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        }
+      }
+    }
+  },
+  "reopen": {
+    "body_ids": [
+      "IndexedMotorShaft004",
+      "InstalledPiece325",
+      "InstalledPiece181",
+      "InstalledPiece326"
+    ],
+    "timeline_errors": [],
+    "parameter_errors": []
+  },
+  "native_reopened_appearances": {
+    "bodies": {
+      "IndexedMotorShaft004": {
+        "color": "#7e9b5a",
+        "name": "WS",
+        "opacity": 1.0
+      },
+      "InstalledPiece181": {
+        "color": "#7e9b5a",
+        "name": "WS",
+        "opacity": 1.0
+      },
+      "InstalledPiece325": {
+        "color": "#7e9b5a",
+        "name": "WS",
+        "opacity": 1.0
+      },
+      "InstalledPiece326": {
+        "color": "#7e9b5a",
+        "name": "WS",
+        "opacity": 1.0
+      }
+    },
+    "components": [],
+    "faces": [],
+    "in_design": [
+      {
+        "bodies": [
+          "IndexedMotorShaft004",
+          "InstalledPiece181",
+          "InstalledPiece325",
+          "InstalledPiece326"
+        ],
+        "color": "#7e9b5a",
+        "components": [],
+        "faces": [],
+        "name": "WS",
+        "opacity": 1.0
+      }
+    ]
+  },
+  "neutral_metrics": {
+    "IndexedMotorShaft004": {
+      "area_mm2": 385.3521060925469,
+      "bbox": {
+        "max": [
+          2.5,
+          82.50000000000001,
+          -30.499999999999996
+        ],
+        "min": [
+          -2.5,
+          61.49999999999999,
+          -35.5
+        ]
+      },
+      "center_of_mass": [
+        -1.200763720957186e-16,
+        71.74276980386001,
+        -32.89496511583811
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "cylinder": 2,
+        "plane": 5
+      },
+      "faces": 7,
+      "kernel": {
+        "edges": 12,
+        "faces": 7,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 0.4974061752614952,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "IndexedMotorShaft004",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 385.5861823732521
+    },
+    "InstalledPiece325": {
+      "area_mm2": 10844.36759594744,
+      "bbox": {
+        "max": [
+          21.15,
+          61.5,
+          -11.85
+        ],
+        "min": [
+          -21.15,
+          19.5,
+          -62.15
+        ]
+      },
+      "center_of_mass": [
+        -2.5095629854226853e-16,
+        39.272272545806146,
+        -33.42059872932891
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 27,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 11
+      },
+      "faces": 12,
+      "kernel": {
+        "edges": 27,
+        "faces": 12,
+        "shells": 1,
+        "vertices": 18
+      },
+      "mass_g": 93.9707295432471,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece325",
+      "notes": [],
+      "vertices": 18,
+      "volume_mm3": 72845.52677771093
+    },
+    "InstalledPiece181": {
+      "area_mm2": 7482.594461944654,
+      "bbox": {
+        "max": [
+          26.449999664506,
+          79.2,
+          34.19964663484528
+        ],
+        "min": [
+          -26.41923233877,
+          52.53,
+          -26.44591549223
+        ]
+      },
+      "center_of_mass": [
+        0.005610180457649272,
+        67.29760769823339,
+        1.559070716718296
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3735,
+      "face_types": {
+        "cone": 1,
+        "cylinder": 113,
+        "plane": 1129
+      },
+      "faces": 1243,
+      "kernel": {
+        "edges": 3742,
+        "faces": 1243,
+        "shells": 1,
+        "vertices": 2496
+      },
+      "mass_g": 16.457239169656006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece181",
+      "notes": [],
+      "vertices": 2489,
+      "volume_mm3": 12757.549743919382
+    },
+    "InstalledPiece326": {
+      "area_mm2": 1216.6222694914143,
+      "bbox": {
+        "max": [
+          8.335941639086752,
+          74.7,
+          -24.564343644995482
+        ],
+        "min": [
+          -8.450488058090306,
+          64.49999999999997,
+          -41.424358771
+        ]
+      },
+      "center_of_mass": [
+        -5.137397451893122e-12,
+        68.81840862538357,
+        -33.02094387914956
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 470,
+      "face_types": {
+        "cone": 1,
+        "cylinder": 64,
+        "other": 60,
+        "plane": 36
+      },
+      "faces": 161,
+      "kernel": {
+        "edges": 470,
+        "faces": 161,
+        "shells": 1,
+        "vertices": 313
+      },
+      "mass_g": 1.5114486056169643,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece326",
+      "notes": [],
+      "vertices": 313,
+      "volume_mm3": 1171.6655857495846
+    }
+  }
+}

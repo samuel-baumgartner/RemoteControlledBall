@@ -1,0 +1,64 @@
+{
+  "frame_solids": 1,
+  "frame_valid": true,
+  "rails": [
+    {
+      "sign": -1,
+      "original_volume": 1486.944307692308,
+      "remaining_volume": 1486.9443076923076,
+      "remaining_solids": 1,
+      "bounds": "BoundBox (-34.65, 24.8902, 62.2254, 34.65, 32.0319, 69.3672)"
+    },
+    {
+      "sign": 1,
+      "original_volume": 1429.3778979736571,
+      "remaining_volume": 306.3540398563129,
+      "remaining_solids": 1,
+      "bounds": "BoundBox (-34.65, 45.2548, 43.2755, 34.65, 52.3966, 49.0025)"
+    }
+  ],
+  "stop": [
+    {
+      "sign": -1,
+      "original_stop_volume": 60.063400000000065,
+      "remaining_stop_volume": 60.06340000000007
+    },
+    {
+      "sign": 1,
+      "original_stop_volume": 60.05501914640325,
+      "remaining_stop_volume": 13.324008697631047
+    }
+  ],
+  "dense_hits": [
+    {
+      "pair": [
+        "BatteryCase@-90",
+        "GSwitchB"
+      ],
+      "volume": 3.3356645397653386,
+      "bounds": [
+        -34.65,
+        -31.35,
+        26.85,
+        30.15,
+        23.56,
+        23.950000000000003
+      ]
+    },
+    {
+      "pair": [
+        "BatteryCase@90",
+        "GSwitchA"
+      ],
+      "volume": 3.3356645397653386,
+      "bounds": [
+        31.35,
+        34.65,
+        26.85,
+        30.15,
+        23.56,
+        23.950000000000003
+      ]
+    }
+  ]
+}

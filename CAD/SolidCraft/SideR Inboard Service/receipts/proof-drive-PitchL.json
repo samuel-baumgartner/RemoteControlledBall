@@ -1,0 +1,1061 @@
+{
+  "native_model_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "projection_sha256": "4415c570c002acb6f4dcaa1617841aeeab247f70fd3f9e4b570c79a2e557611e",
+  "named_readback_colors": {
+    "InstalledPiece143": {
+      "name": "Chassis",
+      "color": [
+        94,
+        119,
+        139
+      ],
+      "opacity": 1
+    },
+    "PitchLPart001": {
+      "name": "Left Pitch",
+      "color": [
+        74,
+        154,
+        180
+      ],
+      "opacity": 1
+    },
+    "PitchLPart005": {
+      "name": "Left Pitch",
+      "color": [
+        74,
+        154,
+        180
+      ],
+      "opacity": 1
+    },
+    "PitchLPart009": {
+      "name": "Left Pitch",
+      "color": [
+        74,
+        154,
+        180
+      ],
+      "opacity": 1
+    }
+  },
+  "cases": {
+    "PitchLInput 7°": {
+      "state": {
+        "PitchLInput": 7
+      },
+      "bodies": {
+        "InstalledPiece143": {
+          "area_mm2": 840.2010591196577,
+          "bbox": {
+            "max": [
+              -58.3,
+              3.0,
+              3.0
+            ],
+            "min": [
+              -119.00000000000009,
+              -3.0,
+              -3.0
+            ]
+          },
+          "center_of_mass": [
+            -90.43822350519353,
+            -0.0022806520700231637,
+            0.003124174902223043
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 4,
+            "plane": 5
+          },
+          "faces": 9,
+          "kernel": {
+            "edges": 18,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 12
+          },
+          "mass_g": 1.044590718941494,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece143",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 809.7602472414682
+        },
+        "PitchLPart005": {
+          "area_mm2": 374.30174685774597,
+          "bbox": {
+            "max": [
+              -39.99999999999999,
+              -59.65000000000001,
+              35.55
+            ],
+            "min": [
+              -61.00000000000001,
+              -64.75,
+              30.449999999999996
+            ]
+          },
+          "center_of_mass": [
+            -50.4646382180102,
+            -62.19006576420545,
+            32.91909214219196
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5344992604481437,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart005",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 414.34051197530516
+        },
+        "PitchLPart009": {
+          "area_mm2": 1306.7010759715681,
+          "bbox": {
+            "max": [
+              -51.04999999999999,
+              -49.50002069762294,
+              45.78261678690318
+            ],
+            "min": [
+              -54.300000000000004,
+              -74.89997930236714,
+              20.217383213097804
+            ]
+          },
+          "center_of_mass": [
+            -52.675,
+            -62.20056329998534,
+            33.004587710262406
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 4650,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 1551
+          },
+          "faces": 1552,
+          "kernel": {
+            "edges": 4650,
+            "faces": 1552,
+            "shells": 1,
+            "vertices": 3100
+          },
+          "mass_g": 1.59870514215985,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart009",
+          "notes": [],
+          "vertices": 3100,
+          "volume_mm3": 1239.3063117518216
+        },
+        "PitchLPart001": {
+          "area_mm2": 5540.923722601396,
+          "bbox": {
+            "max": [
+              -12.5,
+              -42.0,
+              53.2
+            ],
+            "min": [
+              -27.5,
+              -82.4,
+              12.8
+            ]
+          },
+          "center_of_mass": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 24,
+          "face_types": {
+            "plane": 10
+          },
+          "faces": 10,
+          "kernel": {
+            "edges": 24,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 16
+          },
+          "mass_g": 31.21038900000001,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart001",
+          "notes": [],
+          "vertices": 16,
+          "volume_mm3": 24194.100000000006
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "PitchLInput": 7.0
+        },
+        "errors": [],
+        "recomputed": 3,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "PitchLPart005": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                -62.2,
+                33.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -50.4646382180102,
+            -62.19006576420545,
+            32.919092142191964
+          ],
+          "measured_world_center_mm": [
+            -50.4646382180102,
+            -62.19006576420545,
+            32.91909214219196
+          ],
+          "centroid_error_mm": 7.105427357601002e-15,
+          "measured_centroid_displacement_mm": 0.00995279977239495,
+          "measured_neutral_volume_delta_mm3": 1.1368683772161603e-12
+        },
+        "PitchLPart009": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                -62.2,
+                33.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 7.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -52.675,
+            -62.20056329998533,
+            33.00458771026242
+          ],
+          "measured_world_center_mm": [
+            -52.675,
+            -62.20056329998534,
+            33.004587710262406
+          ],
+          "centroid_error_mm": 1.5888218580782548e-14,
+          "measured_centroid_displacement_mm": 0.0005643526214568392,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "PitchLPart001": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "measured_world_center_mm": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece143": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": 6.384615384615385
+            }
+          ],
+          "predicted_world_center_mm": [
+            -90.43822350519353,
+            -0.0022806520700230804,
+            0.0031241749022230224
+          ],
+          "measured_world_center_mm": [
+            -90.43822350519353,
+            -0.0022806520700231637,
+            0.003124174902223043
+          ],
+          "centroid_error_mm": 8.582937747229195e-17,
+          "measured_centroid_displacement_mm": 0.0004308042007467885,
+          "measured_neutral_volume_delta_mm3": 1.1368683772161603e-13
+        }
+      }
+    },
+    "PitchLInput -13°": {
+      "state": {
+        "PitchLInput": -13
+      },
+      "bodies": {
+        "InstalledPiece143": {
+          "area_mm2": 840.2010591196577,
+          "bbox": {
+            "max": [
+              -58.29999999999998,
+              3.0,
+              3.0
+            ],
+            "min": [
+              -119.00000000000009,
+              -3.0000000000000004,
+              -3.0000000009635484
+            ]
+          },
+          "center_of_mass": [
+            -90.43822350519353,
+            -0.0011880842928143494,
+            0.0036810729953845513
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 4,
+            "plane": 5
+          },
+          "faces": 9,
+          "kernel": {
+            "edges": 18,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 12
+          },
+          "mass_g": 1.0445907189414938,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece143",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 809.760247241468
+        },
+        "PitchLPart005": {
+          "area_mm2": 374.30174685774614,
+          "bbox": {
+            "max": [
+              -39.99999999999999,
+              -59.65,
+              35.55
+            ],
+            "min": [
+              -61.0,
+              -64.75,
+              30.449999999999992
+            ]
+          },
+          "center_of_mass": [
+            -50.4646382180102,
+            -62.218336989054386,
+            32.920573774303904
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5344992604481441,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart005",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 414.3405119753055
+        },
+        "PitchLPart009": {
+          "area_mm2": 1306.7010759715697,
+          "bbox": {
+            "max": [
+              -51.04999999999999,
+              -49.50002069762577,
+              45.78261678690219
+            ],
+            "min": [
+              -54.3,
+              -74.89997930237423,
+              20.21738321309556
+            ]
+          },
+          "center_of_mass": [
+            -52.675,
+            -62.19896023951798,
+            33.004503697421605
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 4650,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 1551
+          },
+          "faces": 1552,
+          "kernel": {
+            "edges": 4650,
+            "faces": 1552,
+            "shells": 1,
+            "vertices": 3100
+          },
+          "mass_g": 1.5987051421598377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart009",
+          "notes": [],
+          "vertices": 3100,
+          "volume_mm3": 1239.3063117518122
+        },
+        "PitchLPart001": {
+          "area_mm2": 5540.923722601396,
+          "bbox": {
+            "max": [
+              -12.5,
+              -42.0,
+              53.2
+            ],
+            "min": [
+              -27.5,
+              -82.4,
+              12.8
+            ]
+          },
+          "center_of_mass": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 24,
+          "face_types": {
+            "plane": 10
+          },
+          "faces": 10,
+          "kernel": {
+            "edges": 24,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 16
+          },
+          "mass_g": 31.21038900000001,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart001",
+          "notes": [],
+          "vertices": 16,
+          "volume_mm3": 24194.100000000006
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "PitchLInput": -13.0
+        },
+        "errors": [],
+        "recomputed": 3,
+        "restored": 0
+      },
+      "frozen_source_transform_parity": {
+        "PitchLPart005": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                -62.2,
+                33.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -13.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -50.4646382180102,
+            -62.21833698905439,
+            32.92057377430391
+          ],
+          "measured_world_center_mm": [
+            -50.4646382180102,
+            -62.218336989054386,
+            32.920573774303904
+          ],
+          "centroid_error_mm": 1.0048591735576161e-14,
+          "measured_centroid_displacement_mm": 0.018455624472067566,
+          "measured_neutral_volume_delta_mm3": 7.958078640513122e-13
+        },
+        "PitchLPart009": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                -62.2,
+                33.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -13.0
+            }
+          ],
+          "predicted_world_center_mm": [
+            -52.675,
+            -62.198960239518016,
+            33.00450369742162
+          ],
+          "measured_world_center_mm": [
+            -52.675,
+            -62.19896023951798,
+            33.004503697421605
+          ],
+          "centroid_error_mm": 3.8263897345803626e-14,
+          "measured_centroid_displacement_mm": 0.0010464874497520759,
+          "measured_neutral_volume_delta_mm3": 9.322320693172514e-12
+        },
+        "PitchLPart001": {
+          "rotation_chain_in_application_order": [],
+          "predicted_world_center_mm": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "measured_world_center_mm": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "centroid_error_mm": 0.0,
+          "measured_centroid_displacement_mm": 0.0,
+          "measured_neutral_volume_delta_mm3": 0.0
+        },
+        "InstalledPiece143": {
+          "rotation_chain_in_application_order": [
+            {
+              "origin_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "angle_deg": -11.857142857142858
+            }
+          ],
+          "predicted_world_center_mm": [
+            -90.43822350519353,
+            -0.0011880842928143269,
+            0.0036810729953844538
+          ],
+          "measured_world_center_mm": [
+            -90.43822350519353,
+            -0.0011880842928143494,
+            0.0036810729953845513
+          ],
+          "centroid_error_mm": 1.0015023773112215e-16,
+          "measured_centroid_displacement_mm": 0.0007990513872430535,
+          "measured_neutral_volume_delta_mm3": 0.0
+        }
+      }
+    },
+    "return to installed index": {
+      "state": {
+        "PitchLInput": 0
+      },
+      "bodies": {
+        "InstalledPiece143": {
+          "area_mm2": 840.2010591196575,
+          "bbox": {
+            "max": [
+              -58.29999999999999,
+              3.0,
+              3.0
+            ],
+            "min": [
+              -119.00000000000009,
+              -3.0,
+              -3.0
+            ]
+          },
+          "center_of_mass": [
+            -90.43822350519353,
+            -0.0019190922651767437,
+            0.0033584114640585047
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 4,
+            "plane": 5
+          },
+          "faces": 9,
+          "kernel": {
+            "edges": 18,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 12
+          },
+          "mass_g": 1.0445907189414938,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece143",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 809.760247241468
+        },
+        "PitchLPart005": {
+          "area_mm2": 374.30174685774637,
+          "bbox": {
+            "max": [
+              -39.99999999999999,
+              -59.65,
+              35.550000000000004
+            ],
+            "min": [
+              -61.00000000000001,
+              -64.75000000000001,
+              30.45
+            ]
+          },
+          "center_of_mass": [
+            -50.4646382180102,
+            -62.2,
+            32.91848453830158
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 9,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 4
+          },
+          "faces": 5,
+          "kernel": {
+            "edges": 9,
+            "faces": 5,
+            "shells": 1,
+            "vertices": 6
+          },
+          "mass_g": 0.5344992604481451,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart005",
+          "notes": [],
+          "vertices": 6,
+          "volume_mm3": 414.3405119753063
+        },
+        "PitchLPart009": {
+          "area_mm2": 1306.7010759715688,
+          "bbox": {
+            "max": [
+              -51.04999999999999,
+              -49.41738368816,
+              45.692105656335
+            ],
+            "min": [
+              -54.3,
+              -74.98261631184,
+              20.307894343665
+            ]
+          },
+          "center_of_mass": [
+            -52.675,
+            -62.19999999999525,
+            33.004622163165166
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 4650,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 1551
+          },
+          "faces": 1552,
+          "kernel": {
+            "edges": 4650,
+            "faces": 1552,
+            "shells": 1,
+            "vertices": 3100
+          },
+          "mass_g": 1.59870514215985,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart009",
+          "notes": [],
+          "vertices": 3100,
+          "volume_mm3": 1239.3063117518216
+        },
+        "PitchLPart001": {
+          "area_mm2": 5540.923722601396,
+          "bbox": {
+            "max": [
+              -12.5,
+              -42.0,
+              53.2
+            ],
+            "min": [
+              -27.5,
+              -82.4,
+              12.8
+            ]
+          },
+          "center_of_mass": [
+            -20.0,
+            -62.2,
+            33.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 24,
+          "face_types": {
+            "plane": 10
+          },
+          "faces": 10,
+          "kernel": {
+            "edges": 24,
+            "faces": 10,
+            "shells": 1,
+            "vertices": 16
+          },
+          "mass_g": 31.21038900000001,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "PitchLPart001",
+          "notes": [],
+          "vertices": 16,
+          "volume_mm3": 24194.100000000006
+        }
+      },
+      "control_reply": {
+        "changed": {
+          "PitchLInput": 0.0
+        },
+        "errors": [],
+        "recomputed": 0,
+        "restored": 3
+      },
+      "translation_parity": {
+        "InstalledPiece143": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "PitchLPart001": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "PitchLPart005": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        },
+        "PitchLPart009": {
+          "expected_offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centroid_error_mm": 0.0,
+          "bounds_error_mm": 0.0,
+          "verified": true
+        }
+      }
+    }
+  },
+  "reopen": {
+    "body_ids": [
+      "InstalledPiece143",
+      "PitchLPart005",
+      "PitchLPart009",
+      "PitchLPart001"
+    ],
+    "timeline_errors": [],
+    "parameter_errors": []
+  },
+  "native_reopened_appearances": {
+    "bodies": {
+      "InstalledPiece143": {
+        "color": "#5e778b",
+        "name": "Chassis",
+        "opacity": 1.0
+      },
+      "PitchLPart001": {
+        "color": "#4a9ab4",
+        "name": "Left Pitch",
+        "opacity": 1.0
+      },
+      "PitchLPart005": {
+        "color": "#4a9ab4",
+        "name": "Left Pitch",
+        "opacity": 1.0
+      },
+      "PitchLPart009": {
+        "color": "#4a9ab4",
+        "name": "Left Pitch",
+        "opacity": 1.0
+      }
+    },
+    "components": [],
+    "faces": [],
+    "in_design": [
+      {
+        "bodies": [
+          "InstalledPiece143"
+        ],
+        "color": "#5e778b",
+        "components": [],
+        "faces": [],
+        "name": "Chassis",
+        "opacity": 1.0
+      },
+      {
+        "bodies": [
+          "PitchLPart001",
+          "PitchLPart005",
+          "PitchLPart009"
+        ],
+        "color": "#4a9ab4",
+        "components": [],
+        "faces": [],
+        "name": "Left Pitch",
+        "opacity": 1.0
+      }
+    ]
+  },
+  "neutral_metrics": {
+    "InstalledPiece143": {
+      "area_mm2": 840.2010591196575,
+      "bbox": {
+        "max": [
+          -58.29999999999999,
+          3.0,
+          3.0
+        ],
+        "min": [
+          -119.00000000000009,
+          -3.0,
+          -3.0
+        ]
+      },
+      "center_of_mass": [
+        -90.43822350519353,
+        -0.0019190922651767437,
+        0.0033584114640585047
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 15,
+      "face_types": {
+        "cylinder": 4,
+        "plane": 5
+      },
+      "faces": 9,
+      "kernel": {
+        "edges": 18,
+        "faces": 10,
+        "shells": 1,
+        "vertices": 12
+      },
+      "mass_g": 1.0445907189414938,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "InstalledPiece143",
+      "notes": [],
+      "vertices": 10,
+      "volume_mm3": 809.760247241468
+    },
+    "PitchLPart005": {
+      "area_mm2": 374.30174685774637,
+      "bbox": {
+        "max": [
+          -39.99999999999999,
+          -59.65,
+          35.550000000000004
+        ],
+        "min": [
+          -61.00000000000001,
+          -64.75000000000001,
+          30.45
+        ]
+      },
+      "center_of_mass": [
+        -50.4646382180102,
+        -62.2,
+        32.91848453830158
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 9,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 4
+      },
+      "faces": 5,
+      "kernel": {
+        "edges": 9,
+        "faces": 5,
+        "shells": 1,
+        "vertices": 6
+      },
+      "mass_g": 0.5344992604481451,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchLPart005",
+      "notes": [],
+      "vertices": 6,
+      "volume_mm3": 414.3405119753063
+    },
+    "PitchLPart009": {
+      "area_mm2": 1306.7010759715688,
+      "bbox": {
+        "max": [
+          -51.04999999999999,
+          -49.41738368816,
+          45.692105656335
+        ],
+        "min": [
+          -54.3,
+          -74.98261631184,
+          20.307894343665
+        ]
+      },
+      "center_of_mass": [
+        -52.675,
+        -62.19999999999525,
+        33.004622163165166
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 4650,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 1551
+      },
+      "faces": 1552,
+      "kernel": {
+        "edges": 4650,
+        "faces": 1552,
+        "shells": 1,
+        "vertices": 3100
+      },
+      "mass_g": 1.59870514215985,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchLPart009",
+      "notes": [],
+      "vertices": 3100,
+      "volume_mm3": 1239.3063117518216
+    },
+    "PitchLPart001": {
+      "area_mm2": 5540.923722601396,
+      "bbox": {
+        "max": [
+          -12.5,
+          -42.0,
+          53.2
+        ],
+        "min": [
+          -27.5,
+          -82.4,
+          12.8
+        ]
+      },
+      "center_of_mass": [
+        -20.0,
+        -62.2,
+        33.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 24,
+      "face_types": {
+        "plane": 10
+      },
+      "faces": 10,
+      "kernel": {
+        "edges": 24,
+        "faces": 10,
+        "shells": 1,
+        "vertices": 16
+      },
+      "mass_g": 31.21038900000001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "PitchLPart001",
+      "notes": [],
+      "vertices": 16,
+      "volume_mm3": 24194.100000000006
+    }
+  }
+}

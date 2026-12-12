@@ -1,0 +1,71 @@
+{
+  "source_sha256": "df6a5ed085dc9e08b197fc7a1a3fafc2ba24567ddf3846b85c9cd8bbf9c00c79",
+  "tray_park_mm": [
+    0.0,
+    50.2,
+    10.0
+  ],
+  "support_plane_Z_mm": 42.59999999999821,
+  "reactions": [
+    {
+      "support": "negative X",
+      "center_mm": [
+        -12.0,
+        108.0,
+        42.59999999999821
+      ],
+      "elastic_probe_Z_mm": 0.03,
+      "vertical_nominal_seat": {
+        "overlap_mm3": 0,
+        "gap_mm": 1.7905676941154525e-12
+      },
+      "probe_equivalent_area_mm2": 1.6299886542077064,
+      "compression_probe": {
+        "overlap_mm3": 0.04889965962623119,
+        "witness_bounds_mm": [
+          [
+            -13.0,
+            105.99999999999989,
+            42.599999999999355
+          ],
+          [
+            -11.74955061996417,
+            108.5000000000008,
+            42.62999999999821
+          ]
+        ]
+      }
+    },
+    {
+      "support": "positive X",
+      "center_mm": [
+        12.0,
+        108.0,
+        42.59999999999821
+      ],
+      "elastic_probe_Z_mm": 0.03,
+      "vertical_nominal_seat": {
+        "overlap_mm3": 0,
+        "gap_mm": 1.7905676941154525e-12
+      },
+      "probe_equivalent_area_mm2": 1.3882898402077928,
+      "compression_probe": {
+        "overlap_mm3": 0.04164869520623378,
+        "witness_bounds_mm": [
+          [
+            11.805142750623752,
+            105.99999999999991,
+            42.59999999999821
+          ],
+          [
+            13.000000000001762,
+            108.5000000000003,
+            42.62999999999822
+          ]
+        ]
+      }
+    }
+  ],
+  "H_corridor_stops": {},
+  "limitation": "CAD underside reaction probes for a supported bench receiver. Horizontal capture and attachment, tool access, harness retention and load capacity are unresolved."
+}

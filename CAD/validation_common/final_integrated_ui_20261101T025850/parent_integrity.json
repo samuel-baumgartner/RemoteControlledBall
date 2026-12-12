@@ -1,0 +1,38 @@
+{
+  "ready": true,
+  "expected": {
+    "7": [
+      "validation_v7_screwfree/parent_candidate_v5/Ball_v7.FCStd",
+      "8a5d56eb5d3840f063b9a0bd367bc223c593f4b579c45d13396b8011afd66a48",
+      "ballgen7_screwfree",
+      "36c7447e82ded57d1b687a2443c3efcb2f52b35b30a93049d877ab3a56b5a40b"
+    ],
+    "8": [
+      "validation_v8_screwfree/r2_audited_input/Ball_v8.FCStd",
+      "d65fad03ba4d13472bf24724056dc8984d8a19db832629f190c85c56061420b2",
+      "ballgen8_screwfree_r2",
+      "4dc7ada9cb927d1d0c64e832418b281ece85fdd8f1e0baa15c31ffd546a6a73b"
+    ],
+    "9": [
+      "screwfree_v8/parent_candidate_final/Ball_v8_screwfree_checkpoint.FCStd",
+      "d5b5b6dc0bdd3b51e34b472148edf17a8ca64df94bf7f5e676377501a43d8227",
+      "ballgen8_screwfree",
+      "bc042baaa6d7acc2ec31e956ea6e5f32ba4359c632bbde0d14fee22fa2f24033"
+    ]
+  },
+  "startup": [
+    {
+      "version": 7,
+      "proxy_module": "ballgen7_screwfree",
+      "proxy_class": "Gen",
+      "restored_proxies": 88
+    },
+    {
+      "version": 8,
+      "proxy_module": "ballgen8_screwfree",
+      "proxy_class": "Gen",
+      "restored_proxies": 100
+    }
+  ],
+  "scope": "Pinned native files and sources; normal startup, actual visible motion panel, coupled Apply/Cancel, colors and camera."
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "rcball/solidcraft-removable-supports/1",
+  "host": "pop-os",
+  "solidcraft_cli": "0.51.2",
+  "candidate": {
+    "file": "internal/Ø220-Ball.sc",
+    "sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+    "installed_feature_ids": [
+      43019,
+      43020
+    ],
+    "whole_default_live_bodies": 563
+  },
+  "source": {
+    "file": "../solidcraft-220-ball-dual-path/internal/Ø220-Ball.sc",
+    "sha256": "6c6e1707cfeb6113492d389c2c5df8e5044ce59f46a378c9f5e7c1e89b8fe4f5",
+    "manifest_sha256": "71c1920904716417f360623f99fe41b9f5cf8f384906c7501170f16206b6b816",
+    "previous_clean_receipts_reused": 12,
+    "repeated_rejected_travel": false
+  },
+  "native": {
+    "rows": [
+      "Operating",
+      "Service",
+      "Service with tilted pack"
+    ],
+    "drives": [
+      "ShellRoll",
+      "HandLInput",
+      "HandRInput",
+      "SideLInput",
+      "SideRInput",
+      "PitchLInput",
+      "PitchRInput",
+      "WS"
+    ],
+    "full_model_reopen": "receipts/full-standalone.json",
+    "projected_signed_controls_and_return": "receipts/native-modes.json",
+    "conditional_stage_replays": [
+      "receipts/service-G.json",
+      "receipts/service-H.json"
+    ],
+    "source_feature_rows_and_config_table_unchanged": "feature-map.json",
+    "board_dimensions_mm": [
+      33,
+      18
+    ],
+    "pack_leads_centerline_each_mm": 80,
+    "stock_fastener_body_inventory_retained": true
+  },
+  "hand_left": {
+    "disposition": "Carrier head clash corrected. Independent journal and detachable seat extraction open.",
+    "travel_test_receipt": "receipts/HandL-axial-release.json",
+    "nominal_carrier_head_gap_mm": 0.01,
+    "old_head_common_mm3": 0.017037697304111074,
+    "indexed_belt_teeth": 92,
+    "frame_cut_installed": false,
+    "guarded_span_source": {
+      "file": "../solidcraft-220-ball-dual-path/geometry/HandLGuardedSpan.brep",
+      "sha256": "8c12bdf93da49f2fde442473856ce194ea849d2fce6f85c17a7dad922bdacaae"
+    },
+    "next": "Carry the lower reaction shoe, timing seat and indexed belt together on the existing bench datum. Route the connector outside the belt volume and check the complete supported inverse before sizing relief."
+  },
+  "mini560": {
+    "disposition": "Guide leaf translation, receiver tool clearance and distinct wire stations checked in scratch. Connected path open.",
+    "trial_receipt": "receipts/Mini560-short-park.json",
+    "short_park_xyz_mm": [
+      0,
+      2.2,
+      10
+    ],
+    "guide_downward_release_mm": 6,
+    "minimum_receiver_H_interval_bound_mm": 0.1,
+    "H_tool_sweeps_checked": 32,
+    "installed_wire_length_mm": {
+      "A": 161.99936985717022,
+      "B": 161.83154143441237
+    },
+    "installed_stow_shell_cover": {
+      "file": "../solidcraft-220-ball-dual-path/receipts/reserve-cover.json",
+      "sha256": "766a0d4553bdb9f194059a57efbef57df1276d9b08ed037fe313ce44d354d2eb"
+    },
+    "installed_stow_guarded_WS": {
+      "file": "../solidcraft-220-ball-dual-path/receipts/reserve-exact.json",
+      "sha256": "d258de9ce0b6a8b0fea00dfe1f3f250c64b8aaf95322b3c92eb208bcec087cc8"
+    },
+    "connected_controls_installed": false,
+    "next": "Keep the five tray-end jacket sections at the shorter park and match the first lift to the installed stow with one constant-length family. Route A around converter B prefix sections 03 and 04, check receiver ingress and constrain the guide retention."
+  },
+  "switch": {
+    "0p39_mm_signed_actuation_retained": true,
+    "guide_pocket_gap_mm": 0.02,
+    "keeper_gap_mm": 0.25,
+    "source_exact_continuous_receipt": {
+      "file": "../solidcraft-220-ball-service-closure/receipts/WS-switch-guides.json",
+      "sha256": "7cad32230039384c156fa6ed03a48a1d13d1b8daa5efdb0c464a4a5218c8acb7"
+    }
+  },
+  "installed_audit": {
+    "exact_receipt": "receipts/installed-witnesses.json",
+    "archive_witnesses": 13,
+    "named_poses_cleared_by_inherited_switch_law": 2,
+    "resolved_by_new_anchor_head": 1,
+    "remaining_positive_unresolved": 10,
+    "moving_and_invariant_pair_census_acceptance_changed": false
+  },
+  "hardware_open": [
+    "connector pin retention and release force",
+    "solder and strain relief",
+    "pad assignment and PCB evidence",
+    "bearing and print fits",
+    "thread and underhead interfaces",
+    "fixture attachment, preload, fatigue and load capacity"
+  ]
+}

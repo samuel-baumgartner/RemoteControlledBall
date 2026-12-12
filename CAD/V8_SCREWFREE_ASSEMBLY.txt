@@ -1,0 +1,227 @@
+V8 screw-free assembly — released 1 November 2026
+
+The released model is CAD/Ball_v8.FCStd, SHA256
+b3f0fba3e83726d51b83086822b3744c9eb7bf320f942fff9606d1c9b60939c7.
+Use CAD/print_screwfree_v8 or its ZIP: 41 bed-oriented STL files. All 43
+printed features are valid single solids; reuse the two existing V2 shells.
+Colors, actual coupled Apply/Cancel motion and all 100 saved proxies passed
+fresh FreeCAD verification. Restart FreeCAD once after updating generators,
+then run CAD/macros/v7_v8_motion.FCMacro for the motion controls.
+
+Reuse the user's currently fitted V2 shells and their 8 x 22 x 7.5 mm bearings,
+including the existing 24 x 5 mm printed pole seats. Keep all four original
+23.5 mm NEMA17 shafts. Side drives remain 105:15 internal, module 0.8, 36 mm
+center distance; main drive 60:20 at 40 mm; WS drive 51:15 at 33 mm. Keep all
+32 coins. There are no additional metal screws, grub screws, washers or tapping
+operations in this revision. Existing motors, bearings, switches and electronics
+are original hardware; printed parts retain the assembly.
+
+Printed kit: 41 individual files, plus the two reused V2 shell halves
+1 frame; 1 WS cradle; 1 fixed sun; 1 WS pinion; 1 main pinion;
+2 side extensions; 2 external arms; 2 caps; 2 internal side rings;
+2 side pinions; 2 side motor lids; 2 pole adapters; 2 external arm C keys;
+2 thrust spacers; 2 coin covers; 1 fixed-sun C key; 1 WS lower keeper;
+1 removable main-pinion U-key; 4 cap C keys; 6 winding C flanges;
+2 switch keepers; 1 open lower XT60 gate.
+Use the part-name STL files in manifest.json; keys are separate prints.
+Original hardware is four motors, three electronics-board assemblies, battery,
+two V2 bearings, two switches, XT60 and the32 coins. No new metal fastener.
+
+Retaining mechanisms
+The main pinion has an external annular waist captured by a separate flat
+printed U-key. Install the side motors and main motor first, then slide this
+key from +Y into its open frame receivers. Its exposed 17 mm long, 1.4 mm
+thick upper leaf catches a receiver window. Deflect its exposed latch barb
+downward about 1.1 mm (free leaf tip about 1.35 mm) before pulling toward +Y. The original main motor snap tongues
+retain the stator. The key permits pinion rotation while blocking axial escape;
+the D bore transmits torque. Removing this key opens the side-motor insertion
+column. Never force a side motor through an installed main key.
+Each side pinion uses an external waist and a fixed frame fork open toward the
+motor's +Z insertion route. Install the motor/pinion with the hatch open and
+close the snap lid. Three right/four left feet leave 0.2 mm above the motors.
+The lid prevents upward escape; the fork prevents axial pinion escape. Two
+exposed 12 mm long, 0.8 mm thick leaves have localized retaining barbs and
+matching frame ledges. Deflect each tip inward about 1.3 mm before lifting
+the lid. End and side locator tabs positively restrain the motor stator. The
+left leaves face +Y and the right leaves face -Y to preserve release access.
+The WS pinion is captured by an integral U-fork on the cradle. Its motor enters
+from below after the cradle is on the fixed journal. A separate flat printed
+lower saddle then catches exposed pockets in both cradle cheeks. Spread its
+connected tips approximately 0.8 mm outward to release it. The fixed frame's
+battery-bay wall supplies the WS motor's rear axial stop; the sweep margin
+leaves between 0.5 and 1 mm measured axial play. The front plate, cheeks, top
+saddle and removable lower saddle restrain the remaining directions.
+The fixed sun's D socket passes over a small tail, then a separate printed C
+key captures the sun and cradle on the journal. Each external arm similarly
+slides over a headless 4.8 mm tail before its printed C key is installed. Both
+keys have a 3.2 mm opening around a 3.6 mm neck. Spread their tips about 0.3 mm
+each to release them. The tail head is smaller than the arm throat and bearing
+bore; the installed key is larger than the arm throat.
+Two exposed posts retain each cap. Their small heads pass through the cap ears;
+separate orange C keys engage the necks behind those heads. A key's 2.2 mm
+opening is smaller than the 2.5 mm neck. Spread its tips about 0.2 mm each for
+removal. The cap recess captures the rotating ring disc. No roofed bayonet slot,
+M2 pilot, countersink or screw remains.
+The two coin covers retain the original three external snap fingers and cup
+grooves. At swing zero, spread the exposed fingers about0.8mm before pulling the cover
+toward -Y by10mm. Once its fingers clear the cup, relax them and lower
+the cover through the open lower side. A longer straight-Y route meets a frame
+beam and is not the removal path. Do not pull against an unreleased ridge.
+
+Assembly sequence
+1. Keep both shell halves off. Remove the main U-key. Fit each side pinion
+   on its actual D shaft, hold its axial station, then lower motor and pinion
+   through the top hatch into the integral waist fork. Caps and output rings
+   are absent. Close each motor lid and confirm both long leaf catches engage.
+   Press the exposed tips inward by about 1.3 mm before removing a lid.
+2. Fit the main pinion to its stock shaft and insert the motor radially into
+   its open holder. Engage both main motor snap tongues. Slide the flat main
+   U-key from +Y into its open receivers until the exposed leaf catches. For
+   side motor service, first remove the electronics boards needed to reach
+   switch keeper A, then release and remove keeper A. Its removal is clear
+   with the main key still installed. Remove the U-key and main motor before
+   opening the right lid. The key cannot pass keeper A while it is fitted. The main key's latch barb needs about 1.1 mm downward release
+   (its free leaf tip moves about 1.35 mm), then the key slides toward +Y.
+3. Slide the empty WS cradle onto its journal. Install the fixed sun and its
+   printed C key BEFORE the motor. Fit the motor and pinion together from
+   below, aligning the pinion waist with its cradle fork and the teeth with
+   the sun. Install the lower saddle last; both visible hooks must engage.
+4. Load exactly 16 coins per cup and fit both covers. For removal, return
+   swing to zero, spread the three fingers about 0.8 mm, pull the cover 10 mm
+   toward -Y, relax the fingers and lower it through the open lower side.
+5. Install the side output rings and caps from the open poles, align the
+   internal meshes and install all four cap C keys. Each key must surround
+   its post neck, behind the head.
+6. With electronics boards still absent, insert each UNPRESSED stock switch
+   from +Y through its open entry. Slide its separate front keeper from +Y
+   until the exposed long leaf catches. Do not force extra button travel.
+   For service, first remove the obstructing electronics boards, reach the
+   keeper paddle from the central bay with a 1.3 mm tool, release the catch
+   and pull the keeper toward +Y. Its modeled release parameter 0.6 gives
+   about 1.35 mm at the exposed free tip. Withdraw the switch toward +Y.
+7. The unchanged mated XT60 pair sits lower, with xt60_z = -54.5 mm, to clear
+   the actual low side-motor connectors. Slide it into the stepped open track
+   from -Y. Fit the orange lower gate around its EXISTING smaller wire tail.
+   For gate service, spread the two bottom jaws about 0.3 mm each, move the
+   gate +world-X by 10 mm, then lower it 40 mm. Installation reverses that
+   sequence. REMOVE THE GATE BEFORE UNPLUGGING EITHER CONNECTOR HALF; it
+   retains the combined pair. No extra flange or hole is added to hardware.
+8. Fit the electronics in this order: ESP, stepdown, CNC. For ESP removal,
+   take the CNC and stepdown boards out first. Tilt the ESP top outward 5
+   degrees about its actual lower PCB corner, lift it 3 mm in +Z, then
+   withdraw 60 mm toward -Y. Reverse those motions to install it; its stand
+   stays undeformed. The tested lower pivot is (-35, -56.4, -20.45) mm.
+   The stepdown board slides in from -X while its negative-edge rail is
+   pulled outward 1.2 mm at the entry nub. The CNC board must be absent.
+   A small exposed relief at the adjacent CNC stand's upper outer corner
+   gives that rail room to flex. Release it after seating the board.
+   Fit CNC last, sliding from -X while its positive-Y leaf is pressed
+   outward 1.05 mm. Its two PCB-support doglegs retain full 2.4 mm arms.
+   For battery service, remove the XT60 gate and unplug first. Press the
+   existing +X-wall tongue outward 1.2 mm using the open lower mouth,
+   then withdraw the unchanged pack downward (-Z). Install from below
+   with the tongue released. The actual 1.3 mm tool approach from below
+   and the pack's full 100 mm withdrawal path were checked with internal
+   parts present. Shells, external arms and spacers are absent for service.
+9. Leave ALL SIX cable-winder C flanges off. Lay the existing cables vertically
+   into the open winding paths from above with the boards fitted; no cable
+   end is threaded through a wall. Side peg pairs: X = +/-52, Y = 4.75/26.75,
+   floor Z = 44.5 mm. Main pair: X = 51.5, Y = -16/-4, floor Z = 38 mm.
+   Install the MAIN flanges before the SIDE flanges after winding, with each
+   mouth pointing into the loop interior. For service, remove side flanges
+   first: right flange R0 must be off before main flange Main1 is lifted.
+   R0 can be removed while Main1 stays installed, so this order has no cycle.
+   To remove a flange, rotate its mouth toward +X, spread
+   the exposed tips 0.3 mm, shift it 0.4 mm toward -X, then lift over the
+   elliptical head. Remove both flanges before lifting cable out. The frame
+   and boards stay installed. The tested top corridor is 2.5 mm wide for the
+   configured 1.3 mm wire plus 0.5 mm clearance; all six flanges must be off.
+10. Seat the bearings and adapters in the unchanged V2 interfaces. Pass the
+    headless extensions through their bearings, close the existing shell
+    twist joint, then fit the OD10.5/ID8.2 x 6.3 mm inner-race spacers and keyed
+    arms. Fit the two external arm C keys last. Spread their tips 0.3 mm for
+    release; cap-key tips need 0.2 mm. Never pull an unreleased key off a head.
+11. Check hand motion and retention before powering the motors.
+
+Printing and support access
+Use PETG for the frame with its integral main-motor snap tongues, release keys,
+motor lids, the WS lower saddle and coin covers.
+Flat keys and the lower saddle print broad face down: their complete outlines
+start on the bed. Extensions print inboard end down, tail upwards. Side pinions
+print hub face down; main pinion prints gear face down; WS pinion and fixed sun
+print their back/tooth face down. Their annular-waist ramps grow out of an
+existing core in those actual orientations. The sun's internal bore taper also
+grows from existing walls and ends in an open through passage. The extension's
+small bore roof tapers from existing walls; it does not need a trapped support.
+Caps print inboard face down. Their exposed thin outer ears start above the
+lowest central cap face and need external supports, removed before assembly.
+The frame prints X-up. Its fork undersides and mirrored external post shoulders
+can need external supports: remove them through the open fork mouths and from
+the fully exposed post necks. No closed latch hole or blind bayonet roof traps
+support material. The WS cradle's projecting fork/front plate and coin bridges
+also need accessible external supports in the selected faceplate-down (-Y up)
+orientation. Remove them before the cradle goes on the journal. Do not describe
+an unsupported first-layer cone tip as self-supporting.
+The exact print_checks.json manifest gives 41 bed-oriented STL files,
+covering every printed part except the two reused V2 shell halves. Mesh vertex
+bounds set each Zmin to zero after orientation. The six winding flanges print
+flat with+Z up. The unchanged internal105T rings can print shaft-tip-down
+(right-X up, left+X up), with a brim and external tree support under the broad
+OUTSIDE disc face; the gear cup faces upward. This keeps disc supports outside
+the cup. Inspect the short tooth/skirt transition before committing the print. Independent section
+checks detect floating islands; they do not replace inspection of overhangs.
+
+Additional support access
+The CNC leaf slot is open above the whole frame. Both beam gaps are 1.6 mm;
+actual 1.3 mm tools were checked through them. PCB doglegs avoid that slot and
+the switch release channels, rather than leaving a thin support strip.
+The XT60 track opens toward -Y. Its lower housing opening is 8.7 mm wide and
+40.6 mm tall; the stepped upper portion follows the smaller solder-tail model.
+The under-motor service relief is 7.5 mm high and connects to the open track.
+Clean these areas before installing any stock hardware. Their retained top
+rims provide the connector's upward stop; do not trim those rims away.
+Print the switch keepers with their front plates down (-Y up). Their small
+external leaf barbs need local removable support. Print the XT60 gate C face
+on the bed (+Z up); support its two exposed upper hooks from outside, then
+remove the supports before assembly. Neither part has a closed support pocket.
+The independent 0.2 mm section check found 15 frame layer islands and 164
+frame overhang samples: this frame REQUIRES supports. See
+screwfree_v8/support_review_revised.json (SUPPORT_ACCESS_REVIEW.json in the print kit)
+for every named island, actual source coordinates and cleanup routes. All
+15 frame approach routes clear a 1.3 mm tool, before hardware is fitted.
+The left switch head is reached vertically from above to its exposed outer
+support edge, rather than through the obstructed horizontal route. Short
+1 mm open switch-groove bridges should be left free of trapped internal support;
+external supports carry the head blocks. Loose caps/keys remain separate prints.
+
+These are CAD fit, motion and manufacturing-access checks. Snap force, repeated
+release fatigue and the partially trimmed board-guide stiffness still need the
+first physical prototype. No powered hardware test or measured load rating is
+claimed.
+
+Validation and rebuild
+Exact final candidate: screwfree_v8/stepdown_revised_candidate/Ball_v8.FCStd
+Cold native build: 20261101T103548-ff5fe659fdf5, all 43 prints single solids.
+Final fresh UI: 20261101T110246-4d4d1c3c036c, all three models passed normal
+startup, visible motion panels, actual Apply/Cancel, colors and saved camera.
+Forty STL files are byte-identical to the independently checked earlier kit.
+The changed frame passed new mesh/layer and all 15 cleanup-corridor checks
+on job 20261101T110725-c1653341966d.
+
+The final change removes only 14.995580 mm3 from an exposed stand corner.
+All 56 other physical geometries and all motion/placement metadata are
+unchanged. Direct geometric comparison proves the frame equals the earlier
+frame minus that cut. Earlier operating clearance measurements remain linked
+as earlier evidence; they are not presented as new measurements. New checks
+repeat retention, stator torque, structural roots and actual stepdown entry.
+CNC service uses only 1.05 mm leaf travel: all five connected release states
+and 648 actual board-entry checks pass without the unnecessary 1.4 mm
+overtravel.
+The exact ESP/battery paths and the required service order also passed.
+See screwfree_v8/release_final.json for hashes, reports and job IDs.
+
+Rebuild with remote-work cad-gui CAD/_v8_screwfree.py. It reads the preserved
+23a30f input, rebinds real proxies and recomputes normally. It writes a private
+review candidate, not the canonical file. Expensive checks and renders use the
+shared AWS runner. Physical print fit, strength, snap fatigue and powered
+operation still require a prototype.

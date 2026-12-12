@@ -1,0 +1,455 @@
+{
+  "native_model_sha256": "9fcb89564db642309eb2e810ab553c514b7decb3e54aba2a83e59b8e92fc32d1",
+  "members": [
+    "SteckOpenTray",
+    "SteckStock",
+    "SteckKeeper",
+    "SteckKeeperScrew",
+    "SteckKeeperScrew001",
+    "SideRStator",
+    "SideRRotor",
+    "AxialRightBayFrame",
+    "HandRPart",
+    "HandRPart002",
+    "HandRPart031",
+    "StepdownOpenTray",
+    "Converter A section 12"
+  ],
+  "assumed_prerequisite_controls": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm",
+    "Shield2Withdraw": "42 mm",
+    "BridgeScrewWithdraw": "8 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Stow": "90 mm",
+    "MaleGripRetract": "35 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "FemaleTilt": "-20 deg",
+    "Shield1ScrewDrop": "1",
+    "Shield1Withdraw": "56 mm",
+    "PackScrewWithdraw": "25 mm",
+    "PackEscort": "65 mm",
+    "SideRKeeperScrewDrop": "1",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm",
+    "SideRKeeperScrewExtraZ": "35 mm",
+    "SideRKeeperScrewParkY": "135 mm",
+    "SideRKeeperParkY": "65 mm",
+    "SideRServiceIn": "1",
+    "SideRServiceDrop": "1",
+    "SideRServiceY": "24 mm",
+    "SteckScrewDrop": "1"
+  },
+  "evaluated_poses": [
+    {
+      "stage": "Steck +Z0",
+      "control_changes": {
+        "SteckLift": "0.0"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          78.06505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          71.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          71.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          71.20327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          83.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 78.701105,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 37,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z2",
+      "control_changes": {
+        "SteckLift": "0.03636363636363636"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          80.06505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          73.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          73.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          73.20327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          85.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 34.4021,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 37,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z6",
+      "control_changes": {
+        "SteckLift": "0.10909090909090909"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          84.06505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          77.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          77.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          77.20327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          89.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 32.237182000000004,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 38,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z27.5",
+      "control_changes": {
+        "SteckLift": "0.5"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          105.56505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          99.3554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          99.3554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          98.70327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          111.13325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 32.966352,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 38,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z55",
+      "control_changes": {
+        "SteckLift": "1.0"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.0450598020816752e-15,
+          -4.956338748877326,
+          133.0650577248603
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          126.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          126.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719884,
+          -15.529950592647952,
+          126.20327409853472
+        ],
+        "SteckStock": [
+          2.113470732530441e-16,
+          -19.0,
+          138.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 31.527168,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 40,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z27.5",
+      "control_changes": {
+        "SteckLift": "0.5"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          105.56505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          99.3554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          99.3554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          98.70327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          111.13325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 1.494248,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 38,
+        "pairs_reused": 2,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z6",
+      "control_changes": {
+        "SteckLift": "0.10909090909090909"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          84.06505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          77.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          77.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          77.20327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          89.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 1.4050099999999999,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 2,
+        "pairs_pruned": 38,
+        "pairs_reused": 2,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z2",
+      "control_changes": {
+        "SteckLift": "0.03636363636363636"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          80.06505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          73.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          73.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          73.20327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          85.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 1.3836600000000001,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 37,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "Steck +Z0",
+      "control_changes": {
+        "SteckLift": "0.0"
+      },
+      "centers_mm": {
+        "SteckKeeper": [
+          3.045059802081676e-15,
+          -4.956338748877326,
+          78.06505772486032
+        ],
+        "SteckKeeperScrew": [
+          -27.77,
+          -4.9,
+          71.8554115488082
+        ],
+        "SteckKeeperScrew001": [
+          27.77,
+          -4.9,
+          71.8554115488082
+        ],
+        "SteckOpenTray": [
+          -1.5675924171719877,
+          -15.529950592647953,
+          71.20327409853472
+        ],
+        "SteckStock": [
+          2.242211412655287e-16,
+          -19.0,
+          83.63325304274315
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 5,
+        "ms": 1.535585,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 3,
+        "pairs_pruned": 37,
+        "pairs_reused": 3,
+        "truncated": false,
+        "unchecked": []
+      }
+    }
+  ],
+  "fully_restored_neutral_pose": true
+}

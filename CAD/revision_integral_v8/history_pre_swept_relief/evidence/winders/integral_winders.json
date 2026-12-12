@@ -1,0 +1,33 @@
+{
+  "ready": true,
+  "candidate_sha256": "4a3e884e7070f3acf7c8be708441c5943670bd2ede2d43403911253fe7caeddc",
+  "records": [
+    {
+      "name": "R",
+      "desired_working_volume_mm3": 1179.792647943776,
+      "root_volume_mm3": 2246.0767078169206,
+      "missing_working_material_mm3": 1.5438672562595457e-10,
+      "retained_root_overlap_mm3": 1740.5892800690947
+    },
+    {
+      "name": "L",
+      "desired_working_volume_mm3": 1179.792647943776,
+      "root_volume_mm3": 2246.0767078169206,
+      "missing_working_material_mm3": -9.094947017729282e-13,
+      "retained_root_overlap_mm3": 1740.5640571487188
+    },
+    {
+      "name": "Main",
+      "desired_working_volume_mm3": 868.0324356542717,
+      "root_volume_mm3": 448.3913636817779,
+      "missing_working_material_mm3": -5.636795776808867e-07,
+      "retained_root_overlap_mm3": 448.3913636817788
+    }
+  ],
+  "new_material_vs_wound_cable_clearance_bounds_mm": {
+    "top_tongues_to_side_wound_wire_Z_all_angles": 20.246728235264715,
+    "lower_saddle_to_side_wound_wire_Y": 9.5,
+    "all_new_material_to_main_wound_wire_Y": 15.95
+  },
+  "scope": "Each full working bobbin/lip and actual holder root retained in saved Frame. Prior winding entry paths unchanged; new WS material has axial or full-angle radial separation from those fixed wound-cable bands."
+}

@@ -1,0 +1,464 @@
+{
+  "archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "stock_early_H_fork_tray": {
+    "overlap_mm3": 392.5987138122287,
+    "witness_bounds_mm": [
+      [
+        -14.900000000000002,
+        53.7,
+        32.59999999999821
+      ],
+      [
+        14.900000000000002,
+        76.04,
+        35.95
+      ]
+    ]
+  },
+  "scope": "Rigid converter tray, keeper, screws, PCB, component envelope and stock separated distal wire solids versus indexed H group. Exact independent R8 fixed-guide tests. No claim of a physically connected trajectory.",
+  "source_H_peer_ledger_sha256": "86a0e7cafe539ec1d174982e94a47d95c55471a4833d27a40ea085d1968e3dea",
+  "parks": [
+    {
+      "park_xyz_mm": [
+        0.0,
+        2.2,
+        6.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 67.93209845132021,
+      "H_minimum_clear_lower_mm": 0.7999999999999972,
+      "H_unqualified_pairs": {
+        "fork pickup | WSServiceFork | StepdownOpenTray": {
+          "status": "blocked",
+          "fraction": 0.25,
+          "overlap_mm3": 20.813802692977653,
+          "witness_bounds_mm": [
+            [
+              -13.0,
+              55.9,
+              38.59999999999821
+            ],
+            [
+              13.000000000000501,
+              60.50000000000083,
+              39.7
+            ]
+          ]
+        }
+      },
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 128.65687168155463,
+          "R8_signed_jacket_deficit_mm": -29.143383318102735,
+          "root_and_end_tangent_angles_rad": [
+            1.2921363724128438,
+            1.2992488012854182
+          ],
+          "fixed_male_chord_mm": 121.77649999539878,
+          "fixed_male_signed_chord_deficit_mm": -40.22286986177144,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 20.12413375489143,
+          "fixed_last_bend_signed_chord_deficit_mm": 0.9262204105921512,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 6.549045732013176
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 129.92035944213424,
+          "R8_signed_jacket_deficit_mm": -21.712067134765277,
+          "root_and_end_tangent_angles_rad": [
+            1.2170971183424564,
+            1.354432010728365
+          ],
+          "fixed_male_chord_mm": 123.01256725443875,
+          "fixed_male_signed_chord_deficit_mm": -32.81897417997362,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 20.111154545624867,
+          "fixed_last_bend_signed_chord_deficit_mm": 1.206026618058413,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 8.194516459193913
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        2.2,
+        10.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 70.28207452828813,
+      "H_minimum_clear_lower_mm": 1.649999999998208,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 132.47614290943693,
+          "R8_signed_jacket_deficit_mm": -25.32411209022044,
+          "root_and_end_tangent_angles_rad": [
+            1.3005093322628973,
+            1.3073975389026073
+          ],
+          "fixed_male_chord_mm": 125.46838626175662,
+          "fixed_male_signed_chord_deficit_mm": -36.5309835954136,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 21.748120824217448,
+          "fixed_last_bend_signed_chord_deficit_mm": 2.5502074799181678,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 10.530432089900204
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 133.69939939526145,
+          "R8_signed_jacket_deficit_mm": -17.933027181638067,
+          "root_and_end_tangent_angles_rad": [
+            1.2276732117381253,
+            1.3607359408140756
+          ],
+          "fixed_male_chord_mm": 126.6684321467974,
+          "fixed_male_signed_chord_deficit_mm": -29.163109287614972,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 21.736111362385124,
+          "fixed_last_bend_signed_chord_deficit_mm": 2.8309834348186698,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 11.625407519738822
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        2.2,
+        18.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 75.40006631296698,
+      "H_minimum_clear_lower_mm": 9.649999999998208,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 140.14966966352776,
+          "R8_signed_jacket_deficit_mm": -17.65058533612961,
+          "root_and_end_tangent_angles_rad": [
+            1.315907515372902,
+            1.3223859446487296
+          ],
+          "fixed_male_chord_mm": 132.90566560959454,
+          "fixed_male_signed_chord_deficit_mm": -29.093704247575687,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 26.551473770485146,
+          "fixed_last_bend_signed_chord_deficit_mm": 7.353560426185865,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 18.517289218457435
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 141.2992101552856,
+          "R8_signed_jacket_deficit_mm": -10.333216421613912,
+          "root_and_end_tangent_angles_rad": [
+            1.2471333309190276,
+            1.3723749784421506
+          ],
+          "fixed_male_chord_mm": 134.0391424268591,
+          "fixed_male_signed_chord_deficit_mm": -21.792399007553286,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 26.541637800972413,
+          "fixed_last_bend_signed_chord_deficit_mm": 7.636509873405959,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 19.161161238296597
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        2.2,
+        30.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 83.92597929127653,
+      "H_minimum_clear_lower_mm": 21.649999999998208,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 151.73248114076904,
+          "R8_signed_jacket_deficit_mm": -6.06777385888833,
+          "root_and_end_tangent_angles_rad": [
+            1.336110472799002,
+            1.342055997711915
+          ],
+          "fixed_male_chord_mm": 144.1746023095932,
+          "fixed_male_signed_chord_deficit_mm": -17.82476754757701,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 35.95804165113502,
+          "fixed_last_bend_signed_chord_deficit_mm": 16.76012830683574,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 30.510489999342848
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 152.78588060474408,
+          "R8_signed_jacket_deficit_mm": 1.1534540278445604,
+          "root_and_end_tangent_angles_rad": [
+            1.2726858310458211,
+            1.3877314460107562
+          ],
+          "fixed_male_chord_mm": 145.22014909277505,
+          "fixed_male_signed_chord_deficit_mm": -10.611392341637327,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 35.9507793678803,
+          "fixed_last_bend_signed_chord_deficit_mm": 17.045651440313847,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 30.905502746274813
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        2.2,
+        80.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 125.71225079521724,
+      "H_minimum_clear_lower_mm": 71.64999999999822,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 200.58278668805727,
+          "R8_signed_jacket_deficit_mm": 42.7825316883999,
+          "root_and_end_tangent_angles_rad": [
+            1.395022611855541,
+            1.3994405758656228
+          ],
+          "fixed_male_chord_mm": 192.08413768744506,
+          "fixed_male_signed_chord_deficit_mm": 30.084767830274842,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 82.72231113420828,
+          "fixed_last_bend_signed_chord_deficit_mm": 63.524397789909,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 80.50397505713616
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 201.36013160491493,
+          "R8_signed_jacket_deficit_mm": 49.72770502801541,
+          "root_and_end_tangent_angles_rad": [
+            1.3473224994761774,
+            1.4330017473002035
+          ],
+          "fixed_male_chord_mm": 192.87014207110394,
+          "fixed_male_signed_chord_deficit_mm": 37.03860063669157,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 82.71915459648997,
+          "fixed_last_bend_signed_chord_deficit_mm": 63.81402666892352,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 80.65451072320754
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        50.2,
+        10.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 112.29412273133376,
+      "H_minimum_clear_lower_mm": 1.649999999998208,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 150.72868004240786,
+          "R8_signed_jacket_deficit_mm": -7.07157495724951,
+          "root_and_end_tangent_angles_rad": [
+            0.9787331768266846,
+            1.3431770118280946
+          ],
+          "fixed_male_chord_mm": 145.21972610609538,
+          "fixed_male_signed_chord_deficit_mm": -16.779643751074843,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 53.420789580319386,
+          "fixed_last_bend_signed_chord_deficit_mm": 34.222876236020106,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 49.916830828889765
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 155.1126354672644,
+          "R8_signed_jacket_deficit_mm": 3.480208890364878,
+          "root_and_end_tangent_angles_rad": [
+            0.9226614699263557,
+            1.3924261295216256
+          ],
+          "fixed_male_chord_mm": 149.41453631065426,
+          "fixed_male_signed_chord_deficit_mm": -6.417005123758116,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 57.05697623567172,
+          "fixed_last_bend_signed_chord_deficit_mm": 38.151848308105265,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 54.0202748974864
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        46.2,
+        14.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 110.23415985981765,
+      "H_minimum_clear_lower_mm": 5.649999999998208,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 152.04034189296667,
+          "R8_signed_jacket_deficit_mm": -5.759913106690703,
+          "root_and_end_tangent_angles_rad": [
+            1.0161150676092814,
+            1.3450007296497606
+          ],
+          "fixed_male_chord_mm": 146.32850408833323,
+          "fixed_male_signed_chord_deficit_mm": -15.67086576883699,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 50.787604387141165,
+          "fixed_last_bend_signed_chord_deficit_mm": 31.589691042841885,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 47.08810890235453
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 156.11549232384672,
+          "R8_signed_jacket_deficit_mm": 4.483065746947204,
+          "root_and_end_tangent_angles_rad": [
+            0.9595128119563575,
+            1.3934655696267377
+          ],
+          "fixed_male_chord_mm": 150.23377116257123,
+          "fixed_male_signed_chord_deficit_mm": -5.597770271841142,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 54.291606507433606,
+          "fixed_last_bend_signed_chord_deficit_mm": 35.38647857986715,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 51.090802499080006
+        }
+      }
+    },
+    {
+      "park_xyz_mm": [
+        0.0,
+        44.2,
+        18.0
+      ],
+      "H_pairs": 704,
+      "radial_lower_from_YZ_bounds_mm": 110.20331210993534,
+      "H_minimum_clear_lower_mm": 9.649999999998208,
+      "H_unqualified_pairs": {},
+      "wires": {
+        "A": {
+          "installed_male_to_pad_mm": 161.99936985717022,
+          "installed_flexible_jacket_length_mm": 157.80025499965737,
+          "R8_jacket_length_lower_bound_mm": 154.50082692634518,
+          "R8_signed_jacket_deficit_mm": -3.2994280733121855,
+          "root_and_end_tangent_angles_rad": [
+            1.041223280363228,
+            1.348582120463929
+          ],
+          "fixed_male_chord_mm": 148.62725940395106,
+          "fixed_male_signed_chord_deficit_mm": -13.372110453219165,
+          "fixed_last_bend_and_formed_end_free_length_mm": 19.19791334429928,
+          "fixed_last_bend_jacket_chord_mm": 50.360507934141815,
+          "fixed_last_bend_signed_chord_deficit_mm": 31.162594589842534,
+          "fixed_last_bend_R8_max_transverse_mm": 10.200331133011506,
+          "fixed_last_bend_R8_min_axial_mm": 14.911869132784274,
+          "actual_axial_mm": 19.028682544641935,
+          "actual_transverse_mm": 46.6271380206849
+        },
+        "B": {
+          "installed_male_to_pad_mm": 155.83154143441237,
+          "installed_flexible_jacket_length_mm": 151.63242657689952,
+          "R8_jacket_length_lower_bound_mm": 158.3751621388192,
+          "R8_signed_jacket_deficit_mm": 6.742735561919687,
+          "root_and_end_tangent_angles_rad": [
+            0.9849347190443123,
+            1.395974141665956
+          ],
+          "fixed_male_chord_mm": 152.34607696336593,
+          "fixed_male_signed_chord_deficit_mm": -3.4854644710464413,
+          "fixed_last_bend_and_formed_end_free_length_mm": 18.905127927566454,
+          "fixed_last_bend_jacket_chord_mm": 53.73656610873091,
+          "fixed_last_bend_signed_chord_deficit_mm": 34.83143818116446,
+          "fixed_last_bend_R8_max_transverse_mm": 9.92844374975958,
+          "fixed_last_bend_R8_min_axial_mm": 14.803249801991672,
+          "actual_axial_mm": 18.36595865066694,
+          "actual_transverse_mm": 50.500595045999205
+        }
+      }
+    }
+  ],
+  "side_exit_at_Z10": {
+    "from_xyz_mm": [
+      0.0,
+      2.2,
+      10.0
+    ],
+    "translation_mm": [
+      0.0,
+      48.0,
+      0.0
+    ],
+    "fixed_peer_inventory": 563,
+    "cartesian_exclusions_minimum_mm": 1.3002854551870087,
+    "near_pair_results": {},
+    "external_support": "A parked receiving fixture and guide-release hardware remain to be modeled and checked."
+  }
+}

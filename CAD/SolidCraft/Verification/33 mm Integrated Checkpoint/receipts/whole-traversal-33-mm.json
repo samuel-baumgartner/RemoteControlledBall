@@ -1,0 +1,6102 @@
+{
+  "archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "scope": "fresh complete model, phase boundary placements",
+  "forward": [
+    {
+      "phase": "A",
+      "row": "Service",
+      "settings": {
+        "SideRServiceDrop": "0",
+        "ConverterTrayLift": "0",
+        "PackEscort": "0 mm",
+        "RightShellDogleg": "0 mm",
+        "Shield1ScrewDrop": "0",
+        "PackScrewWithdraw": "0 mm",
+        "SideRKeeperParkY": "0 mm",
+        "Shield2Withdraw": "0 mm",
+        "s2_mount_release": "0 mm",
+        "SeamTwist": "-22 deg",
+        "WSClampBackoff": "0 mm",
+        "PackScrewParkX": "0 mm",
+        "SideRServiceIn": "0",
+        "BridgeLower": "0 mm",
+        "ConverterMountService": "0",
+        "s2_mount_park": "0 mm",
+        "FemaleGripRetract": "35 mm",
+        "FemaleAxialUnplug": "0 mm",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "SideRPinionPark": "0 mm",
+        "ConverterTrayDogleg": "0",
+        "FemaleTilt": "0 deg",
+        "WSAxialDriverPark": "0 mm",
+        "Shield2Stow": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "Shield1Withdraw": "0 mm",
+        "SideRKeeperDrop": "0",
+        "SteckLift": "0",
+        "SideRServiceY": "0 mm",
+        "RightShellWithdrawal": "133 mm",
+        "WSPull": "0 mm",
+        "BridgeParkX": "0 mm",
+        "SideRKeeperScrewParkY": "0 mm",
+        "MaleGripRetract": "35 mm",
+        "BridgeScrewWithdraw": "0 mm",
+        "BridgeScrewParkX": "0 mm",
+        "SideRKeeperScrewDrop": "0",
+        "SteckScrewDrop": "0"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189491,
+          "bbox": {
+            "max": [
+              16.5,
+              76.0,
+              37.60000000000001
+            ],
+            "min": [
+              -16.5,
+              58.0,
+              36.0
+            ]
+          },
+          "center_of_mass": [
+            0.02003166168771449,
+            66.99018938446093,
+            36.800000000000004
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907488,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.143362938565
+        },
+        "Pack A section 01": {
+          "area_mm2": 26.83005196353781,
+          "bbox": {
+            "max": [
+              -37.17206513241971,
+              -12.03063433522809,
+              -55.52389092280299
+            ],
+            "min": [
+              -40.91723286866876,
+              -14.7725831338172,
+              -58.1866476399228
+            ]
+          },
+          "center_of_mass": [
+            -39.04464900054424,
+            -13.401608734522645,
+            -56.855269281362894
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.013252728993351092,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 10.273433328179141
+        },
+        "Pack B section 11": {
+          "area_mm2": 77.3723751201668,
+          "bbox": {
+            "max": [
+              -46.02609097384073,
+              -7.107513399019851,
+              -67.49999999999999
+            ],
+            "min": [
+              -48.81045748771967,
+              -18.5336614929361,
+              -69.5
+            ]
+          },
+          "center_of_mass": [
+            -47.4182742307802,
+            -12.820587445977976,
+            -68.5
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.04585252742937669,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 35.54459490649356
+        },
+        "SideRStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              48.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              6.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -54.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -71.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -63.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.669552621812,
+          "bbox": {
+            "max": [
+              -41.26887861048,
+              9.540612671517,
+              -64.45
+            ],
+            "min": [
+              -57.18453846885,
+              -7.379563646622,
+              -72.55
+            ]
+          },
+          "center_of_mass": [
+            -49.48565562466908,
+            2.0548009958594826,
+            -68.55967584191215
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003552,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002752
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              88.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              57.99999999999999
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719877,
+            -15.529950592647953,
+            71.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568123,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680717
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              78.7,
+              42.15
+            ],
+            "min": [
+              -31.150000000000006,
+              53.7,
+              32.59999999999981
+            ]
+          },
+          "center_of_mass": [
+            -4.27559823611692,
+            64.2934264710978,
+            35.87468099846567
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142347,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327402
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.8192866191011,
+          "bbox": {
+            "max": [
+              74.00000000000001,
+              -17.08870182891,
+              -19.75321371718
+            ],
+            "min": [
+              61.99999999999999,
+              -31.08870182891,
+              -33.75321371718001
+            ]
+          },
+          "center_of_mass": [
+            67.68442315544654,
+            -24.08870182891399,
+            -26.725853323612235
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "B",
+      "row": "Service",
+      "settings": {
+        "SteckScrewDrop": "0",
+        "SideRKeeperScrewParkY": "0 mm",
+        "PackEscort": "0 mm",
+        "s2_mount_release": "24 mm",
+        "SideRPinionPark": "0 mm",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "Shield1Withdraw": "0 mm",
+        "SeamTwist": "-22 deg",
+        "s2_mount_park": "45 mm",
+        "SideRServiceY": "0 mm",
+        "ConverterMountService": "0",
+        "RightShellDogleg": "0 mm",
+        "PackScrewParkX": "0 mm",
+        "WSAxialDriverPark": "0 mm",
+        "ConverterTrayLift": "0",
+        "WSPull": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "FemaleTilt": "0 deg",
+        "Shield1ScrewDrop": "0",
+        "ConverterTrayDogleg": "0",
+        "FemaleGripRetract": "35 mm",
+        "SteckLift": "0",
+        "FemaleAxialUnplug": "0 mm",
+        "WSClampBackoff": "0 mm",
+        "MaleGripRetract": "35 mm",
+        "Shield2Withdraw": "42 mm",
+        "SideRServiceIn": "0",
+        "BridgeScrewParkX": "0 mm",
+        "Shield2Stow": "90 mm",
+        "SideRKeeperScrewDrop": "0",
+        "RightShellWithdrawal": "133 mm",
+        "SideRKeeperDrop": "0",
+        "BridgeParkX": "0 mm",
+        "SideRKeeperParkY": "0 mm",
+        "PackScrewWithdraw": "0 mm",
+        "BridgeScrewWithdraw": "0 mm",
+        "BridgeLower": "0 mm",
+        "SideRServiceDrop": "0"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189491,
+          "bbox": {
+            "max": [
+              16.5,
+              76.0,
+              37.60000000000001
+            ],
+            "min": [
+              -16.5,
+              58.0,
+              36.0
+            ]
+          },
+          "center_of_mass": [
+            0.02003166168771449,
+            66.99018938446093,
+            36.800000000000004
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907488,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.143362938565
+        },
+        "Pack A section 01": {
+          "area_mm2": 26.83005196353781,
+          "bbox": {
+            "max": [
+              -37.17206513241971,
+              -12.03063433522809,
+              -55.52389092280299
+            ],
+            "min": [
+              -40.91723286866876,
+              -14.7725831338172,
+              -58.1866476399228
+            ]
+          },
+          "center_of_mass": [
+            -39.04464900054424,
+            -13.401608734522645,
+            -56.855269281362894
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.013252728993351092,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 10.273433328179141
+        },
+        "Pack B section 11": {
+          "area_mm2": 77.3723751201668,
+          "bbox": {
+            "max": [
+              -46.02609097384073,
+              -7.107513399019851,
+              -67.49999999999999
+            ],
+            "min": [
+              -48.81045748771967,
+              -18.5336614929361,
+              -69.5
+            ]
+          },
+          "center_of_mass": [
+            -47.4182742307802,
+            -12.820587445977976,
+            -68.5
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.04585252742937669,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 35.54459490649356
+        },
+        "SideRStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              48.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              6.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -54.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -71.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -63.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.669552621812,
+          "bbox": {
+            "max": [
+              -41.26887861048,
+              9.540612671517,
+              -64.45
+            ],
+            "min": [
+              -57.18453846885,
+              -7.379563646622,
+              -72.55
+            ]
+          },
+          "center_of_mass": [
+            -49.48565562466908,
+            2.0548009958594826,
+            -68.55967584191215
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003552,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002752
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              88.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              57.99999999999999
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719877,
+            -15.529950592647953,
+            71.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568123,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680717
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              78.7,
+              42.15
+            ],
+            "min": [
+              -31.150000000000006,
+              53.7,
+              32.59999999999981
+            ]
+          },
+          "center_of_mass": [
+            -4.27559823611692,
+            64.2934264710978,
+            35.87468099846567
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142347,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327402
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.8192866191011,
+          "bbox": {
+            "max": [
+              74.00000000000001,
+              -17.08870182891,
+              -19.75321371718
+            ],
+            "min": [
+              61.99999999999999,
+              -31.08870182891,
+              -33.75321371718001
+            ]
+          },
+          "center_of_mass": [
+            67.68442315544654,
+            -24.08870182891399,
+            -26.725853323612235
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "C",
+      "row": "Service",
+      "settings": {
+        "SeamWithdrawal": "120.85 mm",
+        "SideRServiceIn": "0",
+        "SideRServiceY": "0 mm",
+        "RightShellWithdrawal": "133 mm",
+        "SideRPinionPark": "0 mm",
+        "SideRKeeperDrop": "0",
+        "BridgeParkX": "50 mm",
+        "WSAxialDriverPark": "0 mm",
+        "s2_mount_park": "45 mm",
+        "RightShellDogleg": "0 mm",
+        "BridgeLower": "9 mm",
+        "SideRKeeperScrewDrop": "0",
+        "PackScrewWithdraw": "0 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "ConverterTrayDogleg": "0",
+        "Shield1ScrewDrop": "0",
+        "ConverterMountService": "0",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "WSPull": "0 mm",
+        "SideRServiceDrop": "0",
+        "SideRKeeperParkY": "0 mm",
+        "FemaleTilt": "-20 deg",
+        "ConverterTrayLift": "0",
+        "SteckLift": "0",
+        "PackScrewParkX": "0 mm",
+        "s2_mount_release": "24 mm",
+        "WSClampBackoff": "0 mm",
+        "PackEscort": "0 mm",
+        "FemaleGripRetract": "0 mm",
+        "BridgeScrewParkX": "50 mm",
+        "SteckScrewDrop": "0",
+        "Shield2Withdraw": "42 mm",
+        "MaleGripRetract": "35 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "Shield1Withdraw": "0 mm",
+        "Shield2Stow": "90 mm",
+        "SeamTwist": "-22 deg",
+        "SideRKeeperScrewParkY": "0 mm"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189491,
+          "bbox": {
+            "max": [
+              16.5,
+              76.0,
+              37.60000000000001
+            ],
+            "min": [
+              -16.5,
+              58.0,
+              36.0
+            ]
+          },
+          "center_of_mass": [
+            0.02003166168771449,
+            66.99018938446093,
+            36.800000000000004
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907488,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.143362938565
+        },
+        "Pack A section 01": {
+          "area_mm2": 26.83005196353781,
+          "bbox": {
+            "max": [
+              -37.17206513241971,
+              -12.03063433522809,
+              -55.52389092280299
+            ],
+            "min": [
+              -40.91723286866876,
+              -14.7725831338172,
+              -58.1866476399228
+            ]
+          },
+          "center_of_mass": [
+            -39.04464900054424,
+            -13.401608734522645,
+            -56.855269281362894
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.013252728993351092,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 10.273433328179141
+        },
+        "Pack B section 11": {
+          "area_mm2": 77.3723751201668,
+          "bbox": {
+            "max": [
+              -46.02609097384073,
+              -7.107513399019851,
+              -67.49999999999999
+            ],
+            "min": [
+              -48.81045748771967,
+              -18.5336614929361,
+              -69.5
+            ]
+          },
+          "center_of_mass": [
+            -47.4182742307802,
+            -12.820587445977976,
+            -68.5
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.04585252742937669,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 35.54459490649356
+        },
+        "SideRStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              48.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              6.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -54.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -71.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -63.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218124,
+          "bbox": {
+            "max": [
+              -41.61766111048,
+              5.110890359983269,
+              -63.84100300819506
+            ],
+            "min": [
+              -57.53332096885,
+              -13.069017191755833,
+              -76.25287711416121
+            ]
+          },
+          "center_of_mass": [
+            -49.83443812466908,
+            -3.1979642654393703,
+            -69.94290056604497
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003554,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002754
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              88.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              57.99999999999999
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719877,
+            -15.529950592647953,
+            71.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568123,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680717
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              78.7,
+              42.15
+            ],
+            "min": [
+              -31.150000000000006,
+              53.7,
+              32.59999999999981
+            ]
+          },
+          "center_of_mass": [
+            -4.27559823611692,
+            64.2934264710978,
+            35.87468099846567
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142347,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327402
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.8192866191011,
+          "bbox": {
+            "max": [
+              74.00000000000001,
+              -17.08870182891,
+              -19.75321371718
+            ],
+            "min": [
+              61.99999999999999,
+              -31.08870182891,
+              -33.75321371718001
+            ]
+          },
+          "center_of_mass": [
+            67.68442315544654,
+            -24.08870182891399,
+            -26.725853323612235
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "D",
+      "row": "Service with tilted pack",
+      "settings": {
+        "PackScrewWithdraw": "35 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "FemaleTilt": "-20 deg",
+        "WSAxialDriverPark": "0 mm",
+        "BridgeLower": "9 mm",
+        "Shield2Withdraw": "42 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "RightShellWithdrawal": "133 mm",
+        "SteckLift": "0",
+        "SideRKeeperScrewDrop": "0",
+        "ConverterTrayDogleg": "0",
+        "FemaleGripRetract": "0 mm",
+        "Shield1ScrewDrop": "1",
+        "ConverterMountService": "0",
+        "SideRKeeperDrop": "0",
+        "SteckScrewDrop": "0",
+        "BridgeScrewParkX": "50 mm",
+        "SideRServiceY": "0 mm",
+        "Shield2Stow": "90 mm",
+        "WSClampBackoff": "0 mm",
+        "s2_mount_park": "45 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SideRPinionPark": "0 mm",
+        "SideRServiceIn": "0",
+        "SideRKeeperScrewExtraZ": "0 mm",
+        "SideRKeeperScrewParkY": "0 mm",
+        "SideRServiceDrop": "0",
+        "ConverterTrayLift": "0",
+        "RightShellDogleg": "0 mm",
+        "BridgeParkX": "50 mm",
+        "WSPull": "0 mm",
+        "PackEscort": "65 mm",
+        "SideRKeeperParkY": "0 mm",
+        "SeamTwist": "-22 deg",
+        "Shield1Withdraw": "56 mm",
+        "PackScrewParkX": "65 mm",
+        "MaleGripRetract": "35 mm"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189491,
+          "bbox": {
+            "max": [
+              16.5,
+              76.0,
+              37.60000000000001
+            ],
+            "min": [
+              -16.5,
+              58.0,
+              36.0
+            ]
+          },
+          "center_of_mass": [
+            0.02003166168771449,
+            66.99018938446093,
+            36.800000000000004
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907488,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.143362938565
+        },
+        "Pack A section 01 | tilted route": {
+          "area_mm2": 32.97177536181968,
+          "bbox": {
+            "max": [
+              -37.172065127181185,
+              -12.030634336647978,
+              -120.52389092315285
+            ],
+            "min": [
+              -41.840663875634895,
+              -15.012675215297998,
+              -123.39903678514118
+            ]
+          },
+          "center_of_mass": [
+            -39.506364501408044,
+            -13.521654775972989,
+            -121.961463854147
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.017214140585242878,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 13.344295027320058
+        },
+        "Pack B section 11 | tilted route": {
+          "area_mm2": 36.78417731797488,
+          "bbox": {
+            "max": [
+              -46.374873342561365,
+              -11.504617612317467,
+              -129.13302138292516
+            ],
+            "min": [
+              -48.70862612854741,
+              -16.751624075277892,
+              -132.66926485830925
+            ]
+          },
+          "center_of_mass": [
+            -47.54174973555439,
+            -14.12812084379769,
+            -130.90114312061718
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.019673139846962888,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 15.250496005397585
+        },
+        "SideRStator": {
+          "area_mm2": 10346.873438792532,
+          "bbox": {
+            "max": [
+              48.0,
+              -2.938701828919,
+              -5.603213717186
+            ],
+            "min": [
+              6.0,
+              -45.23870182891,
+              -55.90321371718
+            ]
+          },
+          "center_of_mass": [
+            25.772772652714444,
+            -24.088701828914363,
+            -27.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321475,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768585
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -119.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -136.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -128.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218112,
+          "bbox": {
+            "max": [
+              -41.61766111048,
+              5.110890359983269,
+              -128.84100300819506
+            ],
+            "min": [
+              -57.53332096885,
+              -13.069017191755833,
+              -141.2528771141612
+            ]
+          },
+          "center_of_mass": [
+            -49.83443812466908,
+            -3.1979642654393725,
+            -134.94290056604495
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003543,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002745
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              88.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              57.99999999999999
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719877,
+            -15.529950592647953,
+            71.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568123,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680717
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              78.7,
+              42.15
+            ],
+            "min": [
+              -31.150000000000006,
+              53.7,
+              32.59999999999981
+            ]
+          },
+          "center_of_mass": [
+            -4.27559823611692,
+            64.2934264710978,
+            35.87468099846567
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142347,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327402
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.8192866191011,
+          "bbox": {
+            "max": [
+              74.00000000000001,
+              -17.08870182891,
+              -19.75321371718
+            ],
+            "min": [
+              61.99999999999999,
+              -31.08870182891,
+              -33.75321371718001
+            ]
+          },
+          "center_of_mass": [
+            67.68442315544654,
+            -24.08870182891399,
+            -26.725853323612235
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "E",
+      "row": "Service with tilted pack",
+      "settings": {
+        "BridgeParkX": "50 mm",
+        "RightShellWithdrawal": "133 mm",
+        "SideRServiceIn": "1",
+        "SideRKeeperParkY": "65 mm",
+        "SideRServiceY": "24 mm",
+        "SteckScrewDrop": "0",
+        "Shield1ScrewDrop": "1",
+        "SeamTwist": "-22 deg",
+        "SeamWithdrawal": "120.85 mm",
+        "Shield2Withdraw": "42 mm",
+        "s2_mount_park": "45 mm",
+        "ConverterTrayDogleg": "0",
+        "FemaleTilt": "-20 deg",
+        "Shield2Stow": "90 mm",
+        "ConverterTrayLift": "0",
+        "PackScrewParkX": "65 mm",
+        "WSClampBackoff": "0 mm",
+        "SideRKeeperDrop": "1",
+        "WSAxialDriverPark": "0 mm",
+        "WSPull": "0 mm",
+        "PackEscort": "65 mm",
+        "SteckLift": "0",
+        "SideRPinionPark": "8.2 mm",
+        "ConverterMountService": "0",
+        "Shield1Withdraw": "56 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "s2_mount_release": "24 mm",
+        "RightShellDogleg": "0 mm",
+        "BridgeScrewParkX": "50 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "FemaleGripRetract": "0 mm",
+        "MaleGripRetract": "35 mm",
+        "BridgeLower": "9 mm",
+        "SideRServiceDrop": "1",
+        "PackScrewWithdraw": "35 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SideRKeeperScrewDrop": "1"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189491,
+          "bbox": {
+            "max": [
+              16.5,
+              76.0,
+              37.60000000000001
+            ],
+            "min": [
+              -16.5,
+              58.0,
+              36.0
+            ]
+          },
+          "center_of_mass": [
+            0.02003166168771449,
+            66.99018938446093,
+            36.800000000000004
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907488,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.143362938565
+        },
+        "Pack A section 01 | tilted route": {
+          "area_mm2": 32.97177536181968,
+          "bbox": {
+            "max": [
+              -37.172065127181185,
+              -12.030634336647978,
+              -120.52389092315285
+            ],
+            "min": [
+              -41.840663875634895,
+              -15.012675215297998,
+              -123.39903678514118
+            ]
+          },
+          "center_of_mass": [
+            -39.506364501408044,
+            -13.521654775972989,
+            -121.961463854147
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.017214140585242878,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 13.344295027320058
+        },
+        "Pack B section 11 | tilted route": {
+          "area_mm2": 36.78417731797488,
+          "bbox": {
+            "max": [
+              -46.374873342561365,
+              -11.504617612317467,
+              -129.13302138292516
+            ],
+            "min": [
+              -48.70862612854741,
+              -16.751624075277892,
+              -132.66926485830925
+            ]
+          },
+          "center_of_mass": [
+            -47.54174973555439,
+            -14.12812084379769,
+            -130.90114312061718
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.019673139846962888,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 15.250496005397585
+        },
+        "SideRStator": {
+          "area_mm2": 10346.87343879253,
+          "bbox": {
+            "max": [
+              44.0,
+              -26.938701828919,
+              -125.603213717186
+            ],
+            "min": [
+              2.0,
+              -69.23870182891,
+              -175.90321371718
+            ]
+          },
+          "center_of_mass": [
+            21.772772652714444,
+            -48.08870182891436,
+            -147.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321473,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768584
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -119.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -136.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -128.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218112,
+          "bbox": {
+            "max": [
+              -41.61766111048,
+              5.110890359983269,
+              -128.84100300819506
+            ],
+            "min": [
+              -57.53332096885,
+              -13.069017191755833,
+              -141.2528771141612
+            ]
+          },
+          "center_of_mass": [
+            -49.83443812466908,
+            -3.1979642654393725,
+            -134.94290056604495
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003543,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002745
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              88.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              57.99999999999999
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719877,
+            -15.529950592647953,
+            71.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568123,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680717
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              78.7,
+              42.15
+            ],
+            "min": [
+              -31.150000000000006,
+              53.7,
+              32.59999999999981
+            ]
+          },
+          "center_of_mass": [
+            -4.27559823611692,
+            64.2934264710978,
+            35.87468099846567
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142347,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327402
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.819286619101,
+          "bbox": {
+            "max": [
+              65.80000000000001,
+              -41.088701828910004,
+              -139.75321371718
+            ],
+            "min": [
+              53.79999999999999,
+              -55.088701828910004,
+              -153.75321371718002
+            ]
+          },
+          "center_of_mass": [
+            59.48442315544653,
+            -48.08870182891399,
+            -146.72585332361223
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "F",
+      "row": "Service with tilted pack",
+      "settings": {
+        "ConverterTrayLift": "0",
+        "PackScrewWithdraw": "35 mm",
+        "SteckScrewDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Shield2Withdraw": "42 mm",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewParkX": "50 mm",
+        "BridgeParkX": "50 mm",
+        "SideRKeeperParkY": "65 mm",
+        "PackScrewParkX": "65 mm",
+        "WSAxialDriverPark": "0 mm",
+        "SteckLift": "1",
+        "FemaleAxialUnplug": "5 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "Shield1Withdraw": "56 mm",
+        "s2_mount_release": "24 mm",
+        "FemaleGripRetract": "0 mm",
+        "FemaleTilt": "-20 deg",
+        "MaleGripRetract": "35 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "s2_mount_park": "45 mm",
+        "ConverterTrayDogleg": "0",
+        "Shield2Stow": "90 mm",
+        "SideRKeeperDrop": "1",
+        "ConverterMountService": "0",
+        "SeamTwist": "-22 deg",
+        "SideRServiceIn": "1",
+        "PackEscort": "65 mm",
+        "SideRServiceDrop": "1",
+        "SideRServiceY": "24 mm",
+        "Shield1ScrewDrop": "1",
+        "RightShellWithdrawal": "133 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "WSPull": "0 mm",
+        "BridgeLower": "9 mm",
+        "WSClampBackoff": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "RightShellDogleg": "0 mm"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189491,
+          "bbox": {
+            "max": [
+              16.5,
+              76.0,
+              37.60000000000001
+            ],
+            "min": [
+              -16.5,
+              58.0,
+              36.0
+            ]
+          },
+          "center_of_mass": [
+            0.02003166168771449,
+            66.99018938446093,
+            36.800000000000004
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907488,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.143362938565
+        },
+        "Pack A section 01 | tilted route": {
+          "area_mm2": 32.97177536181968,
+          "bbox": {
+            "max": [
+              -37.172065127181185,
+              -12.030634336647978,
+              -120.52389092315285
+            ],
+            "min": [
+              -41.840663875634895,
+              -15.012675215297998,
+              -123.39903678514118
+            ]
+          },
+          "center_of_mass": [
+            -39.506364501408044,
+            -13.521654775972989,
+            -121.961463854147
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.017214140585242878,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 13.344295027320058
+        },
+        "Pack B section 11 | tilted route": {
+          "area_mm2": 36.78417731797488,
+          "bbox": {
+            "max": [
+              -46.374873342561365,
+              -11.504617612317467,
+              -129.13302138292516
+            ],
+            "min": [
+              -48.70862612854741,
+              -16.751624075277892,
+              -132.66926485830925
+            ]
+          },
+          "center_of_mass": [
+            -47.54174973555439,
+            -14.12812084379769,
+            -130.90114312061718
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.019673139846962888,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 15.250496005397585
+        },
+        "SideRStator": {
+          "area_mm2": 10346.87343879253,
+          "bbox": {
+            "max": [
+              44.0,
+              -26.938701828919,
+              -125.603213717186
+            ],
+            "min": [
+              2.0,
+              -69.23870182891,
+              -175.90321371718
+            ]
+          },
+          "center_of_mass": [
+            21.772772652714444,
+            -48.08870182891436,
+            -147.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321473,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768584
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -119.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -136.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -128.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218112,
+          "bbox": {
+            "max": [
+              -41.61766111048,
+              5.110890359983269,
+              -128.84100300819506
+            ],
+            "min": [
+              -57.53332096885,
+              -13.069017191755833,
+              -141.2528771141612
+            ]
+          },
+          "center_of_mass": [
+            -49.83443812466908,
+            -3.1979642654393725,
+            -134.94290056604495
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003543,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002745
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              143.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              113.0
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719884,
+            -15.529950592647952,
+            126.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568114,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680708
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              78.7,
+              42.15
+            ],
+            "min": [
+              -31.150000000000006,
+              53.7,
+              32.59999999999981
+            ]
+          },
+          "center_of_mass": [
+            -4.27559823611692,
+            64.2934264710978,
+            35.87468099846567
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142347,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327402
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.819286619101,
+          "bbox": {
+            "max": [
+              65.80000000000001,
+              -41.088701828910004,
+              -139.75321371718
+            ],
+            "min": [
+              53.79999999999999,
+              -55.088701828910004,
+              -153.75321371718002
+            ]
+          },
+          "center_of_mass": [
+            59.48442315544653,
+            -48.08870182891399,
+            -146.72585332361223
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "G",
+      "row": "Service with tilted pack",
+      "settings": {
+        "PackScrewParkX": "65 mm",
+        "SideRServiceIn": "1",
+        "BridgeParkX": "50 mm",
+        "s2_mount_park": "45 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperParkY": "65 mm",
+        "SteckLift": "1",
+        "RightShellWithdrawal": "133 mm",
+        "ConverterTrayDogleg": "1",
+        "Shield1ScrewDrop": "1",
+        "BridgeLower": "9 mm",
+        "Shield1Withdraw": "56 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SteckScrewDrop": "1",
+        "Shield2Stow": "90 mm",
+        "Shield2Withdraw": "42 mm",
+        "ConverterTrayLift": "1",
+        "WSAxialDriverPark": "0 mm",
+        "SideRServiceY": "24 mm",
+        "PackEscort": "65 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewParkX": "50 mm",
+        "ConverterMountService": "1",
+        "WSPull": "0 mm",
+        "FemaleGripRetract": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "SideRKeeperDrop": "1",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "WSClampBackoff": "0 mm",
+        "FemaleTilt": "-20 deg",
+        "PackScrewWithdraw": "35 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "MaleGripRetract": "35 mm",
+        "RightShellDogleg": "0 mm",
+        "SeamTwist": "-22 deg",
+        "SideRServiceDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Mini560MountLeftCenter": "1",
+        "Mini560MountLeftPark": "1",
+        "Mini560MountRightCenter": "1",
+        "Mini560MountRightPark": "1",
+        "Mini560ForkOffsetY": "155 mm",
+        "Mini560ForkOffsetZ": "5 mm",
+        "Mini560ForkScrewOffsetY": "205 mm",
+        "Mini560ServiceSeparated": "1"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189485,
+          "bbox": {
+            "max": [
+              16.5,
+              78.2,
+              117.60000000000001
+            ],
+            "min": [
+              -16.5,
+              60.2,
+              116.0
+            ]
+          },
+          "center_of_mass": [
+            0.020031661687714548,
+            69.19018938446095,
+            116.8
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907435,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.1433629385608
+        },
+        "Pack A section 01 | tilted route": {
+          "area_mm2": 32.97177536181968,
+          "bbox": {
+            "max": [
+              -37.172065127181185,
+              -12.030634336647978,
+              -120.52389092315285
+            ],
+            "min": [
+              -41.840663875634895,
+              -15.012675215297998,
+              -123.39903678514118
+            ]
+          },
+          "center_of_mass": [
+            -39.506364501408044,
+            -13.521654775972989,
+            -121.961463854147
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.017214140585242878,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 13.344295027320058
+        },
+        "Pack B section 11 | tilted route": {
+          "area_mm2": 36.78417731797488,
+          "bbox": {
+            "max": [
+              -46.374873342561365,
+              -11.504617612317467,
+              -129.13302138292516
+            ],
+            "min": [
+              -48.70862612854741,
+              -16.751624075277892,
+              -132.66926485830925
+            ]
+          },
+          "center_of_mass": [
+            -47.54174973555439,
+            -14.12812084379769,
+            -130.90114312061718
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.019673139846962888,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 15.250496005397585
+        },
+        "SideRStator": {
+          "area_mm2": 10346.87343879253,
+          "bbox": {
+            "max": [
+              44.0,
+              -26.938701828919,
+              -125.603213717186
+            ],
+            "min": [
+              2.0,
+              -69.23870182891,
+              -175.90321371718
+            ]
+          },
+          "center_of_mass": [
+            21.772772652714444,
+            -48.08870182891436,
+            -147.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321473,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768584
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944654,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              79.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              52.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649272,
+            67.29760769823339,
+            1.559070716718296
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656006,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.549743919382
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -119.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -136.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -128.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218112,
+          "bbox": {
+            "max": [
+              -41.61766111048,
+              5.110890359983269,
+              -128.84100300819506
+            ],
+            "min": [
+              -57.53332096885,
+              -13.069017191755833,
+              -141.2528771141612
+            ]
+          },
+          "center_of_mass": [
+            -49.83443812466908,
+            -3.1979642654393725,
+            -134.94290056604495
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003543,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002745
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              143.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              113.0
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719884,
+            -15.529950592647952,
+            126.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568114,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680708
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              80.9,
+              122.15
+            ],
+            "min": [
+              -31.150000000000006,
+              55.900000000000006,
+              112.59999999999982
+            ]
+          },
+          "center_of_mass": [
+            -4.275598236116929,
+            66.49342647109782,
+            115.87468099846566
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142358,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327409
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              252.00000000000003,
+              40.95
+            ],
+            "min": [
+              -20.4,
+              208.7,
+              -41.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099512924,
+            242.57695849239693,
+            -10.020164883155656
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127344,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.883016377786
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.819286619101,
+          "bbox": {
+            "max": [
+              65.80000000000001,
+              -41.088701828910004,
+              -139.75321371718
+            ],
+            "min": [
+              53.79999999999999,
+              -55.088701828910004,
+              -153.75321371718002
+            ]
+          },
+          "center_of_mass": [
+            59.48442315544653,
+            -48.08870182891399,
+            -146.72585332361223
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "H",
+      "row": "Service with tilted pack",
+      "settings": {
+        "PackScrewParkX": "65 mm",
+        "SideRServiceIn": "1",
+        "BridgeParkX": "50 mm",
+        "s2_mount_park": "45 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperParkY": "65 mm",
+        "SteckLift": "1",
+        "RightShellWithdrawal": "133 mm",
+        "ConverterTrayDogleg": "1",
+        "Shield1ScrewDrop": "1",
+        "BridgeLower": "9 mm",
+        "Shield1Withdraw": "56 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SteckScrewDrop": "1",
+        "Shield2Stow": "90 mm",
+        "Shield2Withdraw": "42 mm",
+        "ConverterTrayLift": "1",
+        "WSAxialDriverPark": "260 mm",
+        "SideRServiceY": "24 mm",
+        "PackEscort": "65 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewParkX": "50 mm",
+        "ConverterMountService": "1",
+        "WSPull": "110 mm",
+        "FemaleGripRetract": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "SideRKeeperDrop": "1",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "WSClampBackoff": "3.6 mm",
+        "FemaleTilt": "-20 deg",
+        "PackScrewWithdraw": "35 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "MaleGripRetract": "35 mm",
+        "RightShellDogleg": "0 mm",
+        "SeamTwist": "-22 deg",
+        "SideRServiceDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Mini560MountLeftCenter": "1",
+        "Mini560MountLeftPark": "1",
+        "Mini560MountRightCenter": "1",
+        "Mini560MountRightPark": "1",
+        "Mini560ForkOffsetY": "0 mm",
+        "Mini560ForkOffsetZ": "0 mm",
+        "Mini560ForkScrewOffsetY": "0 mm",
+        "Mini560ServiceSeparated": "1"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189485,
+          "bbox": {
+            "max": [
+              16.5,
+              78.2,
+              117.60000000000001
+            ],
+            "min": [
+              -16.5,
+              60.2,
+              116.0
+            ]
+          },
+          "center_of_mass": [
+            0.020031661687714548,
+            69.19018938446095,
+            116.8
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907435,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.1433629385608
+        },
+        "Pack A section 01 | tilted route": {
+          "area_mm2": 32.97177536181968,
+          "bbox": {
+            "max": [
+              -37.172065127181185,
+              -12.030634336647978,
+              -120.52389092315285
+            ],
+            "min": [
+              -41.840663875634895,
+              -15.012675215297998,
+              -123.39903678514118
+            ]
+          },
+          "center_of_mass": [
+            -39.506364501408044,
+            -13.521654775972989,
+            -121.961463854147
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.017214140585242878,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 13.344295027320058
+        },
+        "Pack B section 11 | tilted route": {
+          "area_mm2": 36.78417731797488,
+          "bbox": {
+            "max": [
+              -46.374873342561365,
+              -11.504617612317467,
+              -129.13302138292516
+            ],
+            "min": [
+              -48.70862612854741,
+              -16.751624075277892,
+              -132.66926485830925
+            ]
+          },
+          "center_of_mass": [
+            -47.54174973555439,
+            -14.12812084379769,
+            -130.90114312061718
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.019673139846962888,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 15.250496005397585
+        },
+        "SideRStator": {
+          "area_mm2": 10346.87343879253,
+          "bbox": {
+            "max": [
+              44.0,
+              -26.938701828919,
+              -125.603213717186
+            ],
+            "min": [
+              2.0,
+              -69.23870182891,
+              -175.90321371718
+            ]
+          },
+          "center_of_mass": [
+            21.772772652714444,
+            -48.08870182891436,
+            -147.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321473,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768584
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944653,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              189.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              162.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649968,
+            177.2976076982334,
+            1.5590707167182996
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.54974391938
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              37.5,
+              15.0,
+              -119.25
+            ],
+            "min": [
+              -37.5,
+              -15.0,
+              -136.75
+            ]
+          },
+          "center_of_mass": [
+            0.0,
+            1.0150610510858574e-16,
+            -128.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218112,
+          "bbox": {
+            "max": [
+              -41.61766111048,
+              5.110890359983269,
+              -128.84100300819506
+            ],
+            "min": [
+              -57.53332096885,
+              -13.069017191755833,
+              -141.2528771141612
+            ]
+          },
+          "center_of_mass": [
+            -49.83443812466908,
+            -3.1979642654393725,
+            -134.94290056604495
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003543,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.0750000002745
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              143.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              113.0
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719884,
+            -15.529950592647952,
+            126.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568114,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680708
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              80.9,
+              122.15
+            ],
+            "min": [
+              -31.150000000000006,
+              55.900000000000006,
+              112.59999999999982
+            ]
+          },
+          "center_of_mass": [
+            -4.275598236116929,
+            66.49342647109782,
+            115.87468099846566
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142358,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327409
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              207.00000000000003,
+              35.95
+            ],
+            "min": [
+              -20.4,
+              163.7,
+              -46.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099298333,
+            197.57695849239693,
+            -15.020164883155669
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127337,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.88301637778
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926126,
+          "bbox": {
+            "max": [
+              62.95000000000001,
+              8.12,
+              2.42
+            ],
+            "min": [
+              61.1,
+              3.8648673974666883,
+              -2.42
+            ]
+          },
+          "center_of_mass": [
+            62.18306281007459,
+            5.917511365977919,
+            -3.595553131006985e-16
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.0212597806685899,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.480450130689846
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.819286619101,
+          "bbox": {
+            "max": [
+              65.80000000000001,
+              -41.088701828910004,
+              -139.75321371718
+            ],
+            "min": [
+              53.79999999999999,
+              -55.088701828910004,
+              -153.75321371718002
+            ]
+          },
+          "center_of_mass": [
+            59.48442315544653,
+            -48.08870182891399,
+            -146.72585332361223
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843423,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932887
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119923,
+          "bbox": {
+            "max": [
+              76.70000000000002,
+              30.0,
+              61.08803353936
+            ],
+            "min": [
+              0.0,
+              -87.25,
+              -77.0
+            ]
+          },
+          "center_of_mass": [
+            38.727675755267846,
+            -8.660452759893978,
+            -14.676278292035473
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852808,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273494
+        }
+      }
+    },
+    {
+      "phase": "bay",
+      "row": "Service with tilted pack",
+      "settings": {
+        "PackScrewParkX": "80 mm",
+        "SideRServiceIn": "1",
+        "BridgeParkX": "50 mm",
+        "s2_mount_park": "45 mm",
+        "SideRKeeperScrewParkY": "135 mm",
+        "SideRKeeperParkY": "110 mm",
+        "SteckLift": "1",
+        "RightShellWithdrawal": "133 mm",
+        "ConverterTrayDogleg": "1",
+        "Shield1ScrewDrop": "1",
+        "BridgeLower": "9 mm",
+        "Shield1Withdraw": "56 mm",
+        "FemaleAxialUnplug": "5 mm",
+        "SteckScrewDrop": "1",
+        "Shield2Stow": "90 mm",
+        "Shield2Withdraw": "42 mm",
+        "ConverterTrayLift": "1",
+        "WSAxialDriverPark": "260 mm",
+        "SideRServiceY": "24 mm",
+        "PackEscort": "65 mm",
+        "s2_mount_release": "24 mm",
+        "BridgeScrewParkX": "50 mm",
+        "ConverterMountService": "1",
+        "WSPull": "110 mm",
+        "FemaleGripRetract": "0 mm",
+        "SeamWithdrawal": "120.85 mm",
+        "SideRKeeperDrop": "1",
+        "SideRPinionPark": "8.2 mm",
+        "BridgeScrewWithdraw": "30 mm",
+        "WSClampBackoff": "3.6 mm",
+        "FemaleTilt": "-20 deg",
+        "PackScrewWithdraw": "35 mm",
+        "SideRKeeperScrewExtraZ": "35 mm",
+        "MaleGripRetract": "35 mm",
+        "RightShellDogleg": "0 mm",
+        "SeamTwist": "-22 deg",
+        "SideRServiceDrop": "1",
+        "SideRKeeperScrewDrop": "1",
+        "Mini560MountLeftCenter": "1",
+        "Mini560MountLeftPark": "1",
+        "Mini560MountRightCenter": "1",
+        "Mini560MountRightPark": "1",
+        "Mini560ForkOffsetY": "0 mm",
+        "Mini560ForkOffsetZ": "0 mm",
+        "Mini560ForkScrewOffsetY": "0 mm",
+        "Mini560ServiceSeparated": "1",
+        "RightBayArmEscort": "220 mm",
+        "SideRBenchEscort": "110 mm",
+        "SideRPinionDetached": "1",
+        "RightBayPackClearX": "40 mm",
+        "RightBayPackClearY": "100 mm",
+        "RightBayShield1ClearY": "220 mm",
+        "RightBayShield1MountParkX": "50 mm",
+        "RightBayKeeperExtraDrop": "22 mm",
+        "RightCouplingBackoff": ".27 mm",
+        "RightKeyOut": "52 mm",
+        "RightPitchBackoff": ".65 mm",
+        "RightPitchOut": "170 mm",
+        "RightHandLockBackoff": ".38 mm",
+        "RightHandOut": "165 mm",
+        "StubSeparation": "10.2 mm",
+        "StubDrop": "120 mm",
+        "StubBench": "330 mm",
+        "ShoulderScrewsOut": "12 mm",
+        "ShoulderScrewsDrop": "120 mm",
+        "RightBayCapScrewParkY": "285 mm",
+        "ShoulderCapSeparation": "24 mm",
+        "ShoulderCapDrop": "120 mm",
+        "ShoulderCapBench": "-210 mm",
+        "ShoulderGearSeparation": "14 mm",
+        "ShoulderGearDrop": "120 mm",
+        "RightBayGearParkY": "110 mm",
+        "RightBayPlatformIndexX": "8 mm",
+        "RightBayPlatformStandOff": "0 mm",
+        "BridgeScrewsWithdraw": "48 mm",
+        "BridgeWithdraw": "30 mm",
+        "RightBayBridgeClearX": "45 mm",
+        "RightBayHandleStandOff": "0 mm",
+        "RightBayHandleScrewSpread": "0 mm",
+        "RightBayHandleScrewsSet": "48 mm",
+        "BaySeparation": "16 mm",
+        "BayDrop": "100 mm",
+        "BayEscort": "180 mm"
+      },
+      "readback": {
+        "StepdownStock": {
+          "area_mm2": 1354.6557519189485,
+          "bbox": {
+            "max": [
+              16.5,
+              78.2,
+              117.60000000000001
+            ],
+            "min": [
+              -16.5,
+              60.2,
+              116.0
+            ]
+          },
+          "center_of_mass": [
+            0.020031661687714548,
+            69.19018938446095,
+            116.8
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 15,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 6
+          },
+          "faces": 7,
+          "kernel": {
+            "edges": 15,
+            "faces": 7,
+            "shells": 1,
+            "vertices": 10
+          },
+          "mass_g": 1.2243949381907435,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownStock",
+          "notes": [],
+          "vertices": 10,
+          "volume_mm3": 949.1433629385608
+        },
+        "Pack A section 01 | tilted route": {
+          "area_mm2": 32.97177536181966,
+          "bbox": {
+            "max": [
+              2.8279348728188194,
+              87.96936566335202,
+              -120.52389092315285
+            ],
+            "min": [
+              -1.8406638756348925,
+              84.98732478470198,
+              -123.39903678514118
+            ]
+          },
+          "center_of_mass": [
+            0.4936354985919614,
+            86.47834522402701,
+            -121.961463854147
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.017214140585242857,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack A section 01 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 13.344295027320044
+        },
+        "Pack B section 11 | tilted route": {
+          "area_mm2": 36.784177317974866,
+          "bbox": {
+            "max": [
+              -6.374873342561369,
+              88.49538238768254,
+              -129.13302138292516
+            ],
+            "min": [
+              -8.708626128547408,
+              83.2483759247221,
+              -132.66926485830925
+            ]
+          },
+          "center_of_mass": [
+            -7.541749735554389,
+            85.87187915620231,
+            -130.90114312061718
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 2
+          },
+          "faces": 3,
+          "kernel": {
+            "edges": 3,
+            "faces": 3,
+            "shells": 1,
+            "vertices": 2
+          },
+          "mass_g": 0.019673139846962846,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "Pack B section 11 | tilted route",
+          "notes": [],
+          "vertices": 2,
+          "volume_mm3": 15.250496005397554
+        },
+        "SideRStator": {
+          "area_mm2": 10346.87343879253,
+          "bbox": {
+            "max": [
+              154.0,
+              -26.938701828919,
+              -125.603213717186
+            ],
+            "min": [
+              112.0,
+              -69.23870182891,
+              -175.90321371718
+            ]
+          },
+          "center_of_mass": [
+            131.77277265271445,
+            -48.08870182891436,
+            -147.18325655460757
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 39,
+          "face_types": {
+            "cylinder": 1,
+            "plane": 15
+          },
+          "faces": 16,
+          "kernel": {
+            "edges": 39,
+            "faces": 16,
+            "shells": 1,
+            "vertices": 26
+          },
+          "mass_g": 91.90705204321473,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SideRStator",
+          "notes": [],
+          "vertices": 26,
+          "volume_mm3": 71245.77677768584
+        },
+        "InstalledPiece181": {
+          "area_mm2": 7482.594461944653,
+          "bbox": {
+            "max": [
+              26.449999664506,
+              189.2,
+              34.19964663484528
+            ],
+            "min": [
+              -26.41923233877,
+              162.53,
+              -26.44591549223
+            ]
+          },
+          "center_of_mass": [
+            0.005610180457649968,
+            177.2976076982334,
+            1.5590707167182996
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 3735,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 113,
+            "plane": 1129
+          },
+          "faces": 1243,
+          "kernel": {
+            "edges": 3742,
+            "faces": 1243,
+            "shells": 1,
+            "vertices": 2496
+          },
+          "mass_g": 16.457239169656,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece181",
+          "notes": [],
+          "vertices": 2489,
+          "volume_mm3": 12757.54974391938
+        },
+        "BatteryStock": {
+          "area_mm2": 8175.0,
+          "bbox": {
+            "max": [
+              77.5,
+              115.0,
+              -119.25
+            ],
+            "min": [
+              2.5,
+              85.0,
+              -136.75
+            ]
+          },
+          "center_of_mass": [
+            40.0,
+            100.0,
+            -128.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 12,
+          "face_types": {
+            "plane": 6
+          },
+          "faces": 6,
+          "kernel": {
+            "edges": 12,
+            "faces": 6,
+            "shells": 1,
+            "vertices": 8
+          },
+          "mass_g": 50.79375,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "BatteryStock",
+          "notes": [],
+          "vertices": 8,
+          "volume_mm3": 39375.0
+        },
+        "InstalledPiece291": {
+          "area_mm2": 139100.23994103307,
+          "bbox": {
+            "max": [
+              -120.99999999999999,
+              109.999897727,
+              109.999897727
+            ],
+            "min": [
+              -217.97878049300002,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            -167.9156642606521,
+            1.4333360618519403e-12,
+            -1.219928532012043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 74,
+          "face_types": {
+            "cone": 2,
+            "cylinder": 8,
+            "plane": 20,
+            "sphere": 4
+          },
+          "faces": 34,
+          "kernel": {
+            "edges": 88,
+            "faces": 40,
+            "shells": 1,
+            "vertices": 56
+          },
+          "mass_g": 266.46904294978077,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece291",
+          "notes": [],
+          "vertices": 49,
+          "volume_mm3": 206565.14957347343
+        },
+        "InstalledPiece292": {
+          "area_mm2": 174756.82726570527,
+          "bbox": {
+            "max": [
+              230.128780493,
+              109.999897727,
+              109.99989772702192
+            ],
+            "min": [
+              120.99999999999999,
+              -109.999897727,
+              -109.999897727
+            ]
+          },
+          "center_of_mass": [
+            175.49086106785307,
+            1.93703193891271e-12,
+            1.8903496798628043e-12
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1781,
+          "face_types": {
+            "cone": 7,
+            "cylinder": 262,
+            "other": 240,
+            "plane": 95,
+            "sphere": 7
+          },
+          "faces": 611,
+          "kernel": {
+            "edges": 1869,
+            "faces": 638,
+            "shells": 1,
+            "vertices": 1242
+          },
+          "mass_g": 337.45037758066377,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece292",
+          "notes": [],
+          "vertices": 1188,
+          "volume_mm3": 261589.43998501066
+        },
+        "V78XT60Female": {
+          "area_mm2": 876.6695526218105,
+          "bbox": {
+            "max": [
+              -1.6176611104800003,
+              105.11089035998327,
+              -128.84100300819506
+            ],
+            "min": [
+              -17.53332096885,
+              86.93098280824417,
+              -141.2528771141612
+            ]
+          },
+          "center_of_mass": [
+            -9.83443812466908,
+            96.80203573456063,
+            -134.94290056604495
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 30,
+          "face_types": {
+            "plane": 13
+          },
+          "faces": 13,
+          "kernel": {
+            "edges": 30,
+            "faces": 13,
+            "shells": 1,
+            "vertices": 20
+          },
+          "mass_g": 1.9015567500003536,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "V78XT60Female",
+          "notes": [],
+          "vertices": 20,
+          "volume_mm3": 1474.075000000274
+        },
+        "SteckOpenTray": {
+          "area_mm2": 3557.2255200286877,
+          "bbox": {
+            "max": [
+              32.77,
+              9.380000000003355,
+              143.95
+            ],
+            "min": [
+              -32.77,
+              -36.5,
+              113.0
+            ]
+          },
+          "center_of_mass": [
+            -1.5675924171719884,
+            -15.529950592647952,
+            126.20327409853472
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 522,
+          "face_types": {
+            "cylinder": 14,
+            "plane": 151
+          },
+          "faces": 165,
+          "kernel": {
+            "edges": 528,
+            "faces": 165,
+            "shells": 1,
+            "vertices": 354
+          },
+          "mass_g": 3.0980245726568114,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "SteckOpenTray",
+          "notes": [],
+          "vertices": 348,
+          "volume_mm3": 2401.5694361680708
+        },
+        "StepdownOpenTray": {
+          "area_mm2": 2289.559502138964,
+          "bbox": {
+            "max": [
+              18.05,
+              80.9,
+              122.15
+            ],
+            "min": [
+              -31.150000000000006,
+              55.900000000000006,
+              112.59999999999982
+            ]
+          },
+          "center_of_mass": [
+            -4.275598236116929,
+            66.49342647109782,
+            115.87468099846566
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 519,
+          "face_types": {
+            "cylinder": 13,
+            "plane": 161
+          },
+          "faces": 174,
+          "kernel": {
+            "edges": 533,
+            "faces": 176,
+            "shells": 1,
+            "vertices": 358
+          },
+          "mass_g": 1.4903477674142358,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "StepdownOpenTray",
+          "notes": [],
+          "vertices": 346,
+          "volume_mm3": 1155.3083468327409
+        },
+        "WSServiceFork": {
+          "area_mm2": 7572.798803106171,
+          "bbox": {
+            "max": [
+              20.4,
+              207.00000000000003,
+              35.95
+            ],
+            "min": [
+              -20.4,
+              163.7,
+              -46.0
+            ]
+          },
+          "center_of_mass": [
+            0.00045037495099298333,
+            197.57695849239693,
+            -15.020164883155669
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 249,
+          "face_types": {
+            "cylinder": 9,
+            "plane": 79
+          },
+          "faces": 88,
+          "kernel": {
+            "edges": 257,
+            "faces": 88,
+            "shells": 1,
+            "vertices": 174
+          },
+          "mass_g": 8.322929091127337,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "WSServiceFork",
+          "notes": [],
+          "vertices": 166,
+          "volume_mm3": 6451.88301637778
+        },
+        "HandRUpperJaw": {
+          "area_mm2": 74.54524594926141,
+          "bbox": {
+            "max": [
+              78.95000000000002,
+              -171.88,
+              -97.58
+            ],
+            "min": [
+              77.1,
+              -176.1351326025333,
+              -102.42
+            ]
+          },
+          "center_of_mass": [
+            78.18306281007459,
+            -174.08248863402207,
+            -100.0
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 99,
+          "face_types": {
+            "cylinder": 11,
+            "plane": 22
+          },
+          "faces": 33,
+          "kernel": {
+            "edges": 103,
+            "faces": 33,
+            "shells": 1,
+            "vertices": 70
+          },
+          "mass_g": 0.021259780668589894,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "HandRUpperJaw",
+          "notes": [],
+          "vertices": 66,
+          "volume_mm3": 16.48045013068984
+        },
+        "InstalledPiece220": {
+          "area_mm2": 1316.8192866190973,
+          "bbox": {
+            "max": [
+              175.80000000000004,
+              -41.08870182890999,
+              -139.75321371718002
+            ],
+            "min": [
+              163.8,
+              -55.088701828910004,
+              -153.75321371718002
+            ]
+          },
+          "center_of_mass": [
+            169.48442315544654,
+            -48.08870182891399,
+            -146.7258533236122
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1139,
+          "face_types": {
+            "cone": 1,
+            "cylinder": 33,
+            "plane": 350
+          },
+          "faces": 384,
+          "kernel": {
+            "edges": 1140,
+            "faces": 384,
+            "shells": 1,
+            "vertices": 760
+          },
+          "mass_g": 1.4024074803843438,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "InstalledPiece220",
+          "notes": [],
+          "vertices": 759,
+          "volume_mm3": 1087.1375816932898
+        },
+        "AxialRightBayFrame": {
+          "area_mm2": 26995.758879119916,
+          "bbox": {
+            "max": [
+              92.7,
+              -150.0,
+              -38.91196646064
+            ],
+            "min": [
+              16.0,
+              -267.25,
+              -177.0
+            ]
+          },
+          "center_of_mass": [
+            54.727675755267846,
+            -188.66045275989399,
+            -114.67627829203549
+          ],
+          "closed": true,
+          "density_g_cm3": 1.29,
+          "edges": 1074,
+          "face_types": {
+            "cylinder": 49,
+            "plane": 326
+          },
+          "faces": 375,
+          "kernel": {
+            "edges": 1086,
+            "faces": 375,
+            "shells": 1,
+            "vertices": 728
+          },
+          "mass_g": 52.23527920852807,
+          "material": "Default",
+          "measured_by": "smlib",
+          "name": "AxialRightBayFrame",
+          "notes": [],
+          "vertices": 716,
+          "volume_mm3": 40492.46450273493
+        }
+      }
+    }
+  ],
+  "reverse": [
+    {
+      "phase": "H",
+      "exact_native_match": true
+    },
+    {
+      "phase": "G",
+      "exact_native_match": true
+    },
+    {
+      "phase": "F",
+      "exact_native_match": true
+    },
+    {
+      "phase": "E",
+      "exact_native_match": true
+    },
+    {
+      "phase": "D",
+      "exact_native_match": true
+    },
+    {
+      "phase": "C",
+      "exact_native_match": true
+    },
+    {
+      "phase": "B",
+      "exact_native_match": true
+    },
+    {
+      "phase": "A",
+      "exact_native_match": true
+    }
+  ],
+  "default_open_body_count": 563,
+  "service_open_body_count": 563,
+  "service_belts_exact_names": {
+    "HandR": "HandRPart010",
+    "HandL": "HandLPart010"
+  },
+  "native_default_restored_exactly": true
+}

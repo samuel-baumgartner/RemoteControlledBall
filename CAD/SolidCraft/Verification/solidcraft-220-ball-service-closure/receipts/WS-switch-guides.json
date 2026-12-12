@@ -1,0 +1,169 @@
+{
+  "archive_sha256": "df6a5ed085dc9e08b197fc7a1a3fafc2ba24567ddf3846b85c9cd8bbf9c00c79",
+  "old_archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "generic_housing_nominal_mm": [
+    6.0,
+    6.0,
+    3.2
+  ],
+  "full_signed_domain_deg": [
+    -90.0,
+    90.0
+  ],
+  "plunger_stroke_mm": 0.39,
+  "source_native_stroke_rows": [
+    {
+      "angle": "0",
+      "bodies": [
+        "SwitchPlunger"
+      ],
+      "id": 42020,
+      "name": "WS | drive SwitchPlunger along the original Z stroke",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d91080",
+        "d91081",
+        "d91082",
+        "d91083"
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "suppressed": false,
+      "translate": [
+        "0",
+        "0",
+        "min(0.39 mm, max(0 mm, (0.02 + ((-1 * WS) / 1 deg - 89.296875) * 0.5262222222222222) * 1 mm))"
+      ],
+      "type": "move"
+    },
+    {
+      "angle": "0",
+      "bodies": [
+        "SwitchPlunger001"
+      ],
+      "id": 42021,
+      "name": "WS | drive SwitchPlunger001 along the original Z stroke",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d91084",
+        "d91085",
+        "d91086",
+        "d91087"
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "suppressed": false,
+      "translate": [
+        "0",
+        "0",
+        "min(0.39 mm, max(0 mm, (0.02 + ((1 * WS) / 1 deg - 89.296875) * 0.5262222222222222) * 1 mm))"
+      ],
+      "type": "move"
+    }
+  ],
+  "source_exact_cradle_certificate_sha256": "53815f521a2d2c81c2841e9bbaeaf1ded28d69a5f310de8d635bf69f03e6178e",
+  "sealed_pocket_trial_sha256": "74718ad02e2b6c4feec601e9b0c215793d9424c5addf6d250b6456a8ee49f7a2",
+  "predecessor_and_nominal_source": {
+    "legacy_archive_sha256": "4bbdecca22d59b1ee9e767574b4d488cfedb51f574b599065dc4aef7dda74d8e",
+    "generic_switch_nominal_parameters_mm": {
+      "endstop_approach": 0.4,
+      "switch_body_height": 3.2,
+      "switch_plunger_diameter": 3.3,
+      "switch_plunger_height": 1.0,
+      "switch_size": 6.0
+    },
+    "predecessor_archive_sha256": "aa1f9e92972990d624ec23228abcb5e47bbb32151328f145586df95d9406c985",
+    "archived_endpoint_law": {
+      "SwitchPlunger": "-1 * Motion.WS >= 90 deg ? 0.39 mm : 0 mm",
+      "SwitchPlunger001": "1 * Motion.WS >= 90 deg ? 0.39 mm : 0 mm"
+    }
+  },
+  "pairs": {
+    "SwitchPlunger": {
+      "housing": "InstalledPiece221",
+      "keeper": "InstalledPiece222",
+      "pocket_diameter_mm": 3.34,
+      "tool_bounds_mm": [
+        [
+          31.33,
+          26.83,
+          23.54
+        ],
+        [
+          34.67,
+          30.17,
+          25.46
+        ]
+      ],
+      "housing_material_removed_mm3": 3.6965466706242758,
+      "outside_tool_loss_mm3": 0,
+      "added_housing_material_mm3": 0,
+      "max_preserved_surface_area_residual_mm2": 0.0,
+      "outer_bbox_max_change_mm": 0.0,
+      "native_analytic_difference_mm3": [
+        0,
+        0
+      ],
+      "old_endpoint_positive_overlap_mm3": 3.335668582996282,
+      "full_linear_stroke_and_reverse_guard_mm": 0.019997999999993965,
+      "keeper_gap_mm": [
+        0.25,
+        0.25
+      ],
+      "cradle_endpoint_deg": -90,
+      "cradle_endpoint_solid_overlap_mm3": 0,
+      "cradle_endpoint_gap_mm": 3.552713678800501e-15,
+      "cradle_full_angles": "Rebound unchanged exact cradle, actuator and keeper proof. Reduced housing is a subset of the former certified housing."
+    },
+    "SwitchPlunger001": {
+      "housing": "InstalledPiece215",
+      "keeper": "InstalledPiece223",
+      "pocket_diameter_mm": 3.34,
+      "tool_bounds_mm": [
+        [
+          -34.67,
+          26.83,
+          23.54
+        ],
+        [
+          -31.33,
+          30.17,
+          25.46
+        ]
+      ],
+      "housing_material_removed_mm3": 3.6965466706242847,
+      "outside_tool_loss_mm3": 0,
+      "added_housing_material_mm3": 0,
+      "max_preserved_surface_area_residual_mm2": 0.0,
+      "outer_bbox_max_change_mm": 0.0,
+      "native_analytic_difference_mm3": [
+        0,
+        0
+      ],
+      "old_endpoint_positive_overlap_mm3": 3.335668582996278,
+      "full_linear_stroke_and_reverse_guard_mm": 0.019997999999993965,
+      "keeper_gap_mm": [
+        0.25,
+        0.25
+      ],
+      "cradle_endpoint_deg": 90,
+      "cradle_endpoint_solid_overlap_mm3": 0,
+      "cradle_endpoint_gap_mm": 3.552713678800501e-15,
+      "cradle_full_angles": "Rebound unchanged exact cradle, actuator and keeper proof. Reduced housing is a subset of the former certified housing."
+    }
+  }
+}

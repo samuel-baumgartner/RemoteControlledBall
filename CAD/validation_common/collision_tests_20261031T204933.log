@@ -1,0 +1,39 @@
+Executing test_parallel_collision.py
+test_compound_containment_uses_actual_material_volume (__main__.CollisionTests.test_compound_containment_uses_actual_material_volume) ... Collision batch: 4 pairs, 0 bounding-box rejects, 2 worker processes
+Collision batch finished: 4 pairs in 0.15s
+ok
+test_curved_geometry_uses_multiple_workers_without_changing_results (__main__.CollisionTests.test_curved_geometry_uses_multiple_workers_without_changing_results) ... Collision batch: 64 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 64 pairs in 0.71s
+Collision batch: 64 pairs, 0 bounding-box rejects, 4 worker processes
+Collision batch finished: 64 pairs in 0.36s
+PARALLEL_CAD_PARITY_OK workers=4 CPUs=[0, 1, 2, 3] serial=0.73s parallel=0.38s
+ok
+test_dead_workers_cannot_be_reported_clear (__main__.CollisionTests.test_dead_workers_cannot_be_reported_clear) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+ok
+test_empty_cropped_compound_and_exact_distance_fallback (__main__.CollisionTests.test_empty_cropped_compound_and_exact_distance_fallback) ... ok
+test_exact_crop_preserves_intersection_volume_and_bounds (__main__.CollisionTests.test_exact_crop_preserves_intersection_volume_and_bounds) ... ok
+test_known_volumes_and_serial_parity (__main__.CollisionTests.test_known_volumes_and_serial_parity) ... Collision batch: 4 pairs, 1 bounding-box rejects, 3 worker processes
+Collision batch finished: 4 pairs in 0.15s
+ok
+test_missing_geometry_cannot_be_reported_clear (__main__.CollisionTests.test_missing_geometry_cannot_be_reported_clear) ... ok
+test_real_saved_cad_geometry_matches_serial (__main__.CollisionTests.test_real_saved_cad_geometry_matches_serial) ... Collision batch: 9 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 9 pairs in 0.30s
+Collision batch: 9 pairs, 0 bounding-box rejects, 4 worker processes
+Collision batch finished: 9 pairs in 0.21s
+REAL_CAD_PARITY_OK file=Ball_v7.FCStd pairs=9
+ok
+test_real_v8_frame_ws_gear_cropped_distance_regression (__main__.CollisionTests.test_real_v8_frame_ws_gear_cropped_distance_regression) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 1 pairs in 0.33s
+ok
+test_real_v8_compound_containment_cannot_be_reported_clear (__main__.CollisionTests.test_real_v8_compound_containment_cannot_be_reported_clear) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 1 pairs in 2.09s
+ok
+test_script_import_keeps_document_work_out_of_workers (__main__.CollisionTests.test_script_import_keeps_document_work_out_of_workers) ... ok
+test_timeout_stops_owned_workers_and_fails_the_batch (__main__.CollisionTests.test_timeout_stops_owned_workers_and_fails_the_batch) ... Collision batch: 128 pairs, 0 bounding-box rejects, 2 worker processes
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.299s
+
+OK
+PARALLEL_CAD_TESTS_OK

@@ -1,0 +1,512 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "park_pose_mm": [
+    0.0,
+    2.2,
+    10.0
+  ],
+  "receiver": {
+    "volume_mm3": 1279.4799999999996,
+    "bounds_mm": [
+      [
+        -14.0,
+        55.0,
+        38.049999999998214
+      ],
+      [
+        86.0,
+        80.0,
+        45.59999999999821
+      ]
+    ],
+    "solid_count": 1
+  },
+  "bench_channel": {
+    "volume_mm3": 1579.200000000006,
+    "bounds_mm": [
+      [
+        73.0,
+        74.8,
+        35.049999999998214
+      ],
+      [
+        120.0,
+        81.2,
+        42.549999999998214
+      ]
+    ],
+    "solid_count": 1
+  },
+  "archives": {
+    "receiver_geometry": "88fa92a93f949127f01fc2780b5a5edbc906a2423d5a175d1c784891af0e6d2d"
+  },
+  "guide_leaf_used": false,
+  "added_fasteners": 0,
+  "nominal_support_contacts": {
+    "StepdownOpenTray": {
+      "common_mm3": 0,
+      "gap_mm": 1.7905676941154525e-12,
+      "up_0p03_probe_mm3": 0.2520768075469723
+    }
+  },
+  "tool_sweeps": {
+    "1": {
+      "name": "WSServiceFork",
+      "phase": "fork pickup",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 0.09999999999821085
+    },
+    "2": {
+      "name": "WSServiceFork",
+      "phase": "fork pickup",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 0.09999999999821085
+    },
+    "3": {
+      "name": "WSForkScrew1",
+      "phase": "fork pickup",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 23.06629236128257
+    },
+    "4": {
+      "name": "WSForkScrew2",
+      "phase": "fork pickup",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 57.06629236128257
+    },
+    "5": {
+      "name": "IndexedMotorShaft004",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 39.64629236128257
+    },
+    "6": {
+      "name": "InstalledPiece181",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 3.8503532651529255
+    },
+    "7": {
+      "name": "InstalledPiece325",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 20.99629236128257
+    },
+    "8": {
+      "name": "InstalledPiece326",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 33.69580420319226
+    },
+    "9": {
+      "name": "InstalledPiece327",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 17.346292361278767
+    },
+    "10": {
+      "name": "WSAxialClamp",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 35.282681273455545
+    },
+    "11": {
+      "name": "WSBenchKeeperScrew1",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 17.74629236128257
+    },
+    "12": {
+      "name": "WSBenchKeeperScrew2",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 63.82629236128257
+    },
+    "13": {
+      "name": "WSBenchMotorKeeper",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 17.346292361273964
+    },
+    "14": {
+      "name": "WSBenchPlanetEndCollar",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 38.696292361282566
+    },
+    "15": {
+      "name": "WSBenchPlanetEndScrew",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 40.22629236128257
+    },
+    "16": {
+      "name": "WSForkScrew1",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 23.06629236128257
+    },
+    "17": {
+      "name": "WSForkScrew2",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 57.06629236128257
+    },
+    "18": {
+      "name": "WSServiceFork",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 2.099999999998211
+    },
+    "19": {
+      "name": "WSServiceSpindle",
+      "phase": "withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 31.352681273455545
+    },
+    "20": {
+      "name": "WSAxialClamp",
+      "phase": "clamp",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 35.282681273455545
+    },
+    "21": {
+      "name": "WSAxialDriver solid 1",
+      "phase": "clamp",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 36.1846812734553
+    },
+    "22": {
+      "name": "WSAxialDriver solid 2",
+      "phase": "clamp",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 35.75268127345554
+    },
+    "23": {
+      "name": "WSAxialDriver solid 3",
+      "phase": "clamp",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 64.19999999999999
+    },
+    "24": {
+      "name": "WSAxialDriver solid 1",
+      "phase": "driver park",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 36.1846812734553
+    },
+    "25": {
+      "name": "WSAxialDriver solid 2",
+      "phase": "driver park",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 35.75268127345554
+    },
+    "26": {
+      "name": "WSAxialDriver solid 3",
+      "phase": "driver park",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 66.59999999999998
+    },
+    "27": {
+      "name": "WSForkScrew1",
+      "phase": "bench screw withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 89.85000000000001
+    },
+    "28": {
+      "name": "WSForkScrew2",
+      "phase": "bench screw withdraw",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 89.85000000000001
+    },
+    "29": {
+      "name": "WSForkScrew1",
+      "phase": "bench screw park",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 127.85000000000001
+    },
+    "30": {
+      "name": "WSForkScrew2",
+      "phase": "bench screw park",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 127.85000000000001
+    },
+    "31": {
+      "name": "WSServiceFork",
+      "phase": "bench fork lift",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 82.49999999999999
+    },
+    "32": {
+      "name": "WSServiceFork",
+      "phase": "bench fork escort",
+      "unqualified": {},
+      "minimum_clear_lower_mm": 82.49999999999999
+    }
+  },
+  "insertion_near": {
+    "inner | StepdownOpenTray": {
+      "status": "clear",
+      "lower_mm": 0.11999999999999744
+    },
+    "outer | StepdownOpenTray": {
+      "status": "clear",
+      "lower_mm": 0.1999999999999993
+    },
+    "inner | HandLPart031": {
+      "status": "clear",
+      "lower_mm": 23.495957929994514,
+      "distance_stations": 1
+    },
+    "outer | HandLPart031": {
+      "status": "clear",
+      "lower_mm": 20.35
+    }
+  },
+  "untransferred_near": [],
+  "support_certified": false,
+  "bench_support_contacts": {
+    "seated_common_mm3": 0,
+    "seated_gap_mm": 0.0,
+    "down_0p03_probe_mm3": 1.1700000000000461,
+    "lateral_0p13_probe_mm3": 1.6770000000003271
+  },
+  "tray_lateral_stop_0p30_probe_mm3": 0.1068749999998004,
+  "approach_from_plus_X_mm": 34.0,
+  "parked_right_shell_axis_lower_mm": 0.9999999999999858,
+  "bench_slide_supported_length_mm": 13.0,
+  "bench_channel_fixed_peers": {},
+  "rise_against_other_peers": {
+    "StepdownKeeper": {
+      "status": "clear",
+      "lower_mm": 0.600000000001792
+    },
+    "StepdownStock": {
+      "status": "clear",
+      "lower_mm": 0.40000000000178915
+    },
+    "Mini560 provisional component envelope": {
+      "status": "clear",
+      "lower_mm": 2.0000000000017835
+    },
+    "StepdownKeeperScrew": {
+      "status": "clear",
+      "lower_mm": 0.75
+    },
+    "StepdownKeeperScrew001": {
+      "status": "clear",
+      "lower_mm": 0.15000000000178915
+    },
+    "Mini560 A pad exit 01": {
+      "status": "clear",
+      "lower_mm": 4.150000000001789
+    },
+    "Mini560 A pad exit 02": {
+      "status": "clear",
+      "lower_mm": 3.0000000000017906
+    },
+    "Mini560 A pad exit 03": {
+      "status": "clear",
+      "lower_mm": 2.0000000000017906
+    },
+    "Mini560 B pad exit 01": {
+      "status": "clear",
+      "lower_mm": 4.150000000001796
+    },
+    "Mini560 B pad exit 02": {
+      "status": "clear",
+      "lower_mm": 3.0000000000017906
+    },
+    "Mini560 B pad exit 03": {
+      "status": "clear",
+      "lower_mm": 2.0000000000017906
+    },
+    "lead A section 1": {
+      "status": "clear",
+      "lower_mm": 93.1830013475561
+    },
+    "lead A section 2": {
+      "status": "clear",
+      "lower_mm": 89.99715090012418
+    },
+    "lead A section 3": {
+      "status": "clear",
+      "lower_mm": 77.97069971472453
+    },
+    "lead A section 4": {
+      "status": "clear",
+      "lower_mm": 76.8168350102778
+    },
+    "lead A section 5": {
+      "status": "clear",
+      "lower_mm": 58.07075449629211
+    },
+    "lead A section 6": {
+      "status": "clear",
+      "lower_mm": 55.71264789232936
+    },
+    "lead A section 7": {
+      "status": "clear",
+      "lower_mm": 41.43022206645366
+    },
+    "lead A section 8": {
+      "status": "clear",
+      "lower_mm": 40.59541480448421
+    },
+    "lead A section 9": {
+      "status": "clear",
+      "lower_mm": 35.54041615973276
+    },
+    "lead A section 10": {
+      "status": "clear",
+      "lower_mm": 33.32870133899497
+    },
+    "lead A section 11": {
+      "status": "clear",
+      "lower_mm": 23.268303858669036
+    },
+    "lead A section 12": {
+      "status": "clear",
+      "lower_mm": 18.3277530320845
+    },
+    "lead A section 13": {
+      "status": "clear",
+      "lower_mm": 17.15
+    },
+    "lead A section 14": {
+      "status": "clear",
+      "lower_mm": 12.033085635103149
+    },
+    "lead A section 15": {
+      "status": "clear",
+      "lower_mm": 9.530839785880381
+    },
+    "lead A section 16": {
+      "status": "clear",
+      "lower_mm": 5.869230301213602
+    },
+    "lead A section 17": {
+      "status": "clear",
+      "lower_mm": 4.306914364896855
+    },
+    "lead A section 18": {
+      "status": "clear",
+      "lower_mm": 3.34
+    },
+    "lead B section 1": {
+      "status": "clear",
+      "lower_mm": 88.3704541788565
+    },
+    "lead B section 2": {
+      "status": "clear",
+      "lower_mm": 86.40486660313663
+    },
+    "lead B section 3": {
+      "status": "clear",
+      "lower_mm": 73.43866333740709
+    },
+    "lead B section 4": {
+      "status": "clear",
+      "lower_mm": 72.40961900310904
+    },
+    "lead B section 5": {
+      "status": "clear",
+      "lower_mm": 56.50161412635044
+    },
+    "lead B section 6": {
+      "status": "clear",
+      "lower_mm": 54.514869551090015
+    },
+    "lead B section 7": {
+      "status": "clear",
+      "lower_mm": 50.18084389961899
+    },
+    "lead B section 8": {
+      "status": "clear",
+      "lower_mm": 42.85864588882075
+    },
+    "lead B section 9": {
+      "status": "clear",
+      "lower_mm": 38.16940990581417
+    },
+    "lead B section 10": {
+      "status": "clear",
+      "lower_mm": 30.57988706787078
+    },
+    "lead B section 11": {
+      "status": "clear",
+      "lower_mm": 33.49881752711943
+    },
+    "lead B section 12": {
+      "status": "clear",
+      "lower_mm": 35.16024720072198
+    },
+    "lead B section 13": {
+      "status": "clear",
+      "lower_mm": 34.68537935118591
+    },
+    "lead B section 14": {
+      "status": "clear",
+      "lower_mm": 29.74419880080142
+    },
+    "lead B section 15": {
+      "status": "clear",
+      "lower_mm": 29.566109061937325
+    },
+    "lead B section 16": {
+      "status": "clear",
+      "lower_mm": 22.932681273455543
+    },
+    "lead B section 17": {
+      "status": "clear",
+      "lower_mm": 17.40000000000033
+    },
+    "lead B section 18": {
+      "status": "clear",
+      "lower_mm": 17.15
+    },
+    "lead B section 19": {
+      "status": "clear",
+      "lower_mm": 12.930807505867413
+    },
+    "lead B section 20": {
+      "status": "clear",
+      "lower_mm": 8.437906730137826
+    },
+    "lead B section 21": {
+      "status": "clear",
+      "lower_mm": 6.344404653598261
+    },
+    "lead B section 22": {
+      "status": "clear",
+      "lower_mm": 3.5391924941325783
+    },
+    "lead B section 23": {
+      "status": "clear",
+      "lower_mm": 3.469999999999999
+    },
+    "Converter A section 01": {
+      "status": "clear",
+      "lower_mm": 104.57999999999822
+    },
+    "Converter A section 02": {
+      "status": "clear",
+      "lower_mm": 99.74903509597488
+    },
+    "Converter B section 01": {
+      "status": "clear",
+      "lower_mm": 104.57999999999822
+    },
+    "Converter B section 02": {
+      "status": "clear",
+      "lower_mm": 100.71014601020028
+    },
+    "HandLPart031": {
+      "status": "clear",
+      "lower_mm": 25.804647858520244,
+      "distance_stations": 1
+    }
+  },
+  "park_rise_mm": 0.12,
+  "bench_and_guide_loads_open": true,
+  "nominal_receiver_geometry_certified": true
+}

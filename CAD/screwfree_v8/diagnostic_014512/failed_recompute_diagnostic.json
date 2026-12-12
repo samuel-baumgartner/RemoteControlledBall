@@ -1,0 +1,65 @@
+{
+  "errors": [
+    [
+      "PendulumFrame",
+      "['Touched', 'Invalid']"
+    ]
+  ],
+  "generator_sha256": "7559f329e65febb021f6bff520aebdebd3dc1b553bfcc46b8f145a61d5ff71e2",
+  "shapes": {
+    "fresh_base": {
+      "valid": true,
+      "type": "Compound",
+      "solids": 2,
+      "volume": 285713.86230023333,
+      "solid_volumes": [
+        276235.49747258634,
+        9477.84933898198
+      ],
+      "bounds": "BoundBox (-74.5, -67.9054, -86.9, 74.5, 52.3966, 69.3672)"
+    },
+    "fresh_sweep": {
+      "valid": true,
+      "type": "Compound",
+      "solids": 1,
+      "volume": 483836.38309019204,
+      "solid_volumes": [
+        483836.38309019204
+      ],
+      "bounds": "BoundBox (-63.7669, 19, -63.7605, 63.7668, 83, 48.0159)"
+    },
+    "base_cut_sweep": {
+      "valid": false,
+      "type": "Compound",
+      "solids": 2,
+      "volume": 285713.86840450583,
+      "solid_volumes": [
+        276235.50178653945,
+        9477.849115053685
+      ],
+      "bounds": "BoundBox (-74.5, -67.9054, -86.9, 74.5, 52.3966, 69.3672)"
+    },
+    "planar_motor_cutter": {
+      "valid": true,
+      "type": "Solid",
+      "solids": 1,
+      "volume": 335079.1827892782,
+      "solid_volumes": [
+        335079.1827892782
+      ],
+      "bounds": "BoundBox (-59.1717, 18.8, -59.17, 59.1717, 59.7, 23.3809)"
+    },
+    "base_cut_planar_motor": {
+      "valid": false,
+      "type": "Compound",
+      "solids": 3,
+      "volume": 285240.4565895179,
+      "solid_volumes": [
+        275762.08793734235,
+        1.2353405304163457e-22,
+        9477.849115053685
+      ],
+      "bounds": "BoundBox (-74.5, -67.9054, -86.9, 74.5, 52.3966, 69.3672)"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ready": true,
+  "input_sha256": "4a9a990ce8815409db0cac226a19f9983c09ccc24468ad12b9aa61b79a8444c6",
+  "generator_sha256": "e789bdeda06e7737a0f1c12f01425ea0793cbac9509d2a4520af85655ed1eb60",
+  "checker_sha256": "45ee0ace6d5c2ce55dd30e97ec2bb0603ac7390f9f22f461970195d8d0c941ff",
+  "checks": {
+    "cap_entry": {
+      "pairs": 100,
+      "hits": [],
+      "deflection_bound_mm": 0.9,
+      "excluded": "Only the actual two CapClip leaf/root construction solids, not arbitrary cap material. Root bridges are outboard of frame end."
+    },
+    "cap_release_tools": {
+      "pairs": 148,
+      "tool_diameter_mm": 2.0,
+      "hits": []
+    },
+    "arm_key_release": {
+      "pairs": 672,
+      "neck_diameter_mm": 3.2,
+      "mouth_mm": 3.0,
+      "nominal_jaw_deflection_each_mm": 0.1,
+      "hits": []
+    },
+    "winder_strap_release": {
+      "pairs": 984,
+      "peg_neck_diameter_mm": 4.6,
+      "mouth_mm": 4.2,
+      "nominal_jaw_deflection_each_mm": 0.2,
+      "hits": []
+    },
+    "coin_loading_and_support_access": {
+      "pairs": 10,
+      "support_extraction_diameter_mm": 19.0,
+      "cup_bore_diameter_mm": 19.75,
+      "hits": []
+    }
+  },
+  "limitations": [
+    "Snap strength, repeated bending, printer fit and real support removal require physical tests."
+  ],
+  "input_unchanged": true
+}

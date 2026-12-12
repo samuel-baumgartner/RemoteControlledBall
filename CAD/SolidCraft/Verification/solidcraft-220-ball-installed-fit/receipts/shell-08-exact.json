@@ -1,0 +1,342 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "guard_total_mm": 0.024,
+  "results": [
+    {
+      "pair": [
+        "InstalledPiece226",
+        "InstalledPiece292"
+      ],
+      "pair_id": "218:1251",
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "accepted": [
+        {
+          "x_mm": [
+            54.5,
+            70.0000000000002
+          ],
+          "kind": "meridian_clear",
+          "shell_inner_mm": 58.05000041466349,
+          "peer_radius_upper_mm": 56.40674005799142,
+          "radial_floor_mm": 1.6192603566720658
+        },
+        {
+          "x_mm": [
+            70.0000000000002,
+            73.87500000000026
+          ],
+          "kind": "meridian_clear",
+          "shell_inner_mm": 58.89981153620071,
+          "peer_radius_upper_mm": 54.8904374362294,
+          "radial_floor_mm": 3.9853740999713105
+        },
+        {
+          "x_mm": [
+            81.62500000000034,
+            85.5000000000004
+          ],
+          "kind": "meridian_clear",
+          "shell_inner_mm": 40.19820175082378,
+          "peer_radius_upper_mm": 10.35977444679559,
+          "radial_floor_mm": 29.814427304028186
+        }
+      ],
+      "unresolved": [
+        {
+          "x_mm": [
+            73.87500000000026,
+            77.7500000000003
+          ],
+          "shell_inner_mm": 53.67918520245956,
+          "peer_radius_upper_mm": 54.8904374362294
+        },
+        {
+          "x_mm": [
+            77.7500000000003,
+            81.62500000000034
+          ],
+          "shell_inner_mm": 47.57825973067893,
+          "peer_radius_upper_mm": 52.95190998425258
+        }
+      ],
+      "kind": "open_shell"
+    },
+    {
+      "pair": [
+        "InstalledPiece292",
+        "WSAxialDriver solid 2"
+      ],
+      "pair_id": "1251:1458",
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "accepted": [],
+      "unresolved": [
+        {
+          "x_mm": [
+            -1.18,
+            -0.885
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.20211224181148
+        },
+        {
+          "x_mm": [
+            -0.885,
+            -0.59
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.2036209670201
+        },
+        {
+          "x_mm": [
+            -0.59,
+            -0.295
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.2045261945685
+        },
+        {
+          "x_mm": [
+            -0.295,
+            0.0
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.2048279358219
+        },
+        {
+          "x_mm": [
+            0.0,
+            0.295
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.2048279358219
+        },
+        {
+          "x_mm": [
+            0.295,
+            0.59
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.2045261945685
+        },
+        {
+          "x_mm": [
+            0.59,
+            0.885
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.2036209670201
+        },
+        {
+          "x_mm": [
+            0.885,
+            1.18
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 144.20211224181148
+        }
+      ],
+      "kind": "moving_positive_overlap",
+      "controls_deg": {
+        "ShellRoll": 0.0
+      },
+      "witness": {
+        "method": "exact padded common and distance",
+        "crop_bounds_mm": [
+          [
+            -1.23,
+            82.15,
+            -1.23
+          ],
+          [
+            1.23,
+            110.04989772722519,
+            1.23
+          ]
+        ],
+        "kind": "positive_overlap",
+        "overlap_mm3": 22.060711380550938,
+        "bounds_mm": [
+          [
+            -1.1800001000000007,
+            102.79322730336544,
+            -1.180000100000018
+          ],
+          [
+            1.1800001000000004,
+            109.99989772722519,
+            1.1800001000000055
+          ]
+        ]
+      },
+      "geometry": "shell-1251-1458-common.brep"
+    },
+    {
+      "pair": [
+        "InstalledPiece292",
+        "WSAxialDriver solid 3"
+      ],
+      "pair_id": "1251:1461",
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "accepted": [],
+      "unresolved": [
+        {
+          "x_mm": [
+            -7.6,
+            -5.699999999999999
+          ],
+          "shell_inner_mm": 102.79999999999997,
+          "peer_radius_upper_mm": 184.26858115262078
+        },
+        {
+          "x_mm": [
+            -5.699999999999999,
+            -3.8
+          ],
+          "shell_inner_mm": 102.79999999999997,
+          "peer_radius_upper_mm": 184.31755206707797
+        },
+        {
+          "x_mm": [
+            -3.8,
+            -1.9
+          ],
+          "shell_inner_mm": 102.79999999999997,
+          "peer_radius_upper_mm": 184.34692837148114
+        },
+        {
+          "x_mm": [
+            -1.9,
+            0.0
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 184.35671943273454
+        },
+        {
+          "x_mm": [
+            0.0,
+            1.9
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 184.35671943273454
+        },
+        {
+          "x_mm": [
+            1.9,
+            3.8
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 184.34692837148114
+        },
+        {
+          "x_mm": [
+            3.8,
+            5.699999999999999
+          ],
+          "shell_inner_mm": 106.84678668074204,
+          "peer_radius_upper_mm": 184.31755206707797
+        },
+        {
+          "x_mm": [
+            5.699999999999999,
+            7.6
+          ],
+          "shell_inner_mm": 106.72804047671818,
+          "peer_radius_upper_mm": 184.26858115262078
+        }
+      ],
+      "kind": "open_shell"
+    },
+    {
+      "pair": [
+        "InstalledPiece292",
+        "WSServiceFork"
+      ],
+      "pair_id": "1251:1485",
+      "shell": "InstalledPiece292",
+      "relative_domain_ShellRoll_deg": [
+        0,
+        360
+      ],
+      "accepted": [
+        {
+          "x_mm": [
+            -20.4,
+            -15.299999999999999
+          ],
+          "kind": "axial_separation"
+        }
+      ],
+      "unresolved": [
+        {
+          "x_mm": [
+            -15.299999999999999,
+            -10.2
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 255.31353273964936
+        },
+        {
+          "x_mm": [
+            -10.2,
+            -5.1
+          ],
+          "shell_inner_mm": 102.79999999999997,
+          "peer_radius_upper_mm": 255.31353273964936
+        },
+        {
+          "x_mm": [
+            -5.1,
+            0.0
+          ],
+          "shell_inner_mm": 102.79999999999997,
+          "peer_radius_upper_mm": 255.31353273964936
+        },
+        {
+          "x_mm": [
+            0.0,
+            5.1
+          ],
+          "shell_inner_mm": 102.8,
+          "peer_radius_upper_mm": 255.31353273964936
+        },
+        {
+          "x_mm": [
+            5.1,
+            10.2
+          ],
+          "shell_inner_mm": 106.51042119905449,
+          "peer_radius_upper_mm": 255.31353273964936
+        },
+        {
+          "x_mm": [
+            10.2,
+            15.299999999999999
+          ],
+          "shell_inner_mm": 105.89700195945113,
+          "peer_radius_upper_mm": 255.31353273964936
+        },
+        {
+          "x_mm": [
+            15.299999999999999,
+            20.4
+          ],
+          "shell_inner_mm": 105.03266265310042,
+          "peer_radius_upper_mm": 255.31353273964936
+        }
+      ],
+      "kind": "open_shell"
+    }
+  ]
+}

@@ -1,0 +1,6652 @@
+{
+  "ready": false,
+  "candidate_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+  "generator_sha256": "28bedc331c4c23b70afbb3830764ceacee2f3d580b55576b332623a816cd9dca",
+  "assumptions": {
+    "lead_end": "short end+Z",
+    "main_module_WS_boards_shells": "absent during battery loading",
+    "side_motors_pinions_lids": "installed",
+    "plug": "held outside atY\u221255mm,90degree clock,20mm above fixedtrack height; rises with pack",
+    "actual_free_lead_length": "Unknown; required route lengths measured below plus handlingslack",
+    "flexible_wire_handoff": "Reposition loose leads through fully open rear/upper port, then setfinalcheckedarch; flexible tension not simulated."
+  },
+  "release_states": [
+    {
+      "amount": 0.0,
+      "valid": true,
+      "solids": 1,
+      "volume_delta": 0.00025780469877645373
+    },
+    {
+      "amount": 0.3,
+      "valid": true,
+      "solids": 1,
+      "volume_delta": 0.00025789078790694475
+    },
+    {
+      "amount": 0.6,
+      "valid": true,
+      "solids": 1,
+      "volume_delta": 0.000257977400906384
+    },
+    {
+      "amount": 0.9,
+      "valid": true,
+      "solids": 1,
+      "volume_delta": 0.0002580651780590415
+    },
+    {
+      "amount": 1.2,
+      "valid": true,
+      "solids": 1,
+      "volume_delta": 0.0002581517328508198
+    }
+  ],
+  "lead_shapes": {
+    "lead-1": {
+      "valid": true,
+      "solids": 1,
+      "required_centreline_length_mm": 94.54113028721348,
+      "minimum_bend_radius_mm": 8.0,
+      "volume_delta_from_analytic_mm3": -0.0005309766693244455
+    },
+    "lead1": {
+      "valid": true,
+      "solids": 1,
+      "required_centreline_length_mm": 95.21507937347917,
+      "minimum_bend_radius_mm": 8.0,
+      "volume_delta_from_analytic_mm3": -0.000611689938523341
+    }
+  },
+  "batches": {
+    "pack_preconnected_leads_and_parked_full_plug_raise_together": {
+      "passed": false,
+      "rows": [
+        {
+          "a": "pack@100.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@100.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@100.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@100.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@100.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@100.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@100.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@100.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "lead1@100.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@100.0",
+          "b": "parkedPlug@100.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@100.0",
+          "b": "parkedPlug@100.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@100.0",
+          "b": "lead-1@100.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@100.0",
+          "b": "lead1@100.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@80.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@80.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@80.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@80.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@80.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@80.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@80.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@80.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "lead1@80.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@80.0",
+          "b": "parkedPlug@80.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@80.0",
+          "b": "parkedPlug@80.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@80.0",
+          "b": "lead-1@80.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@80.0",
+          "b": "lead1@80.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@64.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@64.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@64.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@64.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@64.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@64.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@64.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@64.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "PendulumFrame",
+          "volume": 1.3351295835323997,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -72.33025629544265,
+            -49.959820186807036
+          ]
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "SideMotorL",
+          "volume": 0.6636834635603109,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -72.33025629544265,
+            -49.959820186807036
+          ]
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "lead1@64.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "parkedPlug@64.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@64.0",
+          "b": "parkedPlug@64.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@64.0",
+          "b": "lead-1@64.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@64.0",
+          "b": "lead1@64.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@48.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@48.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@48.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@48.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@48.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@48.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@48.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@48.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "PendulumFrame",
+          "volume": 117.9724182953795,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -74.5,
+            -33.959820186807036
+          ]
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "SideMotorL",
+          "volume": 220.47638042791706,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -56.33025629544265,
+            -33.959820186807036
+          ]
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "lead1@48.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "parkedPlug@48.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@48.0",
+          "b": "parkedPlug@48.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@48.0",
+          "b": "lead-1@48.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@48.0",
+          "b": "lead1@48.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@32.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@32.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@32.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "PendulumFrame",
+          "volume": 18.950082936031563,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -58.5,
+            -17.959820186807033
+          ]
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "SideMotorL",
+          "volume": 349.02208376523225,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -58.5,
+            -17.959820186807033
+          ]
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "lead1@32.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "parkedPlug@32.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@32.0",
+          "b": "parkedPlug@32.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@32.0",
+          "b": "lead-1@32.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@32.0",
+          "b": "lead1@32.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@24.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@24.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@24.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@24.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@24.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@24.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@24.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@24.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "PendulumFrame",
+          "volume": 18.950082936027393,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -50.5,
+            -9.959820186807033
+          ]
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "SideMotorL",
+          "volume": 349.88849767775594,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -50.5,
+            -9.959820186807033
+          ]
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "lead1@24.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "parkedPlug@24.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@24.0",
+          "b": "parkedPlug@24.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@24.0",
+          "b": "lead-1@24.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@24.0",
+          "b": "lead1@24.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@16.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@16.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "GArmLidL",
+          "volume": 3.1597761719747988,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -24.330256295442652,
+            -1.9598201868070326
+          ]
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "PendulumFrame",
+          "volume": 18.95008295518828,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -42.5,
+            -1.9598201868070326
+          ]
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "SideMotorL",
+          "volume": 322.36279166771965,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -42.5,
+            -1.9598201868070326
+          ]
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "GArmLidL",
+          "volume": 8.105696286662686,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -24.367999939213803,
+            -1.9595981442878152
+          ]
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "lead1@16.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "parkedPlug@16.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "parkedPlug@16.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@16.0",
+          "b": "lead-1@16.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@16.0",
+          "b": "lead1@16.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@12.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@12.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@12.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@12.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@12.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@12.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@12.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@12.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "GArmLidL",
+          "volume": 3.3632088157289184,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -20.330256295442652,
+            2.0401798131929674
+          ]
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "PendulumFrame",
+          "volume": 18.950039875272005,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -38.5,
+            2.0401798131929674
+          ]
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "SideMotorL",
+          "volume": 253.13193754580863,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -38.5,
+            2.0401798131929674
+          ]
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "GArmLidL",
+          "volume": 10.075504479406886,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -20.367999939213803,
+            2.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "PendulumFrame",
+          "volume": 20.319979323792865,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -20.367999939213803,
+            2.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "lead1@12.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "parkedPlug@12.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "parkedPlug@12.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@12.0",
+          "b": "lead-1@12.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@12.0",
+          "b": "lead1@12.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@8.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@8.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "GArmLidL",
+          "volume": 5.040670285529601,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -16.330256295442652,
+            6.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "PendulumFrame",
+          "volume": 18.95003985064791,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -34.5,
+            6.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "SideMotorL",
+          "volume": 184.96588147082153,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -34.5,
+            6.040179813192967
+          ]
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "GArmLidL",
+          "volume": 10.07550447940688,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -16.367999939213803,
+            6.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "PendulumFrame",
+          "volume": 92.87308283102021,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -16.367999939213803,
+            6.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "lead1@8.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "parkedPlug@8.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "parkedPlug@8.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@8.0",
+          "b": "lead-1@8.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@8.0",
+          "b": "lead1@8.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@6.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@6.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@6.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@6.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@6.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@6.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@6.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@6.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "GArmLidL",
+          "volume": 7.933492350659247,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -14.33025629544265,
+            8.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "PendulumFrame",
+          "volume": 18.950082936736216,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -32.5,
+            8.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "SideMotorL",
+          "volume": 152.95161906989858,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -32.5,
+            8.040179813192967
+          ]
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "GArmLidL",
+          "volume": 10.075504479406874,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -14.367999939213803,
+            8.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "PendulumFrame",
+          "volume": 107.7392896583563,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -14.367999939213803,
+            8.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "lead1@6.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "parkedPlug@6.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "parkedPlug@6.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@6.0",
+          "b": "lead-1@6.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@6.0",
+          "b": "lead1@6.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@4.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@4.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "GArmLidL",
+          "volume": 34.053455910163066,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -12.33025629544265,
+            10.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "PendulumFrame",
+          "volume": 18.857349853426882,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -30.500000000000004,
+            10.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "SideMotorL",
+          "volume": 122.08261613392082,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -30.500000000000004,
+            10.040179813192967
+          ]
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "GArmLidL",
+          "volume": 10.206200092347785,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -12.367999939213803,
+            10.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "PendulumFrame",
+          "volume": 93.15936120550597,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -30.500000000000007,
+            10.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "lead1@4.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "parkedPlug@4.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "parkedPlug@4.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@4.0",
+          "b": "lead-1@4.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@4.0",
+          "b": "lead1@4.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@2.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@2.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@2.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@2.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "GArmLidL",
+          "volume": 94.66102176415724,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -10.33025629544265,
+            12.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "PendulumFrame",
+          "volume": 18.433330610931733,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -28.500000000000004,
+            12.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "SideMotorL",
+          "volume": 92.43896744482306,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -28.500000000000004,
+            2.8598884760528183
+          ]
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "GArmLidL",
+          "volume": 23.056050569158117,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -10.367999939213803,
+            12.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "PendulumFrame",
+          "volume": 67.03439490634676,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -28.500000000000007,
+            12.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "lead1@2.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "parkedPlug@2.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "parkedPlug@2.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@2.0",
+          "b": "lead-1@2.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@2.0",
+          "b": "lead1@2.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@1.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@1.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@1.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@1.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "GArmLidL",
+          "volume": 115.19266947121675,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -9.33025629544265,
+            13.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "PendulumFrame",
+          "volume": 18.078185295986152,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -27.500000000000004,
+            13.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "SideMotorL",
+          "volume": 76.58952972137011,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -27.500000000000004,
+            3.8598884760528183
+          ]
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "GArmLidL",
+          "volume": 31.008900068992666,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -9.367999939213803,
+            13.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "PendulumFrame",
+          "volume": 55.10739524782545,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -27.500000000000007,
+            13.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "lead1@1.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "parkedPlug@1.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "parkedPlug@1.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@1.0",
+          "b": "lead-1@1.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@1.0",
+          "b": "lead1@1.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.5",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.5",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "GArmLidL",
+          "volume": 113.45157465310771,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -8.83025629544265,
+            13.540179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "PendulumFrame",
+          "volume": 17.91163370694011,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -27.000000000000004,
+            13.540179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "SideMotorL",
+          "volume": 65.39230776055967,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -27.000000000000004,
+            4.359888476052818
+          ]
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "GArmLidL",
+          "volume": 30.99670652859695,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -8.867999939213803,
+            13.540401855712185
+          ]
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "PendulumFrame",
+          "volume": 50.37894977532296,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -27.000000000000007,
+            13.540401855712185
+          ]
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "lead1@0.5",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "parkedPlug@0.5",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "parkedPlug@0.5",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.5",
+          "b": "lead-1@0.5",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.5",
+          "b": "lead1@0.5",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.2",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.2",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.2",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.2",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "GArmLidL",
+          "volume": 109.29239625815379,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -8.53025629544265,
+            13.840179813192968
+          ]
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "PendulumFrame",
+          "volume": 17.843503785200575,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -26.700000000000003,
+            13.840179813192968
+          ]
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "SideMotorL",
+          "volume": 57.96672585924031,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -26.700000000000003,
+            4.659888476052818
+          ]
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "GArmLidL",
+          "volume": 29.873274845218198,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -8.567999939213802,
+            13.840401855712186
+          ]
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "PendulumFrame",
+          "volume": 48.057241476196644,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -26.700000000000006,
+            13.840401855712186
+          ]
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "lead1@0.2",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "parkedPlug@0.2",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "parkedPlug@0.2",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.2",
+          "b": "lead-1@0.2",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.2",
+          "b": "lead1@0.2",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "pack@0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "parkedPlug@0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "GArmLidL",
+          "volume": 105.43687107052685,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -8.33025629544265,
+            14.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "PendulumFrame",
+          "volume": 17.81358071925264,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -26.500000000000004,
+            14.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "SideMotorL",
+          "volume": 52.9494862041841,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -26.500000000000004,
+            4.859888476052818
+          ]
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "GArmLidL",
+          "volume": 28.770568651487622,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -8.367999939213803,
+            14.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "PendulumFrame",
+          "volume": 46.73274466347851,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -26.500000000000007,
+            14.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "lead1@0.0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "parkedPlug@0.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "parkedPlug@0.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.0",
+          "b": "lead-1@0.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "pack@0.0",
+          "b": "lead1@0.0",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "a": "lead-1@64.0",
+          "b": "PendulumFrame",
+          "volume": 1.3351295835323997,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -72.33025629544265,
+            -49.959820186807036
+          ]
+        },
+        {
+          "a": "lead-1@64.0",
+          "b": "SideMotorL",
+          "volume": 0.6636834635603109,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -72.33025629544265,
+            -49.959820186807036
+          ]
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "PendulumFrame",
+          "volume": 117.9724182953795,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -74.5,
+            -33.959820186807036
+          ]
+        },
+        {
+          "a": "lead-1@48.0",
+          "b": "SideMotorL",
+          "volume": 220.47638042791706,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -56.33025629544265,
+            -33.959820186807036
+          ]
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "PendulumFrame",
+          "volume": 18.950082936031563,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -58.5,
+            -17.959820186807033
+          ]
+        },
+        {
+          "a": "lead-1@32.0",
+          "b": "SideMotorL",
+          "volume": 349.02208376523225,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -58.5,
+            -17.959820186807033
+          ]
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "PendulumFrame",
+          "volume": 18.950082936027393,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -50.5,
+            -9.959820186807033
+          ]
+        },
+        {
+          "a": "lead-1@24.0",
+          "b": "SideMotorL",
+          "volume": 349.88849767775594,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -50.5,
+            -9.959820186807033
+          ]
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "GArmLidL",
+          "volume": 3.1597761719747988,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -24.330256295442652,
+            -1.9598201868070326
+          ]
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "PendulumFrame",
+          "volume": 18.95008295518828,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -42.5,
+            -1.9598201868070326
+          ]
+        },
+        {
+          "a": "lead-1@16.0",
+          "b": "SideMotorL",
+          "volume": 322.36279166771965,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -42.5,
+            -1.9598201868070326
+          ]
+        },
+        {
+          "a": "lead1@16.0",
+          "b": "GArmLidL",
+          "volume": 8.105696286662686,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -24.367999939213803,
+            -1.9595981442878152
+          ]
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "GArmLidL",
+          "volume": 3.3632088157289184,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -20.330256295442652,
+            2.0401798131929674
+          ]
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "PendulumFrame",
+          "volume": 18.950039875272005,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -38.5,
+            2.0401798131929674
+          ]
+        },
+        {
+          "a": "lead-1@12.0",
+          "b": "SideMotorL",
+          "volume": 253.13193754580863,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -38.5,
+            2.0401798131929674
+          ]
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "GArmLidL",
+          "volume": 10.075504479406886,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -20.367999939213803,
+            2.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@12.0",
+          "b": "PendulumFrame",
+          "volume": 20.319979323792865,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -20.367999939213803,
+            2.040401855712185
+          ]
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "GArmLidL",
+          "volume": 5.040670285529601,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -16.330256295442652,
+            6.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "PendulumFrame",
+          "volume": 18.95003985064791,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -34.5,
+            6.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@8.0",
+          "b": "SideMotorL",
+          "volume": 184.96588147082153,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -34.5,
+            6.040179813192967
+          ]
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "GArmLidL",
+          "volume": 10.07550447940688,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -16.367999939213803,
+            6.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@8.0",
+          "b": "PendulumFrame",
+          "volume": 92.87308283102021,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -16.367999939213803,
+            6.040401855712185
+          ]
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "GArmLidL",
+          "volume": 7.933492350659247,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -14.33025629544265,
+            8.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "PendulumFrame",
+          "volume": 18.950082936736216,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -32.5,
+            8.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@6.0",
+          "b": "SideMotorL",
+          "volume": 152.95161906989858,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -32.5,
+            8.040179813192967
+          ]
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "GArmLidL",
+          "volume": 10.075504479406874,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -14.367999939213803,
+            8.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@6.0",
+          "b": "PendulumFrame",
+          "volume": 107.7392896583563,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -14.367999939213803,
+            8.040401855712185
+          ]
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "GArmLidL",
+          "volume": 34.053455910163066,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -12.33025629544265,
+            10.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "PendulumFrame",
+          "volume": 18.857349853426882,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -30.500000000000004,
+            10.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@4.0",
+          "b": "SideMotorL",
+          "volume": 122.08261613392082,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -30.500000000000004,
+            10.040179813192967
+          ]
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "GArmLidL",
+          "volume": 10.206200092347785,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -12.367999939213803,
+            10.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@4.0",
+          "b": "PendulumFrame",
+          "volume": 93.15936120550597,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -30.500000000000007,
+            10.040401855712185
+          ]
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "GArmLidL",
+          "volume": 94.66102176415724,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -10.33025629544265,
+            12.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "PendulumFrame",
+          "volume": 18.433330610931733,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -28.500000000000004,
+            12.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@2.0",
+          "b": "SideMotorL",
+          "volume": 92.43896744482306,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -28.500000000000004,
+            2.8598884760528183
+          ]
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "GArmLidL",
+          "volume": 23.056050569158117,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -10.367999939213803,
+            12.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@2.0",
+          "b": "PendulumFrame",
+          "volume": 67.03439490634676,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -28.500000000000007,
+            12.040401855712185
+          ]
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "GArmLidL",
+          "volume": 115.19266947121675,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -9.33025629544265,
+            13.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "PendulumFrame",
+          "volume": 18.078185295986152,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -27.500000000000004,
+            13.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@1.0",
+          "b": "SideMotorL",
+          "volume": 76.58952972137011,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -27.500000000000004,
+            3.8598884760528183
+          ]
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "GArmLidL",
+          "volume": 31.008900068992666,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -9.367999939213803,
+            13.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@1.0",
+          "b": "PendulumFrame",
+          "volume": 55.10739524782545,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -27.500000000000007,
+            13.040401855712185
+          ]
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "GArmLidL",
+          "volume": 113.45157465310771,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -8.83025629544265,
+            13.540179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "PendulumFrame",
+          "volume": 17.91163370694011,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -27.000000000000004,
+            13.540179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.5",
+          "b": "SideMotorL",
+          "volume": 65.39230776055967,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -27.000000000000004,
+            4.359888476052818
+          ]
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "GArmLidL",
+          "volume": 30.99670652859695,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -8.867999939213803,
+            13.540401855712185
+          ]
+        },
+        {
+          "a": "lead1@0.5",
+          "b": "PendulumFrame",
+          "volume": 50.37894977532296,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -27.000000000000007,
+            13.540401855712185
+          ]
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "GArmLidL",
+          "volume": 109.29239625815379,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -8.53025629544265,
+            13.840179813192968
+          ]
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "PendulumFrame",
+          "volume": 17.843503785200575,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -26.700000000000003,
+            13.840179813192968
+          ]
+        },
+        {
+          "a": "lead-1@0.2",
+          "b": "SideMotorL",
+          "volume": 57.96672585924031,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -26.700000000000003,
+            4.659888476052818
+          ]
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "GArmLidL",
+          "volume": 29.873274845218198,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -8.567999939213802,
+            13.840401855712186
+          ]
+        },
+        {
+          "a": "lead1@0.2",
+          "b": "PendulumFrame",
+          "volume": 48.057241476196644,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -26.700000000000006,
+            13.840401855712186
+          ]
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "GArmLidL",
+          "volume": 105.43687107052685,
+          "bounds": [
+            -12.141098981129531,
+            -4.999392550169475,
+            -41.37573496265673,
+            0.43356609726252415,
+            -8.33025629544265,
+            14.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "PendulumFrame",
+          "volume": 17.81358071925264,
+          "bounds": [
+            -12.796863403701593,
+            -4.999392550169475,
+            -57.99152066764134,
+            0.43356609726252415,
+            -26.500000000000004,
+            14.040179813192967
+          ]
+        },
+        {
+          "a": "lead-1@0.0",
+          "b": "SideMotorL",
+          "volume": 52.9494862041841,
+          "bounds": [
+            -12.796863403701593,
+            -5.622886577474468,
+            -57.99152066764134,
+            -25.226468975765076,
+            -26.500000000000004,
+            4.859888476052818
+          ]
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "GArmLidL",
+          "volume": 28.770568651487622,
+          "bounds": [
+            -7.5988568583585945,
+            -0.41586976369837725,
+            -41.16966315246294,
+            1.2664339027374893,
+            -8.367999939213803,
+            14.040401855712185
+          ]
+        },
+        {
+          "a": "lead1@0.0",
+          "b": "PendulumFrame",
+          "volume": 46.73274466347851,
+          "bounds": [
+            -7.5988568583585945,
+            0.28045870050853594,
+            -58.09030055117272,
+            1.2664339027374893,
+            -26.500000000000007,
+            14.040401855712185
+          ]
+        }
+      ]
+    },
+    "parked_connector_handoff_to_open_track": {
+      "passed": false,
+      "rows": [
+        {
+          "a": "plugUnclock-90.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-90.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-90.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-90.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-90.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-90.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-90.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-75.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-60.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-45.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-30.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "PendulumFrame",
+          "volume": 1.37669574902244,
+          "bounds": [
+            -5.1431250654955605,
+            -4.3999999999999995,
+            -47.1387018289189,
+            -46.983495803799556,
+            -57.0,
+            -34.499999999999986
+          ]
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock-15.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugUnclock0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter1",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter2",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter3",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter4",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter6",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter7",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter8",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter9",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugCenter10",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower20.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower12.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugLower0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-43.85",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-32.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-24.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-2.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-1.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack-0.5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "PendulumFrame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "plugTrack0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": [
+        {
+          "a": "plugUnclock-15.0",
+          "b": "PendulumFrame",
+          "volume": 1.37669574902244,
+          "bounds": [
+            -5.1431250654955605,
+            -4.3999999999999995,
+            -47.1387018289189,
+            -46.983495803799556,
+            -57.0,
+            -34.499999999999986
+          ]
+        }
+      ]
+    }
+  }
+}

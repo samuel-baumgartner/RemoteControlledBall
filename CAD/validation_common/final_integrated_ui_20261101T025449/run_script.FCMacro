@@ -1,0 +1,16 @@
+import os, sys, traceback
+sys.stdout = open('/home/ubuntu/remote-work-results/RemoteControlledBall-3f03a665/20261101T025449-6d6d8ab4cfab/freecad-python.log', 'w', buffering=1)
+sys.stderr = sys.stdout
+print('Executing verify_motion_panel.py', flush=True)
+sys.path.insert(0, '/app/freecad/Mod/PartDesign')
+sys.path.insert(0, os.path.join(os.environ['REMOTE_PROJECT_DIR'], 'CAD', 'generator'))
+sys.path.insert(0, '/home/cybersaemi/projects/RemoteControlledBall/CAD/tools')
+os.chdir('/home/cybersaemi/projects/RemoteControlledBall/CAD/tools')
+try:
+    exec(compile(open('/home/cybersaemi/projects/RemoteControlledBall/CAD/tools/verify_motion_panel.py').read(), '/home/cybersaemi/projects/RemoteControlledBall/CAD/tools/verify_motion_panel.py', 'exec'), {'__name__': '__main__', '__file__': '/home/cybersaemi/projects/RemoteControlledBall/CAD/tools/verify_motion_panel.py'})
+except SystemExit as error:
+    sys.stdout.flush(); sys.stderr.flush(); os._exit(error.code if isinstance(error.code, int) else (1 if error.code else 0))
+except BaseException:
+    traceback.print_exc()
+    sys.stdout.flush(); sys.stderr.flush(); os._exit(1)
+sys.stdout.flush(); sys.stderr.flush(); os._exit(0)

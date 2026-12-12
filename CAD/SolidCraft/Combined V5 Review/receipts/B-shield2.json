@@ -1,0 +1,325 @@
+{
+  "native_model_sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1",
+  "members": [
+    "InstalledV79V78LowerShieldTray",
+    "CNCShield2Stock",
+    "BatteryStock",
+    "InstalledV79V78BatterySaddle",
+    "RightBatteryOffsetNut",
+    "V78XT60MountedDock",
+    "Pack A section 01",
+    "Pack B section 01"
+  ],
+  "assumed_prerequisite_controls": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm"
+  },
+  "evaluated_poses": [
+    {
+      "stage": "B Shield 2 0 mm",
+      "control_changes": {
+        "Shield2Withdraw": "0 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -81.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -74.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 112.925448,
+        "near": [
+          {
+            "a": "InstalledV79V78BatterySaddle",
+            "b": "InstalledV79V78LowerShieldTray",
+            "distance_mm": 0.09999999999999432,
+            "from": [
+              -26.2,
+              -7.5,
+              -73.5
+            ],
+            "to": [
+              -26.2,
+              -7.5,
+              -73.6
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 1,
+        "pairs_pruned": 11,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 2 mm",
+      "control_changes": {
+        "Shield2Withdraw": "2 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -83.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -76.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 33.339538000000005,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 9 mm",
+      "control_changes": {
+        "Shield2Withdraw": "9 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -90.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -83.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 93.098002,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 24 mm",
+      "control_changes": {
+        "Shield2Withdraw": "24 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -105.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -98.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 19.101731,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 42 mm",
+      "control_changes": {
+        "Shield2Withdraw": "42 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.079621757120272e-15,
+          -4.5549459214451564e-15,
+          -123.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -116.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 29.634472,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 24 mm",
+      "control_changes": {
+        "Shield2Withdraw": "24 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -105.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -98.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.785126,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 9 mm",
+      "control_changes": {
+        "Shield2Withdraw": "9 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -90.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -83.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.6128419999999999,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 2 mm",
+      "control_changes": {
+        "Shield2Withdraw": "2 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -83.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -76.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.507644,
+        "near": [],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 0,
+        "pairs_pruned": 12,
+        "pairs_reused": 0,
+        "truncated": false,
+        "unchecked": []
+      }
+    },
+    {
+      "stage": "B Shield 2 0 mm",
+      "control_changes": {
+        "Shield2Withdraw": "0 mm"
+      },
+      "centers_mm": {
+        "CNCShield2Stock": [
+          7.0332012618506446e-15,
+          -4.7787917860620294e-15,
+          -81.86641726392061
+        ],
+        "InstalledV79V78LowerShieldTray": [
+          -8.289663002192416e-15,
+          1.8346669905151436,
+          -74.9898775566882
+        ]
+      },
+      "exact_contacts": {
+        "bodies": 2,
+        "ms": 1.4883089999999999,
+        "near": [
+          {
+            "a": "InstalledV79V78BatterySaddle",
+            "b": "InstalledV79V78LowerShieldTray",
+            "distance_mm": 0.09999999999999432,
+            "from": [
+              -26.2,
+              -7.5,
+              -73.5
+            ],
+            "to": [
+              -26.2,
+              -7.5,
+              -73.6
+            ]
+          }
+        ],
+        "nearest": {},
+        "overlaps": [],
+        "pairs_checked": 1,
+        "pairs_pruned": 11,
+        "pairs_reused": 1,
+        "truncated": false,
+        "unchecked": []
+      }
+    }
+  ],
+  "fully_restored_neutral_pose": true
+}

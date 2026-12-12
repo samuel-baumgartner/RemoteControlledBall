@@ -1,0 +1,163 @@
+{
+  "run": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/support-refine-20261105T211614",
+  "host": "pop-os",
+  "native_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+  "frame_stl_sha256": "e700ebbabd040ad111a676bc2b22a1cfbe0f48d9122b765434c2d5e2fa27de31",
+  "layers_sha256": "b2a333e65348aee25ec3b759cc6a11a060af046bca2160bfe57f96423a7ba434",
+  "all_25_meshes_exact": true,
+  "geometry_changed": false,
+  "rows_reconstructed": 290,
+  "components": 501,
+  "prior_unresolved_rows": 31,
+  "targeted_components": 64,
+  "clear_component_targets": 52,
+  "unresolved_component_targets": 12,
+  "new_collision_pairs": 827,
+  "direct_collision_pairs": 613,
+  "preserved_conservative_collision_pairs": 214,
+  "accepted_routes": 106,
+  "failed_routes": 507,
+  "prior_passed_rows_with_component_misses": 108,
+  "full_surface_coverage": false,
+  "print_ready": false,
+  "complete": {
+    "exact_mesh_provenance": true,
+    "polygon_reconstruction": true,
+    "prior_target_review": true,
+    "targeted_64_component_search": true,
+    "all_targeted_native_routes_processed": true,
+    "full_surface_coverage": false,
+    "print_ready": false,
+    "slicer_breakaway_certified": false
+  },
+  "unresolved_target_keys": [
+    "PendulumFrame:27:0",
+    "PendulumFrame:27:1",
+    "PendulumFrame:122:0",
+    "PendulumFrame:132:1",
+    "PendulumFrame:133:1",
+    "PendulumFrame:180:0",
+    "PendulumFrame:187:0",
+    "PendulumFrame:205:1",
+    "PendulumFrame:215:0",
+    "PendulumFrame:216:1",
+    "PendulumFrame:217:0",
+    "PendulumFrame:271:0"
+  ],
+  "sampled_all_components_clear_rows": [
+    {
+      "part": "BatteryCase",
+      "layer": 207
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 58
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 135
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 144
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 320
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 321
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 361
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 362
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 363
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 364
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 557
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 587
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 588
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 589
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 590
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 693
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 699
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 700
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 701
+    },
+    {
+      "part": "PendulumFrame",
+      "layer": 702
+    }
+  ],
+  "artifact": {
+    "filename": "support-refine-20261105T211614-run-only.zip",
+    "bytes": 816148,
+    "sha256": "a9d4886cea83a0395443d195d51e4100c5421b5ddd6449a73b15b328137ca434"
+  },
+  "reports": [
+    {
+      "filename": "output/refined_support_access.json",
+      "sha256": "8b1e2843078cb071de7ccb63e6a905f649b9ae8fedd243b8a9fecbe754475a10"
+    },
+    {
+      "filename": "output/components.json",
+      "sha256": "1031cc2758a9b59ea2befd04b80ae0708f3c4aaafe1fd367745a3d72853776bc"
+    },
+    {
+      "filename": "output/prior_target_review.json",
+      "sha256": "a9c37fd1f41ca66a5bbdb51658852d3da01b47d15e1a9508c6f7b43cb108392e"
+    },
+    {
+      "filename": "output/gate-verification.json",
+      "sha256": "0bf70a53092486d48f4643c01d4b26b6fe46d1236ef10663d3a257f5f1a3862f"
+    },
+    {
+      "filename": "output/diagnosis.txt",
+      "sha256": "9dd4c0ad70ec3e9790857cf57e45eff4640cac285c49253037895ad8b803ec09"
+    },
+    {
+      "filename": "artifact-files.json",
+      "sha256": "96eb060bbc98ebfd6e3c93999383b82574f69c05739f29cec5dc8aaf03876bb2"
+    }
+  ],
+  "retrieval": "Run-only ZIP on linked pop-os environment; use T3 file retrieval only. No external backend.",
+  "evidence_availability": "Summary retrieved from the completed T3 task activity. Raw report and run-only ZIP remain on linked host; not copied locally.",
+  "thread": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:a3500c675b76a1dd7160592dfe2e3b10c455b472a20ee4696e6cabb4b566b4dd>"
+}

@@ -1,0 +1,1122 @@
+{
+  "ready": false,
+  "stage": "exported",
+  "input_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+  "generator_sha256": "d92a83a6a7d8aade0c1e66345f5879312610259deea345ef094bd65cb98f56fe",
+  "builder_sha256": "9f277bf4d0c6a74e58d947136b2887993701eee17c02e59c6f49bc9bedb92593",
+  "removed": [
+    "GMainPinionFork",
+    "GWSMotorKeeper",
+    "GXT60Gate"
+  ],
+  "press_fit_evidence": "User physically tested main pinion on stock stepper; original MainGear bore/shaft geometry is preserved. No geometric axial blocker is claimed.",
+  "balance_iterations": [
+    {
+      "battery_x": -4.2,
+      "fixed_x_kg_mm": -0.0022394915462054243
+    }
+  ],
+  "mass_balance": {
+    "moments_kg_mm": {
+      "fixed": [
+        -0.0022394915462054243,
+        -22.6534453642021,
+        -9.561953598762091
+      ],
+      "moving": [
+        -1.2216151768658782e-12,
+        17.472062769345136,
+        -13.430832049227694
+      ]
+    },
+    "mass_kg": {
+      "fixed": 1.7059112580208393,
+      "moving": 0.4190578783744423
+    },
+    "parts": [
+      {
+        "part": "Battery",
+        "kg": 0.08,
+        "com": [
+          -4.199999999999999,
+          8.45,
+          -46.0
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "BatteryCase",
+        "kg": 0.03607803610572321,
+        "com": [
+          -3.5063962859742024e-15,
+          45.82262431491736,
+          -18.665320788672744
+        ],
+        "body": "moving"
+      },
+      {
+        "part": "CapL",
+        "kg": 0.005488142593468887,
+        "com": [
+          -78.24288659773866,
+          -1.115831618703798e-14,
+          -2.4952423309454343e-11
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "CapR",
+        "kg": 0.005488142593839504,
+        "com": [
+          78.24288659765476,
+          -7.863884260771496e-16,
+          -1.739885855668947e-13
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmGearL",
+        "kg": 0.029463026184521603,
+        "com": [
+          -72.9108964452559,
+          -1.6531680654381929e-15,
+          -0.001168413583342343
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmGearR",
+        "kg": 0.029463026184521603,
+        "com": [
+          72.9108964452559,
+          -1.758122728501707e-15,
+          -0.001168413583342343
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmL",
+        "kg": 0.003610235320677436,
+        "com": [
+          -106.46560960754812,
+          4.0288060697010013e-16,
+          -11.666043103472523
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmLidL",
+        "kg": 0.004679048222871273,
+        "com": [
+          -29.979693607097627,
+          -21.06080316959873,
+          7.576143513375588
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmLidR",
+        "kg": 0.004703193884729867,
+        "com": [
+          29.9312826338638,
+          -21.93293205624848,
+          7.5856160509943065
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmPinionL",
+        "kg": 0.0005812790128294576,
+        "com": [
+          -65.375355637129,
+          -24.088701828918943,
+          -26.72711660919571
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmPinionR",
+        "kg": 0.0005812790128294576,
+        "com": [
+          65.37535563712899,
+          -24.08870182891893,
+          -26.727116609195708
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmPlateR",
+        "kg": 0.010198781867108963,
+        "com": [
+          -0.006450020951082766,
+          67.55735427210638,
+          4.349847524349069e-15
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GArmR",
+        "kg": 0.003610235320677436,
+        "com": [
+          106.46560960754812,
+          4.0288060697010013e-16,
+          -11.666043103472523
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GBoard_cnc",
+        "kg": 0.04,
+        "com": [
+          -8.305005991582433e-16,
+          -5.000000000000001,
+          65.56641726392063
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GBoard_steck",
+        "kg": 0.013,
+        "com": [
+          -42.99999999999999,
+          -54.03775393341208,
+          9.050000000000008
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GBoard_stepdown",
+        "kg": 0.015,
+        "com": [
+          -4.695094316827165e-16,
+          41.033329779194595,
+          58.003892527671724
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GCoinRetainerL",
+        "kg": 0.0004919632356919887,
+        "com": [
+          -34.5150032367668,
+          34.63127573430319,
+          -32.99999999999997
+        ],
+        "body": "moving"
+      },
+      {
+        "part": "GCoinRetainerR",
+        "kg": 0.0004919632356919917,
+        "com": [
+          34.515003236766795,
+          34.63127573430312,
+          -32.99999999999997
+        ],
+        "body": "moving"
+      },
+      {
+        "part": "GCoins",
+        "kg": 0.096,
+        "com": [
+          -5.444333766532597e-16,
+          46.6,
+          -32.99999999999999
+        ],
+        "body": "moving"
+      },
+      {
+        "part": "GOutputSpacerL",
+        "kg": 0.00018089176616636383,
+        "com": [
+          -97.25,
+          4.2853558113902277e-16,
+          8.013118627066261e-16
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GOutputSpacerR",
+        "kg": 0.00018089176616636383,
+        "com": [
+          97.25,
+          4.2853558113902277e-16,
+          8.013118627066261e-16
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GPoleAdapterL",
+        "kg": 0.0008586522500975284,
+        "com": [
+          -88.96229202301353,
+          5.004376190687004e-16,
+          -8.440595018448765e-15
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GPoleAdapterR",
+        "kg": 0.0008586522500975284,
+        "com": [
+          88.96229202301353,
+          5.004376190687004e-16,
+          -8.440595018448765e-15
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GSideExtL",
+        "kg": 0.000987219038371129,
+        "com": [
+          -90.3973887922838,
+          2.060262572550859e-16,
+          0.047968917808241474
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GSideExtR",
+        "kg": 0.000987219038371129,
+        "com": [
+          90.3973887922838,
+          2.060262572550859e-16,
+          0.047968917808241474
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GSwitchA",
+        "kg": 0.001,
+        "com": [
+          33.0,
+          28.5,
+          26.20274247074036
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GSwitchB",
+        "kg": 0.001,
+        "com": [
+          -33.0,
+          28.5,
+          26.20274247074036
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GSwitchKeeperA",
+        "kg": 0.000220918399999999,
+        "com": [
+          33.0,
+          30.270335008310777,
+          31.108022481377702
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GSwitchKeeperB",
+        "kg": 0.000220918399999999,
+        "com": [
+          -33.0,
+          30.270335008310777,
+          31.108022481377702
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GWSRetainerClip",
+        "kg": 0.00015889414467956393,
+        "com": [
+          -1.650839318073977e-16,
+          73.79999999999997,
+          7.226687316135346
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "GXT60",
+        "kg": 0.015,
+        "com": [
+          -0.3230375523666913,
+          -11.149999999999999,
+          -66.44395105491631
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "MainGear",
+        "kg": 0.011734605272182489,
+        "com": [
+          52.42690422030853,
+          -30.64641942506718,
+          25.715399238085887
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "MainMotor",
+        "kg": 0.28,
+        "com": [
+          -1.1921371771208163e-15,
+          -30.961818402781038,
+          25.980050402351512
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "PendulumFrame",
+        "kg": 0.15987600549663172,
+        "com": [
+          -2.7989948991252263,
+          -4.608050611914447,
+          -4.467796383805359
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "PoleBearingL",
+        "kg": 0.012,
+        "com": [
+          -90.25,
+          -3.4257476240018355e-16,
+          1.2866718000271174e-15
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "PoleBearingR",
+        "kg": 0.012,
+        "com": [
+          90.25000000000001,
+          -3.4257476240018355e-16,
+          1.2866718000271174e-15
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "ShellLeftJ",
+        "kg": 0.16566,
+        "com": [
+          -47.578026006649615,
+          2.6208987369132928e-08,
+          -0.016269488827365394
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "ShellRightJ",
+        "kg": 0.20212,
+        "com": [
+          43.08925078001677,
+          -1.0679905962119587e-08,
+          3.1459414395806516e-08
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "SideMotorL",
+        "kg": 0.28,
+        "com": [
+          -25.95235150854124,
+          -24.088701828918886,
+          -27.18145711778794
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "SideMotorR",
+        "kg": 0.28,
+        "com": [
+          25.952351508541245,
+          -24.08870182891889,
+          -27.181457117787943
+        ],
+        "body": "fixed"
+      },
+      {
+        "part": "WSGearPrint",
+        "kg": 0.0009959157973350764,
+        "com": [
+          -1.2263775199203772e-09,
+          68.81840855992368,
+          -33.02094387815872
+        ],
+        "body": "moving"
+      },
+      {
+        "part": "WSMotor",
+        "kg": 0.28,
+        "com": [
+          -5.960685885604081e-16,
+          39.447931598903466,
+          -33.41778343397266
+        ],
+        "body": "moving"
+      }
+    ],
+    "lean_extrema_deg": [
+      -51.00600914710027,
+      50.996664363909964
+    ],
+    "difference_deg": 0.009344783190307737
+  },
+  "battery_x_mm": -4.2,
+  "errors": [],
+  "topology": {
+    "Battery": {
+      "valid": true,
+      "solids": 1,
+      "volume": 39375.0
+    },
+    "MainGear": {
+      "valid": true,
+      "solids": 1,
+      "volume": 13805.417967273517
+    },
+    "GCoinRetainerR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 578.7802772846961
+    },
+    "GArmGearR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 34662.383746496
+    },
+    "GPoleAdapterL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1010.1791177617981
+    },
+    "GOutputSpacerR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 212.81384254866333
+    },
+    "GCoinRetainerL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 578.7802772846926
+    },
+    "GPoleAdapterR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1010.1791177617981
+    },
+    "BatteryCase": {
+      "valid": true,
+      "solids": 1,
+      "volume": 39215.25663665566
+    },
+    "SideMotorL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 71639.71693875533
+    },
+    "GCoins": {
+      "valid": true,
+      "solids": 32,
+      "volume": 13364.275458110564
+    },
+    "GArmLidR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 5533.169276152785
+    },
+    "GSwitchA": {
+      "valid": true,
+      "solids": 1,
+      "volume": 133.2034561394042
+    },
+    "GBoard_stepdown": {
+      "valid": true,
+      "solids": 1,
+      "volume": 15496.935999999992
+    },
+    "GBoard_cnc": {
+      "valid": true,
+      "solids": 1,
+      "volume": 35043.71999999999
+    },
+    "ShellRightJ": {
+      "valid": true,
+      "solids": 1,
+      "volume": 229737.55741951225
+    },
+    "GArmR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 4247.335671385219
+    },
+    "GOutputSpacerL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 212.81384254866333
+    },
+    "GSwitchKeeperA": {
+      "valid": true,
+      "solids": 1,
+      "volume": 259.90399999999886
+    },
+    "PoleBearingR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 2474.004214701962
+    },
+    "GArmPinionR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 683.8576621523032
+    },
+    "GXT60": {
+      "valid": true,
+      "solids": 1,
+      "volume": 3956.475
+    },
+    "WSGearPrint": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1171.6656439236194
+    },
+    "PendulumFrame": {
+      "valid": true,
+      "solids": 1,
+      "volume": 289106.7007172364
+    },
+    "GSideExtL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1161.4341627895637
+    },
+    "CapR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 7477.03350659333
+    },
+    "CapL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 7477.033506088404
+    },
+    "GArmGearL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 34662.383746496
+    },
+    "GWSRetainerClip": {
+      "valid": true,
+      "solids": 1,
+      "volume": 186.9342878583105
+    },
+    "MainMotor": {
+      "valid": true,
+      "solids": 1,
+      "volume": 73239.46693875531
+    },
+    "GBoard_steck": {
+      "valid": true,
+      "solids": 1,
+      "volume": 9395.278000000004
+    },
+    "PoleBearingL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 2474.004214701962
+    },
+    "GArmL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 4247.335671385219
+    },
+    "GSwitchKeeperB": {
+      "valid": true,
+      "solids": 1,
+      "volume": 259.90399999999886
+    },
+    "WSMotor": {
+      "valid": true,
+      "solids": 1,
+      "volume": 73239.46693875531
+    },
+    "GArmLidL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 5504.762615142675
+    },
+    "SideMotorR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 71639.71693875533
+    },
+    "GArmPlateR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 11998.566902481132
+    },
+    "GArmPinionL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 683.8576621523032
+    },
+    "ShellLeftJ": {
+      "valid": true,
+      "solids": 1,
+      "volume": 176153.7010291419
+    },
+    "GSideExtR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1161.4341627895637
+    },
+    "GSwitchB": {
+      "valid": true,
+      "solids": 1,
+      "volume": 133.20345613940418
+    }
+  },
+  "candidate_sha256": "4a3e884e7070f3acf7c8be708441c5943670bd2ede2d43403911253fe7caeddc",
+  "retained_geometry_certificate": {
+    "MainGear": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "1252be17a6989b0100a576a13bd5cb9772b1139646474a75d6c7e4bf2509b0a2"
+    },
+    "GCoinRetainerR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 9.992007221626409e-15,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "c50103cc95d050ab55cdf5622f7c07fec0ffb9fd9844bf5c794da826e10415ad"
+    },
+    "GArmGearR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "4ed93af36f7a405104c5fd88279b7ba55c5611a783ea9b38585b95accd616061"
+    },
+    "GPoleAdapterL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 4.485242824726802e-16,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "ce3d2cd04268f075a61e520c911a9456223e658b514797d167ca6e5475107105"
+    },
+    "GOutputSpacerR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 3.0531133177191805e-16,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "0821328dff647af80b04d7f5ca7b26863e0363147e91a285bdfeb1ca55758afe"
+    },
+    "GCoinRetainerL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 4.1038201017011056e-16,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "8b0f47a6ab27957ccecef80d24bc66dd35fdf381951f13b7998c7ec67641a2b9"
+    },
+    "GPoleAdapterR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 4.485242824726802e-16,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "dcd39b465c7a8d083a3bf8c123f4ac5e7c31b0ffdd54ca4c4b478648f552f9de"
+    },
+    "SideMotorL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "919b19962a9d154cac49a4e3abc6049244ce72ba3e2412346c2681472e25a6d1"
+    },
+    "GCoins": {
+      "equivalent": true,
+      "exact_bytes": true,
+      "same_structure": true,
+      "max_numeric_error": 0.0,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "2124692e24a143d6a5ca199e29bfbf7b40cd1bdc436d115d988ceed5e37a35c8"
+    },
+    "GArmLidR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 1.021405182655144e-14,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "c0fd7c22d83636bc1a4ff27026bd65e62e5ab2a92246d818a7f511ebc2109ab7"
+    },
+    "GSwitchA": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "d56785c7e96d51568e0bed04f9ff016897272c9694f0eb3116cfe1879b261689"
+    },
+    "GBoard_stepdown": {
+      "equivalent": true,
+      "exact_bytes": true,
+      "same_structure": true,
+      "max_numeric_error": 0.0,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "6bfe57a45d27205b50df0da90f961cb82f637e4708092fd15bb3c46b2fee5b60"
+    },
+    "GBoard_cnc": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 4.472859916023392e-16,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "c28288921157f0d818abef9e2b3e5dbbf4ffd72b5f83cab33eb91f52a0a2ec73"
+    },
+    "ShellRightJ": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "00ef37af427922bc2d946847705f132383b3c3e5d26b0e148a05139f34645237"
+    },
+    "GArmR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 9.992007221626409e-15,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "7235ecf23a55a25c85ffa72fe8447d8171bbfc4e25ea61c131221e549b3d8f45"
+    },
+    "GOutputSpacerL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 3.0531133177191805e-16,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "358c33bf2e5ea0b3e99396c4910601ac08a16cb3c56c0c1edf2f48e9110cd7c2"
+    },
+    "GSwitchKeeperA": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "33786fe1b8b03bd20511fd320c40d524bc54e5d10a35c6da1515473cc9b0fd14"
+    },
+    "PoleBearingR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "e44f383e8e762e630e66789a066f97623ca76074920a0bc71b178c63a971b1fd"
+    },
+    "GArmPinionR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "1b2a400c60c049e2f369e981b1c3b85515272a4c2520cffa215a363cd585f3a5"
+    },
+    "GXT60": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "c8285ac2604df1748b7ef8571bbda2cc12972503333f730c8342c2e82828074d"
+    },
+    "WSGearPrint": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "584c8eecc43f7c8051e59c067f3106a3ad073515375aaa7ae5ffce246af08daf"
+    },
+    "GSideExtL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 9.992007221626409e-15,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "ab8156d4366c4cfb52c0621bdc62dc20e7aec7ee3b0852a4a5cc011d52f73e25"
+    },
+    "CapR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "cec396644419928a7df709dfe8ec6ef9e644dfca3fa546bcf1f3d5773df65f14"
+    },
+    "CapL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "6673a7f488166fd6e4270c43b51298bb29b6202352133763da7c636d1d6203dc"
+    },
+    "GArmGearL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "b284e096ebe3615cea8ab749b9b46f8daed61dea475994dc6993c8a36939e640"
+    },
+    "GWSRetainerClip": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 9.992007221626409e-15,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "698b9fa72751169331ec9e24a058897aef0f5bce71eabb5587e01cdd9562eee9"
+    },
+    "MainMotor": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "ee5091b8ab46bc48d6ab45b6163a389c4bb713ec14d27c4b136b406c8b96423d"
+    },
+    "GBoard_steck": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "337a01bd2255043a44592ffd4873e52d1dc451af9ac99a7387e11b61bbfc1d94"
+    },
+    "PoleBearingL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "f352413228919038ffe28d3b875d658fa4f41f7cd1a7b5e3146b6e1bc56dc379"
+    },
+    "GArmL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 9.992007221626409e-15,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "f0518714ad89890415062aaeee41d2e7a055fc1c7ed4096a1aed3f819c08c063"
+    },
+    "GSwitchKeeperB": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "ba049ac1f981b9413fb833ec5bd6c478136817eb11158a3ec137b27517100cf5"
+    },
+    "WSMotor": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "1afa033c8ac3a93e33204b65065c7440cc2765c8d102f1f8fbba4cf1e42499eb"
+    },
+    "GArmLidL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 1.021405182655144e-14,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "ef1e78e3be34a50ab64fce8b395f2d96852c46aa24d1543c15d83ed981dc31d5"
+    },
+    "SideMotorR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "fb38dcc30506bff57fff719f98038a30a3a43b34388be91df688bbe8c9074bb8"
+    },
+    "GArmPlateR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 1.021405182655144e-14,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "9daa4547edd59d4927199b4ee9ba2e49341fd961bc3bc9c329ceb45fb5d6c797"
+    },
+    "GArmPinionL": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "0799932a0c3fc0ed134a334d180561959b401561ffcfc1492287d1eb012b531e"
+    },
+    "ShellLeftJ": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "294055cf426f4764da1c873085a016950e7f2b1ee444caa38a9fc3b077a0cde1"
+    },
+    "GSideExtR": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": true,
+      "max_numeric_error": 9.992007221626409e-15,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "7292d6d83d8037eaa34a2560a9474f87fb9d9c4fcbd087ac11cd4d0a0a78be2c"
+    },
+    "GSwitchB": {
+      "equivalent": true,
+      "exact_bytes": false,
+      "same_structure": false,
+      "max_numeric_error": null,
+      "method": "Byteidentical saved native BREP payload",
+      "saved_payload_sha256": "68452506136704af479cdcc9920454a4015145321b02e7a0c2303101e5ed512a"
+    }
+  },
+  "retained_geometry_byteidentical": {
+    "MainGear": false,
+    "GCoinRetainerR": false,
+    "GArmGearR": false,
+    "GPoleAdapterL": false,
+    "GOutputSpacerR": false,
+    "GCoinRetainerL": false,
+    "GPoleAdapterR": false,
+    "SideMotorL": false,
+    "GCoins": true,
+    "GArmLidR": false,
+    "GSwitchA": false,
+    "GBoard_stepdown": true,
+    "GBoard_cnc": false,
+    "ShellRightJ": false,
+    "GArmR": false,
+    "GOutputSpacerL": false,
+    "GSwitchKeeperA": false,
+    "PoleBearingR": false,
+    "GArmPinionR": false,
+    "GXT60": false,
+    "WSGearPrint": false,
+    "GSideExtL": false,
+    "CapR": false,
+    "CapL": false,
+    "GArmGearL": false,
+    "GWSRetainerClip": false,
+    "MainMotor": false,
+    "GBoard_steck": false,
+    "PoleBearingL": false,
+    "GArmL": false,
+    "GSwitchKeeperB": false,
+    "WSMotor": false,
+    "GArmLidL": false,
+    "SideMotorR": false,
+    "GArmPlateR": false,
+    "GArmPinionL": false,
+    "ShellLeftJ": false,
+    "GSideExtR": false,
+    "GSwitchB": false
+  },
+  "retained_geometry_equivalent": {
+    "MainGear": true,
+    "GCoinRetainerR": true,
+    "GArmGearR": true,
+    "GPoleAdapterL": true,
+    "GOutputSpacerR": true,
+    "GCoinRetainerL": true,
+    "GPoleAdapterR": true,
+    "SideMotorL": true,
+    "GCoins": true,
+    "GArmLidR": true,
+    "GSwitchA": true,
+    "GBoard_stepdown": true,
+    "GBoard_cnc": true,
+    "ShellRightJ": true,
+    "GArmR": true,
+    "GOutputSpacerL": true,
+    "GSwitchKeeperA": true,
+    "PoleBearingR": true,
+    "GArmPinionR": true,
+    "GXT60": true,
+    "WSGearPrint": true,
+    "GSideExtL": true,
+    "CapR": true,
+    "CapL": true,
+    "GArmGearL": true,
+    "GWSRetainerClip": true,
+    "MainMotor": true,
+    "GBoard_steck": true,
+    "PoleBearingL": true,
+    "GArmL": true,
+    "GSwitchKeeperB": true,
+    "WSMotor": true,
+    "GArmLidL": true,
+    "SideMotorR": true,
+    "GArmPlateR": true,
+    "GArmPinionL": true,
+    "ShellLeftJ": true,
+    "GSideExtR": true,
+    "GSwitchB": true
+  },
+  "printed": [
+    "PendulumFrame",
+    "BatteryCase",
+    "GArmPlateR",
+    "WSGearPrint",
+    "MainGear",
+    "GSideExtR",
+    "GSideExtL",
+    "GArmR",
+    "GArmL",
+    "CapR",
+    "CapL",
+    "ShellRightJ",
+    "ShellLeftJ",
+    "GArmGearR",
+    "GArmGearL",
+    "GArmPinionR",
+    "GArmPinionL",
+    "GArmLidR",
+    "GArmLidL",
+    "GPoleAdapterR",
+    "GPoleAdapterL",
+    "GOutputSpacerR",
+    "GOutputSpacerL",
+    "GCoinRetainerR",
+    "GCoinRetainerL",
+    "GWSRetainerClip",
+    "GSwitchKeeperA",
+    "GSwitchKeeperB"
+  ],
+  "hardware": [
+    "SideMotorR",
+    "SideMotorL",
+    "MainMotor",
+    "WSMotor",
+    "GBoard_cnc",
+    "GBoard_steck",
+    "GBoard_stepdown",
+    "Battery",
+    "PoleBearingR",
+    "PoleBearingL",
+    "GSwitchA",
+    "GSwitchB",
+    "GXT60",
+    "GCoins"
+  ],
+  "exported": 26
+}

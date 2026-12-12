@@ -1,0 +1,2559 @@
+{
+  "ready": true,
+  "diagnostic_only": false,
+  "candidate_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+  "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075",
+  "wire_diameter_mm": 3.0,
+  "min_centerline_bend_mm": 8.0,
+  "assumptions": [
+    "Two stock leads exit upper short face near center, each3mm outerdiameter. Actual leadlength notsupplied. Existingpreconnected XT laysin from rear\u2212Y notch; no plugthreading."
+  ],
+  "batches": {
+    "installed": [
+      {
+        "a": "wireBundle",
+        "b": "GArmPinionR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmSpacerR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "ShellRightJ",
+        "volume": 0.0,
+        "bounds": [
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ]
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmGearR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmPlateR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "SideMotorR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GBoard_cnc",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmLidL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GSwitchKeeperB",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GBoard_stepdown",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmLidR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GPoleAdapterR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "PoleBearingL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmGearL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "MainGear",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmPinionL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GBoard_steck",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "CapL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "CapR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "MainMotor",
+        "volume": 0.0,
+        "bounds": [
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ]
+      },
+      {
+        "a": "wireBundle",
+        "b": "GSideExtL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "PoleBearingR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GXT60",
+        "volume": 0.0,
+        "bounds": [
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ]
+      },
+      {
+        "a": "wireBundle",
+        "b": "GSideExtR",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "Battery",
+        "volume": 0.0,
+        "bounds": [
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ]
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GSwitchA",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "ShellLeftJ",
+        "volume": 0.0,
+        "bounds": [
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ]
+      },
+      {
+        "a": "wireBundle",
+        "b": "GWSRetainerClip",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "SideMotorL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GSwitchB",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GPoleAdapterL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GSwitchKeeperA",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GArmSpacerL",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "port_frame",
+        "volume": 0.0,
+        "bounds": [
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308,
+          1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ]
+      }
+    ],
+    "swing": [
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase-3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor-3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint-3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins-3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer0-3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer1-3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase0",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor0",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint0",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins0",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer00",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer10",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins3",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer03",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer13",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins6",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer06",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer16",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins9",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer09",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer19",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins12",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer012",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer112",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins15",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer015",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer115",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins18",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer018",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer118",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins21",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer021",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer121",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins24",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer024",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer124",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins27",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer027",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer127",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins30",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer030",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer130",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins33",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer033",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer133",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins36",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer036",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer136",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins39",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer039",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer139",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins42",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer042",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer142",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins45",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer045",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer145",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins48",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer048",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer148",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins51",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer051",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer151",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins54",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer054",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer154",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins57",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer057",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer157",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins60",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer060",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer160",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins63",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer063",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer163",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins66",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer066",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer166",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins69",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer069",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer169",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins72",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer072",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer172",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins75",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer075",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer175",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins78",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer078",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer178",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins81",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer081",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer181",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins84",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer084",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer184",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins87",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer087",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer187",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "BatteryCase90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSMotor90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "WSGearPrint90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoins90",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer090",
+        "volume": 0.0,
+        "bounds": null
+      },
+      {
+        "a": "wireBundle",
+        "b": "GCoinRetainer190",
+        "volume": 0.0,
+        "bounds": null
+      }
+    ]
+  },
+  "frame": {
+    "valid": true,
+    "solids": 1,
+    "net_volume_change_mm3": 0.0,
+    "port": "open\u2212Y,12mmXwide",
+    "main_web_slot": "open\u2212Y,8mmXwide",
+    "reinforcement": "frontY13..18.6 rootband6mmZthick"
+  },
+  "route": {
+    "battery_x_mm": -9.643513042455458,
+    "exit_y_mm": 8.45,
+    "xt_center_mm": [
+      8.150000000000002,
+      -7.550000000000002,
+      -22.0
+    ],
+    "bundle_outer_diameter_mm": 6.0,
+    "two_leads_outer_diameter_mm": 3.0,
+    "bundle_bend_mm": 12.304563242878967,
+    "individual_centerline_min_bend_bound_mm": 10.804563242878967,
+    "lead_length_mm": 75.15592548945955,
+    "recommended_extra_service_slack_mm": 10.0,
+    "vertices_mm": [
+      [
+        -9.643513042455458,
+        9.45,
+        -8.5
+      ],
+      [
+        -9.643513042455458,
+        9.45,
+        3.0
+      ],
+      [
+        -0.7467565212277281,
+        0.9499999999999988,
+        15.304563242878967
+      ],
+      [
+        8.150000000000002,
+        -7.550000000000002,
+        3.0
+      ],
+      [
+        8.150000000000002,
+        -7.550000000000002,
+        -22.0
+      ]
+    ]
+  },
+  "hits": [],
+  "swing_hits": []
+}

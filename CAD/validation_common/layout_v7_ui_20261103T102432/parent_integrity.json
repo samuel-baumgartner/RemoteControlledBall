@@ -1,0 +1,21 @@
+{
+  "ready": true,
+  "expected": [
+    {
+      "version": 7,
+      "candidate": "revision_layout_v7/candidate/Ball_v7.FCStd",
+      "module": "ballgen7_layout",
+      "model_sha256": "12692f558449fd05eb7d62d7ab1841d253ad1c17bb48c98dc574e8149637715f",
+      "generator_sha256": "b4934d333e788660b9db075400d315bcbfd6dd9d3949bfbacbf1a88b2fa1ace3"
+    }
+  ],
+  "startup": [
+    {
+      "version": 7,
+      "proxy_module": "ballgen7_layout",
+      "proxy_class": "Gen",
+      "restored_proxies": 81
+    }
+  ],
+  "scope": "Exact relocated models and sources; installed startup, coupled Apply/Cancel, colors, camera and visible motion panel; independent current-BOM V7/V8 lean extrema."
+}

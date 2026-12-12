@@ -1,0 +1,925 @@
+{
+  "checks": {
+    "Right Hand shaft +X165": {
+      "axis_exclusions": 177,
+      "envelope_result": {
+        "overlap_mm3": {
+          "AxialRightBayFrame": 145.34783877700394,
+          "HandRCaptiveHub": 138.48098445023095,
+          "HandRCaptiveLock": 0.7220637189187521,
+          "HandRLowerJaw": 8.610775988883596,
+          "HandRPart016": 0.28673372111448153,
+          "HandRPart017": 0.2867337211144818,
+          "HandRPart018": 12.986392514680237,
+          "HandRPart019": 15.521747778269468,
+          "InstalledPiece001": 1898.3963031519431,
+          "InstalledPiece067": 10.037717101195375,
+          "InstalledPiece224": 1083.540904826785,
+          "InstalledPiece226": 335.9779889457241,
+          "ShoulderRCouplingScrew": 0.5223418866014752
+        },
+        "status": "overlap",
+        "tested": [
+          "AxialRightBayFrame",
+          "HandRCaptiveHub",
+          "HandRCaptiveLock",
+          "HandRLowerJaw",
+          "HandRPart016",
+          "HandRPart017",
+          "HandRPart018",
+          "HandRPart019",
+          "InstalledPiece001",
+          "InstalledPiece067",
+          "InstalledPiece224",
+          "InstalledPiece226",
+          "ShoulderRCouplingScrew"
+        ],
+        "unchecked": []
+      },
+      "members_checked": [
+        "AxialRightBayFrame",
+        "HandRCaptiveHub",
+        "HandRCaptiveLock",
+        "HandRLowerJaw",
+        "HandRPart016",
+        "HandRPart017",
+        "HandRPart018",
+        "HandRPart019",
+        "InstalledPiece001",
+        "InstalledPiece067",
+        "InstalledPiece224",
+        "InstalledPiece226",
+        "ShoulderRCouplingScrew"
+      ],
+      "missing": [
+        "InstalledPiece292"
+      ],
+      "profile_error": "body `Initial0`: the operation failed: SMLib: SMLib's check refuses the result: 12 failed tests:\nSmBSplineCurve::Test #3 Warn Coincident CPts: BSplineCurve's 1st two control points are coincident - not an error by itself, but commonly part of a problem. (offset=8.2937326e-13, tolerance=6.3340005e-11) [owner SmBSplineCurve]\nSmBSplineCurve::Test #12 Bad SpeedPt: 3D BSplineCurve Warning: Interior 1st Deriv too slow, less than AvgSpeed/10000 (often an almost kink or almost singular point - never good practice) (offset=1.548146e-12, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #14 Bad CurveCusp: 3D BSplineCurve Warning: Extremely small radius of curvature (often an almost kink point - sometimes what's desired) (offset=8.1163537e-24, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #3 Warn Coincident CPts: BSplineCurve's 1st two control points are coincident - not an error by itself, but commonly part of a problem. (offset=8.2947175e-13, tolerance=4.6520537e-12) [owner SmBSplineCurve]\nSmBSplineCurve::Test #11 Bad SpeedPt: 2D BSplineCurve Warning: Interior 1st Deriv too slow, less than AvgSpeed/10000 (often an almost kink or almost singular point - never good practice) (offset=1.5485169e-12, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #13 Bad CurveCusp: 2D BSplineCurve Warning: Extremely small radius of curvature (often an almost kink point - sometimes what's desired) (offset=8.1370847e-24, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #3 Warn Coincident CPts: BSplineCurve's 1st two control points are coincident - not an error by itself, but commonly part of a problem. (offset=8.2937326e-13, tolerance=6.2179995e-11) [owner SmBSplineCurve]\nSmBSplineCurve::Test #12 Bad SpeedPt: 3D BSplineCurve Warning: Interior 1st Deriv too slow, less than AvgSpeed/10000 (often an almost kink or almost singular point - never good practice) (offset=1.5476977e-12, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #14 Bad CurveCusp: 3D BSplineCurve Warning: Extremely small radius of curvature (often an almost kink point - sometimes what's desired) (offset=8.1577133e-24, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #3 Warn Coincident CPts: BSplineCurve's 1st two control points are coincident - not an error by itself, but commonly part of a problem. (offset=8.2947175e-13, tolerance=4.6520537e-12) [owner SmBSplineCurve]\nSmBSplineCurve::Test #11 Bad SpeedPt: 2D BSplineCurve Warning: Interior 1st Deriv too slow, less than AvgSpeed/10000 (often an almost kink or almost singular point - never good practice) (offset=1.5485169e-12, tolerance=1.2368829e-05) [owner SmBSplineCurve]\nSmBSplineCurve::Test #13 Bad CurveCusp: 2D BSplineCurve Warning: Extremely small radius of curvature (often an almost kink point - sometimes what's desired) (offset=8.1370847e-24, tolerance=1.2368829e-05) [owner SmBSplineCurve]\n",
+      "proof": "conservative swept box",
+      "reversible": false,
+      "slices": [],
+      "source_bounds_mm": [
+        [
+          61.18,
+          -5.8,
+          -5.8
+        ],
+        [
+          108.00000000000001,
+          5.8,
+          5.8
+        ]
+      ],
+      "status": "open",
+      "stroke_mm": [
+        165,
+        0,
+        0
+      ],
+      "sweep_bounds_mm": [
+        [
+          61.18,
+          -5.8,
+          -5.8
+        ],
+        [
+          273.0,
+          5.8,
+          5.8
+        ]
+      ]
+    },
+    "Right Pitch shaft +X170": {
+      "axis_exclusions": 175,
+      "envelope_result": {
+        "overlap_mm3": {
+          "AxialRightBayFrame": 8.46748051664333,
+          "HandRCaptiveLock": 0.15118286326870134,
+          "InstalledPiece001": 164.07660497585994,
+          "InstalledPiece012": 483.927604224123,
+          "InstalledPiece224": 63.496135393955,
+          "PitchRPart021": 54.55448139832944,
+          "PitchRPart022": 4.122957721490793
+        },
+        "status": "overlap",
+        "tested": [
+          "AxialRightBayFrame",
+          "HandRCaptiveHub",
+          "HandRCaptiveLock",
+          "HandRPart018",
+          "HandRPart019",
+          "HandRPart022",
+          "HandRPart023",
+          "HandRPart030",
+          "HandRPart031",
+          "InstalledPiece001",
+          "InstalledPiece012",
+          "InstalledPiece067",
+          "InstalledPiece224",
+          "InstalledPiece226",
+          "PitchRPart021",
+          "PitchRPart022"
+        ],
+        "unchecked": [
+          {
+            "a": "PathBox",
+            "a_part": {
+              "component": "",
+              "path": [],
+              "path_ids": []
+            },
+            "b": "HandRCaptiveHub",
+            "b_part": {
+              "component": "HandRCaptiveHub",
+              "path": [
+                "HandRCaptiveHub:1"
+              ],
+              "path_ids": [
+                26
+              ]
+            },
+            "reason": "the operation failed: SMLib boolean: operation: SMLib's result is not a closed solid"
+          }
+        ]
+      },
+      "members_checked": [
+        "AxialRightBayFrame",
+        "HandRCaptiveHub",
+        "HandRCaptiveLock",
+        "HandRPart018",
+        "HandRPart019",
+        "HandRPart022",
+        "HandRPart023",
+        "HandRPart030",
+        "HandRPart031",
+        "InstalledPiece001",
+        "InstalledPiece012",
+        "InstalledPiece067",
+        "InstalledPiece224",
+        "InstalledPiece226",
+        "PitchRPart021",
+        "PitchRPart022"
+      ],
+      "missing": [
+        "InstalledPiece292"
+      ],
+      "profile_error": "SMLib boolean: operation: solidcore: SmApiBoolean: boolean::topology_intersector::p1::relate: relating the operands' entities failed: the edge from (58.3, 2, -0.00000000000000036739403974420594) to (58.3, 0, 2) of the B-rep is related to the edge from (58.29999749999999, 2.0000000000000004, 0) to (58.29999749999999, 0.0000000000000004807904312876593, 2) and was asked for the edge from (58.29999749999999, 0.0000000000000004807904312876593, 2) to (58.29999749999999, 2.0000000000000004, 0): another entity is already related to the other one",
+      "proof": "conservative swept box",
+      "reversible": false,
+      "slices": [],
+      "source_bounds_mm": [
+        [
+          58.3,
+          -3.0,
+          -3.100868364730212
+        ],
+        [
+          119.0,
+          3.0,
+          3.0
+        ]
+      ],
+      "status": "open",
+      "stroke_mm": [
+        170,
+        0,
+        0
+      ],
+      "sweep_bounds_mm": [
+        [
+          58.3,
+          -3.0,
+          -3.100868364730212
+        ],
+        [
+          289.0,
+          3.0,
+          3.0
+        ]
+      ]
+    }
+  },
+  "imports": {
+    "AxialRightBayFrame": {
+      "body": "AxialRightBayFrame",
+      "component": 49,
+      "format": "step",
+      "occurrence": 50,
+      "parity": {
+        "bbox": {
+          "max": [
+            76.70000000000002,
+            51.174128254518,
+            59.1
+          ],
+          "min": [
+            -1.1266750552155648e-15,
+            -63.0,
+            -77.0
+          ]
+        },
+        "center_of_mass_mm": [
+          48.4131742125509,
+          -4.629193156501668,
+          -11.422385373340909
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.02038785521290265,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 6.9588962077205e-06,
+        "pass": true,
+        "volume_mm3": 68331.65901878868
+      },
+      "reader": "solidcraft"
+    },
+    "HandRCaptiveHub": {
+      "body": "HandRCaptiveHub",
+      "component": 25,
+      "format": "step",
+      "occurrence": 26,
+      "parity": {
+        "bbox": {
+          "max": [
+            63.5,
+            6.15,
+            6.15
+          ],
+          "min": [
+            61.1,
+            -6.15,
+            -6.15
+          ]
+        },
+        "center_of_mass_mm": [
+          62.29427937441973,
+          -0.04424565637483603,
+          2.5228706020999157e-05
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0010311170965735528,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 1.849272859993285e-05,
+        "pass": true,
+        "volume_mm3": 150.24710457323363
+      },
+      "reader": "solidcraft"
+    },
+    "HandRCaptiveLock": {
+      "body": "HandRCaptiveLock",
+      "component": 16,
+      "format": "step",
+      "occurrence": 17,
+      "parity": {
+        "bbox": {
+          "max": [
+            62.84,
+            4.02,
+            0.5
+          ],
+          "min": [
+            61.84,
+            2.5599999999999996,
+            -0.5
+          ]
+        },
+        "center_of_mass_mm": [
+          62.339998352699816,
+          3.3657720532462663,
+          -3.243125344171957e-10
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.4954514648835016e-07,
+        "max_bound_delta_mm": 4.440892098500626e-16,
+        "max_centroid_delta_mm": 6.90281254378533e-08,
+        "pass": true,
+        "volume_mm3": 0.7220637189187498
+      },
+      "reader": "solidcraft"
+    },
+    "HandRLowerJaw": {
+      "body": "HandRLowerJaw",
+      "component": 64,
+      "format": "step",
+      "occurrence": 65,
+      "parity": {
+        "bbox": {
+          "max": [
+            62.95000000000001,
+            -3.8648673974666887,
+            2.42
+          ],
+          "min": [
+            61.1,
+            -8.12,
+            -2.42
+          ]
+        },
+        "center_of_mass_mm": [
+          62.19597739081438,
+          -5.983326161553574,
+          -1.5146491564894334e-16
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.7763568394002505e-14,
+        "max_bound_delta_mm": 1.2168044349891716e-13,
+        "max_centroid_delta_mm": 7.105427357601002e-15,
+        "pass": true,
+        "volume_mm3": 17.958260490079436
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart016": {
+      "body": "HandRPart016",
+      "component": 55,
+      "format": "step",
+      "occurrence": 56,
+      "parity": {
+        "bbox": {
+          "max": [
+            63.46,
+            3.1000000000000005,
+            -5.4399999999999995
+          ],
+          "min": [
+            61.220000000000006,
+            -3.1500000000000004,
+            -7.68
+          ]
+        },
+        "center_of_mass_mm": [
+          62.34,
+          0.5790763817418144,
+          -6.56
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.552713678800501e-15,
+        "max_bound_delta_mm": 8.881784197001252e-16,
+        "max_centroid_delta_mm": 7.105427357601002e-15,
+        "pass": true,
+        "volume_mm3": 9.03547179913653
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart017": {
+      "body": "HandRPart017",
+      "component": 58,
+      "format": "step",
+      "occurrence": 59,
+      "parity": {
+        "bbox": {
+          "max": [
+            63.46,
+            3.1000000000000005,
+            7.68
+          ],
+          "min": [
+            61.220000000000006,
+            -3.1500000000000004,
+            5.4399999999999995
+          ]
+        },
+        "center_of_mass_mm": [
+          62.34,
+          0.5790763817418145,
+          6.56
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.552713678800501e-15,
+        "max_bound_delta_mm": 8.881784197001252e-16,
+        "max_centroid_delta_mm": 7.105427357601002e-15,
+        "pass": true,
+        "volume_mm3": 9.03547179913653
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart018": {
+      "body": "HandRPart018",
+      "component": 37,
+      "format": "step",
+      "occurrence": 38,
+      "parity": {
+        "bbox": {
+          "max": [
+            62.950000000000344,
+            7.94,
+            7.939990931985
+          ],
+          "min": [
+            50.79999999999999,
+            0.0119999999999963,
+            -7.939990931985
+          ]
+        },
+        "center_of_mass_mm": [
+          57.12832138874239,
+          3.9760157382886328,
+          -0.04629401860948048
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0007212987222260381,
+        "max_bound_delta_mm": 1.0000016459343897e-07,
+        "max_centroid_delta_mm": 4.371500054389799e-06,
+        "pass": true,
+        "volume_mm3": 387.05946514423675
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart019": {
+      "body": "HandRPart019",
+      "component": 34,
+      "format": "step",
+      "occurrence": 35,
+      "parity": {
+        "bbox": {
+          "max": [
+            62.950000000000344,
+            -0.01199999999999114,
+            7.939990931985
+          ],
+          "min": [
+            50.79999999999999,
+            -7.94,
+            -7.939990931985
+          ]
+        },
+        "center_of_mass_mm": [
+          57.24841278342869,
+          -3.994415589455603,
+          0.0006820728585425122
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.00022791859487369948,
+        "max_bound_delta_mm": 1.0000016459343897e-07,
+        "max_centroid_delta_mm": 2.395211573968936e-06,
+        "pass": true,
+        "volume_mm3": 399.6356937280644
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart022": {
+      "body": "HandRPart022",
+      "component": 10,
+      "format": "step",
+      "occurrence": 11,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.290000000000155,
+            8.75,
+            8.7499972
+          ],
+          "min": [
+            57.809999999999995,
+            0.006999999999997876,
+            -8.7499972
+          ]
+        },
+        "center_of_mass_mm": [
+          58.53939818149191,
+          5.083758113937984,
+          -0.0692785989442807
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0016481405600430321,
+        "max_bound_delta_mm": 9.99999993922529e-08,
+        "max_centroid_delta_mm": 0.0001010339112575559,
+        "pass": true,
+        "volume_mm3": 52.26571013702286
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart023": {
+      "body": "HandRPart023",
+      "component": 7,
+      "format": "step",
+      "occurrence": 8,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.29,
+            -0.006999999999999632,
+            8.7499972
+          ],
+          "min": [
+            57.809999999999995,
+            -8.75,
+            -8.7499972
+          ]
+        },
+        "center_of_mass_mm": [
+          58.550000000000004,
+          -5.131585583733696,
+          -1.352728696522756e-14
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.9184653865522705e-13,
+        "max_bound_delta_mm": 4.476419235288631e-13,
+        "max_centroid_delta_mm": 1.687538997430238e-14,
+        "pass": true,
+        "volume_mm3": 53.394014266903376
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart030": {
+      "body": "HandRPart030",
+      "component": 28,
+      "format": "step",
+      "occurrence": 29,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.57,
+            3.0000000000000007e-17,
+            12.2
+          ],
+          "min": [
+            55.279999999999994,
+            -10.1,
+            -12.2
+          ]
+        },
+        "center_of_mass_mm": [
+          57.468242093089245,
+          -5.597431917196052,
+          3.8765176443622925e-15
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.000631828424957348,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 2.239239779407011e-06,
+        "pass": true,
+        "volume_mm3": 190.7451826836803
+      },
+      "reader": "solidcraft"
+    },
+    "HandRPart031": {
+      "body": "HandRPart031",
+      "component": 40,
+      "format": "step",
+      "occurrence": 41,
+      "parity": {
+        "bbox": {
+          "max": [
+            59.57000000000006,
+            57.400000000000006,
+            78.992187023105
+          ],
+          "min": [
+            2.0999999999999996,
+            -16.15,
+            -12.2
+          ]
+        },
+        "center_of_mass_mm": [
+          39.751079832779055,
+          16.675622893392315,
+          52.41927827962446
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0005564809225688805,
+        "max_bound_delta_mm": 9.99999993922529e-08,
+        "max_centroid_delta_mm": 2.2269415254072555e-06,
+        "pass": true,
+        "volume_mm3": 6754.001960367356
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece001": {
+      "body": "InstalledPiece001",
+      "component": 43,
+      "format": "step",
+      "occurrence": 44,
+      "parity": {
+        "bbox": {
+          "max": [
+            103.08000000000001,
+            8.6,
+            8.6
+          ],
+          "min": [
+            76.31,
+            -8.6,
+            -8.6
+          ]
+        },
+        "center_of_mass_mm": [
+          91.78654555527154,
+          -0.006815909700723385,
+          -0.0018001557501309128
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0007139827453102043,
+        "max_bound_delta_mm": 2.842170943040401e-14,
+        "max_centroid_delta_mm": 9.317178779610913e-07,
+        "pass": true,
+        "volume_mm3": 2541.1987976742525
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece012": {
+      "body": "InstalledPiece012",
+      "component": 22,
+      "format": "step",
+      "occurrence": 23,
+      "parity": {
+        "bbox": {
+          "max": [
+            108.0000000000001,
+            5.8,
+            5.8
+          ],
+          "min": [
+            61.17999999999999,
+            -5.8,
+            -5.8
+          ]
+        },
+        "center_of_mass_mm": [
+          93.56364233243269,
+          0.0060619436385076775,
+          -0.011823871312842644
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.0011299268212496827,
+        "max_bound_delta_mm": 1.0000000028043132e-07,
+        "max_centroid_delta_mm": 9.47501337122958e-06,
+        "pass": true,
+        "volume_mm3": 776.5670893790748
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece067": {
+      "body": "InstalledPiece067",
+      "component": 1,
+      "format": "step",
+      "occurrence": 2,
+      "parity": {
+        "bbox": {
+          "max": [
+            93.96,
+            11.98,
+            11.98
+          ],
+          "min": [
+            89.03999999999999,
+            -11.98,
+            -11.98
+          ]
+        },
+        "center_of_mass_mm": [
+          91.5,
+          -1.6856144286026985e-16,
+          -5.0256092900323e-16
+        ],
+        "closed": true,
+        "delta_volume_mm3": 6.821210263296962e-13,
+        "max_bound_delta_mm": 1.4210854715202004e-14,
+        "max_centroid_delta_mm": 2.862421129047024e-15,
+        "pass": true,
+        "volume_mm3": 1348.9067937779434
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece160": {
+      "body": "InstalledPiece160",
+      "component": 13,
+      "format": "step",
+      "occurrence": 14,
+      "parity": {
+        "bbox": {
+          "max": [
+            119.00000000000007,
+            3.0,
+            3.0
+          ],
+          "min": [
+            58.29999999999999,
+            -3.0,
+            -3.0
+          ]
+        },
+        "center_of_mass_mm": [
+          90.43822350519353,
+          -0.0019190922651767736,
+          0.0033584114640584964
+        ],
+        "closed": true,
+        "delta_volume_mm3": 2.8128199005550414e-05,
+        "max_bound_delta_mm": 9.999999983634211e-08,
+        "max_centroid_delta_mm": 8.944520430986813e-07,
+        "pass": true,
+        "volume_mm3": 809.7602472414679
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece224": {
+      "body": "InstalledPiece224",
+      "component": 52,
+      "format": "step",
+      "occurrence": 53,
+      "parity": {
+        "bbox": {
+          "max": [
+            77.25,
+            46.2,
+            46.20000000000001
+          ],
+          "min": [
+            66.0,
+            -46.2,
+            -46.2
+          ]
+        },
+        "center_of_mass_mm": [
+          73.13338582668189,
+          -0.0009792780992361595,
+          -0.00033577073669924815
+        ],
+        "closed": true,
+        "delta_volume_mm3": 6.18092599324882e-09,
+        "max_bound_delta_mm": 1.000000082740371e-07,
+        "max_centroid_delta_mm": 4.238363132680334e-12,
+        "pass": true,
+        "volume_mm3": 24614.342379316044
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece226": {
+      "body": "InstalledPiece226",
+      "component": 31,
+      "format": "step",
+      "occurrence": 32,
+      "parity": {
+        "bbox": {
+          "max": [
+            85.50000000000001,
+            32.75,
+            49.791204829279
+          ],
+          "min": [
+            54.5,
+            -32.75,
+            -55.3
+          ]
+        },
+        "center_of_mass_mm": [
+          77.21835833013951,
+          1.8629579800119307,
+          -0.49917808627735827
+        ],
+        "closed": true,
+        "delta_volume_mm3": 5.097444955026731e-08,
+        "max_bound_delta_mm": 4.689582056016661e-13,
+        "max_centroid_delta_mm": 1.6341150654852754e-10,
+        "pass": true,
+        "volume_mm3": 7974.734917420378
+      },
+      "reader": "solidcraft"
+    },
+    "InstalledPiece292": {
+      "attempts": {
+        "step:cadmpeg": {
+          "error": "/tmp/sc220-delivery-replay.oMdS7svs/step/InstalledPiece292.step: InstalledPiece292.step: this step file has no solids that can be imported (step:data:body#15: not imported: the outer shell is not closed)"
+        },
+        "step:solidcraft": {
+          "measurement_error": {
+            "area_mm2": 149398.2559574564,
+            "bbox": {
+              "max": [
+                97.128780492705,
+                109.99989772722518,
+                109.99989772722
+              ],
+              "min": [
+                -6.200000000000001,
+                -109.99989772722,
+                -109.99989772722
+              ]
+            },
+            "center_of_mass": null,
+            "closed": false,
+            "edges": 559,
+            "face_types": {
+              "cone": 3,
+              "cylinder": 261,
+              "plane": 35,
+              "sphere": 6
+            },
+            "faces": 305,
+            "kernel": {
+              "edges": 1024,
+              "faces": 321,
+              "shells": 121,
+              "vertices": 838
+            },
+            "material": "Default",
+            "measured_by": "smlib",
+            "name": "InstalledPiece292",
+            "notes": [],
+            "vertices": 393,
+            "volume_mm3": null
+          },
+          "pass": false
+        }
+      },
+      "missing": "InstalledPiece292"
+    },
+    "PitchRPart021": {
+      "body": "PitchRPart021",
+      "component": 19,
+      "format": "step",
+      "occurrence": 20,
+      "parity": {
+        "bbox": {
+          "max": [
+            60.85,
+            5.0,
+            4.999577482148
+          ],
+          "min": [
+            48.57,
+            -5.0,
+            -5.0
+          ]
+        },
+        "center_of_mass_mm": [
+          55.49898632895509,
+          -0.043267595155165615,
+          -0.13505311919884957
+        ],
+        "closed": true,
+        "delta_volume_mm3": 0.005560240756381063,
+        "max_bound_delta_mm": 1.0000000116860974e-07,
+        "max_centroid_delta_mm": 3.8079458690276624e-05,
+        "pass": true,
+        "volume_mm3": 492.60755930548817
+      },
+      "reader": "solidcraft"
+    },
+    "PitchRPart022": {
+      "body": "PitchRPart022",
+      "component": 4,
+      "format": "step",
+      "occurrence": 5,
+      "parity": {
+        "bbox": {
+          "max": [
+            60.730000000000004,
+            2.3700000000000006,
+            4.38
+          ],
+          "min": [
+            58.37,
+            -2.86,
+            2.02
+          ]
+        },
+        "center_of_mass_mm": [
+          59.55,
+          0.00883379121757566,
+          3.2
+        ],
+        "closed": true,
+        "delta_volume_mm3": 3.907985046680551e-14,
+        "max_bound_delta_mm": 7.105427357601002e-15,
+        "max_centroid_delta_mm": 1.1379786002407855e-15,
+        "pass": true,
+        "volume_mm3": 11.791955458878638
+      },
+      "reader": "solidcraft"
+    },
+    "ShoulderRCouplingScrew": {
+      "body": "ShoulderRCouplingScrew",
+      "component": 61,
+      "format": "step",
+      "occurrence": 62,
+      "parity": {
+        "bbox": {
+          "max": [
+            78.34000000000002,
+            4.471472236578,
+            2.777996403606
+          ],
+          "min": [
+            76.535,
+            3.690723686422,
+            1.997247853451
+          ]
+        },
+        "center_of_mass_mm": [
+          77.35238408729106,
+          4.081097961500025,
+          2.3876221285289074
+        ],
+        "closed": true,
+        "delta_volume_mm3": 1.5210055437364645e-13,
+        "max_bound_delta_mm": 4.738431869100168e-13,
+        "max_centroid_delta_mm": 1.9895196601282805e-13,
+        "pass": true,
+        "volume_mm3": 0.522341886601475
+      },
+      "reader": "solidcraft"
+    }
+  },
+  "volume_threshold_mm3": 2e-06
+}

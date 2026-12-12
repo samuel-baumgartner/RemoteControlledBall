@@ -1,0 +1,49 @@
+Host: ip-172-31-3-119 | job: 20261101T010929-4d53d126dec9 | started: 2026-11-01T01:09:30Z
+Private workspace: /home/ubuntu/remote-work-v2/jobs/20261101T010929-4d53d126dec9/workspace
+Running: python3 /home/ubuntu/.local/lib/remote-work/jobs/20261101T010929-4d53d126dec9/freecad_run.py --console CAD/tools/test_parallel_collision.py
+Executing test_parallel_collision.py
+test_compound_containment_uses_actual_material_volume (__main__.CollisionTests.test_compound_containment_uses_actual_material_volume) ... Collision batch: 4 pairs, 0 bounding-box rejects, 2 worker processes
+Collision batch finished: 4 pairs in 0.16s
+ok
+test_curved_geometry_uses_multiple_workers_without_changing_results (__main__.CollisionTests.test_curved_geometry_uses_multiple_workers_without_changing_results) ... Collision batch: 64 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 64 pairs in 0.76s
+Collision batch: 64 pairs, 0 bounding-box rejects, 4 worker processes
+Collision batch finished: 64 pairs in 0.47s
+PARALLEL_CAD_PARITY_OK workers=4 CPUs=[0, 1, 2, 3] serial=0.78s parallel=0.48s
+ok
+test_dead_workers_cannot_be_reported_clear (__main__.CollisionTests.test_dead_workers_cannot_be_reported_clear) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+ok
+test_empty_cropped_compound_and_exact_distance_fallback (__main__.CollisionTests.test_empty_cropped_compound_and_exact_distance_fallback) ... ok
+test_exact_crop_preserves_intersection_volume_and_bounds (__main__.CollisionTests.test_exact_crop_preserves_intersection_volume_and_bounds) ... ok
+test_impossible_signed_or_nonfinite_volume_is_not_clearance (__main__.CollisionTests.test_impossible_signed_or_nonfinite_volume_is_not_clearance) ... ok
+test_known_volumes_and_serial_parity (__main__.CollisionTests.test_known_volumes_and_serial_parity) ... Collision batch: 4 pairs, 1 bounding-box rejects, 3 worker processes
+Collision batch finished: 4 pairs in 0.21s
+ok
+test_missing_geometry_cannot_be_reported_clear (__main__.CollisionTests.test_missing_geometry_cannot_be_reported_clear) ... ok
+test_negative_worker_result_fails_batch_and_cleans_workers (__main__.CollisionTests.test_negative_worker_result_fails_batch_and_cleans_workers) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+ok
+test_real_saved_cad_geometry_matches_serial (__main__.CollisionTests.test_real_saved_cad_geometry_matches_serial) ... Collision batch: 9 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 9 pairs in 0.31s
+Collision batch: 9 pairs, 0 bounding-box rejects, 4 worker processes
+Collision batch finished: 9 pairs in 0.31s
+REAL_CAD_PARITY_OK file=Ball_v7.FCStd pairs=9
+ok
+test_real_v7_capture_fixture_is_positive_or_explicitly_failed (__main__.CollisionTests.test_real_v7_capture_fixture_is_positive_or_explicitly_failed) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+V7_CAPTURE_FIXTURE_EXPLICIT_KERNEL_FAILURE
+ok
+test_real_v8_frame_ws_gear_cropped_distance_regression (__main__.CollisionTests.test_real_v8_frame_ws_gear_cropped_distance_regression) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 1 pairs in 0.38s
+ok
+test_real_v8_compound_containment_cannot_be_reported_clear (__main__.CollisionTests.test_real_v8_compound_containment_cannot_be_reported_clear) ... Collision batch: 1 pairs, 0 bounding-box rejects, 1 worker processes
+Collision batch finished: 1 pairs in 2.15s
+ok
+test_script_import_keeps_document_work_out_of_workers (__main__.CollisionTests.test_script_import_keeps_document_work_out_of_workers) ... ok
+test_timeout_stops_owned_workers_and_fails_the_batch (__main__.CollisionTests.test_timeout_stops_owned_workers_and_fails_the_batch) ... Collision batch: 128 pairs, 0 bounding-box rejects, 2 worker processes
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 9.548s
+
+OK
+PARALLEL_CAD_TESTS_OK
+Finished: 2026-11-01T01:09:40Z | exit: 0

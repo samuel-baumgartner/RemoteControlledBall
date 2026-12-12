@@ -1,0 +1,98 @@
+{
+  "status": "not_released_support_removal_and_coverage_unresolved",
+  "candidate_ready": false,
+  "base_native_sha256": "d33a715f5221271e7fedd8495be92381de35e23d296923c60baaf866eabf5edc",
+  "base_generator_sha256": "206d6036e14d7187a4919160849fbaecb5b448be83545cd0498e912c7e900484",
+  "scope": [
+    "all pinion thrust forks removed",
+    "user-tested unchanged stock press fit",
+    "compact integral long axial sun leaves and2mm longer narrow printed tail",
+    "two robust long cap catches",
+    "full smooth continuous r3 flare7 lip1.5 winding spools"
+  ],
+  "remaining": [
+    "Fixed sun: provide a removable side-support interface or keep supports out of the leaf release corridor, then check extraction",
+    "Frame: provide a native-clear breakup/extraction path and restore support anchoring at the flagged tray starts",
+    "BatteryCase: establish accessible separation of terminal films11/12",
+    "Validate the revised support strategy before releasing a final print package"
+  ],
+  "current_build_job": "20261103T193835-b3cbbe997240",
+  "source": "CAD/generator/ballgen8_practical.py",
+  "builder": "CAD/_v8_practical.py",
+  "expected_print_stls": 25,
+  "side_spool_x_mm": 45.5,
+  "side_spool_floor_mm": 44.0,
+  "source_sha256": "05efb6b106b1e5fab22c8c78a1f8ed2553a7bd1b2bc54a5679cd71139cd72f35",
+  "builder_sha256": "53543ea3e395a6c82a53aa6910c252effbc0041f5a214b5a181105493d20fcc1",
+  "side_spool_y_mm": [
+    10.75,
+    26.75
+  ],
+  "side_spool_straight_span_mm": 16.0,
+  "main_spool_x_mm": 0.0,
+  "main_spool_y_mm": [
+    -15.7,
+    -3.7
+  ],
+  "cap_angles_deg": [
+    60.0,
+    270.0
+  ],
+  "source_frozen": true,
+  "last_full_build_job": "20261103T180702-d504a51a9f5a",
+  "last_full_build_rejected_reason": "Legacy fused23-tool original SourceBase returned empty; cached Frame was explicitly rejected.",
+  "direct_source_normal_recompute_proof": "direct_frame_proof/sequential_probe.json",
+  "latest_direct_probe_job": "20261103T183755-97a3167a7448",
+  "latest_two_stage_path_job": "20261103T184124-ea8beb10e330",
+  "direct_frame_valid_connected": true,
+  "source_all23_keepouts_residuals_passed": true,
+  "main_spool_coordinate_frame": "Original main-holder rigid\u221240degree roof transform",
+  "main_spool_floor_raw_mm": 39.45,
+  "initial_battery_x_mm": -3.3353530089056087,
+  "passed_bounded_layout_job": "20261103T192120-99116e9bf422",
+  "passed_bounded_layout_pairs": 521,
+  "passed_bounded_layout_hits": 0,
+  "passed_direct_frame_mass_job": "20261103T193441-226df312b218",
+  "candidate_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+  "native_saved_fetched": true,
+  "battery_x_mm": -3.3353530089056087,
+  "nominal_lean_mismatch_deg": 0.014861062170481887,
+  "final_jobs": {
+    "mechanical": "20261103T194438-e530b7f71efc",
+    "service": "20261103T194438-f839e4a38b2e",
+    "winding": "20261103T194838-1589f72528a9",
+    "wire_loading": "20261103T194745-a8a148c9f6e8",
+    "frame_delta": "20261103T194745-b42c3594fbd8",
+    "views": "20261103T194839-60be244f4436",
+    "export_probe": "20261103T194745-c739fa23cd2a"
+  },
+  "remote_policy_sha256": "e219b90b831eb986f848390b29ede4e9a9e6fc5850b0247f772bb8e94b9ea8ce",
+  "completed": {
+    "mechanical_pair_batches": 11,
+    "mechanical_pairs": 6282,
+    "mechanical_hits": 0,
+    "service_pairs": 2930,
+    "service_hits": 0,
+    "winding_completed_pairs": 426,
+    "winding_completed_hits": 0,
+    "connected_pack_loading": true,
+    "continuous_loading": true,
+    "wire_routing": true,
+    "parent_independent": true,
+    "export_seam_patch_proof": true,
+    "mechanical_certificate_ready": true,
+    "frame_delta_certificate_ready": true,
+    "exact25STL_topology_ready": true
+  },
+  "t3_input_archive_sha256": "0ee8055a88caab0fc98689ab44eec7f2c76086e4c52c698809760483f7af6439",
+  "package_sealer": "CAD/_v8_practical_package.py",
+  "package_check_only_missing": [
+    "evidence/winders/practical_winders.json",
+    "evidence/motion/practical_motion.json",
+    "evidence/support/practical_support_access.json",
+    "print_audit/layers.json"
+  ],
+  "check_policy": "Smart checks for obvious flaws. Do not rerun full collision or support-route gates unless a targeted check fails.",
+  "print_readiness": "PRINT_READINESS.json",
+  "checks_running": false
+}

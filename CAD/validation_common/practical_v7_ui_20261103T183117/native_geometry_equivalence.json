@@ -1,0 +1,25 @@
+{
+  "ready": true,
+  "models": [
+    {
+      "ready": true,
+      "version": 7,
+      "baseline_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+      "candidate_sha256": "6999c2fff0d57b6960aa6b5270bd5ec0f757b3b04989dd7804d6e70be1cccbdc",
+      "parts": {},
+      "intentionally_changed_parts_not_certified_equal": [
+        "Battery",
+        "BatteryCase",
+        "CapL",
+        "CapR",
+        "GArmLidL",
+        "GArmLidR",
+        "GArmPlateR",
+        "GXT60",
+        "PendulumFrame"
+      ]
+    }
+  ],
+  "verifier_sha256": "c0fb55aa2c6ea9bc92511b53e4a6b725eb8ff9fd15b4b7cd5b65bcf0cfed0894",
+  "scope": "Fresh read-only exact-saved geometry comparisons; bidirectional signed Boolean volumes, valid solid counts, full bounds and volume COM. Byte-identical or strict numeric-token equality is checked separately."
+}

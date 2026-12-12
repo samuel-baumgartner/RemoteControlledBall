@@ -1,0 +1,935 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "scope": "Saved native operands. Exact local queries after AABB exclusion at each signed station. Samples do not certify intervening mixed rotations.",
+  "group": "hand-right",
+  "poses": [
+    {
+      "pose": {
+        "ShellRoll": "0 deg",
+        "HandLInput": "0 deg",
+        "HandRInput": "0 deg",
+        "SideLInput": "0 deg",
+        "SideRInput": "0 deg",
+        "PitchLInput": "0 deg",
+        "PitchRInput": "0 deg",
+        "WS": "0 deg"
+      },
+      "total_pair_candidates": 72,
+      "tested_exact_or_unresolved": [
+        {
+          "pair": [
+            "HandRPart010 circulating",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 5455.536102,
+            "near": [
+              {
+                "a": "HandRPart010 circulating",
+                "b": "AxialRightBayFrame",
+                "distance_mm": 0.11999999999999744,
+                "from": [
+                  51.05,
+                  6.961541326109842,
+                  34.278164532698455
+                ],
+                "to": [
+                  50.93,
+                  6.961541326109842,
+                  34.278164532698455
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRPart002",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 9.754894,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRPart002",
+            "StepdownOpenTray"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 49.865662,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 36.53678,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "HandRUpperJawM12_1"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 749.822003,
+            "near": [
+              {
+                "a": "HandRUpperJawM12_1",
+                "b": "HandRUpperJaw",
+                "distance_mm": 0.0,
+                "from": [
+                  62.44,
+                  6.43014257885234,
+                  -1.805827158627106
+                ],
+                "to": [
+                  62.44,
+                  6.43014257885234,
+                  -1.805827158627106
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "HandRUpperJawM12_2"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 837.692724,
+            "near": [
+              {
+                "a": "HandRUpperJawM12_2",
+                "b": "HandRUpperJaw",
+                "distance_mm": 0.0,
+                "from": [
+                  62.44,
+                  6.91,
+                  2.23
+                ],
+                "to": [
+                  62.44,
+                  6.91,
+                  2.23
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        }
+      ],
+      "separated_bounds_at_station": 66,
+      "native_centers_mm": {
+        "StepdownStock": [
+          0.02003166168771449,
+          66.99018938446093,
+          36.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583877,
+          66.98553802856132,
+          39.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          64.05,
+          39.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          64.04194851640324,
+          39.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          63.349999999999994,
+          39.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          62.65805148359675,
+          39.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          62.65,
+          39.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          62.65,
+          38.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          69.15,
+          39.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          69.3653083692906,
+          39.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          70.545,
+          39.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          71.7246916307094,
+          39.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          71.94000000000003,
+          40.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          71.94,
+          40.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          71.94,
+          39.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          71.94,
+          38.1
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          74.69201904100912,
+          39.472947702200436
+        ],
+        "StepdownOpenTray": [
+          -4.27559823611692,
+          64.2934264710978,
+          35.87468099846567
+        ],
+        "HandRUpperJawM12_1": [
+          61.860858435257256,
+          6.91,
+          -1.36
+        ],
+        "HandRUpperJawM12_2": [
+          61.86085843525725,
+          6.91,
+          1.3599999999999999
+        ],
+        "HandRUpperJaw": [
+          62.18306281007459,
+          5.917511365977919,
+          -3.595553131006985e-16
+        ],
+        "PitchRPart012": [
+          49.775000000001,
+          1.5960358035194133e-12,
+          0.0036481209198454753
+        ],
+        "HandRPart010 circulating": [
+          52.63999999999997,
+          13.485837362972786,
+          33.37861876440431
+        ],
+        "AxialRightBayFrame": [
+          38.727675755267846,
+          -8.660452759893978,
+          -14.676278292035473
+        ],
+        "HandRPart002": [
+          7.25,
+          26.90681772437785,
+          66.86957315075101
+        ]
+      }
+    },
+    {
+      "pose": {
+        "ShellRoll": "225 deg",
+        "HandLInput": "-21 deg",
+        "HandRInput": "19 deg",
+        "SideLInput": "-31 deg",
+        "SideRInput": "23 deg",
+        "PitchLInput": "-33 deg",
+        "PitchRInput": "29 deg",
+        "WS": "-90 deg"
+      },
+      "total_pair_candidates": 72,
+      "tested_exact_or_unresolved": [
+        {
+          "pair": [
+            "HandRPart010 circulating",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 5938.1559609999995,
+            "near": [
+              {
+                "a": "HandRPart010 circulating",
+                "b": "AxialRightBayFrame",
+                "distance_mm": 0.11999999999999744,
+                "from": [
+                  51.05,
+                  6.919918371285862,
+                  34.17514410441328
+                ],
+                "to": [
+                  50.93,
+                  6.919918371285862,
+                  34.17514410441328
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRPart002",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1.582073,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 1,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRPart002",
+            "StepdownOpenTray"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1.481815,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 1,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 41.518083,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "HandRUpperJawM12_1"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1355.059289,
+            "near": [
+              {
+                "a": "HandRUpperJawM12_1",
+                "b": "HandRUpperJaw",
+                "distance_mm": 0.0,
+                "from": [
+                  62.44,
+                  7.636890256904615,
+                  1.5299230510983848
+                ],
+                "to": [
+                  62.44,
+                  7.636890256904615,
+                  1.5299230510983848
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "HandRUpperJawM12_2"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1226.453426,
+            "near": [
+              {
+                "a": "HandRUpperJawM12_2",
+                "b": "HandRUpperJaw",
+                "distance_mm": 0.0,
+                "from": [
+                  62.44,
+                  6.510888262781529,
+                  4.038092706041963
+                ],
+                "to": [
+                  62.43999999999999,
+                  6.510888262781529,
+                  4.038092706041963
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        }
+      ],
+      "separated_bounds_at_station": 66,
+      "native_centers_mm": {
+        "StepdownStock": [
+          0.02003166168771449,
+          66.99018938446093,
+          36.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583877,
+          66.98553802856132,
+          39.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          64.05,
+          39.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          64.04194851640324,
+          39.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          63.349999999999994,
+          39.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          62.65805148359675,
+          39.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          62.65,
+          39.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          62.65,
+          38.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          69.15,
+          39.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          69.3653083692906,
+          39.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          70.545,
+          39.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          71.7246916307094,
+          39.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          71.94000000000003,
+          40.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          71.94,
+          40.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          71.94,
+          39.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          71.94,
+          38.1
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          74.69201904100912,
+          39.472947702200436
+        ],
+        "StepdownOpenTray": [
+          -4.27559823611692,
+          64.2934264710978,
+          35.87468099846567
+        ],
+        "HandRUpperJawM12_1": [
+          61.860858435257256,
+          6.976306047453012,
+          0.963770684483882
+        ],
+        "HandRUpperJawM12_2": [
+          61.860858435257256,
+          6.090760667329547,
+          3.535581210114024
+        ],
+        "HandRUpperJaw": [
+          62.18306281007459,
+          5.595116917852211,
+          1.9265532544006803
+        ],
+        "PitchRPart012": [
+          49.775000000001,
+          -0.001624965177257783,
+          0.0032662324501591296
+        ],
+        "HandRPart010 circulating": [
+          52.63999999999997,
+          13.485837362972806,
+          33.378618764404266
+        ],
+        "AxialRightBayFrame": [
+          38.727675755267846,
+          -8.660452759893978,
+          -14.676278292035473
+        ],
+        "HandRPart002": [
+          7.25,
+          26.90681772437785,
+          66.86957315075101
+        ]
+      }
+    },
+    {
+      "pose": {
+        "ShellRoll": "315 deg",
+        "HandLInput": "21 deg",
+        "HandRInput": "-19 deg",
+        "SideLInput": "-630 deg",
+        "SideRInput": "630 deg",
+        "PitchLInput": "33 deg",
+        "PitchRInput": "-29 deg",
+        "WS": "90 deg"
+      },
+      "total_pair_candidates": 72,
+      "tested_exact_or_unresolved": [
+        {
+          "pair": [
+            "HandRPart010 circulating",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 4598.313922,
+            "near": [
+              {
+                "a": "HandRPart010 circulating",
+                "b": "AxialRightBayFrame",
+                "distance_mm": 0.11999999999999744,
+                "from": [
+                  51.05,
+                  7.003164280933834,
+                  34.38118496098365
+                ],
+                "to": [
+                  50.93,
+                  7.003164280933834,
+                  34.38118496098365
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRPart002",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 2.148788,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 1,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRPart002",
+            "StepdownOpenTray"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1.160682,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 1,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "AxialRightBayFrame"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 38.064502,
+            "near": [],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "HandRUpperJawM12_1"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 1179.950715,
+            "near": [
+              {
+                "a": "HandRUpperJawM12_1",
+                "b": "HandRUpperJaw",
+                "distance_mm": 0.0,
+                "from": [
+                  62.44,
+                  6.7258151791845275,
+                  -3.3751730838465765
+                ],
+                "to": [
+                  62.44,
+                  6.7258151791845275,
+                  -3.3751730838465765
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        },
+        {
+          "pair": [
+            "HandRUpperJaw",
+            "HandRUpperJawM12_2"
+          ],
+          "native": {
+            "bodies": 1,
+            "ms": 954.619067,
+            "near": [
+              {
+                "a": "HandRUpperJawM12_2",
+                "b": "HandRUpperJaw",
+                "distance_mm": 0.0,
+                "from": [
+                  62.44,
+                  7.546478383545141,
+                  -1.286150130409402
+                ],
+                "to": [
+                  62.44,
+                  7.546478383545141,
+                  -1.286150130409402
+                ]
+              }
+            ],
+            "nearest": {},
+            "overlaps": [],
+            "pairs_checked": 1,
+            "pairs_pruned": 0,
+            "pairs_reused": 0,
+            "truncated": false,
+            "unchecked": []
+          }
+        }
+      ],
+      "separated_bounds_at_station": 66,
+      "native_centers_mm": {
+        "StepdownStock": [
+          0.02003166168771449,
+          66.99018938446093,
+          36.800000000000004
+        ],
+        "Mini560 provisional component envelope": [
+          -0.028297945296583877,
+          66.98553802856132,
+          39.5
+        ],
+        "Mini560 A jacket 01": [
+          -28.591542817551574,
+          64.05,
+          39.5
+        ],
+        "Mini560 A jacket 02": [
+          -25.00110405408619,
+          64.04194851640324,
+          39.502875529855984
+        ],
+        "Mini560 A jacket 03": [
+          -22.170000000000005,
+          63.349999999999994,
+          39.75
+        ],
+        "Mini560 A jacket 04": [
+          -19.338895945913812,
+          62.65805148359675,
+          39.997124470144016
+        ],
+        "Mini560 A jacket 05": [
+          -17.823457182448426,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 01": [
+          -16.84,
+          62.65,
+          40.0
+        ],
+        "Mini560 A pad exit 02": [
+          -15.441627187297357,
+          62.65,
+          39.49837281270265
+        ],
+        "Mini560 A pad exit 03": [
+          -14.939999999999998,
+          62.65,
+          38.1
+        ],
+        "Mini560 B jacket 01": [
+          -29.040403752933702,
+          69.15,
+          39.5
+        ],
+        "Mini560 B jacket 02": [
+          -25.052792753792154,
+          69.3653083692906,
+          39.53858572926355
+        ],
+        "Mini560 B jacket 03": [
+          -22.235,
+          70.545,
+          39.75
+        ],
+        "Mini560 B jacket 04": [
+          -19.41720724620784,
+          71.7246916307094,
+          39.961414270736455
+        ],
+        "Mini560 B jacket 05": [
+          -17.504596247066292,
+          71.94000000000003,
+          40.0
+        ],
+        "Mini560 B pad exit 01": [
+          -16.97,
+          71.94,
+          40.0
+        ],
+        "Mini560 B pad exit 02": [
+          -15.571627187297356,
+          71.94,
+          39.49837281270265
+        ],
+        "Mini560 B pad exit 03": [
+          -15.07,
+          71.94,
+          38.1
+        ],
+        "StepdownKeeper": [
+          1.949587462715034,
+          74.69201904100912,
+          39.472947702200436
+        ],
+        "StepdownOpenTray": [
+          -4.27559823611692,
+          64.2934264710978,
+          35.87468099846567
+        ],
+        "HandRUpperJawM12_1": [
+          61.86085843525725,
+          6.090760667329546,
+          -3.5355812101140236
+        ],
+        "HandRUpperJawM12_2": [
+          61.860858435257256,
+          6.976306047453012,
+          -0.9637706844838817
+        ],
+        "HandRUpperJaw": [
+          62.18306281007459,
+          5.59511691785221,
+          -1.9265532544006798
+        ],
+        "PitchRPart012": [
+          49.775000000001,
+          0.0016249651801182822,
+          0.0032662324487227464
+        ],
+        "HandRPart010 circulating": [
+          52.63999999999997,
+          13.485837362972859,
+          33.37861876440435
+        ],
+        "AxialRightBayFrame": [
+          38.727675755267846,
+          -8.660452759893978,
+          -14.676278292035473
+        ],
+        "HandRPart002": [
+          7.25,
+          26.90681772437785,
+          66.86957315075101
+        ]
+      }
+    }
+  ],
+  "neutral_restored_exactly": true
+}

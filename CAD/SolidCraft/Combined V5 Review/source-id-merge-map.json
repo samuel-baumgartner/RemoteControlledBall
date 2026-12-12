@@ -1,0 +1,1476 @@
+{
+  "schema": "solidcraft-220-v5-wired-ws-portable-v1",
+  "datum": "Native V4 installed world XYZ (mm)",
+  "archive": {
+    "file": "Ø220-Combined-V5-REVIEW.sc",
+    "sha256": "ea808d02e9d938bd92789494ada29d70868fc9ad86ba61a8539a8ca1c486f3d1"
+  },
+  "base": {
+    "file": "../solidcraft-220-v4-combined-service/Ø220-Combined-V4-REVIEW.sc",
+    "sha256": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8"
+  },
+  "delta_source": {
+    "file": "../solidcraft-220-v4-ws-clearance/Ø220-V4-WS-CLEARANCE-SCOPE.sc",
+    "sha256": "93f56fb44e2357545c189b9857b4651bb7f98ccd7605b17a9dbf15f8d3d0bd1a"
+  },
+  "changed_geometry_bodies": [
+    "BatteryMountScrew",
+    "ConnectedTrialFrame",
+    "InstalledPiece327",
+    "InstalledV79V78BatterySaddle"
+  ],
+  "unchanged_baseline_body_ids": [
+    "AxialBayBridge",
+    "AxialBayBridgeInsert1",
+    "AxialBayBridgeInsert2",
+    "AxialBayBridgeInsert3",
+    "AxialBayBridgeInsert4",
+    "AxialBayBridgeScrew1",
+    "AxialBayBridgeScrew2",
+    "AxialBayBridgeScrew3",
+    "AxialBayBridgeScrew4",
+    "AxialRightBayFrame",
+    "Balance_arc",
+    "Balance_plug",
+    "Balance_sleeve",
+    "Balance_straight",
+    "BatteryMountScrew001",
+    "BatteryStock",
+    "CNCShield1Keeper",
+    "CNCShield1KeeperScrew",
+    "CNCShield1KeeperScrew001",
+    "CNCShield1MountScrew",
+    "CNCShield1MountScrew001",
+    "CNCShield1OpenTray",
+    "CNCShield1Stock",
+    "CNCShield2KeeperScrew",
+    "CNCShield2KeeperScrew001",
+    "CNCShield2MountScrew",
+    "CNCShield2MountScrew001",
+    "CNCShield2Stock",
+    "CapRServiceScrewLower",
+    "CapRServiceScrewUpper",
+    "Converter A section 01",
+    "Converter A section 02",
+    "Converter A section 03",
+    "Converter A section 04",
+    "Converter A section 05",
+    "Converter A section 06",
+    "Converter A section 07",
+    "Converter A section 08",
+    "Converter A section 09",
+    "Converter A section 10",
+    "Converter A section 11",
+    "Converter A section 12",
+    "Converter A section 13",
+    "Converter A section 14",
+    "Converter A section 15",
+    "Converter B section 01",
+    "Converter B section 02",
+    "Converter B section 03",
+    "Converter B section 04",
+    "Converter B section 05",
+    "Converter B section 06",
+    "Converter B section 07",
+    "Converter B section 08",
+    "Converter B section 09",
+    "Converter B section 10",
+    "Converter B section 11",
+    "Converter B section 12",
+    "Converter B section 13",
+    "Converter B section 14",
+    "Converter B section 15",
+    "FemaleEastJaw",
+    "FemaleGuideBearing",
+    "FemaleOpposedThreadSpindle",
+    "FemaleWestJaw",
+    "FixtureHandle",
+    "FixtureMandrel",
+    "FixturePlatform",
+    "HandLAnchorScrew",
+    "HandLAnchorScrew001",
+    "HandLCaptiveHub",
+    "HandLCaptiveLock",
+    "HandLPart",
+    "HandLPart001",
+    "HandLPart002",
+    "HandLPart003",
+    "HandLPart004",
+    "HandLPart005",
+    "HandLPart007",
+    "HandLPart008",
+    "HandLPart009",
+    "HandLPart010",
+    "HandLPart011",
+    "HandLPart012",
+    "HandLPart013",
+    "HandLPart014",
+    "HandLPart015",
+    "HandLPart016",
+    "HandLPart017",
+    "HandLPart018",
+    "HandLPart019",
+    "HandLPart020",
+    "HandLPart021",
+    "HandLPart022",
+    "HandLPart023",
+    "HandLPart024",
+    "HandLPart025",
+    "HandLPart026",
+    "HandLPart027",
+    "HandLPart028",
+    "HandLPart029",
+    "HandLPart030",
+    "HandLPart031",
+    "HandRCaptiveHub",
+    "HandRCaptiveLock",
+    "HandRLowerJaw",
+    "HandRLowerJawM12_1",
+    "HandRLowerJawM12_2",
+    "HandROutputRemovableInboardFlange",
+    "HandRPart",
+    "HandRPart001",
+    "HandRPart002",
+    "HandRPart003",
+    "HandRPart004",
+    "HandRPart005",
+    "HandRPart006",
+    "HandRPart009",
+    "HandRPart010",
+    "HandRPart011",
+    "HandRPart012",
+    "HandRPart013",
+    "HandRPart014",
+    "HandRPart015",
+    "HandRPart016",
+    "HandRPart017",
+    "HandRPart018",
+    "HandRPart019",
+    "HandRPart020",
+    "HandRPart021",
+    "HandRPart022",
+    "HandRPart023",
+    "HandRPart024",
+    "HandRPart025",
+    "HandRPart026",
+    "HandRPart027",
+    "HandRPart030",
+    "HandRPart031",
+    "HandRRearKeeper",
+    "HandRRearKeeperScrew",
+    "HandRSlide",
+    "HandRSliderPilotClamp",
+    "HandRSliderShoulderScrew",
+    "HandRUpperJaw",
+    "HandRUpperJawM12_1",
+    "HandRUpperJawM12_2",
+    "IndexedMotorShaft004",
+    "InstalledPiece",
+    "InstalledPiece001",
+    "InstalledPiece002",
+    "InstalledPiece003",
+    "InstalledPiece004",
+    "InstalledPiece005",
+    "InstalledPiece006",
+    "InstalledPiece007",
+    "InstalledPiece008",
+    "InstalledPiece009",
+    "InstalledPiece010",
+    "InstalledPiece011",
+    "InstalledPiece012",
+    "InstalledPiece013",
+    "InstalledPiece014",
+    "InstalledPiece015",
+    "InstalledPiece016",
+    "InstalledPiece017",
+    "InstalledPiece018",
+    "InstalledPiece019",
+    "InstalledPiece020",
+    "InstalledPiece021",
+    "InstalledPiece022",
+    "InstalledPiece023",
+    "InstalledPiece024",
+    "InstalledPiece025",
+    "InstalledPiece026",
+    "InstalledPiece027",
+    "InstalledPiece028",
+    "InstalledPiece029",
+    "InstalledPiece030",
+    "InstalledPiece031",
+    "InstalledPiece032",
+    "InstalledPiece033",
+    "InstalledPiece034",
+    "InstalledPiece035",
+    "InstalledPiece036",
+    "InstalledPiece037",
+    "InstalledPiece038",
+    "InstalledPiece039",
+    "InstalledPiece040",
+    "InstalledPiece041",
+    "InstalledPiece042",
+    "InstalledPiece044",
+    "InstalledPiece045",
+    "InstalledPiece046",
+    "InstalledPiece047",
+    "InstalledPiece048",
+    "InstalledPiece049",
+    "InstalledPiece050",
+    "InstalledPiece051",
+    "InstalledPiece052",
+    "InstalledPiece053",
+    "InstalledPiece054",
+    "InstalledPiece055",
+    "InstalledPiece056",
+    "InstalledPiece057",
+    "InstalledPiece058",
+    "InstalledPiece059",
+    "InstalledPiece060",
+    "InstalledPiece061",
+    "InstalledPiece062",
+    "InstalledPiece063",
+    "InstalledPiece064",
+    "InstalledPiece065",
+    "InstalledPiece066",
+    "InstalledPiece067",
+    "InstalledPiece068",
+    "InstalledPiece069",
+    "InstalledPiece070",
+    "InstalledPiece071",
+    "InstalledPiece072",
+    "InstalledPiece074",
+    "InstalledPiece075",
+    "InstalledPiece076",
+    "InstalledPiece077",
+    "InstalledPiece078",
+    "InstalledPiece079",
+    "InstalledPiece080",
+    "InstalledPiece081",
+    "InstalledPiece082",
+    "InstalledPiece083",
+    "InstalledPiece084",
+    "InstalledPiece085",
+    "InstalledPiece086",
+    "InstalledPiece087",
+    "InstalledPiece088",
+    "InstalledPiece089",
+    "InstalledPiece090",
+    "InstalledPiece091",
+    "InstalledPiece092",
+    "InstalledPiece093",
+    "InstalledPiece094",
+    "InstalledPiece095",
+    "InstalledPiece096",
+    "InstalledPiece097",
+    "InstalledPiece098",
+    "InstalledPiece099",
+    "InstalledPiece100",
+    "InstalledPiece101",
+    "InstalledPiece102",
+    "InstalledPiece103",
+    "InstalledPiece104",
+    "InstalledPiece105",
+    "InstalledPiece106",
+    "InstalledPiece107",
+    "InstalledPiece108",
+    "InstalledPiece109",
+    "InstalledPiece110",
+    "InstalledPiece111",
+    "InstalledPiece112",
+    "InstalledPiece113",
+    "InstalledPiece114",
+    "InstalledPiece115",
+    "InstalledPiece116",
+    "InstalledPiece117",
+    "InstalledPiece118",
+    "InstalledPiece119",
+    "InstalledPiece120",
+    "InstalledPiece121",
+    "InstalledPiece122",
+    "InstalledPiece123",
+    "InstalledPiece124",
+    "InstalledPiece125",
+    "InstalledPiece126",
+    "InstalledPiece127",
+    "InstalledPiece128",
+    "InstalledPiece129",
+    "InstalledPiece130",
+    "InstalledPiece131",
+    "InstalledPiece132",
+    "InstalledPiece133",
+    "InstalledPiece134",
+    "InstalledPiece135",
+    "InstalledPiece136",
+    "InstalledPiece137",
+    "InstalledPiece138",
+    "InstalledPiece139",
+    "InstalledPiece140",
+    "InstalledPiece141",
+    "InstalledPiece142",
+    "InstalledPiece143",
+    "InstalledPiece144",
+    "InstalledPiece145",
+    "InstalledPiece146",
+    "InstalledPiece147",
+    "InstalledPiece148",
+    "InstalledPiece149",
+    "InstalledPiece150",
+    "InstalledPiece151",
+    "InstalledPiece152",
+    "InstalledPiece153",
+    "InstalledPiece154",
+    "InstalledPiece155",
+    "InstalledPiece156",
+    "InstalledPiece157",
+    "InstalledPiece158",
+    "InstalledPiece159",
+    "InstalledPiece160",
+    "InstalledPiece161",
+    "InstalledPiece162",
+    "InstalledPiece163",
+    "InstalledPiece164",
+    "InstalledPiece165",
+    "InstalledPiece166",
+    "InstalledPiece167",
+    "InstalledPiece168",
+    "InstalledPiece169",
+    "InstalledPiece170",
+    "InstalledPiece171",
+    "InstalledPiece172",
+    "InstalledPiece173",
+    "InstalledPiece174",
+    "InstalledPiece175",
+    "InstalledPiece176",
+    "InstalledPiece177",
+    "InstalledPiece178",
+    "InstalledPiece179",
+    "InstalledPiece180",
+    "InstalledPiece181",
+    "InstalledPiece182",
+    "InstalledPiece183",
+    "InstalledPiece184",
+    "InstalledPiece185",
+    "InstalledPiece186",
+    "InstalledPiece187",
+    "InstalledPiece188",
+    "InstalledPiece189",
+    "InstalledPiece190",
+    "InstalledPiece191",
+    "InstalledPiece192",
+    "InstalledPiece193",
+    "InstalledPiece194",
+    "InstalledPiece195",
+    "InstalledPiece196",
+    "InstalledPiece197",
+    "InstalledPiece198",
+    "InstalledPiece199",
+    "InstalledPiece200",
+    "InstalledPiece201",
+    "InstalledPiece202",
+    "InstalledPiece203",
+    "InstalledPiece204",
+    "InstalledPiece205",
+    "InstalledPiece206",
+    "InstalledPiece207",
+    "InstalledPiece208",
+    "InstalledPiece209",
+    "InstalledPiece210",
+    "InstalledPiece215",
+    "InstalledPiece216",
+    "InstalledPiece217",
+    "InstalledPiece218",
+    "InstalledPiece219",
+    "InstalledPiece220",
+    "InstalledPiece221",
+    "InstalledPiece222",
+    "InstalledPiece223",
+    "InstalledPiece224",
+    "InstalledPiece225",
+    "InstalledPiece226",
+    "InstalledPiece291",
+    "InstalledPiece292",
+    "InstalledPiece325",
+    "InstalledPiece326",
+    "InstalledPiece400",
+    "InstalledPiece401",
+    "InstalledPiece402",
+    "InstalledPiece403",
+    "InstalledV79V78LowerShieldKeeper",
+    "InstalledV79V78LowerShieldTray",
+    "MainBenchBearingCap",
+    "MainBenchBearingCapScrew1",
+    "MainBenchBearingCapScrew2",
+    "MainDrawer",
+    "MainFrontCirclip",
+    "MainHubBush",
+    "MainLocator1",
+    "MainLocator2",
+    "MainPinion",
+    "MainRearKeeper",
+    "MainRearKeeperScrew",
+    "MainRearKeeperScrew001",
+    "MainRotor",
+    "MainShoulderBolt1",
+    "MainShoulderBolt2",
+    "MainStator",
+    "MainThrustRing",
+    "MainThrustRing001",
+    "MaleBootClampCap",
+    "MaleBootClampScrew1",
+    "MaleBootClampScrew2",
+    "MaleEastJaw",
+    "MaleGuideBearing",
+    "MaleOpposedThreadSpindle",
+    "MaleWestJaw",
+    "NominalShellEnvelope",
+    "OutboardBridgeScrew1",
+    "OutboardBridgeScrew2",
+    "Pack A case sleeve envelope",
+    "Pack A female sleeve envelope",
+    "Pack A section 01",
+    "Pack A section 02",
+    "Pack A section 03",
+    "Pack A section 04",
+    "Pack A section 05",
+    "Pack A section 06",
+    "Pack A section 07",
+    "Pack A section 08",
+    "Pack A section 09",
+    "Pack A section 10",
+    "Pack A section 11",
+    "Pack B case sleeve envelope",
+    "Pack B female sleeve envelope",
+    "Pack B section 01",
+    "Pack B section 02",
+    "Pack B section 03",
+    "Pack B section 04",
+    "Pack B section 05",
+    "Pack B section 06",
+    "Pack B section 07",
+    "Pack B section 08",
+    "Pack B section 09",
+    "Pack B section 10",
+    "Pack B section 11",
+    "PitchLAnchorScrew",
+    "PitchLAnchorScrew001",
+    "PitchLPart",
+    "PitchLPart001",
+    "PitchLPart002",
+    "PitchLPart003",
+    "PitchLPart004",
+    "PitchLPart005",
+    "PitchLPart007",
+    "PitchLPart008",
+    "PitchLPart009",
+    "PitchLPart010",
+    "PitchLPart011",
+    "PitchLPart012",
+    "PitchLPart013",
+    "PitchLPart014",
+    "PitchLPart015",
+    "PitchLPart016",
+    "PitchLPart017",
+    "PitchLPart018",
+    "PitchLPart019",
+    "PitchLPart020",
+    "PitchLPart021",
+    "PitchLPart022",
+    "PitchLPart023",
+    "PitchLPart024",
+    "PitchRInputFaceSpacer",
+    "PitchRJournalM1p6Screw",
+    "PitchRPart",
+    "PitchRPart001",
+    "PitchRPart002",
+    "PitchRPart003",
+    "PitchRPart004",
+    "PitchRPart005",
+    "PitchRPart009",
+    "PitchRPart010",
+    "PitchRPart011",
+    "PitchRPart012",
+    "PitchRPart013",
+    "PitchRPart014",
+    "PitchRPart015",
+    "PitchRPart016",
+    "PitchRPart017",
+    "PitchRPart018",
+    "PitchRPart020",
+    "PitchRPart021",
+    "PitchRPart022",
+    "PitchRPart023",
+    "PitchRRelayFaceSpacer",
+    "PitchRRemovableJournal",
+    "PitchRelayCapM1p6_11",
+    "PitchRelayCapM1p6_12",
+    "PitchRelayCapM1p6_21",
+    "PitchRelayCapM1p6_22",
+    "PitchSplitRelayCap1",
+    "PitchSplitRelayCap2",
+    "PitchStockMotorKeeper",
+    "PitchStockMotorKeeperM2",
+    "RightBatteryOffsetNut",
+    "RightOutputAnchor1",
+    "RightOutputAnchor2",
+    "RightOutputCapM2_1",
+    "RightOutputCapM2_2",
+    "ShoulderLCouplingKey",
+    "ShoulderLCouplingScrew",
+    "ShoulderRCouplingKey",
+    "ShoulderRCouplingScrew",
+    "SideLBottomKeeper",
+    "SideLBottomKeeperM3_1",
+    "SideLBottomKeeperM3_2",
+    "SideLRotor",
+    "SideLStator",
+    "SideRBottomKeeper",
+    "SideRBottomKeeperM3_1",
+    "SideRBottomKeeperM3_2",
+    "SideRRotor",
+    "SideRStator",
+    "SteckKeeper",
+    "SteckKeeperScrew",
+    "SteckKeeperScrew001",
+    "SteckMountScrew",
+    "SteckMountScrew001",
+    "SteckOpenTray",
+    "SteckStock",
+    "StepdownKeeper",
+    "StepdownKeeperScrew",
+    "StepdownKeeperScrew001",
+    "StepdownMountScrew",
+    "StepdownMountScrew001",
+    "StepdownOpenTray",
+    "StepdownStock",
+    "SwitchPlunger",
+    "SwitchPlunger001",
+    "V78XT60DockScrew1",
+    "V78XT60DockScrew2",
+    "V78XT60Female",
+    "V78XT60Keeper",
+    "V78XT60Male",
+    "V78XT60MountedDock",
+    "WSAxialClamp",
+    "WSAxialDriver solid 1",
+    "WSAxialDriver solid 2",
+    "WSAxialDriver solid 3",
+    "WSBenchKeeperScrew1",
+    "WSBenchKeeperScrew2",
+    "WSBenchMotorKeeper",
+    "WSBenchPlanetEndCollar",
+    "WSBenchPlanetEndScrew",
+    "WSForkScrew1",
+    "WSForkScrew2",
+    "WSServiceFork",
+    "WSServiceSpindle"
+  ],
+  "stable_operations": [
+    {
+      "stable_body": "ConnectedTrialFrame",
+      "source_object_id": 753,
+      "native_feature_id": 290,
+      "native_component_id": 288,
+      "original_blob": "blobs/e20f89c91680effc93cc7d9b03c8ac2c35bf5baf18d493b6c675036d919f4be6.records",
+      "replace_body": false,
+      "editing_basis": "current stable-ID world BREP",
+      "steps": [
+        {
+          "op": "subtract",
+          "feature": "WS motor rear corner relief",
+          "tool": {
+            "path": "../solidcraft-220-v4-ws-clearance/ws-frame-relief-cutter.step",
+            "sha256": "492d26c0005d39783fe8b54020503e73723897f0a6f68a0fc8453c038292152c"
+          },
+          "corner_mm": [
+            -37.02,
+            19.22,
+            -53.08
+          ],
+          "opposite_mm": [
+            -21.58,
+            21.6,
+            -47.04
+          ]
+        },
+        {
+          "op": "unite",
+          "feature": "left battery anchor boss",
+          "tool": {
+            "path": "../solidcraft-220-v4-ws-clearance/ws-left-anchor-boss.step",
+            "sha256": "94faf0515b64216faba7c73e7545a9c14ad74abb3d6e211fcae9347578d975a2"
+          }
+        },
+        {
+          "op": "unite",
+          "feature": "fill earlier left pilot",
+          "tool": {
+            "path": "../solidcraft-220-v4-ws-clearance/ws-left-pilot-fill.step",
+            "sha256": "28e505210ab2fe56d8b7b45510b68a54155706fd3d8faa7ffc17928f60bf8806"
+          }
+        },
+        {
+          "op": "subtract",
+          "feature": "relocated pilot core",
+          "tool": {
+            "path": "../solidcraft-220-v4-ws-clearance/ws-left-pilot-cutter.step",
+            "sha256": "37bb06c814eb72d71ceb00f9e04f374bd925c6e306d2a3a6fe37b06f6681b89a"
+          },
+          "axis_world": [
+            0,
+            0,
+            1
+          ],
+          "center_XY_mm": [
+            -33.9,
+            17.42
+          ],
+          "radius_mm": 1.18,
+          "z_limits_mm": [
+            -52.5,
+            -48.65
+          ]
+        }
+      ],
+      "apply_command": "./run.sh --frame-stack CURRENT_753.brep NEXT_753.brep",
+      "physical_validation": "geometric overlap and seat only, strength and print test pending",
+      "V4_existing_embedded_operand": {
+        "body_names": [
+          "ConnectedTrialFrame"
+        ],
+        "component": 288,
+        "components": [
+          {
+            "bodies": [
+              0
+            ],
+            "items": [
+              0
+            ],
+            "name": "Open CASCADE STEP translator 7.8 2",
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "file": "frame-source-cut.step",
+        "id": 290,
+        "inserted": true,
+        "name": "ConnectedTrialFrame",
+        "records": null,
+        "records_blob": "blobs/b9245d437476b35c18a2007f50874e2660d54df074b419c5e86e75b40154b6de.records",
+        "step": "",
+        "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step",
+        "suppressed": false,
+        "type": "import"
+      },
+      "preserved_battery_exit_relief_mm3": 329.5993384726171,
+      "new_full_frame_import": {
+        "body_names": [
+          "ConnectedTrialFrame"
+        ],
+        "component": 288,
+        "components": [
+          {
+            "bodies": [
+              0
+            ],
+            "items": [
+              0
+            ],
+            "name": "Open CASCADE STEP translator 7.8 1",
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "file": "frame-753-after.step",
+        "id": 290,
+        "inserted": true,
+        "name": "ConnectedTrialFrame",
+        "records": null,
+        "records_blob": "blobs/7279e118399ba14b226cc0ac2fba430ef9517316f892afb23b11a94ef8b820b9.records",
+        "step": "",
+        "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step",
+        "suppressed": false,
+        "type": "import"
+      },
+      "merged_exact_world_brep": {
+        "path": "frame-753-wired-ws.brep",
+        "sha256": "c7de3316f899de1c9ff9a5410f4ace02234ac3452f596cd7b8b9a6b5f2a28d56"
+      }
+    },
+    {
+      "stable_body": "InstalledPiece327",
+      "source_object_id": 641,
+      "native_feature_id": 254,
+      "native_component_id": 252,
+      "original_blob": "blobs/8bb7f4a926a054afdf4b0828ce3855bd980e7c6751cfb67e6935d0f5a68f50da.step",
+      "op": "subtract_two_world_boxes_before_WS_motion",
+      "bounds_mm": [
+        [
+          [
+            -24.3,
+            60.74,
+            -11.66
+          ],
+          [
+            -21.36,
+            64.25,
+            0.55
+          ]
+        ],
+        [
+          [
+            21.36,
+            60.74,
+            -11.66
+          ],
+          [
+            24.3,
+            64.25,
+            0.55
+          ]
+        ]
+      ],
+      "author_function": "ws_model.py / author",
+      "V4_existing_embedded_operand": {
+        "body_names": [
+          "InstalledPiece327"
+        ],
+        "component": 252,
+        "components": [
+          {
+            "bodies": [
+              0
+            ],
+            "items": [
+              15
+            ],
+            "name": "Open CASCADE STEP translator 7.8 255",
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "file": "InstalledPiece327.step",
+        "id": 254,
+        "inserted": true,
+        "name": "InstalledPiece327",
+        "step": "",
+        "step_blob": "blobs/8bb7f4a926a054afdf4b0828ce3855bd980e7c6751cfb67e6935d0f5a68f50da.step",
+        "suppressed": false,
+        "type": "import"
+      }
+    },
+    {
+      "stable_body": "InstalledV79V78BatterySaddle",
+      "source_object_id": 1090,
+      "native_feature_id": 1269,
+      "native_component_id": 1267,
+      "original_blob": "blobs/dd80f73129c6593d52d6c5ffd023d0cd09b7858dfdd07aa15094766fd07e5117.step",
+      "op": "world_cut_join_and_relieve_before_battery_motion",
+      "relief_boxes_mm": [
+        [
+          [
+            -36.65,
+            19.2,
+            -54.38
+          ],
+          [
+            -31.05,
+            20.85,
+            -50.6
+          ]
+        ],
+        [
+          [
+            31.05,
+            19.2,
+            -54.38
+          ],
+          [
+            36.65,
+            20.85,
+            -50.6
+          ]
+        ]
+      ],
+      "author_function": "ws_model.py / pre_saddle",
+      "bearer_pad_bounds_mm": [
+        [
+          -36.1,
+          15.16,
+          -54.29
+        ],
+        [
+          -31.7,
+          19.2,
+          -52.97
+        ]
+      ],
+      "pilot_axial_tool_series": [
+        {
+          "center_XY_mm": [
+            -33.9,
+            17.42
+          ],
+          "radius_mm": 1.54,
+          "z_limits_mm": [
+            -54.33,
+            -50.65
+          ]
+        },
+        {
+          "center_XY_mm": [
+            -33.9,
+            17.42
+          ],
+          "radius_mm": 2.5,
+          "z_limits_mm": [
+            -73.7,
+            -54.29
+          ]
+        },
+        {
+          "center_XY_mm": [
+            -33.9,
+            17.42
+          ],
+          "radius_mm": 2.73,
+          "z_limits_mm": [
+            -52.55,
+            -50.62
+          ]
+        }
+      ],
+      "V4_existing_embedded_operand": {
+        "body_names": [
+          "InstalledV79V78BatterySaddle"
+        ],
+        "component": 1267,
+        "components": [
+          {
+            "bodies": [
+              0
+            ],
+            "items": [
+              15
+            ],
+            "name": "Open CASCADE STEP translator 7.8 24",
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "file": "InstalledV79V78BatterySaddle.step",
+        "id": 1269,
+        "inserted": true,
+        "name": "InstalledV79V78BatterySaddle",
+        "step": "",
+        "step_blob": "blobs/6acc39e8c284e94523cecee31352361f1d1da64c5bbf3a3c94bc72026d8cb3bb.step",
+        "suppressed": false,
+        "type": "import"
+      }
+    },
+    {
+      "stable_body": "BatteryMountScrew",
+      "source_object_id": 901,
+      "native_feature_id": 486,
+      "native_component_id": 484,
+      "original_blob": "blobs/f198e9964d96009c0812a59316221047cd44cd243bf62946652e9d92e616b604.step",
+      "op": "translate_original_stock_before_inherited_service_features",
+      "translation_mm": [
+        0,
+        -0.71,
+        -1.26
+      ],
+      "original_hardware_retained": true,
+      "V4_existing_embedded_operand": {
+        "body_names": [
+          "BatteryMountScrew"
+        ],
+        "component": 484,
+        "components": [
+          {
+            "bodies": [
+              0
+            ],
+            "items": [
+              15
+            ],
+            "name": "Open CASCADE STEP translator 7.8 5",
+            "transform": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "file": "BatteryMountScrew.step",
+        "id": 486,
+        "inserted": true,
+        "name": "BatteryMountScrew",
+        "step": "",
+        "step_blob": "blobs/af2be10d3648d0f88b00ed11feed01a6e843efca64e6053a9bd64009a1e2cba6.step",
+        "suppressed": false,
+        "type": "import"
+      }
+    }
+  ],
+  "native_donor_to_merged_feature_ids": {
+    "1705": 20000,
+    "1706": 20001,
+    "1707": 20002,
+    "1708": 20003,
+    "1709": 20004,
+    "1710": 20005,
+    "1711": 20006,
+    "1712": 20007,
+    "1713": 20008,
+    "1714": 20009,
+    "1715": 20010,
+    "1716": 20011,
+    "1717": 20012,
+    "1718": 20013,
+    "1719": 20014,
+    "1720": 20015,
+    "1721": 20016
+  },
+  "native_insertion_before_feature_id": 1495,
+  "complete_added_native_feature_templates": [
+    {
+      "body_names": [
+        "WS cradle cheek relief tool 1"
+      ],
+      "corner": [
+        -24.3,
+        60.74,
+        -11.66
+      ],
+      "height": "12.21 mm",
+      "id": 20000,
+      "length": "2.94 mm",
+      "name": "WS cradle cheek relief tool 1",
+      "operation": "new_body",
+      "param_names": [
+        "d20152",
+        "d20153",
+        "d20154"
+      ],
+      "suppressed": false,
+      "type": "box",
+      "width": "3.51 mm"
+    },
+    {
+      "id": 20001,
+      "keep_tools": false,
+      "name": "WS cradle cheek relief 1",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledPiece327",
+      "tools": [
+        "WS cradle cheek relief tool 1"
+      ],
+      "type": "combine"
+    },
+    {
+      "body_names": [
+        "WS cradle cheek relief tool 2"
+      ],
+      "corner": [
+        21.36,
+        60.74,
+        -11.66
+      ],
+      "height": "12.21 mm",
+      "id": 20002,
+      "length": "2.94 mm",
+      "name": "WS cradle cheek relief tool 2",
+      "operation": "new_body",
+      "param_names": [
+        "d20155",
+        "d20156",
+        "d20157"
+      ],
+      "suppressed": false,
+      "type": "box",
+      "width": "3.51 mm"
+    },
+    {
+      "id": 20003,
+      "keep_tools": false,
+      "name": "WS cradle cheek relief 2",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledPiece327",
+      "tools": [
+        "WS cradle cheek relief tool 2"
+      ],
+      "type": "combine"
+    },
+    {
+      "body_names": [
+        "Battery saddle WS lip relief tool 1"
+      ],
+      "corner": [
+        -36.65,
+        19.2,
+        -54.38
+      ],
+      "height": "3.78 mm",
+      "id": 20004,
+      "length": "5.6 mm",
+      "name": "Battery saddle WS lip relief tool 1",
+      "operation": "new_body",
+      "param_names": [
+        "d20158",
+        "d20159",
+        "d20160"
+      ],
+      "suppressed": false,
+      "type": "box",
+      "width": "1.65 mm"
+    },
+    {
+      "id": 20005,
+      "keep_tools": false,
+      "name": "Relieve battery saddle WS lip 1",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledV79V78BatterySaddle",
+      "tools": [
+        "Battery saddle WS lip relief tool 1"
+      ],
+      "type": "combine"
+    },
+    {
+      "body_names": [
+        "Battery saddle WS lip relief tool 2"
+      ],
+      "corner": [
+        31.05,
+        19.2,
+        -54.38
+      ],
+      "height": "3.78 mm",
+      "id": 20006,
+      "length": "5.6 mm",
+      "name": "Battery saddle WS lip relief tool 2",
+      "operation": "new_body",
+      "param_names": [
+        "d20161",
+        "d20162",
+        "d20163"
+      ],
+      "suppressed": false,
+      "type": "box",
+      "width": "1.65 mm"
+    },
+    {
+      "id": 20007,
+      "keep_tools": false,
+      "name": "Relieve battery saddle WS lip 2",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledV79V78BatterySaddle",
+      "tools": [
+        "Battery saddle WS lip relief tool 2"
+      ],
+      "type": "combine"
+    },
+    {
+      "body_names": [
+        "Left screw seat pad"
+      ],
+      "corner": [
+        -36.1,
+        15.16,
+        -54.29
+      ],
+      "height": "1.32 mm",
+      "id": 20008,
+      "length": "4.4 mm",
+      "name": "Left screw seat pad",
+      "operation": "new_body",
+      "param_names": [
+        "d20164",
+        "d20165",
+        "d20166"
+      ],
+      "suppressed": false,
+      "type": "box",
+      "width": "4.04 mm"
+    },
+    {
+      "id": 20009,
+      "keep_tools": false,
+      "name": "Extend existing left saddle seat by 1.26 mm",
+      "operation": "join",
+      "suppressed": false,
+      "target": "InstalledV79V78BatterySaddle",
+      "tools": [
+        "Left screw seat pad"
+      ],
+      "type": "combine"
+    },
+    {
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "base": [
+        -33.9,
+        17.42,
+        -54.33
+      ],
+      "body_names": [
+        "Left screw shifted clearance bore"
+      ],
+      "height": "3.6799999999999997",
+      "id": 20010,
+      "name": "Left screw shifted clearance bore",
+      "operation": "new_body",
+      "param_names": [
+        "d20167",
+        "d20168"
+      ],
+      "radius": "(3.08 mm) / 2",
+      "suppressed": false,
+      "type": "cylinder"
+    },
+    {
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "base": [
+        -33.9,
+        17.42,
+        -73.7
+      ],
+      "body_names": [
+        "Left screw shifted head access"
+      ],
+      "height": "19.410000000000004",
+      "id": 20011,
+      "name": "Left screw shifted head access",
+      "operation": "new_body",
+      "param_names": [
+        "d20169",
+        "d20170"
+      ],
+      "radius": "(5 mm) / 2",
+      "suppressed": false,
+      "type": "cylinder"
+    },
+    {
+      "id": 20012,
+      "keep_tools": false,
+      "name": "Cut relocated left screw shaft clearance",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledV79V78BatterySaddle",
+      "tools": [
+        "Left screw shifted clearance bore"
+      ],
+      "type": "combine"
+    },
+    {
+      "id": 20013,
+      "keep_tools": false,
+      "name": "Cut relocated left screw head access",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledV79V78BatterySaddle",
+      "tools": [
+        "Left screw shifted head access"
+      ],
+      "type": "combine"
+    },
+    {
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "base": [
+        -33.9,
+        17.42,
+        -52.55
+      ],
+      "body_names": [
+        "Left frame boss pocket"
+      ],
+      "height": "1.9299999999999997",
+      "id": 20014,
+      "name": "Left frame boss pocket",
+      "operation": "new_body",
+      "param_names": [
+        "d20171",
+        "d20172"
+      ],
+      "radius": "(5.46 mm) / 2",
+      "suppressed": false,
+      "type": "cylinder"
+    },
+    {
+      "id": 20015,
+      "keep_tools": false,
+      "name": "Clear relocated frame boss while retaining under-head shoulder",
+      "operation": "cut",
+      "suppressed": false,
+      "target": "InstalledV79V78BatterySaddle",
+      "tools": [
+        "Left frame boss pocket"
+      ],
+      "type": "combine"
+    },
+    {
+      "bodies": [
+        "BatteryMountScrew"
+      ],
+      "id": 20016,
+      "name": "Relocate original left battery screw",
+      "param_names": [
+        "d20173",
+        "d20174",
+        "d20175"
+      ],
+      "suppressed": false,
+      "translate": [
+        "0",
+        "WSBatteryScrewY",
+        "WSBatteryScrewZ"
+      ],
+      "type": "move"
+    }
+  ],
+  "new_favorite_parameters": {
+    "WSBatteryScrewY": "-.71 mm",
+    "WSBatteryScrewZ": "-1.26 mm"
+  },
+  "exterior_only": {
+    "archive_sha256": "bcbc6eb198936a81e3f603b3ecc454016f8f252ee894a27a2b049f2bca1c5caf",
+    "native_rigid_pack_wire_escort_move": {
+      "id": 20017,
+      "type": "move",
+      "name": "D | escort the disconnected native pack jackets and sleeves",
+      "bodies": [
+        "Pack A case sleeve envelope",
+        "Pack A female sleeve envelope",
+        "Pack A section 01",
+        "Pack A section 02",
+        "Pack A section 03",
+        "Pack A section 04",
+        "Pack A section 05",
+        "Pack A section 06",
+        "Pack A section 07",
+        "Pack A section 08",
+        "Pack A section 09",
+        "Pack A section 10",
+        "Pack A section 11",
+        "Pack B case sleeve envelope",
+        "Pack B female sleeve envelope",
+        "Pack B section 01",
+        "Pack B section 02",
+        "Pack B section 03",
+        "Pack B section 04",
+        "Pack B section 05",
+        "Pack B section 06",
+        "Pack B section 07",
+        "Pack B section 08",
+        "Pack B section 09",
+        "Pack B section 10",
+        "Pack B section 11"
+      ],
+      "translate": [
+        "0",
+        "0",
+        "65 mm - PackEscort"
+      ],
+      "angle": "0",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d80068",
+        "d80069",
+        "d80070",
+        "d80071"
+      ],
+      "suppressed": false
+    }
+  },
+  "conditional_staged_H_controls": {
+    "SeamWithdrawal": "120.85 mm",
+    "SeamTwist": "-22 deg",
+    "RightShellWithdrawal": "133 mm",
+    "s2_mount_release": "24 mm",
+    "s2_mount_park": "45 mm",
+    "Shield2Withdraw": "42 mm",
+    "BridgeScrewWithdraw": "8 mm",
+    "BridgeLower": "9 mm",
+    "Shield2Stow": "90 mm",
+    "MaleGripRetract": "35 mm",
+    "FemaleGripRetract": "0 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "FemaleTilt": "-20 deg",
+    "Shield1ScrewDrop": "1",
+    "Shield1Withdraw": "56 mm",
+    "PackScrewWithdraw": "25 mm",
+    "PackEscort": "65 mm",
+    "SideRKeeperScrewDrop": "1",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm",
+    "SideRServiceIn": "1",
+    "SideRServiceDrop": "1",
+    "SteckScrewDrop": "1",
+    "SteckLift": "1",
+    "ConverterBoardService": "1",
+    "ConverterMountService": "1",
+    "ConverterTrayLift": "1",
+    "ConverterTrayDogleg": "1",
+    "WSClampBackoff": "3.6 mm",
+    "WSPull": "110 mm"
+  },
+  "retained_source_names": {
+    "SideR_hard_stop": [
+      "AxialRightBayFrame",
+      "SideRStator",
+      "SideRRotor"
+    ],
+    "connector_ids": {
+      "1097": "V78XT60Female",
+      "1098": "V78XT60Male"
+    }
+  },
+  "stacking": [
+    "Use V5 as the next native base. Preserve its 546 live names, embedded records and existing feature order.",
+    "Replace or edit only explicitly targeted stable IDs. Do not regenerate frame 753 from V3 or replace it with the WS proof window.",
+    "If a later tool actually touches 753, apply it to the current V5 full world BREP and test against the two existing frame reliefs and anchor.",
+    "Preserve the four signed WS transform records 1495, 1496, 1497 and 1514, and the installed signed controls for all eight drives.",
+    "Native V5 features start at 20000. Allocate downstream IDs from the document next_id and preserve appearance/visibility and control defaults.",
+    "Stage E changes and their proofs belong to the separate Stage E patch. Rebind later F–H staging when the Stage E support path changes."
+  ]
+}

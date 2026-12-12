@@ -1,0 +1,592 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "operating": {
+    "R": {
+      "bodies": {
+        "InstalledPiece115": {
+          "feature_id": 963,
+          "label": "GArmR",
+          "role": "installed"
+        },
+        "InstalledPiece027": {
+          "feature_id": 711,
+          "label": "Cord_shaft_cap_R",
+          "role": "installed"
+        },
+        "InstalledPiece023": {
+          "feature_id": 699,
+          "label": "Cord_shaft_bearing_R",
+          "role": "installed"
+        },
+        "InstalledPiece154": {
+          "feature_id": 1074,
+          "label": "Cord_root_steel_shaft_R",
+          "role": "installed"
+        },
+        "InstalledPiece002": {
+          "feature_id": 639,
+          "label": "Cord_shaft_cap_bolt_1_R",
+          "role": "installed"
+        },
+        "InstalledPiece189": {
+          "feature_id": 1173,
+          "label": "Cord_shaft_cap_bolt__1_R",
+          "role": "installed"
+        },
+        "InstalledPiece004": {
+          "feature_id": 645,
+          "label": "Cord_root_extension_R",
+          "role": "installed"
+        }
+      },
+      "bolts": [
+        {
+          "pair_id": "639:963",
+          "name": "InstalledPiece002",
+          "label": "Cord_shaft_cap_bolt_1_R",
+          "section": [
+            {
+              "radius_mm": 1.0000000000000009,
+              "yz_mm": [
+                4.080742767985,
+                2.331853010276999
+              ],
+              "outward_x_mm": [
+                124.0,
+                128.0
+              ]
+            },
+            {
+              "radius_mm": 1.9,
+              "yz_mm": [
+                4.080742767985,
+                2.331853010277
+              ],
+              "outward_x_mm": [
+                128.0,
+                130.0
+              ]
+            }
+          ],
+          "matching_cylinders": {
+            "housing": [
+              {
+                "radius_mm": 0.8500000000000009,
+                "yz_mm": [
+                  4.080742767985,
+                  2.331853010276999
+                ],
+                "outward_x_mm": [
+                  123.99999999999997,
+                  126.5
+                ]
+              }
+            ],
+            "cap": [
+              {
+                "radius_mm": 1.1,
+                "yz_mm": [
+                  4.080742767985,
+                  2.331853010277
+                ],
+                "outward_x_mm": [
+                  126.5,
+                  128.0
+                ]
+              }
+            ],
+            "bearing": [],
+            "shaft": []
+          },
+          "archived_common": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                123.95,
+                2.130742767985,
+                0.38185301027699997
+              ],
+              [
+                130.05,
+                6.030742767984999,
+                4.281853010277
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 2.1794799034279246,
+            "bounds_mm": [
+              [
+                124.0,
+                3.080742767985,
+                1.331853010276998
+              ],
+              [
+                126.5,
+                5.080742767985002,
+                3.331853010277
+              ]
+            ]
+          },
+          "pilot_outward_x_mm": [
+            123.99999999999997,
+            126.5
+          ],
+          "clear_root_core_radius_mm": 0.84,
+          "root_core_occupied_mm3": 0,
+          "head_overlap_mm3": 0,
+          "overlong_0p05_positive_control_occupied_core_mm3": 0.11083538881870461,
+          "tip_to_blind_floor_nominal_gap_mm": -2.842170943040401e-14,
+          "tip_to_housing_axial_face_reaction_mm2": 2.2698006922186256,
+          "annulus_model_mm3": 2.1794799034279446,
+          "outside_intended_thread_envelope_mm3": 0,
+          "housing_center_material_outward_x_mm": [
+            [
+              123.2,
+              124.0
+            ]
+          ],
+          "geometric_thread_engagement_mm": 2.5000000000000284,
+          "bolt_to_cap_underhead_reaction_mm2": 7.207362953327507,
+          "outward_and_reverse_16_mm_local_territory": {
+            "cap": 0,
+            "bearing": 0,
+            "shaft": 0,
+            "capstan_at_neutral": 68.0468968767549,
+            "housing_outside_as_modeled_thread_mm3": 0
+          },
+          "counterfactual_shorter_shank": {
+            "outward_tip_x_mm": 125.0,
+            "geometric_thread_engagement_mm": 1.5,
+            "housing_common_mm3": 1.3076879420567549
+          },
+          "cap_solid_common_mm3": 0,
+          "bearing_solid_common_mm3": 0,
+          "shaft_solid_common_mm3": 0
+        },
+        {
+          "pair_id": "963:1173",
+          "name": "InstalledPiece189",
+          "label": "Cord_shaft_cap_bolt__1_R",
+          "section": [
+            {
+              "radius_mm": 1.0000000000000002,
+              "yz_mm": [
+                -4.080742767985,
+                -2.3318530102770003
+              ],
+              "outward_x_mm": [
+                124.0,
+                128.0
+              ]
+            },
+            {
+              "radius_mm": 1.8999999999999992,
+              "yz_mm": [
+                -4.080742767985,
+                -2.3318530102769994
+              ],
+              "outward_x_mm": [
+                128.0,
+                130.0
+              ]
+            }
+          ],
+          "matching_cylinders": {
+            "housing": [
+              {
+                "radius_mm": 0.8500000000000009,
+                "yz_mm": [
+                  -4.080742767985,
+                  -2.3318530102770008
+                ],
+                "outward_x_mm": [
+                  123.99999999999997,
+                  126.5
+                ]
+              }
+            ],
+            "cap": [
+              {
+                "radius_mm": 1.1000000000000014,
+                "yz_mm": [
+                  -4.080742767985,
+                  -2.331853010277001
+                ],
+                "outward_x_mm": [
+                  126.5,
+                  128.0
+                ]
+              }
+            ],
+            "bearing": [],
+            "shaft": []
+          },
+          "archived_common": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                123.95,
+                -6.030742767984999,
+                -4.281853010277
+              ],
+              [
+                130.05,
+                -2.130742767985,
+                -0.38185301027700014
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 2.179479903427913,
+            "bounds_mm": [
+              [
+                124.0,
+                -5.080742767985,
+                -3.3318530102770003
+              ],
+              [
+                126.5,
+                -3.080742767985,
+                -1.3318530102769999
+              ]
+            ]
+          },
+          "pilot_outward_x_mm": [
+            123.99999999999997,
+            126.5
+          ],
+          "clear_root_core_radius_mm": 0.84,
+          "root_core_occupied_mm3": 0,
+          "head_overlap_mm3": 0,
+          "overlong_0p05_positive_control_occupied_core_mm3": 0.11083538881870461,
+          "tip_to_blind_floor_nominal_gap_mm": -2.842170943040401e-14,
+          "tip_to_housing_axial_face_reaction_mm2": 2.2698006922186256,
+          "annulus_model_mm3": 2.1794799034279446,
+          "outside_intended_thread_envelope_mm3": 0,
+          "housing_center_material_outward_x_mm": [
+            [
+              123.2,
+              124.0
+            ]
+          ],
+          "geometric_thread_engagement_mm": 2.5000000000000284,
+          "bolt_to_cap_underhead_reaction_mm2": 7.20736295332747,
+          "outward_and_reverse_16_mm_local_territory": {
+            "cap": 0,
+            "bearing": 0,
+            "shaft": 0,
+            "capstan_at_neutral": 68.04689687675491,
+            "housing_outside_as_modeled_thread_mm3": 0
+          },
+          "counterfactual_shorter_shank": {
+            "outward_tip_x_mm": 125.0,
+            "geometric_thread_engagement_mm": 1.5,
+            "housing_common_mm3": 1.3076879420567473
+          },
+          "cap_solid_common_mm3": 0,
+          "bearing_solid_common_mm3": 0,
+          "shaft_solid_common_mm3": 0
+        }
+      ],
+      "bolt_axes_separation_mm": 9.399999999999954,
+      "cap_to_bearing_axial_reaction_mm2": 8.293804605477053,
+      "bearing_to_housing_axial_reaction_mm2": 9.57618882499302,
+      "cap_to_housing_outer_plane_reaction_mm2": 93.8315185810931,
+      "cap_to_housing_common_mm3": 0,
+      "cap_to_bearing_common_mm3": 0
+    },
+    "L": {
+      "bodies": {
+        "InstalledPiece140": {
+          "feature_id": 1035,
+          "label": "GArmL",
+          "role": "installed"
+        },
+        "InstalledPiece165": {
+          "feature_id": 1104,
+          "label": "Cord_shaft_cap_L",
+          "role": "installed"
+        },
+        "InstalledPiece102": {
+          "feature_id": 924,
+          "label": "Cord_shaft_bearing_L",
+          "role": "installed"
+        },
+        "InstalledPiece159": {
+          "feature_id": 1089,
+          "label": "Cord_root_steel_shaft_L",
+          "role": "installed"
+        },
+        "InstalledPiece015": {
+          "feature_id": 675,
+          "label": "Cord_shaft_cap_bolt_1_L",
+          "role": "installed"
+        },
+        "InstalledPiece198": {
+          "feature_id": 1200,
+          "label": "Cord_shaft_cap_bolt__1_L",
+          "role": "installed"
+        },
+        "InstalledPiece088": {
+          "feature_id": 882,
+          "label": "Cord_root_extension_L",
+          "role": "installed"
+        }
+      },
+      "bolts": [
+        {
+          "pair_id": "675:1035",
+          "name": "InstalledPiece015",
+          "label": "Cord_shaft_cap_bolt_1_L",
+          "section": [
+            {
+              "radius_mm": 1.0000000000000009,
+              "yz_mm": [
+                4.080742767985,
+                2.331853010276999
+              ],
+              "outward_x_mm": [
+                124.0,
+                128.0
+              ]
+            },
+            {
+              "radius_mm": 1.8999999999999992,
+              "yz_mm": [
+                4.080742767985,
+                2.3318530102770003
+              ],
+              "outward_x_mm": [
+                128.0,
+                130.0
+              ]
+            }
+          ],
+          "matching_cylinders": {
+            "housing": [
+              {
+                "radius_mm": 0.85,
+                "yz_mm": [
+                  4.080742767985,
+                  2.331853010277
+                ],
+                "outward_x_mm": [
+                  124.0,
+                  126.5
+                ]
+              }
+            ],
+            "cap": [
+              {
+                "radius_mm": 1.100000000000001,
+                "yz_mm": [
+                  4.080742767985,
+                  2.331853010276999
+                ],
+                "outward_x_mm": [
+                  126.5,
+                  128.0
+                ]
+              }
+            ],
+            "bearing": [],
+            "shaft": []
+          },
+          "archived_common": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -130.05,
+                2.130742767985,
+                0.38185301027699997
+              ],
+              [
+                -123.95,
+                6.030742767984999,
+                4.281853010277
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 2.1794799034278873,
+            "bounds_mm": [
+              [
+                -126.5,
+                3.080742767984998,
+                1.331853010276998
+              ],
+              [
+                -124.0,
+                5.080742767985,
+                3.331853010277
+              ]
+            ]
+          },
+          "pilot_outward_x_mm": [
+            124.0,
+            126.5
+          ],
+          "clear_root_core_radius_mm": 0.84,
+          "root_core_occupied_mm3": 0,
+          "head_overlap_mm3": 0,
+          "overlong_0p05_positive_control_occupied_core_mm3": 0.1108353888186416,
+          "tip_to_blind_floor_nominal_gap_mm": 0.0,
+          "tip_to_housing_axial_face_reaction_mm2": 2.2698006922186265,
+          "annulus_model_mm3": 2.1794799034279198,
+          "outside_intended_thread_envelope_mm3": 0,
+          "housing_center_material_outward_x_mm": [
+            [
+              123.2,
+              124.0
+            ]
+          ],
+          "geometric_thread_engagement_mm": 2.5,
+          "bolt_to_cap_underhead_reaction_mm2": 7.207362953327468,
+          "outward_and_reverse_16_mm_local_territory": {
+            "cap": 0,
+            "bearing": 0,
+            "shaft": 0,
+            "capstan_at_neutral": 68.04689687675491,
+            "housing_outside_as_modeled_thread_mm3": 0
+          },
+          "counterfactual_shorter_shank": {
+            "outward_tip_x_mm": 125.0,
+            "geometric_thread_engagement_mm": 1.5,
+            "housing_common_mm3": 1.3076879420567327
+          },
+          "cap_solid_common_mm3": 0,
+          "bearing_solid_common_mm3": 0,
+          "shaft_solid_common_mm3": 0
+        },
+        {
+          "pair_id": "1035:1200",
+          "name": "InstalledPiece198",
+          "label": "Cord_shaft_cap_bolt__1_L",
+          "section": [
+            {
+              "radius_mm": 1.0,
+              "yz_mm": [
+                -4.080742767985,
+                -2.331853010277
+              ],
+              "outward_x_mm": [
+                124.0,
+                128.0
+              ]
+            },
+            {
+              "radius_mm": 1.9,
+              "yz_mm": [
+                -4.080742767985,
+                -2.331853010277
+              ],
+              "outward_x_mm": [
+                128.0,
+                130.0
+              ]
+            }
+          ],
+          "matching_cylinders": {
+            "housing": [
+              {
+                "radius_mm": 0.85,
+                "yz_mm": [
+                  -4.080742767985,
+                  -2.331853010277
+                ],
+                "outward_x_mm": [
+                  124.0,
+                  126.5
+                ]
+              }
+            ],
+            "cap": [
+              {
+                "radius_mm": 1.1,
+                "yz_mm": [
+                  -4.080742767985,
+                  -2.331853010277
+                ],
+                "outward_x_mm": [
+                  126.5,
+                  128.0
+                ]
+              }
+            ],
+            "bearing": [],
+            "shaft": []
+          },
+          "archived_common": {
+            "method": "exact padded common and distance",
+            "crop_bounds_mm": [
+              [
+                -130.05,
+                -6.030742767984999,
+                -4.281853010277
+              ],
+              [
+                -123.95,
+                -2.130742767985,
+                -0.38185301027700014
+              ]
+            ],
+            "kind": "positive_overlap",
+            "overlap_mm3": 2.1794799034279175,
+            "bounds_mm": [
+              [
+                -126.5,
+                -5.080742767985,
+                -3.331853010277
+              ],
+              [
+                -124.0,
+                -3.080742767985,
+                -1.3318530102769999
+              ]
+            ]
+          },
+          "pilot_outward_x_mm": [
+            124.0,
+            126.5
+          ],
+          "clear_root_core_radius_mm": 0.84,
+          "root_core_occupied_mm3": 0,
+          "head_overlap_mm3": 0,
+          "overlong_0p05_positive_control_occupied_core_mm3": 0.1108353888186416,
+          "tip_to_blind_floor_nominal_gap_mm": 0.0,
+          "tip_to_housing_axial_face_reaction_mm2": 2.2698006922186265,
+          "annulus_model_mm3": 2.1794799034279198,
+          "outside_intended_thread_envelope_mm3": 0,
+          "housing_center_material_outward_x_mm": [
+            [
+              123.2,
+              124.0
+            ]
+          ],
+          "geometric_thread_engagement_mm": 2.5,
+          "bolt_to_cap_underhead_reaction_mm2": 7.207362953327486,
+          "outward_and_reverse_16_mm_local_territory": {
+            "cap": 0,
+            "bearing": 0,
+            "shaft": 0,
+            "capstan_at_neutral": 68.0468968767549,
+            "housing_outside_as_modeled_thread_mm3": 0
+          },
+          "counterfactual_shorter_shank": {
+            "outward_tip_x_mm": 125.0,
+            "geometric_thread_engagement_mm": 1.5,
+            "housing_common_mm3": 1.3076879420567513
+          },
+          "cap_solid_common_mm3": 0,
+          "bearing_solid_common_mm3": 0,
+          "shaft_solid_common_mm3": 0
+        }
+      ],
+      "bolt_axes_separation_mm": 9.399999999999954,
+      "cap_to_bearing_axial_reaction_mm2": 8.293804605477042,
+      "bearing_to_housing_axial_reaction_mm2": 9.576188824987861,
+      "cap_to_housing_outer_plane_reaction_mm2": 93.83151858109315,
+      "cap_to_housing_common_mm3": 0,
+      "cap_to_bearing_common_mm3": 0
+    }
+  },
+  "disposition": "Four distinct installed M2x4 source-bearing cap screws. Exact commons wholly in native D2/D1.7 modeled thread envelopes. CAD source intent only. The as-modeled screw tip meets the blind pilot floor. A drill-point/runout allowance and actual thread engagement, underhead seating, preload and pull-out require hardware qualification."
+}

@@ -1,0 +1,361 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "frame": {
+    "stock_body": "AxialRightBayFrame",
+    "stock_volume_mm3": 40492.46450273679,
+    "pairs": {
+      "281:756": {
+        "witness_joint_deg": [
+          115.6640625,
+          123.046875,
+          14.765625
+        ],
+        "baseline": {
+          "overlap_mm3": 16.17603616960943,
+          "bounds_mm": [
+            [
+              64.2999999,
+              -1.8032966038506284,
+              12.017312449836886
+            ],
+            [
+              69.89246619587081,
+              5.040708803785207,
+              14.5000001
+            ]
+          ],
+          "solid_count": 2
+        },
+        "target_after_relief": {
+          "distance_floor_mm": 0.08,
+          "method": "exact crop distance"
+        },
+        "negative_control_neutral_before": {
+          "distance_floor_mm": 32.3,
+          "method": "AABB axial separation"
+        },
+        "negative_control_neutral_after": {
+          "distance_floor_mm": 32.3,
+          "method": "AABB axial separation"
+        },
+        "nearby_pose_after_relief": {
+          "0:-5": {
+            "joint_deg": [
+              110.6640625,
+              123.046875,
+              14.765625
+            ],
+            "overlap_mm3": 0.7670964763190098,
+            "bounds_mm": [
+              [
+                65.69999990000001,
+                5.340708699765371,
+                12.71743272062963
+              ],
+              [
+                69.5576302933069,
+                6.206464938609715,
+                13.48060948917898
+              ]
+            ],
+            "solid_count": 1
+          },
+          "0:5": {
+            "joint_deg": [
+              120.6640625,
+              123.046875,
+              14.765625
+            ],
+            "overlap_mm3": 0.24181117111339093,
+            "bounds_mm": [
+              [
+                64.29999989999995,
+                -3.0503816026603445,
+                12.250912307557504
+              ],
+              [
+                66.89146465425512,
+                -2.1032965038505496,
+                14.346642334203544
+              ]
+            ],
+            "solid_count": 2
+          },
+          "1:-5": {
+            "joint_deg": [
+              115.6640625,
+              118.046875,
+              14.765625
+            ],
+            "distance_floor_mm": 0.08,
+            "method": "exact crop distance"
+          },
+          "1:5": {
+            "joint_deg": [
+              115.6640625,
+              128.046875,
+              14.765625
+            ],
+            "overlap_mm3": 282.73656407580813,
+            "bounds_mm": [
+              [
+                64.29999989999997,
+                -8.00477984040465,
+                6.831045387092769
+              ],
+              [
+                74.5000001,
+                6.820762907652264,
+                14.5000001
+              ]
+            ],
+            "solid_count": 1
+          },
+          "2:-5": {
+            "joint_deg": [
+              115.6640625,
+              123.046875,
+              9.765625
+            ],
+            "overlap_mm3": 14.968090369339224,
+            "bounds_mm": [
+              [
+                64.29999989999996,
+                0.08818003398981739,
+                10.374958352841807
+              ],
+              [
+                71.15203415945308,
+                7.4706218907900945,
+                14.115190086186029
+              ]
+            ],
+            "solid_count": 1
+          },
+          "2:5": {
+            "joint_deg": [
+              115.6640625,
+              123.046875,
+              19.765625
+            ],
+            "distance_floor_mm": 0.023870478417202978,
+            "method": "exact crop distance"
+          }
+        }
+      }
+    },
+    "removed_mm3": 89.87309486677673,
+    "removed_bounds_mm": [
+      [
+        64.3,
+        -2.103296603850629,
+        11.71731244983688
+      ],
+      [
+        70.19246619587081,
+        5.340708803785211,
+        14.5
+      ]
+    ],
+    "result_solid_count": 1,
+    "removed_volume_accounting_residual_mm3": 2.596323156467406e-11,
+    "cutters_bounds_mm": [
+      [
+        [
+          63.999999900000006,
+          -2.1032966038506284,
+          11.717312449836886
+        ],
+        [
+          70.19246619587081,
+          5.340708803785207,
+          14.8000001
+        ]
+      ]
+    ],
+    "stock_arithmetic_qualified": true
+  },
+  "retainer_and_clip": {
+    "stock_body": "InstalledPiece115",
+    "stock_volume_mm3": 19061.206937339983,
+    "pairs": {
+      "654:963": {
+        "witness_joint_deg": [
+          0.0,
+          -134.75935828876936,
+          0.0
+        ],
+        "baseline": {
+          "overlap_mm3": 0.8707097986986745,
+          "bounds_mm": [
+            [
+              116.01927940014163,
+              -3.294769968724897,
+              -47.54242758945586
+            ],
+            [
+              117.60260536650468,
+              -0.5854463031869525,
+              -46.48839583023818
+            ]
+          ],
+          "solid_count": 1
+        },
+        "target_after_relief": {
+          "distance_floor_mm": 0.08,
+          "method": "exact crop distance"
+        },
+        "negative_control_neutral_before": {
+          "distance_floor_mm": 0.065,
+          "method": "empty exact crop"
+        },
+        "negative_control_neutral_after": {
+          "distance_floor_mm": 0.08,
+          "method": "empty exact crop"
+        },
+        "nearby_pose_after_relief": {
+          "1:-5": {
+            "joint_deg": [
+              0.0,
+              -139.75935828876936,
+              0.0
+            ],
+            "overlap_mm3": 0.08540714934173889,
+            "bounds_mm": [
+              [
+                115.41128973549928,
+                -3.6536433022671058,
+                -47.54869642643695
+              ],
+              [
+                116.51377115894527,
+                -0.6332597961457145,
+                -46.604756633965025
+              ]
+            ],
+            "solid_count": 2
+          },
+          "1:5": {
+            "joint_deg": [
+              0.0,
+              -129.75935828876936,
+              0.0
+            ],
+            "overlap_mm3": 0.17378486280198835,
+            "bounds_mm": [
+              [
+                117.90054456393017,
+                -4.078181451005986,
+                -48.519444357019246
+              ],
+              [
+                118.41408611289702,
+                -1.8745698494031744,
+                -46.649291849544
+              ]
+            ],
+            "solid_count": 2
+          }
+        }
+      },
+      "768:963": {
+        "witness_joint_deg": [
+          0.0,
+          -134.75935828876936,
+          0.0
+        ],
+        "baseline": {
+          "overlap_mm3": 0.09309382781485208,
+          "bounds_mm": [
+            [
+              130.12709263778638,
+              4.73207064543067,
+              -23.4164418682555
+            ],
+            [
+              130.6500007,
+              5.507377901430537,
+              -22.447431990245587
+            ]
+          ],
+          "solid_count": 1
+        },
+        "target_after_relief": {
+          "distance_floor_mm": 0.08,
+          "method": "exact crop distance"
+        },
+        "negative_control_neutral_before": {
+          "distance_floor_mm": 10.355403789747236,
+          "method": "AABB axial separation"
+        },
+        "negative_control_neutral_after": {
+          "distance_floor_mm": 10.355403789747236,
+          "method": "AABB axial separation"
+        },
+        "nearby_pose_after_relief": {
+          "1:-5": {
+            "joint_deg": [
+              0.0,
+              -139.75935828876936,
+              0.0
+            ],
+            "distance_floor_mm": 0.0,
+            "method": "exact crop distance"
+          },
+          "1:5": {
+            "joint_deg": [
+              0.0,
+              -129.75935828876936,
+              0.0
+            ],
+            "distance_floor_mm": 0.0,
+            "method": "exact crop distance"
+          }
+        }
+      }
+    },
+    "removed_mm3": 0.9982136962987336,
+    "removed_bounds_mm": [
+      [
+        129.82709263778636,
+        4.43207064543067,
+        -23.71644186825552
+      ],
+      [
+        130.65,
+        5.656066107260604,
+        -22.14743199024558
+      ]
+    ],
+    "result_solid_count": 1,
+    "removed_volume_accounting_residual_mm3": 2.2516251926847706,
+    "cutters_bounds_mm": [
+      [
+        [
+          115.71927940014163,
+          -3.5947699687248966,
+          -47.84242758945586
+        ],
+        [
+          117.90260536650467,
+          -0.2854463031869523,
+          -46.188395830238186
+        ]
+      ],
+      [
+        [
+          129.82709263778636,
+          4.43207064543067,
+          -23.7164418682555
+        ],
+        [
+          130.9500007,
+          5.807377901430537,
+          -22.147431990245586
+        ]
+      ]
+    ],
+    "stock_arithmetic_qualified": false
+  },
+  "disposition": "Local exact screening only. Candidate cutters lack continuous full affected motion and stock/load-path/service qualification. No cut is applied to the delivered file."
+}

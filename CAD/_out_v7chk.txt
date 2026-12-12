@@ -1,0 +1,161 @@
+swing    0.0: armxmotor=0.48
+swing   30.0: armxmotor=0.48
+swing   60.0: armxmotor=0.48
+swing   90.0: armxGSwitchA=3.34[31..35,28..32,24..24] armxmotor=0.48
+swing  -60.0: armxmotor=0.48
+swing  -90.0: armxGSwitchB=3.34[-35..-31,28..32,24..24] armxmotor=0.48
+static PendulumFrame x GStriker = 24.66
+  frame                    fix    221.2 g  at (  -0.7,   -6.6,   -3.6)
+  caps                     fix     25.0 g  at (  -0.0,   -2.2,   -0.2)
+  side ext + arms          fix      9.4 g  at (   0.0,    0.0,   -9.0)
+  main pinion              fix     11.7 g  at (  54.3,  -45.0,   -9.6)
+  fixed WS gear + screw    fix      7.1 g  at (  -0.0,   75.5,    0.0)
+  back plug                fix      3.1 g  at (   7.3,  -35.0,  -53.0)
+  main motor               fix    280.0 g  at (  10.4,  -45.1,   -9.2)
+  side motor R             fix    280.0 g  at (  40.3,    3.0,  -36.3)
+  side motor L             fix    280.0 g  at ( -40.3,    3.0,  -36.3)
+  arm gear R               fix     10.1 g  at (  65.8,   -0.0,   -0.0)
+  arm gear L               fix     10.1 g  at ( -65.8,    0.0,   -0.0)
+  arm pinion R             fix      0.3 g  at (  65.0,    3.0,  -35.9)
+  arm pinion L             fix      0.3 g  at ( -65.0,    3.0,  -35.9)
+  CNC board                fix     40.0 g  at (  -0.0,   -5.0,   41.5)
+  ESP + MPU                fix     13.0 g  at ( -35.0,  -52.0,    9.0)
+  stepdown                 fix     15.0 g  at (   0.0,   38.2,   55.2)
+  switches                 fix      2.0 g  at (   0.0,   30.0,   26.2)
+  pole bearings (inner)    fix     12.0 g  at (   0.0,   -0.0,    0.0)
+  wires, leads             fix     35.0 g  at (  -0.7,   -6.6,   -3.6)
+  battery                  fix     80.0 g  at (   0.0,   13.2,  -46.0)
+  XT60 pair + leads        fix     15.0 g  at (   8.2,   -2.0,  -41.9)
+  back ballast             fix      0.0 g  at (  -5.4,  -35.0,  -53.0)
+  WS motor                 arm    280.0 g  at (  -0.0,   47.4,  -29.4)
+  WS motor lead            arm      5.0 g  at (  -0.0,   47.4,  -29.4)
+  cradle print             arm     28.3 g  at (  -0.0,   52.5,  -13.3)
+  pinion                   arm      1.0 g  at (   0.0,   76.6,  -29.0)
+fixed 1.350 kg S_r 25.84 Y_r -12.01 | arm 0.314 kg S_m 8.79 X_m 0.00 Y_m 15.06 kg mm (arm COM depth 28.0 mm)
+pendulum 1.664 kg | shell 379 g | ball 2.043 kg | rest COM depth 17.02 mm, pitch hang 5.0 deg
+  swing 30: lean 7.5 deg
+  swing 60: lean 14.1 deg
+  swing 90: lean 18.7 deg
+  swing -90: lean -18.7 deg
+  (at swing 0 the cradle's x offset leans it 0.0 deg)
+frame overhang Ball_v5.FCStd 21098 mm2, this 27704 mm2; cells that grew:
+    cell (20, 10, -30): +1380
+    cell (-20, 0, -30): +877
+    cell (-20, 20, -30): +866
+    cell (-20, 10, -60): +849
+    cell (20, 0, -50): +841
+    cell (-60, 10, 0): +765
+    cell (20, 20, -30): +639
+    cell (20, 20, -50): +408
+    cell (-20, 10, -40): +344
+    cell (70, -20, 0): +316
+    cell (-60, -20, 10): +297
+    cell (-20, -10, -40): +280
+    cell (-20, 20, -40): +280
+    cell (-60, -10, 20): +268
+    cell (-60, 10, 10): +253
+    cell (70, 0, -10): +246
+    cell (30, -60, 20): +230
+    cell (30, -50, 30): +230
+    cell (-60, 0, 20): +229
+    cell (70, -10, 20): +223
+    cell (70, -20, 10): +223
+    cell (70, 0, 20): +223
+    cell (70, 10, 20): +222
+    cell (70, 20, 10): +222
+    cell (20, -10, -10): +189
+    cell (70, 20, -10): +171
+    cell (-10, -30, -60): +164
+    cell (-60, 0, 10): +163
+    cell (70, 20, 0): +155
+    cell (0, 60, 0): +155
+    cell (0, 40, 0): +155
+    cell (-70, 10, -60): +154
+    cell (-10, -30, 0): +138
+    cell (-40, 30, 50): +137
+    cell (-70, 0, 30): +136
+    cell (-60, -30, 0): +134
+    cell (-40, 30, 30): +125
+    cell (30, 30, 30): +118
+    cell (20, -20, -40): +114
+    cell (-10, -30, -40): +110
+    cell (-30, 30, 30): +107
+    cell (-10, -40, -60): +99
+    cell (20, 0, -60): +93
+    cell (20, 20, -60): +93
+    cell (20, 10, -80): +92
+    cell (-60, 30, 0): +90
+    cell (20, 20, -80): +89
+    cell (20, 10, 0): +88
+    cell (-10, -10, 0): +77
+    cell (0, 0, -30): +76
+    cell (-10, 0, -40): +76
+    cell (-60, -30, -10): +74
+    cell (70, -30, -10): +74
+    cell (40, 30, 30): +72
+    cell (30, 0, -60): +67
+    cell (30, 10, -60): +67
+    cell (60, 20, -60): +63
+    cell (-10, -40, -40): +62
+    cell (20, 20, 0): +61
+    cell (60, 0, -70): +60
+    cell (-60, -20, -20): +59
+    cell (-60, -10, 10): +59
+    cell (70, -20, -20): +59
+    cell (10, -50, -30): +59
+    cell (20, 20, -20): +57
+    cell (-70, -10, -60): +56
+    cell (50, 10, 40): +54
+    cell (-60, 10, 40): +54
+    cell (50, -10, 40): +54
+    cell (-60, -10, 40): +54
+    cell (60, 30, 0): +53
+    cell (30, 40, 30): +52
+    cell (70, 10, -10): +46
+    cell (-30, 40, 30): +46
+    cell (-70, 0, -60): +45
+    cell (70, -20, 20): +45
+    cell (-60, 30, 10): +43
+    cell (60, 30, -10): +42
+    cell (70, 20, 20): +41
+    cell (-70, 20, -60): +40
+    cell (70, -10, -10): +40
+    cell (-10, -30, -10): +39
+    cell (20, -20, 0): +38
+    cell (60, -10, -60): +37
+    cell (60, 10, -60): +37
+    cell (-60, 30, -10): +36
+    cell (-10, -50, -60): +35
+    cell (20, 0, -20): +35
+    cell (-60, 20, 10): +34
+    cell (-10, -30, -30): +34
+    cell (70, 0, 10): +34
+    cell (70, 10, 10): +32
+    cell (70, -10, 10): +32
+    cell (60, -20, -60): +31
+    cell (0, 70, 0): +30
+    cell (-70, -20, -50): +29
+    cell (30, 30, 0): +29
+    cell (60, 30, 10): +28
+    cell (-10, -50, -50): +27
+    cell (20, 10, -50): +26
+    cell (-70, 0, -70): +25
+    cell (-70, -20, -40): +24
+    cell (20, -10, -20): +24
+    cell (-10, -20, -60): +23
+    cell (-70, 10, 30): +23
+    cell (70, 10, 0): +23
+    cell (-70, -10, 30): +23
+    cell (-70, -20, -60): +22
+    cell (20, 20, 30): +22
+    cell (30, 30, -10): +21
+    cell (70, -10, 0): +20
+    cell (-70, 30, -50): +20
+    cell (30, 20, 20): +17
+    cell (50, 30, 10): +16
+    cell (20, 20, -90): +15
+overhang cradle (build (0, -1, 0)): 162 mm2
+    cell (-20, 50, -50): 80
+    cell (20, 50, -50): 80
+overhang fixed gear (build (0, 1, 0)): 35 mm2
+    cell (0, 80, 0): 35

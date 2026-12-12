@@ -1,0 +1,149 @@
+{
+  "ready": false,
+  "candidate_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+  "source_sha256": "05efb6b106b1e5fab22c8c78a1f8ed2553a7bd1b2bc54a5679cd71139cd72f35",
+  "baseline_sha256": "d33a715f5221271e7fedd8495be92381de35e23d296923c60baaf866eabf5edc",
+  "regions": [
+    {
+      "label": "baseline_complete_spool_and_root_0",
+      "bounds": "BoundBox (46.5, -20.8, 13.0931, 58.6, 32.25, 52.6)",
+      "mask_volume_mm3": 25359.699793116164,
+      "candidate_outside_remaining_mm3": 285916.67619798065,
+      "baseline_outside_remaining_mm3": 274970.24930037244
+    },
+    {
+      "label": "baseline_complete_spool_and_root_1",
+      "bounds": "BoundBox (-57.5, -0.75, 13.0931, -46.5, 32.25, 52.6)",
+      "mask_volume_mm3": 14341.017790640617,
+      "candidate_outside_remaining_mm3": 280702.7571381001,
+      "baseline_outside_remaining_mm3": 267175.5678949482
+    },
+    {
+      "label": "candidate_complete_spool_and_root_0",
+      "bounds": "BoundBox (35.4, 0.65, 13.0931, 55.6, 36.85, 57.6)",
+      "mask_volume_mm3": 32545.251926248064,
+      "candidate_outside_remaining_mm3": 272522.54690008,
+      "baseline_outside_remaining_mm3": 263232.44248376676
+    },
+    {
+      "label": "candidate_complete_spool_and_root_1",
+      "bounds": "BoundBox (-55.6, 0.65, 13.0931, -35.4, 36.85, 57.6)",
+      "mask_volume_mm3": 32545.251926248064,
+      "candidate_outside_remaining_mm3": 263158.6648220016,
+      "baseline_outside_remaining_mm3": 258797.21648446718
+    },
+    {
+      "label": "candidate_complete_spool_and_root_2",
+      "bounds": "BoundBox (-10.1, 1.93391, 19.8458, 10.1, 38.9617, 57.1817)",
+      "mask_volume_mm3": 27925.80493776598,
+      "candidate_outside_remaining_mm3": 257443.16006583415,
+      "baseline_outside_remaining_mm3": 257866.7587161463
+    },
+    {
+      "label": "removed_GMainForkReceiver",
+      "bounds": "BoundBox (36.4, 4.9, 12.3115, 45.6, 15.6, 39.1115)",
+      "mask_volume_mm3": 2638.192000000001,
+      "candidate_outside_remaining_mm3": 257398.0015548914,
+      "baseline_outside_remaining_mm3": 257794.40588880083
+    },
+    {
+      "label": "removed_GSidePinionForkR",
+      "bounds": "BoundBox (62.4, -33.6887, -36.3532, 65.4, 1.1, -25.6532)",
+      "mask_volume_mm3": 1116.7173287082946,
+      "candidate_outside_remaining_mm3": 257256.726661612,
+      "baseline_outside_remaining_mm3": 257133.71914395416
+    },
+    {
+      "label": "removed_GSidePinionForkL",
+      "bounds": "BoundBox (-65.4, -33.6887, -36.3532, -62.4, 1.1, -25.6532)",
+      "mask_volume_mm3": 1116.7173287082946,
+      "candidate_outside_remaining_mm3": 257115.4517683271,
+      "baseline_outside_remaining_mm3": 256473.0323995516
+    },
+    {
+      "label": "long_cap_catches_and_receiver_rails_-1",
+      "bounds": "BoundBox (-79.5, -58, -58, -53.5, 58, 58)",
+      "mask_volume_mm3": 215230.51269743673,
+      "candidate_outside_remaining_mm3": 234219.15932779043,
+      "baseline_outside_remaining_mm3": 233833.09980071252
+    },
+    {
+      "label": "long_cap_catches_and_receiver_rails_1",
+      "bounds": "BoundBox (53.5, -58, -58, 79.5, 58, 58)",
+      "mask_volume_mm3": 215230.51269743673,
+      "candidate_outside_remaining_mm3": 217092.79850401095,
+      "baseline_outside_remaining_mm3": 216931.02410384073
+    },
+    {
+      "label": "existing_battery_bay_mass_balance_relocation",
+      "bounds": "BoundBox (-28, -23, -90, 25, 20, 8)",
+      "mask_volume_mm3": 223342.00000000006,
+      "candidate_outside_remaining_mm3": 190159.85362864885,
+      "baseline_outside_remaining_mm3": 190123.5845192193
+    },
+    {
+      "label": "only_narrow_printed_stub_tail_neck_and_head",
+      "bounds": "BoundBox (-2.6, 70.19, -2.6, 2.6, 78.6, 2.6)",
+      "mask_volume_mm3": 227.4063999999999,
+      "candidate_outside_remaining_mm3": 190031.00189420895,
+      "baseline_outside_remaining_mm3": 190030.92393428247
+    }
+  ],
+  "OCC_fuzzy_tolerance_mm": 1e-08,
+  "outside_added_bounds": "BoundBox (-10.2, -0.338702, 8, -9.33535, 0.161298, 8.2)",
+  "outside_lost_bounds": "BoundBox (1.79769e+308, 1.79769e+308, 1.79769e+308, -1.79769e+308, -1.79769e+308, -1.79769e+308)",
+  "outside_allowed_regions": {
+    "candidate_added_mm3": 0.07565661172075971,
+    "baseline_lost_mm3": 0.0,
+    "threshold_mm3": 0.01,
+    "candidate_valid": true,
+    "baseline_valid": true
+  },
+  "original_journal_Dkey_and_central_load_root": {
+    "radii_mm": [
+      0,
+      13.5
+    ],
+    "Y_mm": [
+      13.0,
+      70.29
+    ],
+    "candidate_added_mm3": 9.564523015251076,
+    "baseline_lost_mm3": 0.0,
+    "baseline_volume_mm3": 4369.220756578017,
+    "candidate_volume_mm3": 4378.785279593269,
+    "scope": "The broad13.5mm inspection cylinder includes relocated bay/lead-port material. Actual journal, Dkey and a broad4.2mm-deep central web are independently measured below; no solid13.5mm-radius disc is claimed."
+  },
+  "protected_load_material": {
+    "actual_journal": {
+      "baseline_mm3": 2662.2789614568082,
+      "candidate_mm3": 2662.2789614568082,
+      "candidate_added_mm3": 0.0,
+      "baseline_lost_mm3": 0.0
+    },
+    "unchanged_D_torque_key": {
+      "baseline_mm3": 232.55671075613057,
+      "candidate_mm3": 232.55671075613057,
+      "candidate_added_mm3": 0.0,
+      "baseline_lost_mm3": 0.0
+    },
+    "broad_4p2mm_web": {
+      "baseline_mm3": 604.7999999999998,
+      "candidate_mm3": 604.7999999999998,
+      "candidate_added_mm3": 0.0,
+      "baseline_lost_mm3": 0.0
+    }
+  },
+  "rear_hook_annular_opening": {
+    "radii_mm": [
+      13.5,
+      25.5
+    ],
+    "Y_mm": [
+      17.2,
+      19.4
+    ],
+    "actual_remaining_mm3": 0.0,
+    "broad_web_Y_depth_mm": 4.2
+  }
+}

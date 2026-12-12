@@ -1,0 +1,83 @@
+{
+  "trimesh": "4.9.0",
+  "parts": [
+    {
+      "file": "/home/cybersaemi/projects/RemoteControlledBall/CAD/revision_practical_v8/candidate/print_checks/BatteryCase.stl",
+      "sha256": "bf7ab86fc6e3122f02e26f21860a3ef38b68599a312845764aa9b205fbcd2419",
+      "vertices": 2155,
+      "faces": 4322,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 38903.03228231951,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    },
+    {
+      "file": "/home/cybersaemi/projects/RemoteControlledBall/CAD/revision_practical_v8/candidate/print_checks/CapL.stl",
+      "sha256": "32d1ad467567d3722df796dbbfa3521bb9ec2f12a8a00f5960d5446295f4bded",
+      "vertices": 1102,
+      "faces": 2204,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 7988.448967011233,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    },
+    {
+      "file": "/home/cybersaemi/projects/RemoteControlledBall/CAD/revision_practical_v8/candidate/print_checks/CapR.stl",
+      "sha256": "9e30cd3c2a4ddfc6579de5b841593ff198b92edf1d70b6f3fa857874ef7098b8",
+      "vertices": 1109,
+      "faces": 2218,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 7988.4956155357095,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    },
+    {
+      "file": "/home/cybersaemi/projects/RemoteControlledBall/CAD/revision_practical_v8/candidate/print_checks/GArmPlateR.stl",
+      "sha256": "44d2cc2f737906056d27a933c9250c3b48da11935bf6336bdf40abb88e9db021",
+      "vertices": 8671,
+      "faces": 17342,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 12072.680308956953,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    },
+    {
+      "file": "/home/cybersaemi/projects/RemoteControlledBall/CAD/revision_practical_v8/candidate/print_checks/PendulumFrame.stl",
+      "sha256": "394123f336037b26c4d12841d0e8bfd6dcd118fa5d59252d623adc2e45b6d4b4",
+      "vertices": 12331,
+      "faces": 24757,
+      "components": 1,
+      "open_edges": 3,
+      "nonmanifold_edges": 0,
+      "watertight": false,
+      "winding_consistent": true,
+      "volume_mm3": 295070.8763197,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": false
+    }
+  ],
+  "checker_sha256": "169663fab38e832b904b6a5d489b9b3c3be89b7030ae15519cab3cf2250cfef5",
+  "passed": false,
+  "scope": "Exact mesh topology and bed position; excludes triangle self-intersections, strength and support access."
+}

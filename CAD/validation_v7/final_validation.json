@@ -1,0 +1,42 @@
+{
+  "version": 7,
+  "ready_for_parent_promotion": true,
+  "cad_filename": "Ball_v7.FCStd",
+  "cad_sha256": "f7e617c750cecf9fbd97c86da9b6840e61094bb70c3193e4ecb0721bffe65dd9",
+  "cad_artifact_path": "/home/cybersaemi/.local/state/provincia-remote/results/RemoteControlledBall-3f03a665/20261031T205106-a221b367de8d/Ball_v7.FCStd",
+  "generator_sha256": "08e3fd6e7e7510ec084043d8fa29ddebbebf9686621cd4fceea4ef5629102282",
+  "checker_sha256": "45ee0ace6d5c2ce55dd30e97ec2bb0603ac7390f9f22f461970195d8d0c941ff",
+  "corrected_replay_job": "20261031T205106-a221b367de8d",
+  "complete_pair_checks": 42361,
+  "pair_batches": {
+    "static": 1225,
+    "side_output": 2920,
+    "side_input": 8036,
+    "weight_shift_dense": 29585,
+    "main_fractional": 15,
+    "assembly_insertion": 472,
+    "side_tool_access": 74,
+    "positive_capture": 24
+  },
+  "unexpected_interference_count": 0,
+  "actual_steel_contact_samples": 156,
+  "all_proxy_revision_checks_pass": true,
+  "independent_parent_ui": "validation_v7/parent_ui_20261031T205530",
+  "corrected_replay_report": "validation_v7/corrected_replay_20261031T205106/v7_corrected_replay.json",
+  "geometry_provenance": {
+    "prechange_cad_sha256": "53b605d4d16474ec302fc95d89216418535f2aceca65d958dc54487c4c25748f",
+    "stock_reference": "Current Ball_ringgear_v2.FCStd shells and8x22x7.5 bearings",
+    "final_reconstruction_job": "20261031T203348-e21ff2580c98",
+    "pcb_recompute_job": "20261031T200843-7f18bca1a307",
+    "note": "All earlier collision evidence superseded by complete corrected-checker replay; earlier jobs retained for geometry construction/provenance only."
+  },
+  "limitations": [
+    "No physical print, strength/fatigue, torque, electrical or wiring operation test.",
+    "Plastic snaps and material fit require prototype verification; supports required in stated print orientations.",
+    "Modeled endstop plunger compression0.4mm; actual switch travel needs confirmation."
+  ],
+  "promoted": true,
+  "promoted_path": "CAD/Ball_v7.FCStd",
+  "independent_parent_ui_job": "20261031T205530-ae5f14bfaff8",
+  "verified_input_report": "validation_v7/verified_input/v7_corrected_replay.json"
+}

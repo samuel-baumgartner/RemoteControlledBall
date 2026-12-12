@@ -1,0 +1,42 @@
+{
+  "ready": false,
+  "status": "final_motion_support_gates_running",
+  "version": 8,
+  "revision": "integral",
+  "candidate": "candidate/Ball_v8.FCStd",
+  "generator": "../generator/ballgen8_integral.py",
+  "generator_sha256": "d92a83a6a7d8aade0c1e66345f5879312610259deea345ef094bd65cb98f56fe",
+  "builder": "../_v8_integral.py",
+  "builder_sha256": "9f277bf4d0c6a74e58d947136b2887993701eee17c02e59c6f49bc9bedb92593",
+  "kit": "print_kit",
+  "archive": "print_kit.zip",
+  "assembly_guide": "ASSEMBLY.md",
+  "support_access_review": "SUPPORT_ACCESS_REVIEW.json",
+  "printed_parts": 28,
+  "printed_stl_count": 26,
+  "removed_loose_parts": [
+    "GMainPinionFork",
+    "GWSMotorKeeper",
+    "GXT60Gate"
+  ],
+  "gates": {
+    "frozen_valid_native": true,
+    "retained_geometry_equivalence": true,
+    "actual_integral_latch_releases_and_entries": true,
+    "full_WS_and_changed_frame_drive_motion": false,
+    "wire_loading_and_final_routing": true,
+    "all_26_meshes": true,
+    "changed_body_layers_and_support_access": true,
+    "fresh_GUI_colors_and_motion": true,
+    "independent_nominal_balance": true,
+    "complete_kit_guide_ZIP": false
+  },
+  "evidence": {},
+  "candidate_sha256": "4a3e884e7070f3acf7c8be708441c5943670bd2ede2d43403911253fe7caeddc",
+  "battery_x_mm": -4.2,
+  "nominal_lean_extrema_deg": [
+    -51.00600914710027,
+    50.996664363909964
+  ],
+  "nominal_lean_mismatch_deg": 0.009344783190307737
+}

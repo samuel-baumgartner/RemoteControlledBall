@@ -1,0 +1,38 @@
+Candidate bytes, source inputs, and SolidCraft 0.51.2 verified.
+Dual-path archive, receipts and pinned source files verified.
+Candidate, source archive, exact operands and CAD runtime verified.
+Mini560 candidate corridor peers ['Converter A section 12', 'Converter A section 13', 'Converter A section 14', 'Converter A section 15', 'Converter B section 12', 'Converter B section 13', 'Converter B section 14', 'Converter B section 15', 'ConnectedTrialFrame', 'HandLPart007', 'HandLPart', 'HandLPart001', 'HandLPart002', 'HandLPart003', 'AxialRightBayFrame', 'HandLPart031', 'HandRPart', 'HandRPart001', 'HandRPart002', 'HandRPart003', 'HandRPart006', 'HandRSlide', 'HandRRearKeeper', 'InstalledPiece181', 'Mini560 provisional component envelope', 'Mini560 A jacket 01', 'Mini560 A jacket 02', 'Mini560 A jacket 03', 'Mini560 A jacket 04', 'Mini560 A jacket 05', 'Mini560 A pad exit 01', 'Mini560 A pad exit 02', 'Mini560 A pad exit 03', 'Mini560 B jacket 01', 'Mini560 B jacket 02', 'Mini560 B jacket 03', 'Mini560 B jacket 04', 'Mini560 B jacket 05', 'Mini560 B pad exit 01', 'Mini560 B pad exit 02', 'Mini560 B pad exit 03', 'InstalledPiece223', 'StepdownKeeper', 'StepdownKeeperScrew', 'StepdownKeeperScrew001', 'StepdownStock', 'StepdownOpenTray']
+HandL anchor/tool corridor peers ['Converter A section 12', 'ConnectedTrialFrame', 'HandLAnchorScrew001', 'HandLPart010', 'HandLPart031', 'InstalledPiece219']
+HandLPart018-inboard [('guarded_frame', 1.44769), ('HandLPart010', 33.69709), ('HandLPart031', 1.45515), ('HandLPart019', 0.0)]
+HandLPart018-outboard [('guarded_frame', 50.37083), ('HandLPart010', 1.15118), ('HandLPart031', 0.4487), ('HandLPart019', 0.0)]
+HandLPart019-inboard [('guarded_frame', 79.1247), ('HandLPart010', 54.70085), ('HandLPart031', 0.0), ('HandLPart018', 0.0)]
+HandLPart019-outboard [('guarded_frame', 47.74207), ('HandLPart010', 1.91695), ('HandLPart031', 0.0), ('HandLPart018', 0.0)]
+Mini560 guide [True, False]
+Mini560 receiver 0
+Mini560 (0.0, 2.2, 10.0) True 2
+Mini560 (0.0, 0.0, 6.0) True 2
+Mini560 (0.0, 2.2, 10.0) False 2
+Mini560 (0.0, 0.0, 6.0) False 2
+Installed 1 ['BatteryMountScrew', 'ConnectedTrialFrame'] 6.7883201 positive nominal intersection unresolved
+Installed 2 ['CNCShield1MountScrew', 'ConnectedTrialFrame'] 5.4229812 positive nominal intersection unresolved
+Installed 3 ['CNCShield2MountScrew', 'ConnectedTrialFrame'] 11.1636923 positive nominal intersection unresolved
+Installed 4 ['ConnectedTrialFrame', 'HandLAnchorScrew'] 8.6557161 positive nominal intersection unresolved
+Installed 5 ['ConnectedTrialFrame', 'HandLAnchorScrew001'] 9.7895232 positive nominal intersection unresolved
+Installed 6 ['ConnectedTrialFrame', 'PitchLAnchorScrew001'] 0.4466105 positive nominal intersection unresolved
+Installed 7 ['HandLAnchorScrew', 'HandLPart031'] 0.0170377 fixed carrier and inboard screw clear in all three saved rows
+Installed 8 ['InstalledPiece327', 'SwitchPlunger'] 0 clear at named witness under inherited signed stroke law
+Installed 9 ['InstalledPiece327', 'SwitchPlunger001'] 0 clear at named witness under inherited signed stroke law
+Installed 10 ['InstalledPiece327', 'WSBenchKeeperScrew1'] 2.1865485 positive nominal intersection unresolved
+Installed 11 ['InstalledPiece327', 'WSBenchKeeperScrew2'] 2.1865485 positive nominal intersection unresolved
+Installed 12 ['MainBenchBearingCapScrew1', 'MainDrawer'] 3.0983643 positive nominal intersection unresolved
+Installed 13 ['MainBenchBearingCapScrew2', 'MainDrawer'] 3.0983643 positive nominal intersection unresolved
+Matched native-anchor.json
+Matched native-modes.json
+Matched full-standalone.json
+Matched service-G.json
+Matched service-H.json
+Matched HandL-axial-release.json
+Matched Mini560-short-park.json
+Matched installed-witnesses.json
+Matched 42 exact BREP files
+Clean native reopen, stage reversal and exact witness replay passed.

@@ -1,0 +1,1869 @@
+{
+  "archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "source_configured_33_mm_bytes_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "equivalence": "The common 33 mm rows prior to and after selection contain exactly the same geometry and placed recipe. Source-exact lengths replaced the evaluated 33 mm parameter. The only active feature removed applied a verified zero output-window translation at 33 mm.",
+  "native_configuration_edits": [
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal",
+        "suppress:Mini560 29 mm captive spacer",
+        "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+        "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+        "param:Mini560PCBLength"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43003,
+          "name": "Service 29 mm",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "29 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "false",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "false"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43005,
+          "name": "Service with tilted pack 29 mm",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "29 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "false",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "false"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        },
+        {
+          "key": "suppress:Mini560 29 mm captive spacer",
+          "label": "suppress:Mini560 29 mm captive spacer",
+          "target": {
+            "suppress": 42008
+          }
+        },
+        {
+          "key": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42010
+          }
+        },
+        {
+          "key": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42011
+          }
+        },
+        {
+          "key": "param:Mini560PCBLength",
+          "label": "param:Mini560PCBLength",
+          "target": {
+            "param": "Mini560PCBLength"
+          }
+        }
+      ]
+    },
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal",
+        "suppress:Mini560 29 mm captive spacer",
+        "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+        "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+        "param:Mini560PCBLength"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43005,
+          "name": "Service with tilted pack 29 mm",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "29 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "false",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "false"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        },
+        {
+          "key": "suppress:Mini560 29 mm captive spacer",
+          "label": "suppress:Mini560 29 mm captive spacer",
+          "target": {
+            "suppress": 42008
+          }
+        },
+        {
+          "key": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42010
+          }
+        },
+        {
+          "key": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42011
+          }
+        },
+        {
+          "key": "param:Mini560PCBLength",
+          "label": "param:Mini560PCBLength",
+          "target": {
+            "param": "Mini560PCBLength"
+          }
+        }
+      ]
+    },
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal",
+        "suppress:Mini560 29 mm captive spacer",
+        "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+        "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+        "param:Mini560PCBLength"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false",
+            "suppress:Mini560 29 mm captive spacer": "true"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        },
+        {
+          "key": "suppress:Mini560 29 mm captive spacer",
+          "label": "suppress:Mini560 29 mm captive spacer",
+          "target": {
+            "suppress": 42008
+          }
+        },
+        {
+          "key": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42010
+          }
+        },
+        {
+          "key": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42011
+          }
+        },
+        {
+          "key": "param:Mini560PCBLength",
+          "label": "param:Mini560PCBLength",
+          "target": {
+            "param": "Mini560PCBLength"
+          }
+        }
+      ]
+    },
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal",
+        "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+        "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+        "param:Mini560PCBLength"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        },
+        {
+          "key": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | lift disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42010
+          }
+        },
+        {
+          "key": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42011
+          }
+        },
+        {
+          "key": "param:Mini560PCBLength",
+          "label": "param:Mini560PCBLength",
+          "target": {
+            "param": "Mini560PCBLength"
+          }
+        }
+      ]
+    },
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal",
+        "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+        "param:Mini560PCBLength"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer": "true",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        },
+        {
+          "key": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "label": "suppress:G | escort disconnected and supported Mini560 group | 29 mm spacer",
+          "target": {
+            "suppress": 42011
+          }
+        },
+        {
+          "key": "param:Mini560PCBLength",
+          "label": "param:Mini560PCBLength",
+          "target": {
+            "param": "Mini560PCBLength"
+          }
+        }
+      ]
+    },
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal",
+        "param:Mini560PCBLength"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:Mini560PCBLength": "33 mm",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        },
+        {
+          "key": "param:Mini560PCBLength",
+          "label": "param:Mini560PCBLength",
+          "target": {
+            "param": "Mini560PCBLength"
+          }
+        }
+      ]
+    },
+    {
+      "active": "Operating",
+      "columns": [
+        "param:ShellRoll",
+        "param:HandLInput",
+        "param:HandRInput",
+        "param:SideLInput",
+        "param:SideRInput",
+        "param:PitchLInput",
+        "param:PitchRInput",
+        "param:WS",
+        "suppress:HandR circulating stock profile",
+        "suppress:HandR stock belt | circulating",
+        "suppress:HandL circulating stock profile",
+        "suppress:HandL stock belt | circulating",
+        "suppress:HandRPart010",
+        "suppress:HandLPart010",
+        "suppress:Carry the timing loop on the supported terminal"
+      ],
+      "matches": true,
+      "rows": [
+        {
+          "id": 43000,
+          "name": "Operating",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "true",
+            "suppress:HandL circulating stock profile": "false",
+            "suppress:HandL stock belt | circulating": "false",
+            "suppress:HandLPart010": "true",
+            "suppress:HandR circulating stock profile": "false",
+            "suppress:HandR stock belt | circulating": "false",
+            "suppress:HandRPart010": "true"
+          }
+        },
+        {
+          "id": 43001,
+          "name": "Service",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        },
+        {
+          "id": 43004,
+          "name": "Service with tilted pack",
+          "values": {
+            "param:HandLInput": "0 deg",
+            "param:HandRInput": "0 deg",
+            "param:PitchLInput": "0 deg",
+            "param:PitchRInput": "0 deg",
+            "param:ShellRoll": "0 deg",
+            "param:SideLInput": "0 deg",
+            "param:SideRInput": "0 deg",
+            "param:WS": "0 deg",
+            "suppress:Carry the timing loop on the supported terminal": "false",
+            "suppress:HandL circulating stock profile": "true",
+            "suppress:HandL stock belt | circulating": "true",
+            "suppress:HandLPart010": "false",
+            "suppress:HandR circulating stock profile": "true",
+            "suppress:HandR stock belt | circulating": "true",
+            "suppress:HandRPart010": "false"
+          }
+        }
+      ],
+      "rules": [],
+      "style_error": null,
+      "style_status": [],
+      "targets": [
+        {
+          "key": "param:ShellRoll",
+          "label": "param:ShellRoll",
+          "target": {
+            "param": "ShellRoll"
+          }
+        },
+        {
+          "key": "param:HandLInput",
+          "label": "param:HandLInput",
+          "target": {
+            "param": "HandLInput"
+          }
+        },
+        {
+          "key": "param:HandRInput",
+          "label": "param:HandRInput",
+          "target": {
+            "param": "HandRInput"
+          }
+        },
+        {
+          "key": "param:SideLInput",
+          "label": "param:SideLInput",
+          "target": {
+            "param": "SideLInput"
+          }
+        },
+        {
+          "key": "param:SideRInput",
+          "label": "param:SideRInput",
+          "target": {
+            "param": "SideRInput"
+          }
+        },
+        {
+          "key": "param:PitchLInput",
+          "label": "param:PitchLInput",
+          "target": {
+            "param": "PitchLInput"
+          }
+        },
+        {
+          "key": "param:PitchRInput",
+          "label": "param:PitchRInput",
+          "target": {
+            "param": "PitchRInput"
+          }
+        },
+        {
+          "key": "param:WS",
+          "label": "param:WS",
+          "target": {
+            "param": "WS"
+          }
+        },
+        {
+          "key": "suppress:HandR circulating stock profile",
+          "label": "suppress:HandR circulating stock profile",
+          "target": {
+            "suppress": 42002
+          }
+        },
+        {
+          "key": "suppress:HandR stock belt | circulating",
+          "label": "suppress:HandR stock belt | circulating",
+          "target": {
+            "suppress": 42003
+          }
+        },
+        {
+          "key": "suppress:HandL circulating stock profile",
+          "label": "suppress:HandL circulating stock profile",
+          "target": {
+            "suppress": 42000
+          }
+        },
+        {
+          "key": "suppress:HandL stock belt | circulating",
+          "label": "suppress:HandL stock belt | circulating",
+          "target": {
+            "suppress": 42001
+          }
+        },
+        {
+          "key": "suppress:HandRPart010",
+          "label": "suppress:HandRPart010",
+          "target": {
+            "suppress": 278
+          }
+        },
+        {
+          "key": "suppress:HandLPart010",
+          "label": "suppress:HandLPart010",
+          "target": {
+            "suppress": 564
+          }
+        },
+        {
+          "key": "suppress:Carry the timing loop on the supported terminal",
+          "label": "suppress:Carry the timing loop on the supported terminal",
+          "target": {
+            "suppress": 1672
+          }
+        }
+      ]
+    }
+  ],
+  "native_projected_table_after_edits": {
+    "active": "Operating",
+    "columns": [
+      "param:ShellRoll",
+      "param:HandLInput",
+      "param:HandRInput",
+      "param:SideLInput",
+      "param:SideRInput",
+      "param:PitchLInput",
+      "param:PitchRInput",
+      "param:WS",
+      "suppress:HandR circulating stock profile",
+      "suppress:HandR stock belt | circulating",
+      "suppress:HandL circulating stock profile",
+      "suppress:HandL stock belt | circulating",
+      "suppress:HandRPart010",
+      "suppress:HandLPart010",
+      "suppress:Carry the timing loop on the supported terminal"
+    ],
+    "matches": true,
+    "rows": [
+      {
+        "id": 43000,
+        "name": "Operating",
+        "values": {
+          "param:HandLInput": "0 deg",
+          "param:HandRInput": "0 deg",
+          "param:PitchLInput": "0 deg",
+          "param:PitchRInput": "0 deg",
+          "param:ShellRoll": "0 deg",
+          "param:SideLInput": "0 deg",
+          "param:SideRInput": "0 deg",
+          "param:WS": "0 deg",
+          "suppress:Carry the timing loop on the supported terminal": "true",
+          "suppress:HandL circulating stock profile": "false",
+          "suppress:HandL stock belt | circulating": "false",
+          "suppress:HandLPart010": "true",
+          "suppress:HandR circulating stock profile": "false",
+          "suppress:HandR stock belt | circulating": "false",
+          "suppress:HandRPart010": "true"
+        }
+      },
+      {
+        "id": 43001,
+        "name": "Service",
+        "values": {
+          "param:HandLInput": "0 deg",
+          "param:HandRInput": "0 deg",
+          "param:PitchLInput": "0 deg",
+          "param:PitchRInput": "0 deg",
+          "param:ShellRoll": "0 deg",
+          "param:SideLInput": "0 deg",
+          "param:SideRInput": "0 deg",
+          "param:WS": "0 deg",
+          "suppress:Carry the timing loop on the supported terminal": "false",
+          "suppress:HandL circulating stock profile": "true",
+          "suppress:HandL stock belt | circulating": "true",
+          "suppress:HandLPart010": "false",
+          "suppress:HandR circulating stock profile": "true",
+          "suppress:HandR stock belt | circulating": "true",
+          "suppress:HandRPart010": "false"
+        }
+      },
+      {
+        "id": 43004,
+        "name": "Service with tilted pack",
+        "values": {
+          "param:HandLInput": "0 deg",
+          "param:HandRInput": "0 deg",
+          "param:PitchLInput": "0 deg",
+          "param:PitchRInput": "0 deg",
+          "param:ShellRoll": "0 deg",
+          "param:SideLInput": "0 deg",
+          "param:SideRInput": "0 deg",
+          "param:WS": "0 deg",
+          "suppress:Carry the timing loop on the supported terminal": "false",
+          "suppress:HandL circulating stock profile": "true",
+          "suppress:HandL stock belt | circulating": "true",
+          "suppress:HandLPart010": "false",
+          "suppress:HandR circulating stock profile": "true",
+          "suppress:HandR stock belt | circulating": "true",
+          "suppress:HandRPart010": "false"
+        }
+      }
+    ],
+    "rules": [],
+    "style_error": null,
+    "style_status": [],
+    "targets": [
+      {
+        "key": "param:ShellRoll",
+        "label": "param:ShellRoll",
+        "target": {
+          "param": "ShellRoll"
+        }
+      },
+      {
+        "key": "param:HandLInput",
+        "label": "param:HandLInput",
+        "target": {
+          "param": "HandLInput"
+        }
+      },
+      {
+        "key": "param:HandRInput",
+        "label": "param:HandRInput",
+        "target": {
+          "param": "HandRInput"
+        }
+      },
+      {
+        "key": "param:SideLInput",
+        "label": "param:SideLInput",
+        "target": {
+          "param": "SideLInput"
+        }
+      },
+      {
+        "key": "param:SideRInput",
+        "label": "param:SideRInput",
+        "target": {
+          "param": "SideRInput"
+        }
+      },
+      {
+        "key": "param:PitchLInput",
+        "label": "param:PitchLInput",
+        "target": {
+          "param": "PitchLInput"
+        }
+      },
+      {
+        "key": "param:PitchRInput",
+        "label": "param:PitchRInput",
+        "target": {
+          "param": "PitchRInput"
+        }
+      },
+      {
+        "key": "param:WS",
+        "label": "param:WS",
+        "target": {
+          "param": "WS"
+        }
+      },
+      {
+        "key": "suppress:HandR circulating stock profile",
+        "label": "suppress:HandR circulating stock profile",
+        "target": {
+          "suppress": 42002
+        }
+      },
+      {
+        "key": "suppress:HandR stock belt | circulating",
+        "label": "suppress:HandR stock belt | circulating",
+        "target": {
+          "suppress": 42003
+        }
+      },
+      {
+        "key": "suppress:HandL circulating stock profile",
+        "label": "suppress:HandL circulating stock profile",
+        "target": {
+          "suppress": 42000
+        }
+      },
+      {
+        "key": "suppress:HandL stock belt | circulating",
+        "label": "suppress:HandL stock belt | circulating",
+        "target": {
+          "suppress": 42001
+        }
+      },
+      {
+        "key": "suppress:HandRPart010",
+        "label": "suppress:HandRPart010",
+        "target": {
+          "suppress": 278
+        }
+      },
+      {
+        "key": "suppress:HandLPart010",
+        "label": "suppress:HandLPart010",
+        "target": {
+          "suppress": 564
+        }
+      },
+      {
+        "key": "suppress:Carry the timing loop on the supported terminal",
+        "label": "suppress:Carry the timing loop on the supported terminal",
+        "target": {
+          "suppress": 1672
+        }
+      }
+    ]
+  },
+  "exact_33_mm_source_feature_ids": [
+    1446,
+    31801
+  ],
+  "removed_source_ids": [
+    42008,
+    42009,
+    42010,
+    42011
+  ],
+  "removed_product_rows": [
+    "Operating 29 mm",
+    "Service 29 mm",
+    "Service with tilted pack 29 mm"
+  ],
+  "mode_names": [
+    "Operating",
+    "Service",
+    "Service with tilted pack"
+  ],
+  "unchanged_occurrences_and_component_placements": true
+}

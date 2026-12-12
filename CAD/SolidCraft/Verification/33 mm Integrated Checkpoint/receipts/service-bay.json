@@ -1,0 +1,2002 @@
+{
+  "archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+  "service_row": "Service with tilted pack",
+  "stage_entry": {
+    "PackScrewParkX": "65 mm",
+    "SideRServiceIn": "1",
+    "BridgeParkX": "50 mm",
+    "s2_mount_park": "45 mm",
+    "SideRKeeperScrewParkY": "135 mm",
+    "SideRKeeperParkY": "65 mm",
+    "SteckLift": "1",
+    "RightShellWithdrawal": "133 mm",
+    "ConverterTrayDogleg": "1",
+    "Shield1ScrewDrop": "1",
+    "BridgeLower": "9 mm",
+    "Shield1Withdraw": "56 mm",
+    "FemaleAxialUnplug": "5 mm",
+    "SteckScrewDrop": "1",
+    "Shield2Stow": "90 mm",
+    "Shield2Withdraw": "42 mm",
+    "ConverterTrayLift": "1",
+    "WSAxialDriverPark": "260 mm",
+    "SideRServiceY": "24 mm",
+    "PackEscort": "65 mm",
+    "s2_mount_release": "24 mm",
+    "BridgeScrewParkX": "50 mm",
+    "ConverterMountService": "1",
+    "WSPull": "110 mm",
+    "FemaleGripRetract": "0 mm",
+    "SeamWithdrawal": "120.85 mm",
+    "SideRKeeperDrop": "1",
+    "SideRPinionPark": "8.2 mm",
+    "BridgeScrewWithdraw": "30 mm",
+    "WSClampBackoff": "3.6 mm",
+    "FemaleTilt": "-20 deg",
+    "PackScrewWithdraw": "35 mm",
+    "SideRKeeperScrewExtraZ": "35 mm",
+    "MaleGripRetract": "35 mm",
+    "RightShellDogleg": "0 mm",
+    "SeamTwist": "-22 deg",
+    "SideRServiceDrop": "1",
+    "SideRKeeperScrewDrop": "1",
+    "Mini560MountLeftCenter": "1",
+    "Mini560MountLeftPark": "1",
+    "Mini560MountRightCenter": "1",
+    "Mini560MountRightPark": "1",
+    "Mini560ForkOffsetY": "0 mm",
+    "Mini560ForkOffsetZ": "0 mm",
+    "Mini560ForkScrewOffsetY": "0 mm",
+    "Mini560ServiceSeparated": "1"
+  },
+  "scope": "embedded projection, selected native bodies and exact as-saved placement controls",
+  "steps": [
+    {
+      "label": "outside indexed arm parks",
+      "controls": {
+        "RightBayArmEscort": "220 mm"
+      },
+      "moving": [
+        "InstalledPiece004",
+        "InstalledPiece115"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "InstalledPiece004": [
+          351.72997825409436,
+          -0.0890661246791069,
+          0.15797424947853456
+        ],
+        "InstalledPiece115": [
+          337.97167311172115,
+          13.623257201927347,
+          -23.24917697886731
+        ]
+      },
+      "centers_mm": {
+        "InstalledPiece004": [
+          351.72997825409436,
+          -0.0890661246791069,
+          0.15797424947853456
+        ],
+        "InstalledPiece115": [
+          337.97167311172115,
+          13.623257201927347,
+          -23.24917697886731
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece004": [
+          219.99999999999997,
+          -5.329070518200751e-15,
+          3.3861802251067274e-15
+        ],
+        "InstalledPiece115": [
+          220.0,
+          -2.4868995751603507e-14,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "InstalledPiece004": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece115": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "SideR packet to its external bench",
+      "controls": {
+        "SideRBenchEscort": "110 mm",
+        "SideRPinionDetached": "1"
+      },
+      "moving": [
+        "SideRStator",
+        "SideRRotor",
+        "InstalledPiece220"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "SideRStator": [
+          131.77277265271445,
+          -48.08870182891436,
+          -147.18325655460757
+        ],
+        "SideRRotor": [
+          164.42996192102953,
+          -48.088701828910004,
+          -146.85602120929408
+        ],
+        "InstalledPiece220": [
+          169.48442315544654,
+          -48.08870182891399,
+          -146.72585332361223
+        ]
+      },
+      "centers_mm": {
+        "SideRStator": [
+          131.77277265271445,
+          -48.08870182891436,
+          -147.18325655460757
+        ],
+        "SideRRotor": [
+          164.42996192102953,
+          -48.088701828910004,
+          -146.85602120929408
+        ],
+        "InstalledPiece220": [
+          169.48442315544654,
+          -48.08870182891399,
+          -146.72585332361223
+        ]
+      },
+      "native_changed_mm": {
+        "SideRRotor": [
+          110.0,
+          0.0,
+          0.0
+        ],
+        "SideRStator": [
+          110.0,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece220": [
+          110.0,
+          0.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "SideRStator": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "SideRRotor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece220": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "cohesive pack +X40",
+      "controls": {
+        "RightBayPackClearX": "40 mm"
+      },
+      "moving": [
+        "BatteryStock",
+        "Pack A section 01 | tilted route",
+        "V78XT60Female"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "BatteryStock": [
+          40.0,
+          1.0150610510858574e-16,
+          -128.0
+        ],
+        "Pack A section 01 | tilted route": [
+          0.49363549859195904,
+          -13.521654775972989,
+          -121.961463854147
+        ],
+        "V78XT60Female": [
+          -9.834438124669079,
+          -3.197964265439372,
+          -134.94290056604495
+        ]
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          40.0,
+          1.0150610510858574e-16,
+          -128.0
+        ],
+        "Pack A section 01 | tilted route": [
+          0.49363549859195904,
+          -13.521654775972989,
+          -121.961463854147
+        ],
+        "V78XT60Female": [
+          -9.834438124669079,
+          -3.197964265439372,
+          -134.94290056604495
+        ]
+      },
+      "native_changed_mm": {
+        "Pack A section 01 | tilted route": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "Pack B section 11 | tilted route": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "BatteryStock": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "V78XT60Female": [
+          40.0,
+          4.440892098500626e-16,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "BatteryStock": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Pack A section 01 | tilted route": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "V78XT60Female": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "cohesive pack +Y100",
+      "controls": {
+        "RightBayPackClearY": "100 mm"
+      },
+      "moving": [
+        "BatteryStock",
+        "Pack B section 11 | tilted route",
+        "V78XT60Female"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "BatteryStock": [
+          40.0,
+          100.0,
+          -128.0
+        ],
+        "Pack B section 11 | tilted route": [
+          -7.541749735554389,
+          85.87187915620231,
+          -130.90114312061718
+        ],
+        "V78XT60Female": [
+          -9.83443812466908,
+          96.80203573456063,
+          -134.94290056604495
+        ]
+      },
+      "centers_mm": {
+        "BatteryStock": [
+          40.0,
+          100.0,
+          -128.0
+        ],
+        "Pack B section 11 | tilted route": [
+          -7.541749735554389,
+          85.87187915620231,
+          -130.90114312061718
+        ],
+        "V78XT60Female": [
+          -9.83443812466908,
+          96.80203573456063,
+          -134.94290056604495
+        ]
+      },
+      "native_changed_mm": {
+        "Pack A section 01 | tilted route": [
+          2.3314683517128287e-15,
+          100.0,
+          0.0
+        ],
+        "Pack B section 11 | tilted route": [
+          0.0,
+          100.0,
+          0.0
+        ],
+        "BatteryStock": [
+          0.0,
+          100.0,
+          0.0
+        ],
+        "V78XT60Female": [
+          -1.7763568394002505e-15,
+          100.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "BatteryStock": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Pack B section 11 | tilted route": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "V78XT60Female": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "stocked Shield 1 -Y220 and two extracted pack screws moved farther",
+      "controls": {
+        "RightBayShield1ClearY": "220 mm",
+        "RightBayShield1MountParkX": "50 mm",
+        "PackScrewParkX": "80 mm"
+      },
+      "moving": [
+        "CNCShield1OpenTray",
+        "CNCShield1Stock",
+        "CNCShield1MountScrew",
+        "CNCShield1MountScrew001",
+        "BatteryMountScrew001"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "CNCShield1OpenTray": [
+          9.186593956475732e-15,
+          -317.26069305351876,
+          -115.60423885108567
+        ],
+        "CNCShield1Stock": [
+          3.9854317513216017e-16,
+          -329.64565811163993,
+          -109.64565811163986
+        ],
+        "CNCShield1MountScrew": [
+          -100.99999999999993,
+          -36.400000000000205,
+          -73.86327870321774
+        ],
+        "CNCShield1MountScrew001": [
+          101.00000000000007,
+          -36.400000000000205,
+          -73.86327870321774
+        ],
+        "BatteryMountScrew001": [
+          113.9,
+          17.781446942999942,
+          -86.78662631843899
+        ]
+      },
+      "centers_mm": {
+        "CNCShield1OpenTray": [
+          9.186593956475732e-15,
+          -317.26069305351876,
+          -115.60423885108567
+        ],
+        "CNCShield1Stock": [
+          3.9854317513216017e-16,
+          -329.64565811163993,
+          -109.64565811163986
+        ],
+        "CNCShield1MountScrew": [
+          -100.99999999999993,
+          -36.400000000000205,
+          -73.86327870321774
+        ],
+        "CNCShield1MountScrew001": [
+          101.00000000000007,
+          -36.400000000000205,
+          -73.86327870321774
+        ],
+        "BatteryMountScrew001": [
+          113.9,
+          17.781446942999942,
+          -86.78662631843899
+        ]
+      },
+      "native_changed_mm": {
+        "BatteryMountScrew001": [
+          15.0,
+          3.552713678800501e-15,
+          0.0
+        ],
+        "CNCShield1MountScrew": [
+          -50.0,
+          0.0,
+          0.0
+        ],
+        "CNCShield1MountScrew001": [
+          50.0,
+          0.0,
+          -1.4210854715202004e-14
+        ],
+        "CNCShield1OpenTray": [
+          2.957891565069211e-14,
+          -220.00000000000014,
+          4.263256414560601e-14
+        ],
+        "CNCShield1Stock": [
+          -5.0301670936702505e-17,
+          -220.00000000000006,
+          1.4210854715202004e-14
+        ]
+      },
+      "source_center_residual_mm": {
+        "CNCShield1OpenTray": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "CNCShield1Stock": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "CNCShield1MountScrew": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "CNCShield1MountScrew001": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "BatteryMountScrew001": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "SideR keeper below its screws and onward",
+      "controls": {
+        "RightBayKeeperExtraDrop": "22 mm",
+        "SideRKeeperParkY": "110 mm"
+      },
+      "moving": [
+        "SideRBottomKeeper"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "SideRBottomKeeper": [
+          4.130086179762853,
+          85.9838756106542,
+          -99.67975817620928
+        ]
+      },
+      "centers_mm": {
+        "SideRBottomKeeper": [
+          4.130086179762853,
+          85.9838756106542,
+          -99.67975817620928
+        ]
+      },
+      "native_changed_mm": {
+        "SideRBottomKeeper": [
+          -8.881784197001252e-16,
+          44.99999999999999,
+          -22.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "SideRBottomKeeper": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "retract right key screw",
+      "controls": {
+        "RightCouplingBackoff": ".27 mm"
+      },
+      "moving": [
+        "ShoulderRCouplingScrew"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "ShoulderRCouplingScrew": [
+          77.62238408729105,
+          4.081097961500025,
+          2.387622128528908
+        ]
+      },
+      "centers_mm": {
+        "ShoulderRCouplingScrew": [
+          77.62238408729105,
+          4.081097961500025,
+          2.387622128528908
+        ]
+      },
+      "native_changed_mm": {
+        "ShoulderRCouplingScrew": [
+          0.269999999999996,
+          0.0,
+          4.440892098500626e-16
+        ]
+      },
+      "source_center_residual_mm": {
+        "ShoulderRCouplingScrew": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right key out",
+      "controls": {
+        "RightKeyOut": "52 mm"
+      },
+      "moving": [
+        "ShoulderRCouplingKey"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "ShoulderRCouplingKey": [
+          76.68,
+          54.15404978766789,
+          14.859060315230076
+        ]
+      },
+      "centers_mm": {
+        "ShoulderRCouplingKey": [
+          76.68,
+          54.15404978766789,
+          14.859060315230076
+        ]
+      },
+      "native_changed_mm": {
+        "ShoulderRCouplingKey": [
+          0.0,
+          50.228142967028,
+          13.458590345355999
+        ]
+      },
+      "source_center_residual_mm": {
+        "ShoulderRCouplingKey": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right Pitch released",
+      "controls": {
+        "RightPitchBackoff": ".65 mm",
+        "RightPitchOut": "170 mm"
+      },
+      "moving": [
+        "InstalledPiece160",
+        "PitchRPart022"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "InstalledPiece160": [
+          260.43822350519355,
+          -0.001919092265176786,
+          0.0033584114640586647
+        ],
+        "PitchRPart022": [
+          59.55,
+          0.6588337912175755,
+          3.2
+        ]
+      },
+      "centers_mm": {
+        "InstalledPiece160": [
+          260.43822350519355,
+          -0.001919092265176786,
+          0.0033584114640586647
+        ],
+        "PitchRPart022": [
+          59.55,
+          0.6588337912175755,
+          3.2
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece160": [
+          170.0,
+          -1.235990476633475e-17,
+          1.682681771697503e-16
+        ],
+        "PitchRPart022": [
+          0.0,
+          0.6499999999999998,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "InstalledPiece160": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "PitchRPart022": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right Hand released",
+      "controls": {
+        "RightHandLockBackoff": ".38 mm",
+        "RightHandOut": "165 mm"
+      },
+      "moving": [
+        "InstalledPiece012",
+        "HandRCaptiveLock"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "InstalledPiece012": [
+          258.5636423324327,
+          0.006061943638507664,
+          -0.011823871312842385
+        ],
+        "HandRCaptiveLock": [
+          62.340001634351395,
+          3.745772053246268,
+          -2.061397044728878e-07
+        ]
+      },
+      "centers_mm": {
+        "InstalledPiece012": [
+          258.5636423324327,
+          0.006061943638507664,
+          -0.011823871312842385
+        ],
+        "HandRCaptiveLock": [
+          62.340001634351395,
+          3.745772053246268,
+          -2.061397044728878e-07
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece012": [
+          165.00000000000003,
+          -1.3877787807814457e-17,
+          2.5847379792054426e-16
+        ],
+        "HandRCaptiveLock": [
+          3.2816515798117507e-06,
+          0.38000000000000167,
+          -2.058153919384706e-07
+        ]
+      },
+      "source_center_residual_mm": {
+        "InstalledPiece012": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "HandRCaptiveLock": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "stub and captive bearing out",
+      "controls": {
+        "StubSeparation": "10.2 mm",
+        "StubDrop": "120 mm",
+        "StubBench": "330 mm"
+      },
+      "moving": [
+        "InstalledPiece001",
+        "InstalledPiece067",
+        "ShoulderRCouplingScrew"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "InstalledPiece001": [
+          101.98654555527156,
+          329.9931840902993,
+          -120.00180015575013
+        ],
+        "InstalledPiece067": [
+          101.7,
+          330.0,
+          -120.0
+        ],
+        "ShoulderRCouplingScrew": [
+          87.55238408729106,
+          334.0810979615,
+          -117.6123778714711
+        ]
+      },
+      "centers_mm": {
+        "InstalledPiece001": [
+          101.98654555527156,
+          329.9931840902993,
+          -120.00180015575013
+        ],
+        "InstalledPiece067": [
+          101.7,
+          330.0,
+          -120.0
+        ],
+        "ShoulderRCouplingScrew": [
+          87.82238408729106,
+          334.0810979615,
+          -117.6123778714711
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece067": [
+          10.200000000000003,
+          330.0,
+          -120.0
+        ],
+        "ShoulderRCouplingScrew": [
+          10.200000000000003,
+          330.0,
+          -120.0
+        ],
+        "InstalledPiece001": [
+          10.200000000000017,
+          330.0,
+          -120.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "InstalledPiece001": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "InstalledPiece067": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ShoulderRCouplingScrew": [
+          0.269999999999996,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "both CapR mounting screws parked",
+      "controls": {
+        "ShoulderScrewsOut": "12 mm",
+        "ShoulderScrewsDrop": "120 mm",
+        "RightBayCapScrewParkY": "285 mm"
+      },
+      "moving": [
+        "CapRServiceScrewLower",
+        "CapRServiceScrewUpper"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "CapRServiceScrewLower": [
+          89.417524027702,
+          285.0,
+          -168.70000000000002
+        ],
+        "CapRServiceScrewUpper": [
+          89.41752402770194,
+          309.35,
+          -77.824562835698
+        ]
+      },
+      "centers_mm": {
+        "CapRServiceScrewLower": [
+          89.417524027702,
+          285.0,
+          -168.70000000000002
+        ],
+        "CapRServiceScrewUpper": [
+          89.41752402770194,
+          309.35,
+          -77.824562835698
+        ]
+      },
+      "native_changed_mm": {
+        "CapRServiceScrewLower": [
+          12.000000000000028,
+          285.0,
+          -120.00000000000001
+        ],
+        "CapRServiceScrewUpper": [
+          11.999999999999972,
+          285.0,
+          -120.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "CapRServiceScrewLower": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "CapRServiceScrewUpper": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "CapR parked",
+      "controls": {
+        "ShoulderCapSeparation": "24 mm",
+        "ShoulderCapDrop": "120 mm",
+        "ShoulderCapBench": "-210 mm"
+      },
+      "moving": [
+        "InstalledPiece226"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "InstalledPiece226": [
+          101.21835833013955,
+          211.86295798001188,
+          -120.49917808627744
+        ]
+      },
+      "centers_mm": {
+        "InstalledPiece226": [
+          101.21835833013955,
+          211.86295798001188,
+          -120.49917808627744
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece226": [
+          24.000000000000043,
+          209.99999999999994,
+          -120.00000000000009
+        ]
+      },
+      "source_center_residual_mm": {
+        "InstalledPiece226": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "gear parked",
+      "controls": {
+        "ShoulderGearSeparation": "14 mm",
+        "ShoulderGearDrop": "120 mm",
+        "RightBayGearParkY": "110 mm"
+      },
+      "moving": [
+        "InstalledPiece224"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "InstalledPiece224": [
+          87.1333858266819,
+          109.9990207219008,
+          -120.0003357707367
+        ]
+      },
+      "centers_mm": {
+        "InstalledPiece224": [
+          87.1333858266819,
+          109.9990207219008,
+          -120.0003357707367
+        ]
+      },
+      "native_changed_mm": {
+        "InstalledPiece224": [
+          14.000000000000014,
+          110.00000000000004,
+          -120.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "InstalledPiece224": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "platform supported below",
+      "controls": {
+        "RightBayPlatformIndexX": "8 mm",
+        "RightBayPlatformStandOff": "16 mm"
+      },
+      "moving": [
+        "FixturePlatform"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "FixturePlatform": [
+          29.0,
+          14.0,
+          -95.5
+        ]
+      },
+      "centers_mm": {
+        "FixturePlatform": [
+          29.0,
+          14.0,
+          -95.5
+        ]
+      },
+      "native_changed_mm": {
+        "FixturePlatform": [
+          8.0,
+          0.0,
+          -16.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "FixturePlatform": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "platform seated",
+      "controls": {
+        "RightBayPlatformStandOff": "0 mm"
+      },
+      "moving": [
+        "FixturePlatform"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "FixturePlatform": [
+          29.0,
+          14.0,
+          -79.5
+        ]
+      },
+      "centers_mm": {
+        "FixturePlatform": [
+          29.0,
+          14.0,
+          -79.5
+        ]
+      },
+      "native_changed_mm": {
+        "FixturePlatform": [
+          0.0,
+          0.0,
+          16.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "FixturePlatform": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "four bridge screws extracted",
+      "controls": {
+        "BridgeScrewsWithdraw": "48 mm"
+      },
+      "moving": [
+        "AxialBayBridgeScrew1",
+        "AxialBayBridgeScrew2",
+        "AxialBayBridgeScrew3",
+        "AxialBayBridgeScrew4"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "AxialBayBridgeScrew1": [
+          -6.0,
+          -112.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew2": [
+          -6.0,
+          -112.45217769026668,
+          5.5
+        ],
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -112.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -112.45217769026668,
+          5.5
+        ]
+      },
+      "centers_mm": {
+        "AxialBayBridgeScrew1": [
+          -6.0,
+          -112.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew2": [
+          -6.0,
+          -112.45217769026668,
+          5.5
+        ],
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -112.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -112.45217769026668,
+          5.5
+        ]
+      },
+      "native_changed_mm": {
+        "AxialBayBridgeScrew1": [
+          0.0,
+          -48.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew2": [
+          0.0,
+          -48.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew3": [
+          0.0,
+          -48.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          -48.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "AxialBayBridgeScrew1": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew2": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "bridge supported at left park",
+      "controls": {
+        "BridgeWithdraw": "30 mm",
+        "RightBayBridgeClearX": "45 mm"
+      },
+      "moving": [
+        "AxialBayBridge"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "AxialBayBridge": [
+          -45.0,
+          -94.90102213033866,
+          -1.5270276596461598e-17
+        ]
+      },
+      "centers_mm": {
+        "AxialBayBridge": [
+          -45.0,
+          -94.90102213033866,
+          -1.5270276596461598e-17
+        ]
+      },
+      "native_changed_mm": {
+        "AxialBayBridge": [
+          -45.0,
+          -30.0,
+          1.2738682371535014e-16
+        ]
+      },
+      "source_center_residual_mm": {
+        "AxialBayBridge": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "handle at approach",
+      "controls": {
+        "RightBayHandleStandOff": "8 mm"
+      },
+      "moving": [
+        "FixtureHandle"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "FixtureHandle": [
+          5.684447874578319,
+          -85.40104436992709,
+          -3.901106122523905e-17
+        ]
+      },
+      "centers_mm": {
+        "FixtureHandle": [
+          5.684447874578319,
+          -85.40104436992709,
+          -3.901106122523905e-17
+        ]
+      },
+      "native_changed_mm": {
+        "FixtureHandle": [
+          0.0,
+          -8.0,
+          -3.901106122523905e-17
+        ]
+      },
+      "source_center_residual_mm": {
+        "FixtureHandle": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "handle seat",
+      "controls": {
+        "RightBayHandleStandOff": "0 mm"
+      },
+      "moving": [
+        "FixtureHandle"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "FixtureHandle": [
+          5.684447874578319,
+          -77.40104436992709,
+          0.0
+        ]
+      },
+      "centers_mm": {
+        "FixtureHandle": [
+          5.684447874578319,
+          -77.40104436992709,
+          0.0
+        ]
+      },
+      "native_changed_mm": {
+        "FixtureHandle": [
+          0.0,
+          8.0,
+          3.901106122523905e-17
+        ]
+      },
+      "source_center_residual_mm": {
+        "FixtureHandle": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "two right screws dogleg starts",
+      "controls": {
+        "RightBayHandleScrewSpread": ".65 mm"
+      },
+      "moving": [
+        "AxialBayBridgeScrew3",
+        "AxialBayBridgeScrew4"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -112.45217769026668,
+          -6.15
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -112.45217769026668,
+          6.15
+        ]
+      },
+      "centers_mm": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -112.45217769026668,
+          -6.15
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -112.45217769026668,
+          6.15
+        ]
+      },
+      "native_changed_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          -0.6500000000000004
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          0.6500000000000004
+        ]
+      },
+      "source_center_residual_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right screws past the handle grip",
+      "controls": {
+        "RightBayHandleScrewsSet": "32 mm"
+      },
+      "moving": [
+        "AxialBayBridgeScrew3",
+        "AxialBayBridgeScrew4"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -80.45217769026668,
+          -6.15
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -80.45217769026668,
+          6.15
+        ]
+      },
+      "centers_mm": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -80.45217769026668,
+          -6.15
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -80.45217769026668,
+          6.15
+        ]
+      },
+      "native_changed_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          32.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          32.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right screws resume original axis",
+      "controls": {
+        "RightBayHandleScrewSpread": "0 mm"
+      },
+      "moving": [
+        "AxialBayBridgeScrew3",
+        "AxialBayBridgeScrew4"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -80.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -80.45217769026668,
+          5.5
+        ]
+      },
+      "centers_mm": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -80.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -80.45217769026668,
+          5.5
+        ]
+      },
+      "native_changed_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          0.6500000000000004
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          -0.6500000000000004
+        ]
+      },
+      "source_center_residual_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "right screws back in seats",
+      "controls": {
+        "RightBayHandleScrewsSet": "48 mm"
+      },
+      "moving": [
+        "AxialBayBridgeScrew3",
+        "AxialBayBridgeScrew4"
+      ],
+      "peers": [],
+      "pinned_centers": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -64.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -64.45217769026668,
+          5.5
+        ]
+      },
+      "centers_mm": {
+        "AxialBayBridgeScrew3": [
+          6.0,
+          -64.45217769026668,
+          -5.5
+        ],
+        "AxialBayBridgeScrew4": [
+          6.0,
+          -64.45217769026668,
+          5.5
+        ]
+      },
+      "native_changed_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          16.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          16.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exact_near_endpoints": {}
+    },
+    {
+      "label": "loaded bay release +X16",
+      "controls": {
+        "BaySeparation": "16 mm"
+      },
+      "moving": [
+        "AxialRightBayFrame",
+        "HandRUpperJaw",
+        "HandRUpperJawM12_1",
+        "HandRUpperJawM12_2",
+        "FixturePlatform",
+        "FixtureHandle"
+      ],
+      "peers": [
+        "ConnectedTrialFrame",
+        "StepdownOpenTray"
+      ],
+      "centers_mm": {
+        "AxialRightBayFrame": [
+          54.72767575526784,
+          -8.660452759893968,
+          -14.676278292035477
+        ],
+        "HandRUpperJaw": [
+          78.18306281007459,
+          5.917511365977922,
+          -1.1482700679463726e-15
+        ],
+        "HandRUpperJawM12_1": [
+          77.86085843525726,
+          6.91,
+          -1.3599999999999999
+        ],
+        "HandRUpperJawM12_2": [
+          77.86085843525726,
+          6.91,
+          1.3600000000000003
+        ],
+        "FixturePlatform": [
+          45.0,
+          14.0,
+          -79.5
+        ],
+        "FixtureHandle": [
+          21.684447874578318,
+          -77.40104436992709,
+          -7.80221224504781e-17
+        ]
+      },
+      "native_changed_mm": {
+        "PitchRPart022": [
+          16.0,
+          -1.3322676295501878e-15,
+          0.0
+        ],
+        "HandRUpperJawM12_1": [
+          16.0,
+          0.0,
+          2.220446049250313e-16
+        ],
+        "HandRUpperJawM12_2": [
+          16.000000000000007,
+          0.0,
+          4.440892098500626e-16
+        ],
+        "AxialBayBridgeScrew3": [
+          16.0,
+          0.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          16.0,
+          0.0,
+          0.0
+        ],
+        "HandRUpperJaw": [
+          16.0,
+          2.6645352591003757e-15,
+          -7.88714754845674e-16
+        ],
+        "AxialRightBayFrame": [
+          15.999999999999993,
+          1.0658141036401503e-14,
+          -3.552713678800501e-15
+        ],
+        "FixturePlatform": [
+          16.0,
+          0.0,
+          0.0
+        ],
+        "FixtureHandle": [
+          16.0,
+          0.0,
+          -7.80221224504781e-17
+        ],
+        "HandRCaptiveLock": [
+          16.0,
+          4.440892098500626e-16,
+          1.3980839953759783e-16
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "loaded bay drop -Z100",
+      "controls": {
+        "BayDrop": "100 mm"
+      },
+      "moving": [
+        "AxialRightBayFrame",
+        "HandRUpperJaw",
+        "HandRUpperJawM12_1",
+        "HandRUpperJawM12_2",
+        "FixturePlatform",
+        "FixtureHandle"
+      ],
+      "peers": [
+        "ConnectedTrialFrame",
+        "StepdownOpenTray"
+      ],
+      "centers_mm": {
+        "AxialRightBayFrame": [
+          54.727675755267846,
+          -8.660452759893964,
+          -114.67627829203548
+        ],
+        "HandRUpperJaw": [
+          78.18306281007459,
+          5.917511365977922,
+          -100.0
+        ],
+        "HandRUpperJawM12_1": [
+          77.86085843525726,
+          6.91,
+          -101.36
+        ],
+        "HandRUpperJawM12_2": [
+          77.86085843525726,
+          6.91,
+          -98.64
+        ],
+        "FixturePlatform": [
+          45.0,
+          14.0,
+          -179.5
+        ],
+        "FixtureHandle": [
+          21.684447874578318,
+          -77.40104436992709,
+          -100.0
+        ]
+      },
+      "native_changed_mm": {
+        "PitchRPart022": [
+          0.0,
+          1.1102230246251565e-15,
+          -100.0
+        ],
+        "HandRUpperJawM12_1": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "HandRUpperJawM12_2": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "AxialBayBridgeScrew3": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "HandRUpperJaw": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "AxialRightBayFrame": [
+          7.105427357601002e-15,
+          3.552713678800501e-15,
+          -100.0
+        ],
+        "FixturePlatform": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "FixtureHandle": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "HandRCaptiveLock": [
+          0.0,
+          2.220446049250313e-15,
+          -100.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    },
+    {
+      "label": "loaded bay escort -Y180",
+      "controls": {
+        "BayEscort": "180 mm"
+      },
+      "moving": [
+        "AxialRightBayFrame",
+        "HandRUpperJaw",
+        "HandRUpperJawM12_1",
+        "HandRUpperJawM12_2",
+        "FixturePlatform",
+        "FixtureHandle"
+      ],
+      "peers": [
+        "ConnectedTrialFrame",
+        "StepdownOpenTray"
+      ],
+      "centers_mm": {
+        "AxialRightBayFrame": [
+          54.727675755267846,
+          -188.66045275989399,
+          -114.67627829203549
+        ],
+        "HandRUpperJaw": [
+          78.18306281007459,
+          -174.08248863402207,
+          -100.0
+        ],
+        "HandRUpperJawM12_1": [
+          77.86085843525726,
+          -173.09,
+          -101.36
+        ],
+        "HandRUpperJawM12_2": [
+          77.86085843525726,
+          -173.09,
+          -98.64
+        ],
+        "FixturePlatform": [
+          45.0,
+          -166.0,
+          -179.5
+        ],
+        "FixtureHandle": [
+          21.684447874578318,
+          -257.4010443699271,
+          -100.0
+        ]
+      },
+      "native_changed_mm": {
+        "PitchRPart022": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "HandRUpperJawM12_1": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "HandRUpperJawM12_2": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew3": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "AxialBayBridgeScrew4": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "HandRUpperJaw": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "AxialRightBayFrame": [
+          0.0,
+          -180.00000000000003,
+          -1.4210854715202004e-14
+        ],
+        "FixturePlatform": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "FixtureHandle": [
+          0.0,
+          -180.0,
+          0.0
+        ],
+        "HandRCaptiveLock": [
+          0.0,
+          -180.0,
+          0.0
+        ]
+      },
+      "source_center_residual_mm": {},
+      "exact_near_endpoints": {
+        "screening": "indexed endpoint only. Conservative Cartesian distance excludes only disjoint bounds.",
+        "exact": []
+      }
+    }
+  ],
+  "restore": [
+    {
+      "controls": {
+        "BayEscort": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BayDrop": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BaySeparation": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayHandleScrewsSet": "32 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayHandleScrewSpread": ".65 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayHandleScrewsSet": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayHandleScrewSpread": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayHandleStandOff": "8 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayHandleStandOff": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BridgeWithdraw": "0 mm",
+        "RightBayBridgeClearX": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "BridgeScrewsWithdraw": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayPlatformStandOff": "16 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayPlatformIndexX": "0 mm",
+        "RightBayPlatformStandOff": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "ShoulderGearSeparation": "0 mm",
+        "ShoulderGearDrop": "0 mm",
+        "RightBayGearParkY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "ShoulderCapSeparation": "0 mm",
+        "ShoulderCapDrop": "0 mm",
+        "ShoulderCapBench": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "ShoulderScrewsOut": "0 mm",
+        "ShoulderScrewsDrop": "0 mm",
+        "RightBayCapScrewParkY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "StubSeparation": "0 mm",
+        "StubDrop": "0 mm",
+        "StubBench": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightHandLockBackoff": "0 mm",
+        "RightHandOut": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightPitchBackoff": "0 mm",
+        "RightPitchOut": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightKeyOut": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightCouplingBackoff": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayKeeperExtraDrop": "0 mm",
+        "SideRKeeperParkY": "65 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayShield1ClearY": "0 mm",
+        "RightBayShield1MountParkX": "0 mm",
+        "PackScrewParkX": "65 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayPackClearY": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayPackClearX": "0 mm"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "SideRBenchEscort": "0 mm",
+        "SideRPinionDetached": "0"
+      },
+      "native_measurements_exact": true
+    },
+    {
+      "controls": {
+        "RightBayArmEscort": "0 mm"
+      },
+      "native_measurements_exact": true
+    }
+  ],
+  "restored_neutral_native_measurements": true
+}

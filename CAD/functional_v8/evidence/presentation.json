@@ -1,0 +1,1034 @@
+{
+  "input_path": "/home/cybersaemi/projects/RemoteControlledBall/CAD/functional_v8/checkpoint.FCStd",
+  "input_sha256": "199e46d4fca33c8655a419fa0c519f68afdbfede933ef053cdba6133b854e79f",
+  "shell_materials": {
+    "ShellRightJ": {
+      "view_transparency": 80,
+      "material_transparency": 0.800000011920929
+    },
+    "ShellLeftJ": {
+      "view_transparency": 80,
+      "material_transparency": 0.800000011920929
+    }
+  },
+  "camera_before_save": "#Inventor V2.1 ascii\n\n\nOrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 1029.2638 -1029.2632 1029.2635\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 1602.3091\n  farDistance 1963.5223\n  aspectRatio 1\n  focalDistance 1782.7367\n  height 356.54733\n\n}\n",
+  "camera_after_reopen": "#Inventor V2.1 ascii\n\n\nOrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 1029.2638 -1029.2632 1029.2635\n  orientation 0.74290603 0.30772206 0.59447277  1.2171158\n  nearDistance 1602.3091\n  farDistance 1963.5223\n  aspectRatio 1\n  focalDistance 1782.7367\n  height 356.54733\n\n}\n",
+  "fingerprint_changes": {},
+  "geometry_expressions_placements_colors_unchanged": true,
+  "proxies_before": {
+    "GBayonetSlotsR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ClipGrooveR",
+      "state_sha256": "6f3281a3c119cf735f1bf34f79fdf731f920a3b2cd89b7f26c4f9a6dffba7dd6"
+    },
+    "GBayonetSlotsL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ClipGrooveL",
+      "state_sha256": "f79a1292147a4a74e42c352196b0fcb890d1025c164b9a7e023459467309eedf"
+    },
+    "GCapLugsR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClipR",
+      "state_sha256": "d85ad00042d58f0d2ab82d5bfa530597645688483d9f2e4d2ce09bcd0a5d12f7"
+    },
+    "GCapLugsL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClipL",
+      "state_sha256": "080af29fa10fb15ac43735c72defbd165c3625df0fea2c9786a4633b12ea6739"
+    },
+    "GMainLatchCuts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainLatchCuts",
+      "state_sha256": "a46c4907cac401df3788716d8fdab7f29b10e167743b43cd6ef5159dd6a4750f"
+    },
+    "GMainLatchHooks": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainLatchHooks",
+      "state_sha256": "05a3db170531c2629b2586c7a42a3b0a89b1404c92e062d83ee0ebd6484a88a4"
+    },
+    "GWebMain": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WebMain",
+      "state_sha256": "fc43f6f8ac043399680d9472aa8ad34b50280e66347e8764187bf8548eaabb22"
+    },
+    "GWebSled": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WebSled",
+      "state_sha256": "b5c38674bbdebabc71c604cbbd6ec21abb8b9e3e3ab93ef84f8c4bba2934b105"
+    },
+    "GSledBlock": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SledBlock",
+      "state_sha256": "875f11e38beab73eee01c88baa4938759fe4269bc60e70c1741379cae6ced4a5"
+    },
+    "GSledChannel": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SledChannel",
+      "state_sha256": "c6d9672db6765803b1ca50c3b4a1fc581c0e09438e92b556079b0de4b68e4926"
+    },
+    "GElectronicsTrays": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ElectronicsTrays",
+      "state_sha256": "8240e8561afba72134cc554ab1225cef6c817b6e396be72969a0085f21d22065"
+    },
+    "GCaseOuter": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CaseOuter",
+      "state_sha256": "1f1ade0ca0151f49030d9edb059bb9075b2a43e76adbe048568fa2d18c754678"
+    },
+    "GRack": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Rack",
+      "state_sha256": "58b18461e771b2993231d739373abc69c2c944619d379ab01769b2a88b74ef05"
+    },
+    "GCaseCavity": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CaseCavity",
+      "state_sha256": "8e14bb99366f9e732c932ab9e3b40315549e84f4b00829c38f858412d52a184a"
+    },
+    "GMainBore": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainBore",
+      "state_sha256": "c32bc3a9670a9972ebae5cde388fc12a3cbb926e5b3924b2034a0351d1779798"
+    },
+    "GBoard_cnc": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Board_cnc",
+      "state_sha256": "5295c711a66ec2f0d9e81f7bd4cd4200129aea6e8b74f8669689cbaafb638ee5"
+    },
+    "GBoard_steck": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "EspBoard",
+      "state_sha256": "d324f874020d760d51a16d7f69844d736d3f93a359049c576a21479b4000b1f2"
+    },
+    "GBoard_stepdown": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Board_stepdown",
+      "state_sha256": "2da7a59defb9e9da295b6347ac0959062d66da4e927634e43751b3568a2981bb"
+    },
+    "GFree_cnc": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Free_cnc",
+      "state_sha256": "7f2ffe3472b1281a4468fa17527be3ed46f45550412944241da03553cae8ebcf"
+    },
+    "GFree_steck": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "EspFree",
+      "state_sha256": "3539c4ecc40c691c6622d1f31b09e30fe604d78d57524b8ea801ca56d209d5f2"
+    },
+    "GFree_stepdown": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Free_stepdown",
+      "state_sha256": "6b0439dd8ff45a2b2d181fbb3551a98e2a056f3f5b0ea058c0cdb1064f05e42d"
+    },
+    "GCaseSnap": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CaseSnap",
+      "state_sha256": "6295c5c40c94d18712a2169c969bea05a0d2dd00f9ca7137b6b302ec13256008"
+    },
+    "GWSHub": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSHub",
+      "state_sha256": "4cef7e19492ff860f993d83ca9e70f4200cb6866aed2b4d492e2437d1fb27410"
+    },
+    "GWSBore": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSBore",
+      "state_sha256": "6a8d2055e9f1cc71d19db4d51a16106496d00616e5d61016a946999add8668f5"
+    },
+    "GPinionPass": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "PinionPass",
+      "state_sha256": "b07c96a5d918ff54ff82a5d5c1cf6f547921f5436eea1f9f0995927025dfaf07"
+    },
+    "GJointSweep": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointSweep",
+      "state_sha256": "3c1180dbf503babe48b997b9f73f5f5b485ebfd79a606cb205755724c1fec192"
+    },
+    "GSideExtR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SideExtR",
+      "state_sha256": "51f02b454f18ed741cd4c665fcae752f5fb5120e26d310649abbb49185a01e3e"
+    },
+    "GExtPocketR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ExtPocketR",
+      "state_sha256": "8a7c31f01637dcaea90efd6d6f8a7a2b25dcc7230e46d2d80227fb466239b72c"
+    },
+    "GSideExtL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SideExtL",
+      "state_sha256": "81d2fa611666fdaa356de6063a8d91214ab4838021541d0ebb30e68b1770cec6"
+    },
+    "GExtPocketL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ExtPocketL",
+      "state_sha256": "d1cb8d14930c45bf18356fb7baef35edd84ae5210536040d7713e39972fa794e"
+    },
+    "GJointCollar": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointCollar",
+      "state_sha256": "86b3ef240ac65cd05b304ec456ab37d6601a7dad1d44c0838600ac520fe44bd4"
+    },
+    "GJointLugs": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointLugs",
+      "state_sha256": "6bf4c0b690b0df6e54e284fa20b0750006cce6dd8e00411b54bbd014dbe41441"
+    },
+    "GJointBore": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointBore",
+      "state_sha256": "97eae3dd0429b66e0233eaf05d49241c34b4c5fc6b30df443040ee02cca81897"
+    },
+    "GArmR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmR",
+      "state_sha256": "32b5873a96aefada4cb412560316d96dd2a4c522b1d9c5ff6e9f605fc60c20aa"
+    },
+    "GArmL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmL",
+      "state_sha256": "c3d8e7df8618dd349d1c0d477cfa59f94c396d5bf09251aa01dcb86ffff8819a"
+    },
+    "GEndstopCuts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "EndstopCuts",
+      "state_sha256": "a275158dfeba3874ff9ed316f7b907a2136846cfa9c8782f20f304d76f287136"
+    },
+    "GStriker": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Striker",
+      "state_sha256": "c36b827c38eb93f959ffbd57d4ee543e504f8f5c200c40bbad25a0619efb7ee8"
+    },
+    "GSwitchA": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchA",
+      "state_sha256": "de566dd788510d852bdfc8704d5a842fa425f9c71d43f9ce6e6c4e7eed0cad52"
+    },
+    "GSwitchB": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchB",
+      "state_sha256": "d7b0b9e5aab1b157c17b8d64e3c50976ee8c36ea3c16cbacd9b856f407c9ebc2"
+    },
+    "GCableRibs": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CableRibs",
+      "state_sha256": "5a8225a7dca67800bf655893cfcc70044f3973fa8d9677822432024edb34578e"
+    },
+    "GCableCuts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CableCuts",
+      "state_sha256": "d684aa6da7dbac326fe84b7f7b51335f5d7e4ac169f673481beed2ce37999a33"
+    },
+    "GSwitchHolderA": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchHolderA",
+      "state_sha256": "dfcbe7f4a6d48e333bbcdda2038cd985aabb4279306f80a28d73b509701afaa6"
+    },
+    "GSwitchHolderB": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchHolderB",
+      "state_sha256": "3771ce0ace3bd94a6e677ac8873dc5e0399e9169b894370cc742d15a61885d5d"
+    },
+    "GCoins": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Coins",
+      "state_sha256": "fb4549c0b66a4aac22310d1ffe084fdc0eb9d2e33e9018815dc3c18545f0b269"
+    },
+    "GXT60": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "XT60",
+      "state_sha256": "86bdce540771dc9238c5e08ad0526bdfd0ec30ad7639cd8300b8ffb46df1a3fe"
+    },
+    "GBallast": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Ballast",
+      "state_sha256": "bba49fcf52f104e0e8ed15360ce21bcfdc4ad5adddd25aaf65c2204df6b7cc9f"
+    },
+    "GArmPlateR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPlateR",
+      "state_sha256": "c166e633e92596a3b81fbe1e84905d4251ec1b9cc2a7afd8f719c16ebffdbd88"
+    },
+    "GArmPlateL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPlateL",
+      "state_sha256": "2ca89fcd2d9fd14016ff127c13300b9b2d800089a2e694f3bf50cdb65a4c627e"
+    },
+    "GArmGearR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmGearR",
+      "state_sha256": "0428c96266b01975a103deef4574bb2b39c1046411e4de2f6d11d58f4ac3ce7a"
+    },
+    "GArmGearL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmGearL",
+      "state_sha256": "4d6c5296d038ed8c4224a8735f1f56cd6a8767c4dbd0098adef86060763fc688"
+    },
+    "GArmPinionR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionR",
+      "state_sha256": "60e2f275b7b1642e1b90d97f08793ff7aa213551ce53329b9e5340801b125547"
+    },
+    "GArmPinionL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionL",
+      "state_sha256": "01965beb883abda18c4c58953faaef620b428ecb7ed15241b2fed9cf9bbb752a"
+    },
+    "GArmSaddle": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmSaddle",
+      "state_sha256": "a01453ac6f63de3cf38166f5c62917beb80ab0ed02537f350d9c753f7f2b80a0"
+    },
+    "GArmDriveCut": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmDriveCut",
+      "state_sha256": "67c77cd6ebd3a3784fc0a70d28aaee8970349dfe1a87270370c758c04fc027f3"
+    },
+    "GArmLidR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmLidR",
+      "state_sha256": "4a9d2e684b111bfd6f5835f5fd0a543b48757d4518feb6cd10d16d0276ead78d"
+    },
+    "GArmLidL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmLidL",
+      "state_sha256": "9221e5272d6a328d6d69a011a8e166d2b8ecdd3ff8609adf3bc4d150e747c447"
+    },
+    "GPoleAdapterR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "PoleAdapterR",
+      "state_sha256": "04bc679c184696032c1e24b052296957cf17fd121d1131b1ef1b0baa88ba79c2"
+    },
+    "GPoleAdapterL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "PoleAdapterL",
+      "state_sha256": "e7755d90357281ecacfafec30a145bd8e715697bc27204ec6ac2a10bed22f489"
+    },
+    "GAxleClampR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "AxleClampR",
+      "state_sha256": "eef2c4b0b480e2203ae614a81327c3bb3d10fbaa02d169d637b07809488ee49a"
+    },
+    "GAxleClampL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "AxleClampL",
+      "state_sha256": "f42da875100fe42a3a1f6b75141bdd2bfed51813753e399c375f29c03984f81a"
+    },
+    "GArmPinionScrewR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionScrewR",
+      "state_sha256": "40f9efa4dab002ab86505965111f4d10e212646fea4ceb74ba5090a31f456323"
+    },
+    "GArmPinionScrewL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionScrewL",
+      "state_sha256": "8d36d5482511e99a0af4b2863f44a8d778751eb481ef7c730997e40c00406be8"
+    },
+    "GArmSweep": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmSweep",
+      "state_sha256": "ba03d17b42f6e34b0e4be2dc17fc579b14ad0b4ea72933df4d983fafa81e0e62"
+    },
+    "GCapMounts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapMounts",
+      "state_sha256": "21f6ed9305e822f86f53ce3cf28669e42627513ce1cc92334fb7a19234dc9460"
+    },
+    "GCapPilots": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapPilots",
+      "state_sha256": "c8e24c375a478e6441d03fa221c287a6be7dec003659cec45d7229d04d69750f"
+    },
+    "GMainGrub": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainGrub",
+      "state_sha256": "73e7900770032f0fb67630fbf3ba51108b36ac82045223a9a3fec7f523f8d1a7"
+    },
+    "GWSGrub": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSGrub",
+      "state_sha256": "c84d08d77a589a46fd95fc26fcdbd85868c3881e9142e90024fbdcdcd38cc1b2"
+    },
+    "GWSFixedRetainer": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSFixedRetainer",
+      "state_sha256": "9d9d61b1e77b55e1b78c6a120b5dfa0c265249cfc0a9b60207e863ceaaa3bea0"
+    },
+    "GBoardMountReliefs": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "BoardMountReliefs",
+      "state_sha256": "8a271ddf037db41462f9d9fc00ec8733429a0d60f4b56b46783d06accc49ad44"
+    },
+    "GXT60TailClearance": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "XT60TailClearance",
+      "state_sha256": "f9313e7cdb957965d565b5c07321fdfff2e2af3e6b55c6daa0c85c0b8ad1d156"
+    },
+    "GCoinRetainerR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CoinRetainerR",
+      "state_sha256": "1491933141067505ae5cdcf8aabbfd1b3160180e3af5e7485e7748b9c3c530d6"
+    },
+    "GCoinRetainerL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CoinRetainerL",
+      "state_sha256": "e432b456470a720d52a7c8db02be832ccf1dbefe48b1e77cb3b241ddd53dd8f7"
+    },
+    "GOutputSpacerR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "OutputSpacerR",
+      "state_sha256": "c961a9ae16ad817addc90d4e4bfff898486448b2f27afc81290a06379409220f"
+    },
+    "GArmRetainerR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmRetainerR",
+      "state_sha256": "822dd0ba06fb4d8cb413fef11e103e50ce1a4eec2a2a55df3b4b7204c7006739"
+    },
+    "GCapTabsR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapTabsR",
+      "state_sha256": "21e88eb63846214e083b49100985b46150a1db9bd7fbbf8d758fbf4db4730ce2"
+    },
+    "GCapClearanceR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClearanceR",
+      "state_sha256": "ab28be497e948d054df0cd1773cb1e3b2afce7ce36c1f20b213f7aae8244c194"
+    },
+    "GCapScrewR0": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewR0",
+      "state_sha256": "af9191e79319127dc40209f7cdaddf899b61079a30b8c532aeb1f36f6d17790f"
+    },
+    "GCapScrewR1": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewR1",
+      "state_sha256": "a902d569e73480645cfe23f171dbff96023193c000ca05ce205f9fb9ff39cba4"
+    },
+    "GOutputSpacerL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "OutputSpacerL",
+      "state_sha256": "00a2b664d6b1e2e7d45a93976d79027166238557771d706bc39562d597aebe73"
+    },
+    "GArmRetainerL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmRetainerL",
+      "state_sha256": "4d42e6bce62e317b08ca289a9206d740afcaaab5e509c8d557e1cd3f7a822428"
+    },
+    "GCapTabsL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapTabsL",
+      "state_sha256": "c3ea66cab302031ecfabe3e78c512c293bcc1063bbf24d4c2e5e9ab46e660350"
+    },
+    "GCapClearanceL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClearanceL",
+      "state_sha256": "ce7d8d5e92d08243e847c9807be611240504832e27749af08240dae925eb978b"
+    },
+    "GCapScrewL0": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewL0",
+      "state_sha256": "64ae5af74a9b1197191128b1b234c5bad1d1e879449c8ddd5f177ce14c2a4b34"
+    },
+    "GCapScrewL1": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewL1",
+      "state_sha256": "87f5b51075a36af642f8b65a6fc6c856738804eb7d5dbf15cc48a32186268415"
+    }
+  },
+  "proxies_after": {
+    "GBayonetSlotsR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ClipGrooveR",
+      "state_sha256": "6f3281a3c119cf735f1bf34f79fdf731f920a3b2cd89b7f26c4f9a6dffba7dd6"
+    },
+    "GBayonetSlotsL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ClipGrooveL",
+      "state_sha256": "f79a1292147a4a74e42c352196b0fcb890d1025c164b9a7e023459467309eedf"
+    },
+    "GCapLugsR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClipR",
+      "state_sha256": "d85ad00042d58f0d2ab82d5bfa530597645688483d9f2e4d2ce09bcd0a5d12f7"
+    },
+    "GCapLugsL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClipL",
+      "state_sha256": "080af29fa10fb15ac43735c72defbd165c3625df0fea2c9786a4633b12ea6739"
+    },
+    "GMainLatchCuts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainLatchCuts",
+      "state_sha256": "a46c4907cac401df3788716d8fdab7f29b10e167743b43cd6ef5159dd6a4750f"
+    },
+    "GMainLatchHooks": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainLatchHooks",
+      "state_sha256": "05a3db170531c2629b2586c7a42a3b0a89b1404c92e062d83ee0ebd6484a88a4"
+    },
+    "GWebMain": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WebMain",
+      "state_sha256": "fc43f6f8ac043399680d9472aa8ad34b50280e66347e8764187bf8548eaabb22"
+    },
+    "GWebSled": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WebSled",
+      "state_sha256": "b5c38674bbdebabc71c604cbbd6ec21abb8b9e3e3ab93ef84f8c4bba2934b105"
+    },
+    "GSledBlock": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SledBlock",
+      "state_sha256": "875f11e38beab73eee01c88baa4938759fe4269bc60e70c1741379cae6ced4a5"
+    },
+    "GSledChannel": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SledChannel",
+      "state_sha256": "c6d9672db6765803b1ca50c3b4a1fc581c0e09438e92b556079b0de4b68e4926"
+    },
+    "GElectronicsTrays": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ElectronicsTrays",
+      "state_sha256": "8240e8561afba72134cc554ab1225cef6c817b6e396be72969a0085f21d22065"
+    },
+    "GCaseOuter": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CaseOuter",
+      "state_sha256": "1f1ade0ca0151f49030d9edb059bb9075b2a43e76adbe048568fa2d18c754678"
+    },
+    "GRack": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Rack",
+      "state_sha256": "58b18461e771b2993231d739373abc69c2c944619d379ab01769b2a88b74ef05"
+    },
+    "GCaseCavity": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CaseCavity",
+      "state_sha256": "8e14bb99366f9e732c932ab9e3b40315549e84f4b00829c38f858412d52a184a"
+    },
+    "GMainBore": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainBore",
+      "state_sha256": "c32bc3a9670a9972ebae5cde388fc12a3cbb926e5b3924b2034a0351d1779798"
+    },
+    "GBoard_cnc": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Board_cnc",
+      "state_sha256": "5295c711a66ec2f0d9e81f7bd4cd4200129aea6e8b74f8669689cbaafb638ee5"
+    },
+    "GBoard_steck": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "EspBoard",
+      "state_sha256": "d324f874020d760d51a16d7f69844d736d3f93a359049c576a21479b4000b1f2"
+    },
+    "GBoard_stepdown": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Board_stepdown",
+      "state_sha256": "2da7a59defb9e9da295b6347ac0959062d66da4e927634e43751b3568a2981bb"
+    },
+    "GFree_cnc": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Free_cnc",
+      "state_sha256": "7f2ffe3472b1281a4468fa17527be3ed46f45550412944241da03553cae8ebcf"
+    },
+    "GFree_steck": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "EspFree",
+      "state_sha256": "3539c4ecc40c691c6622d1f31b09e30fe604d78d57524b8ea801ca56d209d5f2"
+    },
+    "GFree_stepdown": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Free_stepdown",
+      "state_sha256": "6b0439dd8ff45a2b2d181fbb3551a98e2a056f3f5b0ea058c0cdb1064f05e42d"
+    },
+    "GCaseSnap": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CaseSnap",
+      "state_sha256": "6295c5c40c94d18712a2169c969bea05a0d2dd00f9ca7137b6b302ec13256008"
+    },
+    "GWSHub": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSHub",
+      "state_sha256": "4cef7e19492ff860f993d83ca9e70f4200cb6866aed2b4d492e2437d1fb27410"
+    },
+    "GWSBore": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSBore",
+      "state_sha256": "6a8d2055e9f1cc71d19db4d51a16106496d00616e5d61016a946999add8668f5"
+    },
+    "GPinionPass": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "PinionPass",
+      "state_sha256": "b07c96a5d918ff54ff82a5d5c1cf6f547921f5436eea1f9f0995927025dfaf07"
+    },
+    "GJointSweep": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointSweep",
+      "state_sha256": "3c1180dbf503babe48b997b9f73f5f5b485ebfd79a606cb205755724c1fec192"
+    },
+    "GSideExtR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SideExtR",
+      "state_sha256": "51f02b454f18ed741cd4c665fcae752f5fb5120e26d310649abbb49185a01e3e"
+    },
+    "GExtPocketR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ExtPocketR",
+      "state_sha256": "8a7c31f01637dcaea90efd6d6f8a7a2b25dcc7230e46d2d80227fb466239b72c"
+    },
+    "GSideExtL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SideExtL",
+      "state_sha256": "81d2fa611666fdaa356de6063a8d91214ab4838021541d0ebb30e68b1770cec6"
+    },
+    "GExtPocketL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ExtPocketL",
+      "state_sha256": "d1cb8d14930c45bf18356fb7baef35edd84ae5210536040d7713e39972fa794e"
+    },
+    "GJointCollar": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointCollar",
+      "state_sha256": "86b3ef240ac65cd05b304ec456ab37d6601a7dad1d44c0838600ac520fe44bd4"
+    },
+    "GJointLugs": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointLugs",
+      "state_sha256": "6bf4c0b690b0df6e54e284fa20b0750006cce6dd8e00411b54bbd014dbe41441"
+    },
+    "GJointBore": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "JointBore",
+      "state_sha256": "97eae3dd0429b66e0233eaf05d49241c34b4c5fc6b30df443040ee02cca81897"
+    },
+    "GArmR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmR",
+      "state_sha256": "32b5873a96aefada4cb412560316d96dd2a4c522b1d9c5ff6e9f605fc60c20aa"
+    },
+    "GArmL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmL",
+      "state_sha256": "c3d8e7df8618dd349d1c0d477cfa59f94c396d5bf09251aa01dcb86ffff8819a"
+    },
+    "GEndstopCuts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "EndstopCuts",
+      "state_sha256": "a275158dfeba3874ff9ed316f7b907a2136846cfa9c8782f20f304d76f287136"
+    },
+    "GStriker": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Striker",
+      "state_sha256": "c36b827c38eb93f959ffbd57d4ee543e504f8f5c200c40bbad25a0619efb7ee8"
+    },
+    "GSwitchA": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchA",
+      "state_sha256": "de566dd788510d852bdfc8704d5a842fa425f9c71d43f9ce6e6c4e7eed0cad52"
+    },
+    "GSwitchB": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchB",
+      "state_sha256": "d7b0b9e5aab1b157c17b8d64e3c50976ee8c36ea3c16cbacd9b856f407c9ebc2"
+    },
+    "GCableRibs": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CableRibs",
+      "state_sha256": "5a8225a7dca67800bf655893cfcc70044f3973fa8d9677822432024edb34578e"
+    },
+    "GCableCuts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CableCuts",
+      "state_sha256": "d684aa6da7dbac326fe84b7f7b51335f5d7e4ac169f673481beed2ce37999a33"
+    },
+    "GSwitchHolderA": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchHolderA",
+      "state_sha256": "dfcbe7f4a6d48e333bbcdda2038cd985aabb4279306f80a28d73b509701afaa6"
+    },
+    "GSwitchHolderB": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "SwitchHolderB",
+      "state_sha256": "3771ce0ace3bd94a6e677ac8873dc5e0399e9169b894370cc742d15a61885d5d"
+    },
+    "GCoins": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Coins",
+      "state_sha256": "fb4549c0b66a4aac22310d1ffe084fdc0eb9d2e33e9018815dc3c18545f0b269"
+    },
+    "GXT60": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "XT60",
+      "state_sha256": "86bdce540771dc9238c5e08ad0526bdfd0ec30ad7639cd8300b8ffb46df1a3fe"
+    },
+    "GBallast": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "Ballast",
+      "state_sha256": "bba49fcf52f104e0e8ed15360ce21bcfdc4ad5adddd25aaf65c2204df6b7cc9f"
+    },
+    "GArmPlateR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPlateR",
+      "state_sha256": "c166e633e92596a3b81fbe1e84905d4251ec1b9cc2a7afd8f719c16ebffdbd88"
+    },
+    "GArmPlateL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPlateL",
+      "state_sha256": "2ca89fcd2d9fd14016ff127c13300b9b2d800089a2e694f3bf50cdb65a4c627e"
+    },
+    "GArmGearR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmGearR",
+      "state_sha256": "0428c96266b01975a103deef4574bb2b39c1046411e4de2f6d11d58f4ac3ce7a"
+    },
+    "GArmGearL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmGearL",
+      "state_sha256": "4d6c5296d038ed8c4224a8735f1f56cd6a8767c4dbd0098adef86060763fc688"
+    },
+    "GArmPinionR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionR",
+      "state_sha256": "60e2f275b7b1642e1b90d97f08793ff7aa213551ce53329b9e5340801b125547"
+    },
+    "GArmPinionL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionL",
+      "state_sha256": "01965beb883abda18c4c58953faaef620b428ecb7ed15241b2fed9cf9bbb752a"
+    },
+    "GArmSaddle": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmSaddle",
+      "state_sha256": "a01453ac6f63de3cf38166f5c62917beb80ab0ed02537f350d9c753f7f2b80a0"
+    },
+    "GArmDriveCut": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmDriveCut",
+      "state_sha256": "67c77cd6ebd3a3784fc0a70d28aaee8970349dfe1a87270370c758c04fc027f3"
+    },
+    "GArmLidR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmLidR",
+      "state_sha256": "4a9d2e684b111bfd6f5835f5fd0a543b48757d4518feb6cd10d16d0276ead78d"
+    },
+    "GArmLidL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmLidL",
+      "state_sha256": "9221e5272d6a328d6d69a011a8e166d2b8ecdd3ff8609adf3bc4d150e747c447"
+    },
+    "GPoleAdapterR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "PoleAdapterR",
+      "state_sha256": "04bc679c184696032c1e24b052296957cf17fd121d1131b1ef1b0baa88ba79c2"
+    },
+    "GPoleAdapterL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "PoleAdapterL",
+      "state_sha256": "e7755d90357281ecacfafec30a145bd8e715697bc27204ec6ac2a10bed22f489"
+    },
+    "GAxleClampR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "AxleClampR",
+      "state_sha256": "eef2c4b0b480e2203ae614a81327c3bb3d10fbaa02d169d637b07809488ee49a"
+    },
+    "GAxleClampL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "AxleClampL",
+      "state_sha256": "f42da875100fe42a3a1f6b75141bdd2bfed51813753e399c375f29c03984f81a"
+    },
+    "GArmPinionScrewR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionScrewR",
+      "state_sha256": "40f9efa4dab002ab86505965111f4d10e212646fea4ceb74ba5090a31f456323"
+    },
+    "GArmPinionScrewL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmPinionScrewL",
+      "state_sha256": "8d36d5482511e99a0af4b2863f44a8d778751eb481ef7c730997e40c00406be8"
+    },
+    "GArmSweep": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmSweep",
+      "state_sha256": "ba03d17b42f6e34b0e4be2dc17fc579b14ad0b4ea72933df4d983fafa81e0e62"
+    },
+    "GCapMounts": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapMounts",
+      "state_sha256": "21f6ed9305e822f86f53ce3cf28669e42627513ce1cc92334fb7a19234dc9460"
+    },
+    "GCapPilots": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapPilots",
+      "state_sha256": "c8e24c375a478e6441d03fa221c287a6be7dec003659cec45d7229d04d69750f"
+    },
+    "GMainGrub": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "MainGrub",
+      "state_sha256": "73e7900770032f0fb67630fbf3ba51108b36ac82045223a9a3fec7f523f8d1a7"
+    },
+    "GWSGrub": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSGrub",
+      "state_sha256": "c84d08d77a589a46fd95fc26fcdbd85868c3881e9142e90024fbdcdcd38cc1b2"
+    },
+    "GWSFixedRetainer": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "WSFixedRetainer",
+      "state_sha256": "9d9d61b1e77b55e1b78c6a120b5dfa0c265249cfc0a9b60207e863ceaaa3bea0"
+    },
+    "GBoardMountReliefs": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "BoardMountReliefs",
+      "state_sha256": "8a271ddf037db41462f9d9fc00ec8733429a0d60f4b56b46783d06accc49ad44"
+    },
+    "GXT60TailClearance": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "XT60TailClearance",
+      "state_sha256": "f9313e7cdb957965d565b5c07321fdfff2e2af3e6b55c6daa0c85c0b8ad1d156"
+    },
+    "GCoinRetainerR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CoinRetainerR",
+      "state_sha256": "1491933141067505ae5cdcf8aabbfd1b3160180e3af5e7485e7748b9c3c530d6"
+    },
+    "GCoinRetainerL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CoinRetainerL",
+      "state_sha256": "e432b456470a720d52a7c8db02be832ccf1dbefe48b1e77cb3b241ddd53dd8f7"
+    },
+    "GOutputSpacerR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "OutputSpacerR",
+      "state_sha256": "c961a9ae16ad817addc90d4e4bfff898486448b2f27afc81290a06379409220f"
+    },
+    "GArmRetainerR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmRetainerR",
+      "state_sha256": "822dd0ba06fb4d8cb413fef11e103e50ce1a4eec2a2a55df3b4b7204c7006739"
+    },
+    "GCapTabsR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapTabsR",
+      "state_sha256": "21e88eb63846214e083b49100985b46150a1db9bd7fbbf8d758fbf4db4730ce2"
+    },
+    "GCapClearanceR": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClearanceR",
+      "state_sha256": "ab28be497e948d054df0cd1773cb1e3b2afce7ce36c1f20b213f7aae8244c194"
+    },
+    "GCapScrewR0": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewR0",
+      "state_sha256": "af9191e79319127dc40209f7cdaddf899b61079a30b8c532aeb1f36f6d17790f"
+    },
+    "GCapScrewR1": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewR1",
+      "state_sha256": "a902d569e73480645cfe23f171dbff96023193c000ca05ce205f9fb9ff39cba4"
+    },
+    "GOutputSpacerL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "OutputSpacerL",
+      "state_sha256": "00a2b664d6b1e2e7d45a93976d79027166238557771d706bc39562d597aebe73"
+    },
+    "GArmRetainerL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "ArmRetainerL",
+      "state_sha256": "4d42e6bce62e317b08ca289a9206d740afcaaab5e509c8d557e1cd3f7a822428"
+    },
+    "GCapTabsL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapTabsL",
+      "state_sha256": "c3ea66cab302031ecfabe3e78c512c293bcc1063bbf24d4c2e5e9ab46e660350"
+    },
+    "GCapClearanceL": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapClearanceL",
+      "state_sha256": "ce7d8d5e92d08243e847c9807be611240504832e27749af08240dae925eb978b"
+    },
+    "GCapScrewL0": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewL0",
+      "state_sha256": "64ae5af74a9b1197191128b1b234c5bad1d1e879449c8ddd5f177ce14c2a4b34"
+    },
+    "GCapScrewL1": {
+      "module": "ballgen8_functional",
+      "class": "Gen",
+      "kind": "CapScrewL1",
+      "state_sha256": "87f5b51075a36af642f8b65a6fc6c856738804eb7d5dbf15cc48a32186268415"
+    }
+  },
+  "proxies_unchanged": true,
+  "visible_helpers": [],
+  "output_sha256": "23a30f3292c5b4a50958f9265bc984d02b63d9ff0e6a5065ef8a349543c7d761",
+  "ready_for_visual_review": true
+}

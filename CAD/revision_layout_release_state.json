@@ -1,0 +1,54 @@
+{
+  "status": "published_and_integrity_verified",
+  "models": [
+    {
+      "version": 7,
+      "candidate": "revision_layout_v7/candidate/Ball_v7.FCStd",
+      "module": "ballgen7_layout",
+      "model_sha256": "29e060df98850b72157f0cd3842c7bb83aa8c535a0aeddd5c783e0f778a3e2e9",
+      "generator_sha256": "c7a9ec1c8f7ff4c9a859594a36082b378c0ca4451eb3e1fde703003f36fd60f8"
+    },
+    {
+      "version": 8,
+      "candidate": "revision_layout_v8/candidate/Ball_v8.FCStd",
+      "module": "ballgen8_layout",
+      "model_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+      "generator_sha256": "28bedc331c4c23b70afbb3830764ceacee2f3d580b55576b332623a816cd9dca"
+    }
+  ],
+  "parent_gui_aggregate": "validation_common/layout_release_verification_20261103T143036",
+  "parent_gui_per_version": {
+    "7": "validation_common/layout_v7_ui_20261103T142443",
+    "8": "validation_common/layout_v8_ui_20261103T103230"
+  },
+  "pending_packets": [],
+  "current_agents": [],
+  "V7_recovered_jobs": [
+    "20261103T102259-026aa262de81",
+    "20261103T102259-cf688fe36d6d",
+    "20261103T102259-c7cc317ca14e",
+    "20261103T102259-c975ee3f25da"
+  ],
+  "V7_remaining": "None; canonical and28STLkit published and verified.",
+  "V8_remaining": "None; canonical and29STLkit published and verified.",
+  "publication_command": "python3 CAD/tools/publish_layout_release.py --gui-evidence validation_common/layout_release_verification_20261103T143036",
+  "after_publish": [
+    "python3 CAD/tools/verify_release_package.py",
+    "python3 CAD/tools/install_generators.py --check"
+  ],
+  "constraints": [
+    "No unnecessary fixed ballast; existing32moving10Rp in7/9 preserved",
+    "Stock shafts23.5, V2shells and8x22x7.5bearings preserved",
+    "Mainmotor90clock/Dsocket90, real masscenter0, fixedthrustsupportnearX40",
+    "No addedassemblyscrews or inaccessibleprinted supports; broadstable roots",
+    "Physical mass/fit/strength not bench-tested; battery short-end leads confirmed but length unknown"
+  ],
+  "runner": "Use installedsharedremote-work; permanentAWSprofileworks, duplicateSSHrule startupfixed and33runner tests passed. Never provisionanotherhost orprintcredentials.",
+  "ready_packets": [
+    "revision_layout_v7/release.json",
+    "revision_layout_v8/release.json"
+  ],
+  "published_release": "functional_release.json",
+  "backup": "backups/before_layout_20261103T144654",
+  "publication_completed_at_utc": "2026-11-03T14:46:54.317678+00:00"
+}

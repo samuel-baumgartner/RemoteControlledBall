@@ -1,0 +1,635 @@
+{
+  "schema": "Ø220 Ball integrated CAD checkpoint / 1",
+  "archive": "internal/Ø220-Ball.sc",
+  "archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+  "host": "pop-os",
+  "solidcraft": "0.51.2",
+  "release_status": "open; internal checkpoint only",
+  "33_mm_selection_receipt": "receipts/selected-33-mm.json",
+  "source_pins": {
+    "solidcraft-220-v6-combined-service/Ø220-Combined-V6-REVIEW.sc": "8d3d9f01b6dbda053e278faa889bb4eff87932bed46187d449a58f728cccbeb9",
+    "solidcraft-220-v6-combined-service/proof-ledger.json": "4734c545cb032a6a8f79d9b5581b3f1025d152e7d41107d7f0011a1cfa4c2307",
+    "solidcraft-220-v6-combined-service/README.md": "530ebac3441c50636ff759717bf32f1d327a234ba0555432dde150bd9e968b22",
+    "solidcraft-220-v6-combined-service/run.sh": "cc28e7a5e966cf9767f037a1b25c93dc843691da9fb428a676a0b5cf103db43c",
+    "solidcraft-220-close-loaded-right-bay/Ø220-Loaded-Right-Bay-TRIAL.sc": "61b949ac93e9086654f3e949e2e2052304615fce06c651c2f27d6c7bc417a3c4",
+    "solidcraft-220-close-loaded-right-bay/merge-recipe.json": "e8843bc5de7e34c21fa6a1b760b359ce9f115c3bb47499c7be27a4bcd83aa9d7",
+    "solidcraft-220-close-loaded-right-bay/proof-ledger.json": "ba7a234c5f95365e8b11066497f438554202a31287404679b12f73c43216d0b8",
+    "solidcraft-220-close-loaded-right-bay/run.sh": "d668bf31f321c8e41bfd5697ff2bfecb51734270aa918e3880260ccb50a9dfba",
+    "solidcraft-220-close-hand-operation/Ø220-V6-Hand-OPERATING.sc": "e31f88329775d6b6752457f1342be480a06f0fbe11067bfb8a5d8d2339c973ab",
+    "solidcraft-220-close-hand-operation/Ø220-V6-Hand-INDEXED.sc": "ade2d930e6ee4877f8bf226d14562661526be78b18eea338fdf36d545647ee98",
+    "solidcraft-220-close-hand-operation/source-id-map.json": "64cb55c5bcb265233adbcb35315e8bb0c33cd8c4c4894c9d8618a437a6076e71",
+    "solidcraft-220-close-hand-operation/proof-ledger.json": "459126de07a63e53068be94ac6b01d90dd46ea51f8f8677d6cc850446578aeb2",
+    "solidcraft-220-close-hand-operation/run.sh": "8ef6000096ef203d2203de013a4f804d8239d425cb91b86c4bba020621785b64",
+    "solidcraft-220-close-mini560-service/Ø220-V6-Mini560-33-Service-SCOPE.sc": "7df49a488165c7e2a1fc7961e004eb256c15d30c9e746327d292670322694248",
+    "solidcraft-220-close-mini560-service/Ø220-V6-Mini560-29-Service-SCOPE.sc": "3be1ed883958e7c48bc7f1e84c894fbcf390d7fdd564eb9036751fc605bcfb12",
+    "solidcraft-220-close-mini560-service/source-id-patch-map.json": "5d87a5653db7480d1cd988f4f07304b08877f9c0c4af6555aa4fdca3d049055c",
+    "solidcraft-220-close-mini560-service/proof-ledger.json": "8560f9c617d374ef9c3dc95450f4de3c76889a456cfde072388d33dcd1aae65f",
+    "solidcraft-220-close-mini560-service/run.sh": "eb055d99e37bc162760dd99079c9c0558e8e0c4420200430dac4218d0355c5f5",
+    "solidcraft-220-close-installed-peers/proof-ledger.json": "a23f5141bc1c00735478842d61ed9316420e4b52b503b1aef5050e5f3ee95839",
+    "solidcraft-220-close-installed-peers/receipts/10-witnesses.json": "8ca6048ae7746e89711f5e68471fd9fac7a641f3660a833784f74bb53c4e2477",
+    "solidcraft-220-close-installed-peers/receipts/13-switch-stroke.json": "717358887b5123c7cecff816c61940dc39300d67302fce44eaa3f716386dbf6f",
+    "solidcraft-220-close-installed-peers/SHA256SUMS": "97a550793278dfc3c40cb0c7e9a560c3b705202327bc05380c045e5703037e15"
+  },
+  "installed_peer_authority": {
+    "sealed": true,
+    "replay": "staged replays matched; combined baseline rerun was interrupted in invariant phase",
+    "source_bytes_only": "8d3d9f01b6dbda053e278faa889bb4eff87932bed46187d449a58f728cccbeb9",
+    "moving_envelope_candidates_remaining": 4012,
+    "invariant_pairs_awaiting_successful_exact_result": 1014,
+    "raw_census": "../solidcraft-220-close-installed-peers/pair-status.tsv.gz"
+  },
+  "gates": {
+    "native_configuration": {
+      "status": "nominal saved native verification complete",
+      "full_archive_first_open_live_body_count": 563,
+      "configured_33_mm_predecessor_full_open_live_body_count": 563,
+      "selected_scope": "receipts/selected-33-mm.json",
+      "preview_and_activate_from_saved_projection": [
+        "Operating",
+        "Service",
+        "Service with tilted pack"
+      ],
+      "actual_belts_per_side": 1,
+      "all_signed_edit_settings_restored": true,
+      "same_named_fastener_inventory_count": 54,
+      "full_archive_activated_service": true,
+      "scope": "Native configuration activations, edits and measured return from final-byte standalone projections. Complete archive traversal has its own receipt."
+    },
+    "main_side_both_pitch_and_WS_gearing": {
+      "status": "sealed per-mesh proofs rebound",
+      "receipt": "receipts/geometry-control-parity.json",
+      "changed_peers_samples": {
+        "main-side": {
+          "poses": 3,
+          "count_of_sampled_candidate_pairs": 96,
+          "count_of_exact_pair_calls": 0,
+          "neutral_restored": true,
+          "receipt": "receipts/changed-peers-main-side.json"
+        },
+        "pitch": {
+          "poses": 3,
+          "count_of_sampled_candidate_pairs": 96,
+          "count_of_exact_pair_calls": 0,
+          "neutral_restored": true,
+          "receipt": "receipts/changed-peers-pitch.json"
+        },
+        "hand-left": {
+          "poses": 3,
+          "count_of_sampled_candidate_pairs": 225,
+          "count_of_exact_pair_calls": 27,
+          "neutral_restored": true,
+          "receipt": "receipts/changed-peers-hand-left.json"
+        },
+        "hand-right": {
+          "poses": 3,
+          "count_of_sampled_candidate_pairs": 216,
+          "count_of_exact_pair_calls": 18,
+          "neutral_restored": true,
+          "receipt": "receipts/changed-peers-hand-right.json"
+        },
+        "mini": {
+          "poses": 3,
+          "count_of_sampled_candidate_pairs": 840,
+          "count_of_exact_pair_calls": 30,
+          "neutral_restored": true,
+          "receipt": "receipts/changed-peers-mini.json"
+        }
+      }
+    },
+    "service_A_to_H_and_right_bay": {
+      "status": "nominal native edit and restore checked, release prerequisites remain open",
+      "phase_receipts": {
+        "A": {
+          "steps_and_exact_native_return": 9,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-A.json"
+        },
+        "B": {
+          "steps_and_exact_native_return": 4,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-B.json"
+        },
+        "C": {
+          "steps_and_exact_native_return": 9,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-C.json"
+        },
+        "D": {
+          "steps_and_exact_native_return": 6,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-D.json"
+        },
+        "E": {
+          "steps_and_exact_native_return": 10,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-E.json"
+        },
+        "F": {
+          "steps_and_exact_native_return": 2,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-F.json"
+        },
+        "G": {
+          "steps_and_exact_native_return": 9,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+          "bound_to_selected_bytes_via_33_mm_equivalence": false,
+          "receipt": "receipts/service-G.json"
+        },
+        "H": {
+          "steps_and_exact_native_return": 6,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "f9cdfc37cdd5de9a288252ed9e352dfbac4cc03fc53201dfc3ea6212a8608a80",
+          "bound_to_selected_bytes_via_33_mm_equivalence": false,
+          "receipt": "receipts/service-H.json"
+        },
+        "bay": {
+          "steps_and_exact_native_return": 27,
+          "all_step_undos_equal": true,
+          "archive_scope": "selected native bodies and pose controls",
+          "native_readback_archive_sha256": "a2cebaa833fc88f76589c1e3d0efb5a9a137544390e730f7e69a85b9544938e1",
+          "bound_to_selected_bytes_via_33_mm_equivalence": true,
+          "receipt": "receipts/service-bay.json"
+        }
+      },
+      "bay_members_source_count": 108,
+      "full_archive_cumulative_phases_read": 9,
+      "full_archive_cumulative_phase_restores": 8,
+      "full_archive_restored": true,
+      "fresh_complete_document_receipt": "receipts/whole-traversal-33-mm.json",
+      "bay_travel_mm": [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -100
+        ],
+        [
+          0,
+          -180,
+          0
+        ]
+      ],
+      "shaft_and_shoulder_first": true,
+      "known_source_station_difference": "After +X0.27 backoff, cumulative native screw center is +0.27 mm relative to the isolated stub readback. The separate swept-clearance proof starts with that exact +X0.27 mm screw backoff.",
+      "coupling_screw_sealed_sweeps": [
+        {
+          "AABB_lower_mm": -0.4450000000000074,
+          "cover_common_mm3": 0.0,
+          "method": "Cartesian cover",
+          "moving": "ShoulderRCouplingScrew",
+          "peer": "InstalledPiece224",
+          "peer_mm": [
+            0,
+            0,
+            0
+          ],
+          "start_mm": [
+            0.27,
+            0,
+            0
+          ],
+          "status": "clear"
+        },
+        {
+          "AABB_lower_mm": -8.695000000000022,
+          "cover_common_mm3": 0.0,
+          "method": "Cartesian cover",
+          "moving": "ShoulderRCouplingScrew",
+          "peer": "InstalledPiece226",
+          "peer_mm": [
+            0,
+            0,
+            0
+          ],
+          "start_mm": [
+            0.27,
+            0,
+            0
+          ],
+          "status": "clear"
+        }
+      ],
+      "premature_H_fork_positive_mm3": 392.59871380555654,
+      "fixture_notes": "The H fork and screws start hidden at park. Show them for G→H placement. Their native stage offset controls are editable.",
+      "models_technically_conditional": [
+        "A shell support and arm preconditions",
+        "C XT60 full physical release",
+        "F Steck leads",
+        "G physical wire release",
+        "H fork/support after G"
+      ]
+    },
+    "left_Hand_service": {
+      "status": "blocked",
+      "local_journal_frame_mm3": 51.02124315329853,
+      "local_journal_indexed_belt_mm3": 32.6085589589266,
+      "lower_journal_offset_mm": [
+        0,
+        -2,
+        0
+      ],
+      "alternate_lower_and_upper_dogleg_receipt": "receipts/left-hand-occt.json",
+      "short_anchor_receipt": "receipts/left-anchor-escort.json",
+      "source_short_screw_overlap_at_Y0p5_mm3": 0.006583054783206665,
+      "affected": [
+        "indexed HandL teardown",
+        "left carrier/journal removal",
+        "closed HandL belt exchange and reverse"
+      ],
+      "load_path": "Sealed left frame relief and short head preserve existing shaft, bronze and Pitch cartridge registers. No alternate release edits were landed."
+    },
+    "Mini560_installed": {
+      "status": "nominal indexed CAD fit; hardware check open",
+      "selected_PCB_nominal_mm": [
+        33,
+        18
+      ],
+      "four_original_screws": true,
+      "29_mm_variant_in_model": false,
+      "drawing": "Selected photograph-derived Mini560 Pro outline with its original input datum and keyed 33 mm tray.",
+      "wire_centerline_mm": [
+        161.99936985717022,
+        155.83154143441237
+      ],
+      "retained_battery_leads_mm": [
+        80,
+        80
+      ],
+      "actual_PCB_outline_hole_polarity_underside_and_pin_legend_measured": false
+    },
+    "Mini560_G_connected_service": {
+      "status": "blocked",
+      "shortfall_mm_at_80_mm_park": {
+        "fixed male": {
+          "A": 30.084767830274842,
+          "B": 37.03860063669157
+        },
+        "keyed male 20 mm": {
+          "A": 34.62186565930699,
+          "B": 42.49348996063884
+        },
+        "keyed male then -Z6": {
+          "A": 40.31007197890921,
+          "B": 48.134186269650826
+        },
+        "keyed male then +Z0.3": {
+          "A": 34.33794258248301,
+          "B": 42.21200952811722
+        },
+        "keyed male then -X0.3": {
+          "A": 34.67834700371532,
+          "B": 42.539936336896034
+        },
+        "additional keyed +5 mm": {
+          "A": 36.05569529454502,
+          "B": 44.14670656190873
+        },
+        "additional keyed +15 mm": {
+          "A": 39.26564445157268,
+          "B": 47.78148088817443
+        },
+        "keyed 25 mm and positive Z6": {
+          "A": 30.428821508466655,
+          "B": 38.575504918537774
+        },
+        "keyed 35 mm and positive Z20": {
+          "A": 20.93123442953322,
+          "B": 29.679274582708928
+        },
+        "keyed male then -Z20": {
+          "A": 53.6482831697663,
+          "B": 61.37071011434128
+        }
+      },
+      "receipt": "receipts/mini560-connected-repark.json",
+      "current_native_G_gate": "Conditional two-lead separation at one guide plane. The continuous installed geometry is unchanged.",
+      "physical_release_requirements": [
+        "real current-rated two-pole disconnect plus supported housing",
+        "strain relief and independent capture",
+        "actual current/pin/polarity/insulation qualification",
+        "Steck and Mini560 output handling",
+        "board/guide print fit and service-load qualification"
+      ],
+      "affected": [
+        "connected G transfer of selected 33 × 18 mm PCB",
+        "physical G→H service",
+        "all downstream supported right-bay work"
+      ]
+    },
+    "WS_switch": {
+      "status": "nominal cradle stroke continuous; stock switch housing overlap still open",
+      "travel_signed_deg": [
+        -90,
+        90
+      ],
+      "stroke_mm": [
+        0,
+        0.39
+      ],
+      "continuous": {
+        "SwitchPlunger": {
+          "approach_endpoint": {
+            "epsilon_deg": [
+              0.0,
+              1.5
+            ],
+            "window_xyz_bounds_mm": [
+              [
+                30.219654207520353,
+                26.844999,
+                22.42965520752035
+              ],
+              [
+                35.78034579247965,
+                30.155001,
+                26.570344792479652
+              ]
+            ],
+            "endpoint_section_zmax_mm": 23.949999999999996,
+            "common_above_endpoint_plane_mm3": 0,
+            "separation_rate_floor_mm_per_degree": 0.53621841519778,
+            "lead_in_rate_mm_per_degree": 0.5262222222222221,
+            "guard_status": "nominal endpoint contact with 1e-6 coordinate tolerance"
+          },
+          "covered": {
+            "cradle vs SwitchPlunger": 10,
+            "cradle vs InstalledPiece221": 10,
+            "cradle vs InstalledPiece222": 12,
+            "SwitchPlunger vs InstalledPiece221": 0,
+            "SwitchPlunger vs InstalledPiece222": 1
+          },
+          "unresolved": {
+            "cradle vs SwitchPlunger": 0,
+            "cradle vs InstalledPiece221": 0,
+            "cradle vs InstalledPiece222": 0,
+            "SwitchPlunger vs InstalledPiece221": 128,
+            "SwitchPlunger vs InstalledPiece222": 0
+          }
+        },
+        "SwitchPlunger001": {
+          "approach_endpoint": {
+            "epsilon_deg": [
+              0.0,
+              1.5
+            ],
+            "window_xyz_bounds_mm": [
+              [
+                -35.78034579247965,
+                26.844999,
+                22.42965520752035
+              ],
+              [
+                -30.21965420752035,
+                30.155001,
+                26.570344792479652
+              ]
+            ],
+            "endpoint_section_zmax_mm": 23.949999999999996,
+            "common_above_endpoint_plane_mm3": 0,
+            "separation_rate_floor_mm_per_degree": 0.53621841519778,
+            "lead_in_rate_mm_per_degree": 0.5262222222222221,
+            "guard_status": "nominal endpoint contact with 1e-6 coordinate tolerance"
+          },
+          "covered": {
+            "cradle vs SwitchPlunger001": 10,
+            "cradle vs InstalledPiece215": 10,
+            "cradle vs InstalledPiece223": 12,
+            "SwitchPlunger001 vs InstalledPiece215": 0,
+            "SwitchPlunger001 vs InstalledPiece223": 1
+          },
+          "unresolved": {
+            "cradle vs SwitchPlunger001": 0,
+            "cradle vs InstalledPiece215": 0,
+            "cradle vs InstalledPiece223": 0,
+            "SwitchPlunger001 vs InstalledPiece215": 128,
+            "SwitchPlunger001 vs InstalledPiece223": 0
+          }
+        }
+      },
+      "internal_pair_continuity_complete": false,
+      "stock_endpoint_plunger_housing_overlap_mm3": [
+        3.335668582996282,
+        3.335668582996278
+      ],
+      "stock_model_provenance": "Parent source check reports generic 6 × 6 mm external-envelope construction in CAD/generator/ballgen.py lines 347–359. That file is outside this remote staged workspace. The modeled stock hull is retained and gives no measured internal guide or switch part identity. Legacy v2 endstop data do not constrain the Ø220 WS range.",
+      "unlanded_guide_pocket_trial": "receipts/ws-housing-pocket-trial.json",
+      "hypothesis_status": "A Ø3.34 mm trial guide pocket removed about 3.697 mm³ from each switch housing, preserved the modeled housing-to-keeper gap and gave about 0.020 mm clearance. The purchased switch cavity and loads remain unmeasured.",
+      "native_stations_and_positive_controls": "receipts/native-switch.json",
+      "original_free_height_controls_mm3": [
+        0.002871971417130147,
+        3.3356645397652955
+      ],
+      "physical_function": "soldered switch actuation, preload, return spring, stroke/load tolerance and electrical actuation unmeasured"
+    },
+    "fixed_peer_overlaps": {
+      "status": "10 unqualified solid overlaps and 1 witnessed nominal thread interface",
+      "pairs": [
+        {
+          "pair": [
+            "BatteryMountScrew",
+            "ConnectedTrialFrame"
+          ],
+          "previous_V6_overlap_mm3": 6.788319442584643,
+          "rechecked_exact_overlaps_mm3": [
+            6.788319442584643
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "CNCShield1MountScrew",
+            "ConnectedTrialFrame"
+          ],
+          "previous_V6_overlap_mm3": 5.422981201808245,
+          "rechecked_exact_overlaps_mm3": [
+            5.422981201808245
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "CNCShield2MountScrew",
+            "ConnectedTrialFrame"
+          ],
+          "previous_V6_overlap_mm3": 11.163695144694142,
+          "rechecked_exact_overlaps_mm3": [
+            11.163695144694142
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "HandLAnchorScrew"
+          ],
+          "previous_V6_overlap_mm3": 8.655716079170704,
+          "rechecked_exact_overlaps_mm3": [
+            8.655716079170704
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "HandLAnchorScrew001"
+          ],
+          "previous_V6_overlap_mm3": 9.789523151036425,
+          "rechecked_exact_overlaps_mm3": [
+            9.789523151036423
+          ],
+          "classification": "nominal ground-thread intersection. Exact retained shank, pilot and loaded underhead witnesses. Hardware fit open."
+        },
+        {
+          "pair": [
+            "ConnectedTrialFrame",
+            "PitchLAnchorScrew001"
+          ],
+          "previous_V6_overlap_mm3": 0.4466105218041567,
+          "rechecked_exact_overlaps_mm3": [
+            0.4466105218041567
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "HandLAnchorScrew",
+            "HandLPart031"
+          ],
+          "previous_V6_overlap_mm3": 0.017037697316494526,
+          "rechecked_exact_overlaps_mm3": [
+            0.017037697316494526
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "InstalledPiece327",
+            "WSBenchKeeperScrew1"
+          ],
+          "previous_V6_overlap_mm3": 2.1865484868984932,
+          "rechecked_exact_overlaps_mm3": [
+            2.1865484868984932
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "InstalledPiece327",
+            "WSBenchKeeperScrew2"
+          ],
+          "previous_V6_overlap_mm3": 2.1865484868985026,
+          "rechecked_exact_overlaps_mm3": [
+            2.1865484868985026
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "MainBenchBearingCapScrew1",
+            "MainDrawer"
+          ],
+          "previous_V6_overlap_mm3": 3.098364338676375,
+          "rechecked_exact_overlaps_mm3": [
+            3.098364338676375
+          ],
+          "classification": "unqualified local solid overlap"
+        },
+        {
+          "pair": [
+            "MainBenchBearingCapScrew2",
+            "MainDrawer"
+          ],
+          "previous_V6_overlap_mm3": 3.0983643386763644,
+          "rechecked_exact_overlaps_mm3": [
+            3.0983643386763644
+          ],
+          "classification": "unqualified local solid overlap"
+        }
+      ]
+    },
+    "remaining_installed_mixed_motion": {
+      "status": "unqualified scopes remain",
+      "note": "Earlier 4,012 moving envelope crossings are candidate domains. Earlier 1,014 invariant pairs need an exact result. The candidate-specific edited scopes leave untested pairs and mixed configurations."
+    },
+    "physical_release": {
+      "status": "open",
+      "gates": [
+        "XT60 actual continuity loss and complete 5 mm keyed disengagement",
+        "strain relief and harness bend under load",
+        "board outline/pin and insulation qualification",
+        "print fit, retention, service loads and running loads"
+      ]
+    }
+  },
+  "historical_work_in_progress": {
+    "ws-occt-stations.json": "Initial OCCT bisection ended at its wall limit. Replaced by the complete two-sided continuous cradle proof and native stroke receipt.",
+    "changed-peers-hand-left-first-pass.json": "Full-frame pair hit the native wall limit, followed by exact continuous cover rebinding and focused native peer queries."
+  },
+  "receipts": {
+    "receipts/changed-peers-hand-left-first-pass.json": "d46d957d9a019e94e6bddf4ec9285c6671856af6fbb167943003b1453ce935d8",
+    "receipts/changed-peers-hand-left.json": "316bfeafb2c950484bce583e665b90a6856979b4cb91e061f345271c93e3ddd7",
+    "receipts/changed-peers-hand-right.json": "b29b52bc1fca54505b63e44e5b5e822bc1e4d48f6c9ba9bbb1b1ac6ca3d2c378",
+    "receipts/changed-peers-main-side.json": "2c3604810bec623f82874361915272fce3a50ad161bc64a17a794da117c9c824",
+    "receipts/changed-peers-mini.json": "f3c87c9cbef8c6d7e46bf18310a8af9a9a10f0ffd8227dd4467f36d5090829ef",
+    "receipts/changed-peers-pitch.json": "5e2a0fd0b9a3ccc1036f94ae88004c246b811a77f1e4ba20a9569c06c50daa2f",
+    "receipts/configuration-create.json": "00feae853e745b77001de1576e142bdee8a07d0b59466061efb4f1b87d2a715d",
+    "receipts/configuration-reopen-full.json": "b7a185dda26863f84a41c590262d1c1993f64c23b41c17283426d966d71d448e",
+    "receipts/configuration-reopen.json": "fef78b21d4b08df78cf134ddaadc4f5bde692f8d5fa67031fe9e446f28b66c9f",
+    "receipts/geometry-control-parity.json": "1e5394e4e55d7f6b175fe50701c0a27c22f95678ec40108d0e6a84dadb350e31",
+    "receipts/left-anchor-escort.json": "15846a0239778c438bf8ef35e0333904dd4237dbd8151f931240f976da0102a3",
+    "receipts/left-hand-occt.json": "c99bb62543ce806411d52980ba7b1fdb84fb04eeb568a45985f88d4068e2bdd8",
+    "receipts/mini560-connected-repark.json": "25a74901a16863729afc25da397d27a56679ded47a01975d635f5eb57276df3d",
+    "receipts/native-fixed.json": "6288045247d051b30cd6b281030174e97a408ad719f6d3390b439ca8705b57bd",
+    "receipts/native-switch.json": "a4be81b6e243598f4df1feef0389dfd265b098699579cd2a07e8ffebe048649e",
+    "receipts/pins-close-hand-operation.txt": "311378d6c6d718abcbea4cf39ea92d8d92d6d4ab87ba9c855d93a65817216adf",
+    "receipts/pins-close-installed-peers.txt": "8af98d570416ba24121d0bbd86347a81fbf67f482931de8374f7632cfc631ff4",
+    "receipts/pins-close-loaded-right-bay.txt": "5ab60d0a3b73675f346d8cc78d419fe849b09ec76a5694c4a4e1df7939dd77d3",
+    "receipts/pins-close-mini560-service.txt": "ba0e8a43b986f6135b21268c583f2e982ae8de64bc1babbedad7f42c27dcc9c7",
+    "receipts/pins-hand-detachable-journal.txt": "39026cd88c61337ffc6617a64d50112b0342cd4530daa95f305c8ab807d3500b",
+    "receipts/pins-v4-pitch-motion.txt": "7239bbdd8533c3d489007402b28826166a32166f8336a0e2be2258303452d39e",
+    "receipts/pins-v5-wired-ws-integrated.txt": "07a555a8f0db556d29ca2bd6f8489f95fd7542d72840a84a15c21711ec7c8b40",
+    "receipts/pins-v6-combined-service.txt": "ec778a5ca13d3d4d6bbdcccbc19e84b1aead91c9e88947f27149bb829005c67c",
+    "receipts/pins-v6-main-side-continuous.txt": "fcad10710019cb430e6091cfd6b94c6dc229436713ca418f069ae212477048c1",
+    "receipts/selected-33-mm.json": "e384b07c94960c43eccab141b0f68bf54b2bd8b0c59455a6f448fd8e82e9c663",
+    "receipts/selected-service-positive-controls.json": "2525aafdd42cc103d311dffc9551d73ad997128e5c5644f1736bed392d25589f",
+    "receipts/service-A.json": "310b3d7bf5b1acfa5dc4b95f558e3c85a57cb0211b627d6e444e12ddabd71406",
+    "receipts/service-B.json": "27290864afeba76eeb54b0893bea32ed0f3cf9ace0efd55ad15ba16914fb5ac8",
+    "receipts/service-C.json": "f95ffbe9793221b5826cca22c536b543fddf3c8e3489a9d38f8b4a4bd8bda76e",
+    "receipts/service-D.json": "b896b58c8e756ac86296a848270817372273c81c20fc0fe9075bac884f197605",
+    "receipts/service-E.json": "c3be94fc5ffb7c42ff48af5c55950c598dc921f486f3b83e105f6339f5e98482",
+    "receipts/service-F.json": "a86b6bdc50da47e0c737936a1371ff120c9bfb9311cb87d79315789e565f8419",
+    "receipts/service-G.json": "4335c3a5750f2898e139d6b3dcd60c537ac997c39529957ca961719097a46676",
+    "receipts/service-H.json": "48efa67c0cf7180d628df798bcb838ee789317400fa3c6d7b4074de8cd7d417a",
+    "receipts/service-bay.json": "659eb60184876239976c73ad6052d8fe90d20f125324be2813b752ec1e044535",
+    "receipts/standalone-parse.txt": "6cd3b1b428f965451edebe0eace8f0c016dc32f0adc26b431d10fe2bca2a976a",
+    "receipts/whole-traversal-33-mm.json": "edddb5c751acae2496eb9dd946f660bcfdbee965ac727fc81d1d5adea7c8de1f",
+    "receipts/ws-continuous-strike.json": "53815f521a2d2c81c2841e9bbaeaf1ded28d69a5f310de8d635bf69f03e6178e",
+    "receipts/ws-housing-pocket-trial.json": "74718ad02e2b6c4feec601e9b0c215793d9424c5addf6d250b6456a8ee49f7a2",
+    "receipts/ws-occt-stations.json": "9fa198240e416e1d6bae729c0f9d71fc03cd60b40f30a70903b9ceb3fe67e741"
+  }
+}

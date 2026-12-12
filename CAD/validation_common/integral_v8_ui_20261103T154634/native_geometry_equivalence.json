@@ -1,0 +1,20 @@
+{
+  "ready": true,
+  "models": [
+    {
+      "ready": true,
+      "version": 9,
+      "baseline_sha256": "32f8da0f9f186c792884c1443b143b518e0b47aff0736e8720a6a956a576ceec",
+      "candidate_sha256": "4a3e884e7070f3acf7c8be708441c5943670bd2ede2d43403911253fe7caeddc",
+      "parts": {},
+      "intentionally_changed_parts_not_certified_equal": [
+        "Battery",
+        "BatteryCase",
+        "GXT60",
+        "PendulumFrame"
+      ]
+    }
+  ],
+  "verifier_sha256": "754f2b0c5af80f94ffb279edb3e75ed46f88959adc097f2de82a35da317cf96e",
+  "scope": "Fresh read-only exact-saved geometry comparisons; bidirectional signed Boolean volumes, valid solid counts, full bounds and volume COM. Byte-identical or strict numeric-token equality is checked separately."
+}

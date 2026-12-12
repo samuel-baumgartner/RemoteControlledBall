@@ -1,0 +1,38 @@
+{
+  "trimesh": "4.9.0",
+  "parts": [
+    {
+      "file": "CAD/validation_common/switch_keepers/print_checks/GSwitchKeeperA.stl",
+      "sha256": "3208cee9e7ac9d46427cc4e0e4065bfd49478800637f2b33e74b22e8c7a32edd",
+      "vertices": 56,
+      "faces": 108,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 259.9042774028364,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    },
+    {
+      "file": "CAD/validation_common/switch_keepers/print_checks/GSwitchKeeperB.stl",
+      "sha256": "1132c1dfd61166fb92b24a8567c2ef02355630e8f167cffd69b61fcf06ff9bbc",
+      "vertices": 56,
+      "faces": 108,
+      "components": 1,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 259.9042774028364,
+      "z_min_mm": 0.0,
+      "finite_vertices": true,
+      "passed": true
+    }
+  ],
+  "checker_sha256": "169663fab38e832b904b6a5d489b9b3c3be89b7030ae15519cab3cf2250cfef5",
+  "passed": true,
+  "scope": "Exact mesh topology and bed position; excludes triangle self-intersections, strength and support access."
+}

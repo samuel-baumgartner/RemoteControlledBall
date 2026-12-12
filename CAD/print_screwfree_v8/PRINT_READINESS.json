@@ -1,0 +1,689 @@
+{
+  "ready": false,
+  "status": "not_released_support_removal_and_coverage_unresolved",
+  "version": 8,
+  "revision": "practical",
+  "completed_probe": {
+    "complete": true,
+    "candidate_pairs": 6435,
+    "flag_count": 290,
+    "floating_islands_with_sampled_clear_route": 22,
+    "unresolved_overhang_flags": 31,
+    "unresolved_by_part": {
+      "PendulumFrame": [
+        58,
+        83,
+        135,
+        144,
+        260,
+        320,
+        321,
+        322,
+        323,
+        361,
+        362,
+        363,
+        364,
+        411,
+        444,
+        557,
+        558,
+        570,
+        571,
+        572,
+        587,
+        588,
+        589,
+        590,
+        693,
+        698,
+        699,
+        700,
+        701,
+        702
+      ],
+      "BatteryCase": [
+        207
+      ]
+    },
+    "front_annular_cleanup_common_mm3": 0.0
+  },
+  "evidence_availability": "Support-removal transfer and six accepted gate JSON files retrieved through T3 numbered outputs and verified by chunk/gzip/ZIP SHA256 and CRC. Small reports/config/source are local; large generated Gcode/3MF/support geometry remains on linked host.",
+  "completed_probe_thread": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:959fe9dec337f56eeb2862dbfe0af4503cbedd3d435239a7cf957b451cbb0664>",
+  "active_validation_thread": null,
+  "remaining": [
+    "Fixed sun: provide a removable side-support interface or keep supports out of the leaf release corridor, then check extraction",
+    "Frame: provide a native-clear breakup/extraction path and restore support anchoring at the flagged tray starts",
+    "BatteryCase: establish accessible separation of terminal films11/12",
+    "Validate the revised support strategy before releasing a final print package"
+  ],
+  "current_native_sha256": "238ba406f15401066b2a7149ffcd51202a9ae6b65adee5f536570e54b0066cb9",
+  "mesh_manifest_sha256": "0b070c451920d21f6d42bb5ab982fc7b2f75dd4c611b629a4ae66401c6b6f68d",
+  "limitations": "Geometric cleanup access does not certify slicer support breakaway, printed strength, fatigue, or powered operation.",
+  "readiness_note": "The bounded digital checks are finished; the print-release check did not pass.\nFrame and fixed sun are NOT RELEASED. Battery support-film separation is still\nincomplete. The wider frame support-grid derivative has nine local unanchored\nstart flags and is NOT selected. No check is currently running.",
+  "refined_probe": {
+    "run": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/support-refine-20261105T211614",
+    "host": "pop-os",
+    "native_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123",
+    "frame_stl_sha256": "e700ebbabd040ad111a676bc2b22a1cfbe0f48d9122b765434c2d5e2fa27de31",
+    "layers_sha256": "b2a333e65348aee25ec3b759cc6a11a060af046bca2160bfe57f96423a7ba434",
+    "all_25_meshes_exact": true,
+    "geometry_changed": false,
+    "rows_reconstructed": 290,
+    "components": 501,
+    "prior_unresolved_rows": 31,
+    "targeted_components": 64,
+    "clear_component_targets": 52,
+    "unresolved_component_targets": 12,
+    "new_collision_pairs": 827,
+    "direct_collision_pairs": 613,
+    "preserved_conservative_collision_pairs": 214,
+    "accepted_routes": 106,
+    "failed_routes": 507,
+    "prior_passed_rows_with_component_misses": 108,
+    "full_surface_coverage": false,
+    "print_ready": false,
+    "complete": {
+      "exact_mesh_provenance": true,
+      "polygon_reconstruction": true,
+      "prior_target_review": true,
+      "targeted_64_component_search": true,
+      "all_targeted_native_routes_processed": true,
+      "full_surface_coverage": false,
+      "print_ready": false,
+      "slicer_breakaway_certified": false
+    },
+    "unresolved_target_keys": [
+      "PendulumFrame:27:0",
+      "PendulumFrame:27:1",
+      "PendulumFrame:122:0",
+      "PendulumFrame:132:1",
+      "PendulumFrame:133:1",
+      "PendulumFrame:180:0",
+      "PendulumFrame:187:0",
+      "PendulumFrame:205:1",
+      "PendulumFrame:215:0",
+      "PendulumFrame:216:1",
+      "PendulumFrame:217:0",
+      "PendulumFrame:271:0"
+    ],
+    "sampled_all_components_clear_rows": [
+      {
+        "part": "BatteryCase",
+        "layer": 207
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 58
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 135
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 144
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 320
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 321
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 361
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 362
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 363
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 364
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 557
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 587
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 588
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 589
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 590
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 693
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 699
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 700
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 701
+      },
+      {
+        "part": "PendulumFrame",
+        "layer": 702
+      }
+    ],
+    "artifact": {
+      "filename": "support-refine-20261105T211614-run-only.zip",
+      "bytes": 816148,
+      "sha256": "a9d4886cea83a0395443d195d51e4100c5421b5ddd6449a73b15b328137ca434"
+    },
+    "reports": [
+      {
+        "filename": "output/refined_support_access.json",
+        "sha256": "8b1e2843078cb071de7ccb63e6a905f649b9ae8fedd243b8a9fecbe754475a10"
+      },
+      {
+        "filename": "output/components.json",
+        "sha256": "1031cc2758a9b59ea2befd04b80ae0708f3c4aaafe1fd367745a3d72853776bc"
+      },
+      {
+        "filename": "output/prior_target_review.json",
+        "sha256": "a9c37fd1f41ca66a5bbdb51658852d3da01b47d15e1a9508c6f7b43cb108392e"
+      },
+      {
+        "filename": "output/gate-verification.json",
+        "sha256": "0bf70a53092486d48f4643c01d4b26b6fe46d1236ef10663d3a257f5f1a3862f"
+      },
+      {
+        "filename": "output/diagnosis.txt",
+        "sha256": "9dd4c0ad70ec3e9790857cf57e45eff4640cac285c49253037895ad8b803ec09"
+      },
+      {
+        "filename": "artifact-files.json",
+        "sha256": "96eb060bbc98ebfd6e3c93999383b82574f69c05739f29cec5dc8aaf03876bb2"
+      }
+    ],
+    "retrieval": "Run-only ZIP on linked pop-os environment; use T3 file retrieval only. No external backend.",
+    "evidence_availability": "Summary retrieved from the completed T3 task activity. Raw report and run-only ZIP remain on linked host; not copied locally.",
+    "thread": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:a3500c675b76a1dd7160592dfe2e3b10c455b472a20ee4696e6cabb4b566b4dd>"
+  },
+  "component_review": {
+    "run": "support-complete-20261105T223818",
+    "host": "pop-os",
+    "ready": false,
+    "components_reviewed": 501,
+    "changed_meshes": 5,
+    "continuous_mesh_region_classification": {
+      "vertically_visible": 119,
+      "mixed": 91,
+      "vertically_occluded": 291
+    },
+    "unmapped_projected_area_mm2": 3.61893e-05,
+    "native_interface_targets_verified": 12,
+    "native_cylinder_trials": 60,
+    "new_clear_samples_layers": [
+      322,
+      323,
+      698
+    ],
+    "remaining_failed_samples": 9,
+    "verified_trapped_pockets": 0,
+    "native_overlap_limit_mm3": 0.001,
+    "continuous_native_finite_width_coverage": false,
+    "slicer_found": false,
+    "inputs_unchanged": true,
+    "geometry_changes": false,
+    "original_sweep_rerun": false,
+    "zip_sha256": "a6825849a9b4a66b163a530bce4737dc74a88bbfdd8468a957d15800a5c9c4a4",
+    "raw_component_report_sha256": "4394eed3433dd23e3e42d66fb6dce52d2296734e7d867147f1b46676722fcb5d",
+    "thread": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:1d24db1768ef4e7a73e298b546341c430dbe505c6347af877c202ebae53bc0e3>",
+    "evidence_availability": "Completed task summary retrieved through T3. Raw report, native probes, component partitions and run-only ZIP remain on linked host.",
+    "remaining": [
+      "Continuous finite-width native clearance and lateral removal connectivity",
+      "Actual slicer support islands and removal strategy"
+    ],
+    "diagnosis": "No verified trapped pocket. The nine remaining failed targets do not establish enclosure and are not the entire remaining validation scope. No defensible necessary CAD cut has been established."
+  },
+  "slicer_profile": {
+    "source_3mf": "CAD/print_ready_v2/1.3mf",
+    "source_sha256": "6e6a43a8d9982543e24d35edc5821ab968e8abe6d283b4fac9434b9835240820",
+    "member": "Metadata/Slic3r_PE.config",
+    "member_sha256": "7d8b9e3a619e3135a8d57d6176ddaa024fee75aaecb9d75e15e88b7e46f5e579",
+    "exported_profile": "saved_mk4s_petg_0p2.ini",
+    "profile_sha256": "c780435b3f854d1a8e8f05ae95565cef3125e91336559e18fb334d3e0db9ec6f",
+    "exported_keys": 375,
+    "omitted_connection_keys": [
+      "host_type"
+    ],
+    "scope": "Historical V2 printer/material/process settings, extracted for V8 diagnostic support slicing. Current physical printer settings not reconfirmed. No connection settings transferred."
+  },
+  "slicer_validation": {
+    "run": "slicer-validation-20261105T214840Z",
+    "host": "pop-os",
+    "ready": false,
+    "diagnostic_only": true,
+    "geometry_modified": false,
+    "profile_sha256": "c780435b3f854d1a8e8f05ae95565cef3125e91336559e18fb334d3e0db9ec6f",
+    "profile_provenance": "Historical V2 Original Prusa MK4S HF0.4 / Generic PETG / 0.20mm SPEED, supplied parent payload; physical printer not reconfirmed; no connection settings transferred.",
+    "slicer": "Official PrusaSlicer 2.8.1 AppImage, private extracted CLI; no desktop",
+    "fallback": "32 saved keys absent from effective 2.8.1 config; full list in config-compatibility.json. Only matching-key change binary_gcode 1->0. No exact historical-process reproduction claim.",
+    "orientation": "Exact bed STL orientation retained; XY translated to bed center 125,105; no rotation.",
+    "organic_outcome": "Frame organic has10 support components:9 smaller model-clear candidates and1 connected full-height scaffold with no whole-piece exit; BatteryCase organic has9 components,4 model-clear candidates and5 unresolved. Organic Frame REJECTED for5 critical potentially-lost-branch errors despite exit0. No organic selection or readiness claim.",
+    "slicer_exports": "All14 commands exited0 and exported7 G-code /7 3MF, but organic Frame logged5 critical potentially-lost-branch errors and is REJECTED. Five snug baseline logs and organic BatteryCase logs are clean.",
+    "support_settings": "Baseline automatic snug threshold35 retained; organic variants change support_material_style only.",
+    "toolpaths": [
+      {
+        "file": "BatteryCase_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "54ee9c66dc4c60df9acc1d872a6df128fce716aeab8b119b265e46ac3fae88dc",
+        "bytes": 5500715,
+        "stats": [
+          "filament used [cm3] = 28.26",
+          "filament used [g] = 35.88",
+          "total filament used [g] = 35.88",
+          "estimated printing time (normal mode) = 1h 26m 20s"
+        ]
+      },
+      {
+        "file": "BatteryCase_organic_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "f3d8d70b29882d12e3a4856dbc353c2586dd1308795f227aed603f4da31c19a3",
+        "bytes": 7240308,
+        "stats": [
+          "filament used [cm3] = 29.67",
+          "filament used [g] = 37.68",
+          "total filament used [g] = 37.68",
+          "estimated printing time (normal mode) = 1h 58m 29s"
+        ]
+      },
+      {
+        "file": "CapL_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "88eb492f23431e7894e1b15be9cb8bc5ccc3fea3af77c411da8fdce7f33e4b81",
+        "bytes": 1255173,
+        "stats": [
+          "filament used [cm3] = 22.04",
+          "filament used [g] = 27.99",
+          "total filament used [g] = 27.99",
+          "estimated printing time (normal mode) = 53m 51s"
+        ]
+      },
+      {
+        "file": "CapR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "cadfa0f4ca133406ffd8a3885952ea49fa1e9c94bdce8ee5e15376e2409bc537",
+        "bytes": 1248747,
+        "stats": [
+          "filament used [cm3] = 21.87",
+          "filament used [g] = 27.77",
+          "total filament used [g] = 27.77",
+          "estimated printing time (normal mode) = 53m 50s"
+        ]
+      },
+      {
+        "file": "GArmPlateR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "e00b9f11fb0a8b84245cde1bad0f92c29c2e5c5870af98a7260c2884e4e5fd6c",
+        "bytes": 1895852,
+        "stats": [
+          "filament used [cm3] = 6.65",
+          "filament used [g] = 8.45",
+          "total filament used [g] = 8.45",
+          "estimated printing time (normal mode) = 26m 35s"
+        ]
+      },
+      {
+        "file": "PendulumFrame_baseline_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "72dabe556f39384458cb53b610b9b20f9c6f4b70d65d60925adb5691c531676d",
+        "bytes": 24965025,
+        "stats": [
+          "filament used [cm3] = 276.13",
+          "filament used [g] = 350.68",
+          "total filament used [g] = 350.68",
+          "estimated printing time (normal mode) = 13h 0m 23s"
+        ]
+      },
+      {
+        "file": "PendulumFrame_organic_DIAGNOSTIC_NOT_FOR_PRINTER.gcode",
+        "sha256": "4ab4bd7bf5365e0a36cf90f62e977bf757959328bf72dbca638df79abfbd9866",
+        "bytes": 51699919,
+        "stats": [
+          "filament used [cm3] = 229.94",
+          "filament used [g] = 292.03",
+          "total filament used [g] = 292.03",
+          "estimated printing time (normal mode) = 17h 47m 57s"
+        ]
+      }
+    ],
+    "review": [
+      {
+        "file": "BatteryCase_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+        "part": "BatteryCase",
+        "support_segments": 5958,
+        "interface_segments": 1295,
+        "layers": 160,
+        "components": 13,
+        "clear_whole_components": 7,
+        "unresolved_components": 6
+      },
+      {
+        "file": "BatteryCase_organic_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+        "part": "BatteryCase",
+        "support_segments": 31440,
+        "interface_segments": 1332,
+        "layers": 223,
+        "components": 9,
+        "clear_whole_components": 4,
+        "unresolved_components": 5
+      },
+      {
+        "file": "CapL_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+        "part": "CapL",
+        "support_segments": 6564,
+        "interface_segments": 1330,
+        "layers": 77,
+        "components": 1,
+        "clear_whole_components": 0,
+        "unresolved_components": 1
+      },
+      {
+        "file": "CapL_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+        "part": "CapL",
+        "support_segments": 6564,
+        "interface_segments": 1330,
+        "layers": 77,
+        "components": 1,
+        "clear_whole_components": 0,
+        "unresolved_components": 1
+      },
+      {
+        "file": "CapR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+        "part": "CapR",
+        "support_segments": 6429,
+        "interface_segments": 1291,
+        "layers": 77,
+        "components": 1,
+        "clear_whole_components": 0,
+        "unresolved_components": 1
+      },
+      {
+        "file": "CapR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+        "part": "CapR",
+        "support_segments": 6429,
+        "interface_segments": 1291,
+        "layers": 77,
+        "components": 1,
+        "clear_whole_components": 0,
+        "unresolved_components": 1
+      },
+      {
+        "file": "GArmPlateR_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_analysis.json",
+        "part": "GArmPlateR",
+        "support_segments": 1037,
+        "interface_segments": 224,
+        "layers": 41,
+        "components": 3,
+        "clear_whole_components": 0,
+        "unresolved_components": 3
+      },
+      {
+        "file": "PendulumFrame_baseline_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+        "part": "PendulumFrame",
+        "support_segments": 205427,
+        "interface_segments": 26910,
+        "layers": 666,
+        "components": 9,
+        "clear_whole_components": 6,
+        "unresolved_components": 3
+      },
+      {
+        "file": "PendulumFrame_organic_DIAGNOSTIC_NOT_FOR_PRINTER_refined-analysis.json",
+        "part": "PendulumFrame",
+        "support_segments": 549079,
+        "interface_segments": 26502,
+        "layers": 731,
+        "components": 10,
+        "clear_whole_components": 9,
+        "unresolved_components": 1
+      }
+    ],
+    "inherited20": "Hashes matched inherited watertight topology passes and no floating layer islands; not re-sliced, no broad recompute.",
+    "all_inputs_unchanged": true,
+    "practical_caps": "Both lower support bodies below Z22.4 exit front after terminal-layer separation. All 151 CapL / 150 CapR terminal 0.2mm fragments have continuous lateral-then-vertical exits with <=4.10mm lateral shifts; detailed routes saved. PETG break force remains normal prototype calibration.",
+    "garmplate": "All tested <=5x5mm interface fragments in nine upper slab groups have continuous straight exits. Slot-access fragmentation sequence still needs explicit assembly-side review.",
+    "remaining_need": "Establish accessible segmentation/nonaxial removal for unresolved finite deposited components, prioritizing Frame tray undersides/lid ledge/sled-rack-channel lips/cable spools, BatteryCase hook towers and GArmPlateR slot-access breakup sequence. Concrete cap removal strategy is documented separately. Whole-piece axis failures do not prove trapped pockets; no CAD relief justified yet.",
+    "physical_scope": "PETG adhesion, clip force and support breakaway need normal prototype calibration separately; these alone do not defeat geometric readiness.",
+    "artifact": "Run-only ZIP excludes deps, HOME, cache, tmp and credentials; no uploads attempted."
+  },
+  "ordered_removal_review": {
+    "status": "INCOMPLETE_NOT_READY",
+    "run": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/support-removal-20261105T223053Z",
+    "goal_completed": false,
+    "no_trapped_cavity_proven": true,
+    "battery": {
+      "whole_routes": 11,
+      "whole_tool_approaches": 11,
+      "terminal_fragments": 32,
+      "terminal_transport_and_pick_contacts_pass": 32,
+      "cut_plane_access_fully_certified": false
+    },
+    "caps": "accepted inherited151/150 terminal fragments;not rerun",
+    "frame": {
+      "baseline_fragment_transport_and_pick_candidates": 6015,
+      "additional_exact_slab_candidates": 1367,
+      "remaining_after_bounded_search": 1694,
+      "fracture_planes_not_certified": true,
+      "closing_radius0_alone": "11components/4unresolved;rejected as solution",
+      "segmented_radius0": {
+        "components": 660,
+        "largest_nodes": 75331,
+        "largest_z": [
+          0,
+          131.2
+        ],
+        "thin_wall_actual_gap_mm": 0.744,
+        "checked_pick_diameter_mm": 1.3
+      },
+      "minimal_compensation_candidate": "2.2mm blockers/radius0 on5mm grid;measured1.544mm finite thin-wall gap;not selected as a finished package"
+    },
+    "fixed_sun": {
+      "original_1p3_pick_remaining": 188,
+      "diagonal_hemisphere_remaining": 186,
+      "needle_0p3mm_2mm_fragments_remaining": 508,
+      "flipped_fragment_candidates": 124,
+      "flipped_remaining": 124,
+      "flipped_selected": false
+    },
+    "configuration": {
+      "exact_historical_reproduction": false,
+      "missing_support_keys": [],
+      "effective_ini_sha256": "61ca5cfe767c869afd20dd504a00029b0d8b9e0dbd33cd18781ad60fb71d60ca",
+      "historical_profile_sha256": "c780435b3f854d1a8e8f05ae95565cef3125e91336559e18fb334d3e0db9ec6f",
+      "compatibility_review": "config/compatibility-review.json"
+    },
+    "frozen": {
+      "frame_stl_sha256": "e700ebbabd040ad111a676bc2b22a1cfbe0f48d9122b765434c2d5e2fa27de31",
+      "native_sha256": "465e0f24489c8d9e714696ae7bb4581f2fff5c16bced7bb051e892ee2468e123"
+    },
+    "accepted_raw_zip": {
+      "file": "accepted-raw-transfer-lzma.zip",
+      "bytes": 42930,
+      "sha256": "c89f8b0ce8c114bc62ab5150e6063d4a3afab76f19033113809c5fa9b0e71ae5"
+    },
+    "guide": "guide.txt",
+    "limitations": [
+      "This is a bounded incomplete investigation,not a finished print package.",
+      "Transport/pick contact does not certify every proposed fracture plane.",
+      "Slab/mesh evidence does not prove native BREP clearance at arbitrary tiny margins."
+    ]
+  },
+  "accepted_gate_reports": {
+    "winders": {
+      "pairs": 582,
+      "ready": true,
+      "sha256": "fd39cf047a94e66ce41dd0d0048a12f79eb9f5856bfbc113d4153dfd64523c35"
+    },
+    "motion": {
+      "pairs": 118,
+      "ready": true,
+      "sha256": "360ac7d0c3c017adfe10f7557e433ead4712b70ec866266632f9072d5db5a25c"
+    },
+    "topology": {
+      "parts": 25,
+      "sha256": "d7723d11ca84a2c83ab8dda435edf88624a7e1d1b69f3a284540e515a407af87",
+      "status": "passed"
+    },
+    "layers": {
+      "parts": 25,
+      "sha256": "b2a333e65348aee25ec3b759cc6a11a060af046bca2160bfe57f96423a7ba434",
+      "status": "support_review_required"
+    }
+  },
+  "final_cleanup_review": {
+    "status": "FAILED_BOUNDED_HYPOTHESIS__CLEANUP_PACKAGE_INCOMPLETE",
+    "run": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/cleanup-flexures-20261105T231536Z",
+    "execution_host": "pop-os",
+    "environment_id": "5ba7006e-b7f9-4496-aa9e-09376052e9df",
+    "nominal_changes": false,
+    "new_slices": 0,
+    "full_collision_motion_or_cap_reruns": 0,
+    "dispositions": {
+      "GArmPlateR": {
+        "release": "NOT_RELEASED",
+        "rooted_release_mm": 0.8,
+        "exact_deposited_support_intersection_mm3": 3.3965455451082156,
+        "interfering_components": [
+          1,
+          2
+        ],
+        "interfering_print_z_mm": [
+          8.1143,
+          11.0
+        ],
+        "pad_pick": "1.3mm diameter60mm shaft finite capsule sweep clear of fixed native and support; follows pad edge. Leaf geometry sampled at0/.4/.8, not a continuous leaf sweep proof.",
+        "whole_column_local_routes": 44,
+        "clear_whole_column_routes": 0,
+        "side_edge_tool_approaches": 24,
+        "clear_side_edge_approaches": 0,
+        "residual": "Center column0 and side columns1/2. Side support must be removed or locally separated before0.8mm actuation; not an interface-bond-only conflict."
+      },
+      "BatteryCase": {
+        "release": "INCOMPLETE_INHERITED_FILM_LIMITATION",
+        "rooted_release_mm": 3.2,
+        "exact_deposited_support_intersection_mm3": 220.177941639981,
+        "interfering_components": [
+          7,
+          8
+        ],
+        "hook_towers": "3/4 already have accepted candidate whole routes. Roof release instead meets7/8, which have prior+Y whole exits; no benefit established for unresolved terminal films.",
+        "prior": "11 whole routes and32 film transport/pick candidates retained; film fracture access remains uncertified."
+      },
+      "PendulumFrame": {
+        "release": "NOT_RELEASED",
+        "channel": {
+          "z": [
+            82.6,
+            83.2
+          ],
+          "y": [
+            95.6,
+            96.857
+          ],
+          "gap_mm": 1.5440000000000396,
+          "pick_mm": 1.3,
+          "net_mm": 0.24400000000003952,
+          "net_after_two_export_deflections_mm": 0.19400000000003953
+        },
+        "wall_connected_local_substructures": 4,
+        "wall_substructures_mm": "about3.456 x1.009 x56; exact rows in frame-wall-pieces.json",
+        "finite_60mm_pick_native_common_mm3": [
+          3.0334200753970766,
+          1.725519764984188,
+          5.703013689107168,
+          4.241507518044148
+        ],
+        "affected_model_segments": 313,
+        "local_unanchored_path_start_flags": 9,
+        "interior_tray_examples": [
+          {
+            "roi": "tray",
+            "z": 80.4,
+            "gcode_line": 2487602,
+            "kind": "Overhang perimeter",
+            "start": true,
+            "a": [
+              105.791,
+              51.032
+            ],
+            "b": [
+              104.178,
+              51.032
+            ],
+            "removed_support_under_area_mm2": 0.8689462717986133,
+            "endpoint_anchor": [
+              false,
+              false
+            ],
+            "length_mm": 1.6129999999999995
+          },
+          {
+            "roi": "tray",
+            "z": 80.4,
+            "gcode_line": 2487616,
+            "kind": "Overhang perimeter",
+            "start": true,
+            "a": [
+              106.664,
+              51.439
+            ],
+            "b": [
+              103.988,
+              51.439
+            ],
+            "removed_support_under_area_mm2": 1.2412176136853554,
+            "endpoint_anchor": [
+              false,
+              false
+            ],
+            "length_mm": 2.676000000000002
+          }
+        ],
+        "residual": "Grid-isolated tall wall strips and tray scaffold. No defensible finite separation/extraction order through the channels; affected overhang starts also need support coverage remedy. Local flags are not a global floating-island proof."
+      },
+      "CapL": {
+        "release": "ACCEPTED_INHERITED",
+        "terminal_fragments": 151
+      },
+      "CapR": {
+        "release": "ACCEPTED_INHERITED",
+        "terminal_fragments": 150
+      },
+      "other20": {
+        "release": "INHERITED_EXACT_MESH_TOPOLOGY_AND_LAYER_GATES",
+        "rerun": false
+      }
+    },
+    "no_trapped_cavity_proven": true,
+    "limitations": [
+      "Finite sampled deformation states with positive native/support intersection refute actuation with support fixed. They do not prove all possible sequential fractures impossible.",
+      "No arbitrary larger deflection, rigid leaf translation, organic Frame or huge direction grid was used.",
+      "Physical force/adhesion/fatigue remains normal prototype calibration; unresolved access/transport and support coverage prevent release.",
+      "New deformed STL files are analysis-only and stay in this private host run; no printer-ready package created."
+    ]
+  },
+  "last_validation_thread": "<t3-thread://v2/5ba7006e-b7f9-4496-aa9e-09376052e9df/mcp:launch:46c2ee5cca5c2934e1d4c54e9aac81fc053236ccbc85320f772f3b0f24030e18>",
+  "release_gate_passed": false,
+  "checks_running": false
+}

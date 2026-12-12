@@ -1,0 +1,635 @@
+{
+  "ready": false,
+  "diagnostic_only": true,
+  "arm_gear_gap_old": 8.5,
+  "arm_gear_gap_new": 9.5,
+  "parts": {
+    "GArmPinionR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 889.8404184636056,
+      "bounds": [
+        61.400000000000006,
+        72.2,
+        -32.45584412271572,
+        -18.455844122715714,
+        -32.45584412271571,
+        -18.45584412271571
+      ]
+    },
+    "GArmGearR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 12110.29797660107,
+      "bounds": [
+        68.2,
+        97.7,
+        -30.8,
+        30.784674869692417,
+        -30.79826863700707,
+        30.79826863700707
+      ]
+    },
+    "GArmLidR": {
+      "valid": true,
+      "solids": 2,
+      "volume": 6067.557280343061,
+      "bounds": [
+        16.700000000000003,
+        67.8,
+        -49.35584412271571,
+        -1.5558441227157158,
+        -31.855844122715713,
+        10.600000000000003
+      ]
+    },
+    "GSideExtR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1249.9813082992832,
+      "bounds": [
+        77.10000000000001,
+        113.6,
+        -5.0,
+        5.0,
+        -5.0,
+        5.0
+      ]
+    },
+    "GArmKeeperR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 134.39856823275966,
+      "bounds": [
+        110.2,
+        112.2,
+        -4.769696007084728,
+        7.0,
+        -5.0,
+        5.0
+      ]
+    },
+    "CapR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 14413.919549381662,
+      "bounds": [
+        68.5,
+        85.5,
+        -41.0,
+        32.75,
+        -41.0,
+        41.0
+      ]
+    },
+    "GArmPinionL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 889.8404184636058,
+      "bounds": [
+        -72.2,
+        -61.400000000000006,
+        -32.45584412271572,
+        -18.455844122715714,
+        -32.45584412271571,
+        -18.45584412271571
+      ]
+    },
+    "GArmGearL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 12110.297976601072,
+      "bounds": [
+        -97.7,
+        -68.2,
+        -30.8,
+        30.784674869692417,
+        -30.79826863700707,
+        30.79826863700707
+      ]
+    },
+    "GArmLidL": {
+      "valid": true,
+      "solids": 2,
+      "volume": 6911.089566949931,
+      "bounds": [
+        -67.8,
+        -16.700000000000003,
+        -49.1058441227157,
+        -1.5558441227157158,
+        -31.855844122715713,
+        10.600000000000001
+      ]
+    },
+    "GSideExtL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1249.9813082992832,
+      "bounds": [
+        -113.6,
+        -77.10000000000001,
+        -5.0,
+        5.0,
+        -5.0,
+        5.0
+      ]
+    },
+    "GArmKeeperL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 134.39856823275966,
+      "bounds": [
+        -112.2,
+        -110.2,
+        -4.769696007084728,
+        7.0,
+        -5.0,
+        5.0
+      ]
+    },
+    "CapL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 14413.919549381664,
+      "bounds": [
+        -85.5,
+        -68.5,
+        -41.0,
+        32.75,
+        -41.0,
+        41.0
+      ]
+    },
+    "GWinderKeeperR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 112.70721068412593,
+      "bounds": [
+        60.30507104263154,
+        68.25,
+        0.5,
+        31.0,
+        42.45,
+        43.85
+      ]
+    },
+    "GWinderKeeperL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 112.7072106841267,
+      "bounds": [
+        -68.25,
+        -60.30507104263154,
+        0.5,
+        31.0,
+        42.45,
+        43.85
+      ]
+    },
+    "GWinderKeeperMain": {
+      "valid": true,
+      "solids": 1,
+      "volume": 92.54721068412604,
+      "bounds": [
+        -25.25,
+        -17.30507104263154,
+        -53.25,
+        -34.75,
+        56.7,
+        58.1
+      ]
+    },
+    "new_cap_mounts": {
+      "valid": true,
+      "solids": 6,
+      "volume": 2513.493987690141,
+      "bounds": [
+        -74.5,
+        74.5,
+        -39.5,
+        4.000000000000002,
+        -39.5,
+        39.5
+      ]
+    },
+    "new_winders": {
+      "valid": true,
+      "solids": 3,
+      "volume": 5513.712064851853,
+      "bounds": [
+        -67.0,
+        67.0,
+        -52.0,
+        29.75,
+        13.193063937629153,
+        59.0
+      ]
+    }
+  },
+  "hits": [
+    {
+      "a": "GArmLidR",
+      "b": "PendulumFrame",
+      "volume": 89.12743466765328,
+      "bounds": [
+        61.55,
+        66.7,
+        -19.223630996808343,
+        -10.455844122715707,
+        -4.0058441227157084,
+        10.6
+      ]
+    },
+    {
+      "a": "CapR",
+      "b": "PendulumFrame",
+      "volume": 7.880535891510792,
+      "bounds": [
+        68.69760055733336,
+        70.6,
+        -39.5,
+        2.0000000000000315,
+        -39.5,
+        39.5
+      ]
+    },
+    {
+      "a": "GArmLidL",
+      "b": "PendulumFrame",
+      "volume": 92.72112487118882,
+      "bounds": [
+        -66.7,
+        -61.55,
+        -19.223630996808343,
+        -10.455844122715707,
+        -4.0058441227157084,
+        10.6
+      ]
+    },
+    {
+      "a": "CapL",
+      "b": "PendulumFrame",
+      "volume": 7.8805358915113475,
+      "bounds": [
+        -70.6,
+        -68.6976005573334,
+        -39.5,
+        2.0000000000000315,
+        -39.5,
+        39.5
+      ]
+    },
+    {
+      "a": "GWinderKeeperR",
+      "b": "PendulumFrame",
+      "volume": 42.7222705863433,
+      "bounds": [
+        61.0,
+        67.00000000000001,
+        1.75,
+        29.75,
+        42.45,
+        43.85
+      ]
+    },
+    {
+      "a": "GWinderKeeperL",
+      "b": "PendulumFrame",
+      "volume": 42.722270586344614,
+      "bounds": [
+        -67.00000000000014,
+        -61.0,
+        1.75,
+        29.75,
+        42.45,
+        43.85000000000003
+      ]
+    }
+  ],
+  "static_pairs": 296,
+  "new_winder_root_common": 95.23214724663748,
+  "wire_top_entry": [
+    {
+      "name": "entryR0",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        59.85,
+        4.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR1",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        68.15,
+        4.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR2",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        59.85,
+        26.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR3",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        68.15,
+        26.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR4",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        59.85,
+        15.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR5",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        68.15,
+        15.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR6",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        64.0,
+        0.5999999999999996,
+        40.25
+      ]
+    },
+    {
+      "name": "entryR7",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        64.0,
+        30.9,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL0",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -68.15,
+        4.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL1",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -59.85,
+        4.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL2",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -68.15,
+        26.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL3",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -59.85,
+        26.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL4",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -68.15,
+        15.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL5",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -59.85,
+        15.75,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL6",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -64.0,
+        0.5999999999999996,
+        40.25
+      ]
+    },
+    {
+      "name": "entryL7",
+      "wire_diameter": 1.3,
+      "corridor_diameter": 1.9,
+      "point": [
+        -64.0,
+        30.9,
+        40.25
+      ]
+    },
+    {
+      "name": "entryMain0",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -25.5,
+        -49.0,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain1",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -16.5,
+        -49.0,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain2",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -25.5,
+        -39.0,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain3",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -16.5,
+        -39.0,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain4",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -25.5,
+        -44.0,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain5",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -16.5,
+        -44.0,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain6",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -21.0,
+        -53.5,
+        54.5
+      ]
+    },
+    {
+      "name": "entryMain7",
+      "wire_diameter": 2.0,
+      "corridor_diameter": 2.6,
+      "point": [
+        -21.0,
+        -34.5,
+        54.5
+      ]
+    }
+  ],
+  "wire_top_entry_hits": [],
+  "lid_entry_hits": [
+    {
+      "a": "lid-entryR2.0",
+      "b": "GArmPinionR",
+      "volume": 1.418000047910362
+    },
+    {
+      "a": "lid-entryR2.0",
+      "b": "MainGear",
+      "volume": 3.9927048609438582
+    },
+    {
+      "a": "lid-entryR5.0",
+      "b": "GArmPinionR",
+      "volume": 3.084469946364184
+    },
+    {
+      "a": "lid-entryR5.0",
+      "b": "MainGear",
+      "volume": 23.822606886162674
+    },
+    {
+      "a": "lid-entryR10.0",
+      "b": "MainGear",
+      "volume": 661.0136734574199
+    },
+    {
+      "a": "lid-entryR20.0",
+      "b": "MainGear",
+      "volume": 957.7521549449833
+    },
+    {
+      "a": "lid-entryR35.0",
+      "b": "MainGear",
+      "volume": 76.79877232566669
+    },
+    {
+      "a": "lid-entryL2.0",
+      "b": "GArmPinionL",
+      "volume": 1.418000047910358
+    },
+    {
+      "a": "lid-entryL5.0",
+      "b": "GArmPinionL",
+      "volume": 3.0844699463641776
+    }
+  ],
+  "side_pinion_axial_capture": [
+    {
+      "a": "pinion-withdrawR-1.0",
+      "volume": 10.865321672147308
+    },
+    {
+      "a": "pinion-withdrawR0.5",
+      "volume": 6.908526870073203
+    },
+    {
+      "a": "pinion-withdrawR1.0",
+      "volume": 29.43617375909699
+    },
+    {
+      "a": "pinion-withdrawR2.0",
+      "volume": 85.53705246706375
+    },
+    {
+      "a": "pinion-withdrawL-1.0",
+      "volume": 10.86532167214733
+    },
+    {
+      "a": "pinion-withdrawL0.5",
+      "volume": 6.908526870073196
+    },
+    {
+      "a": "pinion-withdrawL1.0",
+      "volume": 29.436173759096995
+    },
+    {
+      "a": "pinion-withdrawL2.0",
+      "volume": 85.53705246706375
+    }
+  ]
+}

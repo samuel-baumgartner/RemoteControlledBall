@@ -1,0 +1,1411 @@
+{
+  "delivered_archive": "internal/Ø220-Ball.sc",
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "source_archive": {
+    "path": "outputs/solidcraft-220-ball-installed-fit/internal/Ø220-Ball.sc",
+    "sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590"
+  },
+  "source_manifest": {
+    "path": "outputs/solidcraft-220-ball-installed-fit/SHA256SUMS",
+    "sha256": "9efa807b7baa6a91ac5ac17ab2cbfc8d6456c62cc27a16f459a3183a95b62ad0"
+  },
+  "inherited_clean_replay": {
+    "path": "outputs/solidcraft-220-ball-installed-fit/receipts/completed-clean-replay.json",
+    "sha256": "f72d0920bd2d96ab507c8802d640bcc6e777cb3f792f858de93913d03db88186"
+  },
+  "full_native_source_map": {
+    "path": "outputs/solidcraft-220-ball-installed-fit/source-map.json",
+    "sha256": "86fe5ce21bfdbce21b240c85957d20b99b4309d621d19167584c4e3d270ea2d8"
+  },
+  "motion_catalog": {
+    "path": "outputs/solidcraft-220-close-installed-peers/receipts/01-inventory.json",
+    "sha256": "4f93bd979cc695a40b71ed4b2aded0863ad45bcedd33df9d8346c78c25b283fc"
+  },
+  "historical_geometry_sources": [
+    {
+      "path": "outputs/spatial-elbow-cord-compact/build.py",
+      "sha256": "095105faf74eb6fe9b9163b767b31bd6043a176e78070da1a09497d18b85ede8"
+    },
+    {
+      "path": "outputs/spatial-elbow-cord-compact/verify.py",
+      "sha256": "391d1a9a7108c53214936c7a2e7ea70336c6fa13f62a04aa1f9e24a1a15c8c6a"
+    },
+    {
+      "path": "outputs/spatial-elbow-cord-compact/README.txt",
+      "sha256": "91978010467ca38290dd95377d75d25b762861c51b3a1bd63aa708d19d3e18a5"
+    },
+    {
+      "path": "outputs/spatial-elbow-cord-compact/BOM.txt",
+      "sha256": "1e9e3edd73e0cee05be71264e803075e50d77c15163053dc3127f741c01f05fa"
+    },
+    {
+      "path": "outputs/spatial-elbow-cord-compact/kinematics.json",
+      "sha256": "b61f43e6c0e95fe1454f94dd54f7ec9f1d1d6cbaf11060e526de436d27a65173"
+    }
+  ],
+  "transfer": "SolidCraft 0.51.2 projected native exact neutral readback and STEP transfer, bound by frozen recipes and full archive identity. GArmL uses the exact embedded STEP with archived fidelity proof.",
+  "operands": {
+    "AxialRightBayFrame": {
+      "label": "Removable right bay | native seats, X=0 seam",
+      "role": "installed",
+      "feature_id": 281,
+      "component_id": 279,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/000b374b5c0367b4e028bf2f2a47b2edbd0ac3716149e3aa482039dc4f44be34.step"
+      },
+      "frozen_recipe_sha256": "8efc242a39c1fe216d17efa41d3ac96553c9710f5d6b1656fe97d988eb89740f",
+      "placement_law": []
+    },
+    "BatteryMountScrew": {
+      "label": "Battery | support screw 1",
+      "role": "installed",
+      "feature_id": 486,
+      "component_id": 484,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/af2be10d3648d0f88b00ed11feed01a6e843efca64e6053a9bd64009a1e2cba6.step"
+      },
+      "frozen_recipe_sha256": "d4c1ecd0f60132876472c3e688daf6a4e5c4487e1b6f39d9aa8dc5ff47375aa9",
+      "placement_law": []
+    },
+    "CNCShield2MountScrew": {
+      "label": "CNCShield2 | support screw 1",
+      "role": "installed",
+      "feature_id": 525,
+      "component_id": 523,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/0c42d6426e17fa68865e7b5d4d3a93a6c9265abe241ffbc1c54b75f3d5ecb7d1.step"
+      },
+      "frozen_recipe_sha256": "86ac806293288ad152424ed2a0f0fdeb5453876c044ec8af3cf3a1d0199650b9",
+      "placement_law": []
+    },
+    "ConnectedTrialFrame": {
+      "label": "Fixed left chassis | native seats, X=0 seam",
+      "role": "installed",
+      "feature_id": 290,
+      "component_id": 288,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "records_blob": "blobs/6009e2f53f8b6d6e00f68b9c8e634dd11deeeaf7cae80ee205d3725692a89d71.records",
+        "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step"
+      },
+      "frozen_recipe_sha256": "fff66fa9ef5cc8034f741b356ea27fb1a2c90f8aad746b060c06c6c5a240e054",
+      "placement_law": []
+    },
+    "InstalledPiece002": {
+      "label": "Cord_shaft_cap_bolt_1_R",
+      "role": "installed",
+      "feature_id": 639,
+      "component_id": 637,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/d78de012ad3ab616c23eb57d418d0101c1fa14454763fa89af5463ead2b0ad0b.step"
+      },
+      "frozen_recipe_sha256": "1f433d8af7ff81bba27b47af400fda5c117fc8820c8168e3bc6bb8692ff8b510",
+      "placement_law": [
+        [
+          1504,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece004": {
+      "label": "Cord_root_extension_R",
+      "role": "installed",
+      "feature_id": 645,
+      "component_id": 643,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/8a567c942f8b673c62695d9d754a755b99594aafec0f8ff5aec775b8ec47e0c9.step"
+      },
+      "frozen_recipe_sha256": "cfd474f1bcfb526648e7de9debd0543658ff20106c05853c135cabf5f8ffae5b",
+      "placement_law": [
+        [
+          1508,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "83/91",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece007": {
+      "label": "Cord_axis_m_retainer_R",
+      "role": "installed",
+      "feature_id": 654,
+      "component_id": 652,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/58da96a52c2c7191d73b123855fdb6fe4dd29f47b9a369b03da8e4575699d615.step"
+      },
+      "frozen_recipe_sha256": "7a4b168a7d3664af6cdbf1d7a55ab7cac7f30c68e31fc2f988ba3ab71c5c37d0",
+      "placement_law": [
+        [
+          1511,
+          [
+            116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            0.868243142124459,
+            0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0"
+          ]
+        ],
+        [
+          1518,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece015": {
+      "label": "Cord_shaft_cap_bolt_1_L",
+      "role": "installed",
+      "feature_id": 675,
+      "component_id": 673,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/d74e383ed9646fb5a05625a97906c6f460f904ab016fd24d81ae52cb582eeca1.step"
+      },
+      "frozen_recipe_sha256": "c9ace5e6330a7ee23c72c73e7185d48b45d65a1568bf7ba4d31faaa2f20244c5",
+      "placement_law": [
+        [
+          1503,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece023": {
+      "label": "Cord_shaft_bearing_R",
+      "role": "installed",
+      "feature_id": 699,
+      "component_id": 697,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/b713b4b45931878195c95e2113b688da7d5140a692436d69e9a5340a6b48978c.step"
+      },
+      "frozen_recipe_sha256": "ed5ef71816b45f7e31ed6c8c0760a5208d9bca55ec1190d1f205fde8ebcc8d9f",
+      "placement_law": [
+        [
+          1504,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece027": {
+      "label": "Cord_shaft_cap_R",
+      "role": "installed",
+      "feature_id": 711,
+      "component_id": 709,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/c81370f3fb02c1ec50aa8d7d3ddbbbb38d47c1680d9693908fdc4f39ef07d598.step"
+      },
+      "frozen_recipe_sha256": "553b98235186bcaebbd2df40ac3e4ef52ee6077a42f837d7f7c2c56850e8b389",
+      "placement_law": [
+        [
+          1504,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece039": {
+      "label": "Compact_pin2_R",
+      "role": "installed",
+      "feature_id": 744,
+      "component_id": 742,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/33cb95237d52a373b75ac6a1e422759d8ba110e2405396036fbf3aa067d2cc07.step"
+      },
+      "frozen_recipe_sha256": "3205657664db2a8ef07ebabb1564a6de1811b357912510e7ce2f0a5c642ef0c1",
+      "placement_law": [
+        [
+          1511,
+          [
+            116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            0.868243142124459,
+            0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0"
+          ]
+        ],
+        [
+          1518,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece044": {
+      "label": "Compact_fore_R",
+      "role": "installed",
+      "feature_id": 756,
+      "component_id": 754,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/7d261fb96fad88845e2fc166e62d807fdc8369e64fbd91a1ef64a5f292314947.step"
+      },
+      "frozen_recipe_sha256": "63e584b1841504e4cb7cda6642e283e983e5e0d016c23d16348a083797888484",
+      "placement_law": [
+        [
+          1512,
+          [
+            116.0,
+            39.8764460274187,
+            -69.7837805479827
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "10/7",
+            "0",
+            "-10/49",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          1519,
+          [
+            116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            0.868243142124459,
+            0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0"
+          ]
+        ],
+        [
+          1521,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece045": {
+      "label": "Cord_axis_p_wheel_L",
+      "role": "installed",
+      "feature_id": 759,
+      "component_id": 757,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/40a66e3f54b3e66a5bf6fd9a4f230de655698b409bb2779c69e508115e4fc30a.step"
+      },
+      "frozen_recipe_sha256": "fa93c02a69650b2ce6a4ac7fef78794f392365005daf40af9f785bac3075f09e",
+      "placement_law": [
+        [
+          1486,
+          [
+            -116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            -0.868243142124459,
+            -0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          1517,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece048": {
+      "label": "Compact_clip2_R",
+      "role": "installed",
+      "feature_id": 768,
+      "component_id": 766,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/2eed0f9903ade63da0bcab242bf7fd02f4f52565e5d4222acbd3f627792725aa.step"
+      },
+      "frozen_recipe_sha256": "ff26db2b5196db9b337c0e96c030b34a6bebd81988a2b88dd9257f8cf0a7d9e3",
+      "placement_law": [
+        [
+          1511,
+          [
+            116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            0.868243142124459,
+            0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0"
+          ]
+        ],
+        [
+          1518,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece055": {
+      "label": "Compact_fore_L",
+      "role": "installed",
+      "feature_id": 789,
+      "component_id": 787,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/1ccc2dc0e82d3b22eb733d1f8824293ec9ec7bbcc6999995f9fe4d18c86efa8e.step"
+      },
+      "frozen_recipe_sha256": "95a591edbff6eb192ab2edeb83bd4f4e4c90d35b15e3e70b73ea1dac5212704b",
+      "placement_law": [
+        [
+          1487,
+          [
+            -116.0,
+            39.8764460274187,
+            -69.7837805479827
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "10/7",
+            "0",
+            "-10/49",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          1513,
+          [
+            -116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            -0.868243142124459,
+            -0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          1520,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece062": {
+      "label": "Cord_motor_root_m_screw_L",
+      "role": "installed",
+      "feature_id": 810,
+      "component_id": 808,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/de1028404ee80899c60925e719ab0d58d546a3e6a6085f57121ce378fdb7fe63.step"
+      },
+      "frozen_recipe_sha256": "cbf13432edb5ce3b3f44e1db99bd9926d3ec370d3f02c5224abe2774383dbfb2",
+      "placement_law": [
+        [
+          1507,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "83/91",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece087": {
+      "label": "Cord_axis_p_pin_L",
+      "role": "installed",
+      "feature_id": 879,
+      "component_id": 877,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/55fd52f472175efaae86f3a2bc864f7ab506c48a346301f5eb67c0d8bdba494e.step"
+      },
+      "frozen_recipe_sha256": "8dd4e6d442212e58207ce60dd599a1a7a8a37eea40217a3e3ac189d4fc8160ed",
+      "placement_law": [
+        [
+          1486,
+          [
+            -116.0,
+            24.0,
+            -42.0
+          ],
+          [
+            0.0,
+            -0.868243142124459,
+            -0.496138938356834
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6/47",
+            "0",
+            "-498/611",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          1517,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece088": {
+      "label": "Cord_root_extension_L",
+      "role": "installed",
+      "feature_id": 882,
+      "component_id": 880,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/e87a920b65617e6b96a7356829d08fd49222bc0192cb1e848299c58a335e386b.step"
+      },
+      "frozen_recipe_sha256": "e0320937e61a4ddfa74091c60f060021cbc09d4d4db2c4d868f15310588e2ccc",
+      "placement_law": [
+        [
+          1507,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "83/91",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece102": {
+      "label": "Cord_shaft_bearing_L",
+      "role": "installed",
+      "feature_id": 924,
+      "component_id": 922,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/e8a41f2e2410f64a8fd210dd21cda12b18a71a9465b9fab7049e8ef784daf0cd.step"
+      },
+      "frozen_recipe_sha256": "2155aa443d3e1f83870d651739d62a38be3886b3b4cd2af4e641de98131ea15f",
+      "placement_law": [
+        [
+          1503,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece115": {
+      "label": "GArmR",
+      "role": "installed",
+      "feature_id": 963,
+      "component_id": 961,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/6a87547671db26abeb4b1a7ae614f1d394ef33a4629bf8e959523d20774241fb.step"
+      },
+      "frozen_recipe_sha256": "6f4303033e854a690051d2631567d8fb2df9701721d16cb1b36d1a6be37b5739",
+      "placement_law": [
+        [
+          1504,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece140": {
+      "label": "GArmL",
+      "role": "installed",
+      "feature_id": 1035,
+      "component_id": 1033,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/71f5346dc432f0260c2509fc8a9bfce10f4e90e3533d1a00db949b1d58c74243.step"
+      },
+      "frozen_recipe_sha256": "0e250ae522837eb0ec14b3784331527c376d23422ff09e4dbafe44e17cdcc211",
+      "placement_law": [
+        [
+          1503,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece154": {
+      "label": "Cord_root_steel_shaft_R",
+      "role": "installed",
+      "feature_id": 1074,
+      "component_id": 1072,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/a2eb96fa900c1e82e34899987096cdb21238a4ec9f5900ab04fa554f4b4ca6dc.step"
+      },
+      "frozen_recipe_sha256": "5f8a8d922400a2c07ad7adb3042adeaa8d5572fb36a2e59fa1f0af26518e31da",
+      "placement_law": [
+        [
+          1508,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "83/91",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece159": {
+      "label": "Cord_root_steel_shaft_L",
+      "role": "installed",
+      "feature_id": 1089,
+      "component_id": 1087,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/4d9442daf305db798c0430c2268bdf12e06e148419e4589d734c600918c2b132.step"
+      },
+      "frozen_recipe_sha256": "b8b9aaafc81fdf573c3df929b29a2b10d1ef5383579ad36008130cd679e68a29",
+      "placement_law": [
+        [
+          1507,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "83/91",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece165": {
+      "label": "Cord_shaft_cap_L",
+      "role": "installed",
+      "feature_id": 1104,
+      "component_id": 1102,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/4ac152dfaa8f5bab415d778bcfb98363d722254863e445f8ca754a5f438a17c8.step"
+      },
+      "frozen_recipe_sha256": "c95e3007c589e0275c217b6c4b8303b1773f9e4a118328ef28a671eec9ee59b7",
+      "placement_law": [
+        [
+          1503,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece189": {
+      "label": "Cord_shaft_cap_bolt__1_R",
+      "role": "installed",
+      "feature_id": 1173,
+      "component_id": 1171,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/fcc65a75dfb462a3b8cdab1c692c4ce658542e4d6bd48413aed95871a18a7d41.step"
+      },
+      "frozen_recipe_sha256": "0c92b1e49df1a02c6469e136e0c4cb5783648eb7e12a628a4ebf256250bfb739",
+      "placement_law": [
+        [
+          1504,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece198": {
+      "label": "Cord_shaft_cap_bolt__1_L",
+      "role": "installed",
+      "feature_id": 1200,
+      "component_id": 1198,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/c7a17aca3473033d370be7329e21eae7c116700144e3bfe519455caddd0663d5.step"
+      },
+      "frozen_recipe_sha256": "d42bd068b49c1180ac4499228e8068dd4be2520aba958903050413f957e31f1b",
+      "placement_law": [
+        [
+          1503,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/7",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece291": {
+      "label": "ShellLeftJ | four lugs, service rotation",
+      "role": "installed",
+      "feature_id": 1248,
+      "component_id": 1246,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/c727339782d90dd2def60bf0595a312915d3eb5a839c927f7fd902947947a91d.step"
+      },
+      "frozen_recipe_sha256": "d320fbba19b300a6f5d12c24eafa79e5c551b5c005f93d483b2b28a455178837",
+      "placement_law": [
+        [
+          1502,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledPiece292": {
+      "label": "ShellRightJ | L-slots, detents and Main ring",
+      "role": "installed",
+      "feature_id": 1251,
+      "component_id": 1249,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/567470bb8f0913ff0c14e8432e80ff73feae637bb4fd1846e10a7b2ebb11db95.step"
+      },
+      "frozen_recipe_sha256": "b98b11fac136ea95c85aadd86f0cf248f0b15d7764ac4e733b3f5ba5a194366d",
+      "placement_law": [
+        [
+          1502,
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "InstalledV79V78BatterySaddle": {
+      "label": "Battery | removable insulated two-rib saddle",
+      "role": "installed",
+      "feature_id": 1269,
+      "component_id": 1267,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/6acc39e8c284e94523cecee31352361f1d1da64c5bbf3a3c94bc72026d8cb3bb.step"
+      },
+      "frozen_recipe_sha256": "672c031b8a3f3aaf3f7997b680f0193168cb41b245a94860dd28dca3100b876d",
+      "placement_law": []
+    },
+    "InstalledV79V78LowerShieldTray": {
+      "label": "CNCShield2 | relieved insulating edge tray",
+      "role": "installed",
+      "feature_id": 1275,
+      "component_id": 1273,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/a1f65a1daa90e14d58bbfebf198c5dfa3082c5d60dd1232dc10bb057745d19bb.step"
+      },
+      "frozen_recipe_sha256": "ae8ae8c4d6f2f4c1694e6750017e9371f2addcbb4f533193c6a1708cbb2235e6",
+      "placement_law": []
+    },
+    "WSAxialDriver solid 2": {
+      "label": "WSAxialDriver",
+      "role": "service_fixture",
+      "feature_id": 1458,
+      "component_id": 1456,
+      "definition_type": "import",
+      "defining_archive_blobs": {
+        "step_blob": "blobs/bdcbf50317ce6a4ef4a0da764bae256e4fb2c0673a7d47b936de1727613a0734.step"
+      },
+      "frozen_recipe_sha256": "2c60e19e1ee51a2be1dfe4c158e92f198ec17b984a1803bacde05ec6aee44baa",
+      "placement_law": []
+    }
+  },
+  "right_frame_source_features": [
+    {
+      "id": 1677,
+      "keep_tools": false,
+      "name": "SideR | clear keeper and both bottom drivers",
+      "operation": "cut",
+      "participants": [
+        "*"
+      ],
+      "suppressed": false,
+      "target": "AxialRightBayFrame",
+      "tools": [
+        "SideRKeeperAccessTool"
+      ],
+      "type": "combine"
+    },
+    {
+      "id": 1840,
+      "keep_tools": false,
+      "name": "SideR bypass | Continuous web over the shaft corridor",
+      "operation": "join",
+      "participants": [
+        "*"
+      ],
+      "suppressed": false,
+      "target": "AxialRightBayFrame",
+      "tools": [
+        "SideRBackboneWeb"
+      ],
+      "type": "combine"
+    },
+    {
+      "id": 1844,
+      "keep_tools": false,
+      "name": "SideR bypass | Remove lower shaft corridor from the right chassis",
+      "operation": "cut",
+      "participants": [
+        "*"
+      ],
+      "suppressed": false,
+      "target": "AxialRightBayFrame",
+      "tools": [
+        "SideRShaftRelief"
+      ],
+      "type": "combine"
+    }
+  ],
+  "right_frame_tool_definitions": [
+    {
+      "body_names": [
+        "SideRKeeperAccessTool"
+      ],
+      "component": 1675,
+      "components": [
+        {
+          "bodies": [
+            0
+          ],
+          "items": [
+            15
+          ],
+          "name": "Open CASCADE STEP translator 7.8 1",
+          "transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "file": "SideRKeeperAccessTool.step",
+      "id": 1674,
+      "inserted": true,
+      "name": "SideRKeeperAccessTool",
+      "step": "",
+      "step_blob": "blobs/dd5ed0186ed7b94f704a6815ad077d057b6cc6dfe6723b43599ca043a767d495.step",
+      "suppressed": false,
+      "type": "import"
+    },
+    {
+      "body_names": [
+        "SideRBackboneWeb"
+      ],
+      "component": 1837,
+      "components": [
+        {
+          "bodies": [
+            0
+          ],
+          "items": [
+            0
+          ],
+          "name": "Open CASCADE STEP translator 7.8 1",
+          "transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "file": "inboard-web.step",
+      "id": 1839,
+      "inserted": true,
+      "name": "SideRBackboneWeb",
+      "records": null,
+      "records_blob": "blobs/949e9be89030972b964c9028ddb67bf7c68a60c5e33fdec3fa7cdb4af92a6b66.records",
+      "step": "",
+      "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step",
+      "suppressed": false,
+      "type": "import"
+    },
+    {
+      "body_names": [
+        "SideRShaftRelief"
+      ],
+      "component": 1841,
+      "components": [
+        {
+          "bodies": [
+            0
+          ],
+          "items": [
+            0
+          ],
+          "name": "Open CASCADE STEP translator 7.8 2",
+          "transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "file": "inboard-cutter.step",
+      "id": 1843,
+      "inserted": true,
+      "name": "SideRShaftRelief",
+      "records": null,
+      "records_blob": "blobs/614234234ff571764221ccbec72143f2b322fe388d1afc8a66bef11f4e8803c7.records",
+      "step": "",
+      "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step",
+      "suppressed": false,
+      "type": "import"
+    }
+  ]
+}

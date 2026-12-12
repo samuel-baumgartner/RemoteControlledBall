@@ -1,0 +1,53 @@
+{
+  "source_archive_sha256": "6c6e1707cfeb6113492d389c2c5df8e5044ce59f46a378c9f5e7c1e89b8fe4f5",
+  "candidate_archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "preserved_source_feature_count": 901,
+  "source_feature_roles": {
+    "540": "HandLAnchorScrew",
+    "395": "HandLPart031"
+  },
+  "added_features": {
+    "43019": {
+      "id": 43019,
+      "type": "cylinder",
+      "name": "HandL inboard anchor head diameter gauge",
+      "body_names": [
+        "HandL inboard anchor head diameter gauge"
+      ],
+      "component": 538,
+      "base": [
+        -44.75,
+        -1.2,
+        36.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "radius": "2.53",
+      "height": "11.90",
+      "operation": "new_body",
+      "param_names": [
+        "d95010",
+        "d95011"
+      ],
+      "suppressed": false
+    },
+    "43020": {
+      "id": 43020,
+      "type": "combine",
+      "name": "HandL inboard M3 | turn head to Ø5.06 mm",
+      "target": "HandLAnchorScrew",
+      "tools": [
+        "HandL inboard anchor head diameter gauge"
+      ],
+      "operation": "intersect",
+      "keep_tools": false,
+      "suppressed": false
+    }
+  },
+  "modified_original_features": [],
+  "configuration_table_exact": true,
+  "installed_notes": "Head diameter gauge is consumed by intersect. Live body count is unchanged."
+}

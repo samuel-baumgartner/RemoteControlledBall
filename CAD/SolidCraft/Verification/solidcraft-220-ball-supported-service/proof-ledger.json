@@ -1,0 +1,254 @@
+{
+  "archive_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+  "native_file": "internal/Ø220-Ball.sc",
+  "inherited_audits": {
+    "solidcraft-220-ball-removable-supports": {
+      "model_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+      "manifest_sha256": "592748b747e3e8250c42f7289d8d59ab96ed01be959a364acff16a0c2b5eccf8",
+      "successful_clean_replay_receipt_sha256": "5e909d293d8c694a1329da5a8887467e1974d24a36f85a5f5e5a4115b43b67c1"
+    },
+    "solidcraft-220-ball-installed-fit": {
+      "model_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+      "manifest_sha256": "9efa807b7baa6a91ac5ac17ab2cbfc8d6456c62cc27a16f459a3183a95b62ad0",
+      "successful_clean_replay_receipt_sha256": "f72d0920bd2d96ab507c8802d640bcc6e777cb3f792f858de93913d03db88186"
+    },
+    "solidcraft-220-ball-arm-interference": {
+      "model_sha256": "1462ae60eb423f96fc6a63852dd8c1e8e0155b3d3254a2e20ac63f948c4fb590",
+      "manifest_sha256": "d00c70b99f03ff6cbf699a4aa566f7b2683da6b3e3075079bf8dbeae8aa30d7b",
+      "successful_clean_replay_receipt_sha256": "581cc9363f9ad5a923f91a13e13e6b8f160dfaa1dbecdf280ffbeef6a6d94126"
+    }
+  },
+  "native_configurations": [
+    "Operating",
+    "Service",
+    "Service with tilted pack"
+  ],
+  "signed_readback_trials_per_configuration": 2,
+  "native_service_repairs_landed": [],
+  "Mini560": {
+    "padded_diameter_mm": 3.7,
+    "minimum_radius_mm": 8.0,
+    "installed_male_to_pad_lengths_mm": {
+      "A": 161.999,
+      "B": 161.832
+    },
+    "fixed_pack_leads_mm": [
+      80.0,
+      80.0
+    ],
+    "freed_before_section": 3,
+    "formed_pad_ends_and_all_tray_guides_preserved": true,
+    "exact_checked_stations": 9,
+    "station_lane_minimum_gap_or_axis_bound_mm": 0.026842559688816436,
+    "station_wire_and_peers_clear": true,
+    "motion_and_inverse_interval_qualified": true,
+    "guarded_cells": 464,
+    "unresolved_cells": 0,
+    "park_xyz_mm": [
+      0.0,
+      2.2,
+      10.0
+    ],
+    "H_tool_travel_qualified": true,
+    "H_tool_sweeps_checked": 32,
+    "nominal_receiver_geometry_certified": true,
+    "operating_closed_shell_and_signed_ws_qualification": "Inherited by stock stow parity and unchanged cut lengths and operating archive.",
+    "native_sequence": "The accepted conditional separated G/H replay is the saved sequence.",
+    "open": [
+      "Native connected motion and return",
+      "Real bench/fixture anchoring and load",
+      "Controlled lateral handling, bend fatigue and physical strain relief",
+      "Release, preload and actual Mini560 soldered ends, polarity and current rating"
+    ],
+    "receipts": [
+      "Mini560-lanes.json",
+      "Mini560-lanes-exact.json",
+      "Mini560-continuous.json",
+      "Mini560-park-support.json",
+      "service-G.json",
+      "service-H.json"
+    ]
+  },
+  "HandL": {
+    "open_crossings": {
+      "solids": 4,
+      "faces": 24,
+      "edges": 48,
+      "vertices": 32,
+      "volume_mm3": 6.273942422189233,
+      "area_mm2": 164.097033580003,
+      "length_mm": 364.98365126342657,
+      "bounds_mm": [
+        [
+          -52.68,
+          -5.576158083653618,
+          -2.160681476921107
+        ],
+        [
+          -52.6,
+          24.6,
+          54.23306176347178
+        ]
+      ],
+      "file": "HandL-four-crossing-occupancy.brep"
+    },
+    "source_positive_span": {
+      "solids": 0,
+      "faces": 4,
+      "edges": 16,
+      "vertices": 16,
+      "volume_mm3": 0,
+      "area_mm2": 78.42428027736733,
+      "length_mm": 90.60591281585671,
+      "bounds_mm": [
+        [
+          -52.63999999999998,
+          -5.576158083653617,
+          -2.1606814769211073
+        ],
+        [
+          -52.63999999999998,
+          24.6,
+          54.23306176347178
+        ]
+      ],
+      "file": "HandL-original-positive-span.brep"
+    },
+    "packet_trials": [
+      {
+        "variant": "stock-lower",
+        "parts": [
+          "HandLPart010",
+          "HandLPart030",
+          "HandLPart019",
+          "HandLPart021",
+          "HandLPart023",
+          "HandLPart025",
+          "HandLPart027"
+        ],
+        "tested_stations": 3,
+        "strongest_stops": [
+          {
+            "translation_mm": [
+              0.0,
+              -0.25,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 5.195747853512555,
+            "file": "HandL-stock-lower-01-strongest-stop.brep"
+          },
+          {
+            "translation_mm": [
+              0.0,
+              -0.5,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 18.459367033144492,
+            "file": "HandL-stock-lower-02-strongest-stop.brep"
+          },
+          {
+            "translation_mm": [
+              0.0,
+              -2.0,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 71.10928141673236,
+            "file": "HandL-stock-lower-03-strongest-stop.brep"
+          }
+        ]
+      },
+      {
+        "variant": "both-journals",
+        "parts": [
+          "HandLPart010",
+          "HandLPart030",
+          "HandLPart019",
+          "HandLPart021",
+          "HandLPart023",
+          "HandLPart025",
+          "HandLPart027",
+          "HandLPart018",
+          "HandLPart020",
+          "HandLPart022",
+          "HandLPart024",
+          "HandLPart026"
+        ],
+        "tested_stations": 1,
+        "strongest_stops": [
+          {
+            "translation_mm": [
+              0.0,
+              -0.25,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 5.195747853512555,
+            "file": "HandL-both-journals-01-strongest-stop.brep"
+          }
+        ]
+      },
+      {
+        "variant": "keyed-lower",
+        "parts": [
+          "HandLPart010",
+          "HandLPart030",
+          "HandLPart019",
+          "HandLPart021",
+          "HandLPart023",
+          "HandLPart025",
+          "HandLPart027",
+          "keyed lower support"
+        ],
+        "tested_stations": 3,
+        "strongest_stops": [
+          {
+            "translation_mm": [
+              0.0,
+              -0.25,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 4.306990216767818,
+            "file": "HandL-keyed-lower-01-strongest-stop.brep"
+          },
+          {
+            "translation_mm": [
+              0.0,
+              -0.5,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 16.355609396399704,
+            "file": "HandL-keyed-lower-02-strongest-stop.brep"
+          },
+          {
+            "translation_mm": [
+              0.0,
+              -2.0,
+              0.0
+            ],
+            "pair": "HandLPart010 | frame",
+            "volume_mm3": 68.04174071614497,
+            "file": "HandL-keyed-lower-03-strongest-stop.brep"
+          }
+        ]
+      }
+    ],
+    "normal_running_shapes_and_signed_drives_preserved": true,
+    "proposed_additional_fasteners": 0,
+    "qualified_complete_release": false,
+    "remaining": [
+      "Captured tool and support approach on the bench",
+      "Four reversible frame crossings and supported bearing/seat removal",
+      "Frame reaction faces, escape clearance and packet retention",
+      "Preload, fits and load capacity"
+    ],
+    "receipts": [
+      "HandL-native-operands.json",
+      "HandL-packet.json"
+    ]
+  }
+}

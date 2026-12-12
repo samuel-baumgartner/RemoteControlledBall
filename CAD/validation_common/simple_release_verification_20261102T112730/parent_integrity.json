@@ -1,0 +1,37 @@
+{
+  "ready": true,
+  "expected": [
+    {
+      "version": 7,
+      "module": "ballgen7_simple",
+      "candidate": "revision_simple_v7/candidate/Ball_v7.FCStd",
+      "model_sha256": "ec0f8b5297ca2edc3d17030c3d99a4eeff4489beccdbbcb6006967b7ea85b6e1",
+      "generator_sha256": "d22a4cb2d494d5add2e90c57881546d7d822dd2a2b2b34c32a14aa1c5ac98ace"
+    },
+    {
+      "version": 8,
+      "module": "ballgen8_simple",
+      "candidate": "revision_simple_v8/candidate/Ball_v8.FCStd",
+      "model_sha256": "15709846d300baf4d1346b97ca10d46ed6b59152b80c464a626eb81226bb03d2",
+      "generator_sha256": "e672f151b80be07adf9f8ba08c7b845622a8d6cf7b38a81679bfb5bef1d3c1f7"
+    }
+  ],
+  "sources": [
+    {
+      "version": 7,
+      "job": "20261102T112458-eedce3c8a89b",
+      "source_folder": "validation_common/simple_v7_ui_20261102T112458",
+      "motion_sha256": "ac25775059ece269ef6f31da33b988b404ea8fae71ddcc0ddf4731be1d042518",
+      "startup_sha256": "7c98907c06c9c4c39640bd2591ff20894afe93d12354fbf282f91a45a5259117"
+    },
+    {
+      "version": 8,
+      "job": "20261102T111825-68453decdaeb",
+      "source_folder": "validation_common/simple_v8_ui_20261102T111825",
+      "motion_sha256": "098e34d4ba10f5a14bcfc2bef5f6984f82b513617227131bfd86b0fe82ebc9f3",
+      "startup_sha256": "e138270a69f70e21cbb5ffb16997a6ed2d146a414e513c3147fcd41a4b32cca9"
+    }
+  ],
+  "scope": "Merged independent per-version fresh-process checks on isolated displays; actual panel Apply/Cancel, coupled motion, fixed trim, colors and camera; complete whole-ball BOM lean for V7/V8.",
+  "motion_macro_sha256": "f49feefef4d9c346e28a0ed0fa88bf63aca28eb0af270d373154bc0e4c29c0b6"
+}

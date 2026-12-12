@@ -1,0 +1,132 @@
+{
+  "status": "FAILED_BOUNDED_HYPOTHESIS__CLEANUP_PACKAGE_INCOMPLETE",
+  "run": "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/reports/v9-resume/gates/cleanup-flexures-20261105T231536Z",
+  "execution_host": "pop-os",
+  "environment_id": "5ba7006e-b7f9-4496-aa9e-09376052e9df",
+  "nominal_changes": false,
+  "new_slices": 0,
+  "full_collision_motion_or_cap_reruns": 0,
+  "dispositions": {
+    "GArmPlateR": {
+      "release": "NOT_RELEASED",
+      "rooted_release_mm": 0.8,
+      "exact_deposited_support_intersection_mm3": 3.3965455451082156,
+      "interfering_components": [
+        1,
+        2
+      ],
+      "interfering_print_z_mm": [
+        8.1143,
+        11.0
+      ],
+      "pad_pick": "1.3mm diameter60mm shaft finite capsule sweep clear of fixed native and support; follows pad edge. Leaf geometry sampled at0/.4/.8, not a continuous leaf sweep proof.",
+      "whole_column_local_routes": 44,
+      "clear_whole_column_routes": 0,
+      "side_edge_tool_approaches": 24,
+      "clear_side_edge_approaches": 0,
+      "residual": "Center column0 and side columns1/2. Side support must be removed or locally separated before0.8mm actuation; not an interface-bond-only conflict."
+    },
+    "BatteryCase": {
+      "release": "INCOMPLETE_INHERITED_FILM_LIMITATION",
+      "rooted_release_mm": 3.2,
+      "exact_deposited_support_intersection_mm3": 220.177941639981,
+      "interfering_components": [
+        7,
+        8
+      ],
+      "hook_towers": "3/4 already have accepted candidate whole routes. Roof release instead meets7/8, which have prior+Y whole exits; no benefit established for unresolved terminal films.",
+      "prior": "11 whole routes and32 film transport/pick candidates retained; film fracture access remains uncertified."
+    },
+    "PendulumFrame": {
+      "release": "NOT_RELEASED",
+      "channel": {
+        "z": [
+          82.6,
+          83.2
+        ],
+        "y": [
+          95.6,
+          96.857
+        ],
+        "gap_mm": 1.5440000000000396,
+        "pick_mm": 1.3,
+        "net_mm": 0.24400000000003952,
+        "net_after_two_export_deflections_mm": 0.19400000000003953
+      },
+      "wall_connected_local_substructures": 4,
+      "wall_substructures_mm": "about3.456 x1.009 x56; exact rows in frame-wall-pieces.json",
+      "finite_60mm_pick_native_common_mm3": [
+        3.0334200753970766,
+        1.725519764984188,
+        5.703013689107168,
+        4.241507518044148
+      ],
+      "affected_model_segments": 313,
+      "local_unanchored_path_start_flags": 9,
+      "interior_tray_examples": [
+        {
+          "roi": "tray",
+          "z": 80.4,
+          "gcode_line": 2487602,
+          "kind": "Overhang perimeter",
+          "start": true,
+          "a": [
+            105.791,
+            51.032
+          ],
+          "b": [
+            104.178,
+            51.032
+          ],
+          "removed_support_under_area_mm2": 0.8689462717986133,
+          "endpoint_anchor": [
+            false,
+            false
+          ],
+          "length_mm": 1.6129999999999995
+        },
+        {
+          "roi": "tray",
+          "z": 80.4,
+          "gcode_line": 2487616,
+          "kind": "Overhang perimeter",
+          "start": true,
+          "a": [
+            106.664,
+            51.439
+          ],
+          "b": [
+            103.988,
+            51.439
+          ],
+          "removed_support_under_area_mm2": 1.2412176136853554,
+          "endpoint_anchor": [
+            false,
+            false
+          ],
+          "length_mm": 2.676000000000002
+        }
+      ],
+      "residual": "Grid-isolated tall wall strips and tray scaffold. No defensible finite separation/extraction order through the channels; affected overhang starts also need support coverage remedy. Local flags are not a global floating-island proof."
+    },
+    "CapL": {
+      "release": "ACCEPTED_INHERITED",
+      "terminal_fragments": 151
+    },
+    "CapR": {
+      "release": "ACCEPTED_INHERITED",
+      "terminal_fragments": 150
+    },
+    "other20": {
+      "release": "INHERITED_EXACT_MESH_TOPOLOGY_AND_LAYER_GATES",
+      "rerun": false
+    }
+  },
+  "no_trapped_cavity_proven": true,
+  "limitations": [
+    "Finite sampled deformation states with positive native/support intersection refute actuation with support fixed. They do not prove all possible sequential fractures impossible.",
+    "No arbitrary larger deflection, rigid leaf translation, organic Frame or huge direction grid was used.",
+    "Physical force/adhesion/fatigue remains normal prototype calibration; unresolved access/transport and support coverage prevent release.",
+    "New deformed STL files are analysis-only and stay in this private host run; no printer-ready package created."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "omitted": {
+    "automatic_extrusion_widths": {
+      "saved": "0",
+      "classification": "geometry_disabled"
+    },
+    "automatic_infill_combination": {
+      "saved": "0",
+      "classification": "geometry_disabled"
+    },
+    "automatic_infill_combination_max_layer_height": {
+      "saved": "100%",
+      "classification": "geometry_disabled"
+    },
+    "bed_temperature_extruder": {
+      "saved": "0",
+      "classification": "speed_thermal_process"
+    },
+    "cooling_perimeter_transition_distance": {
+      "saved": "10",
+      "classification": "speed_thermal_process"
+    },
+    "cooling_slowdown_logic": {
+      "saved": "consistent_surface",
+      "classification": "speed_thermal_process"
+    },
+    "custom_parameters_filament": {
+      "saved": "\"\"",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "custom_parameters_print": {
+      "saved": "",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "custom_parameters_printer": {
+      "saved": "",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "ensure_vertical_shell_thickness": {
+      "saved": "enabled",
+      "classification": "structural_extrusion"
+    },
+    "filament_flush_speed": {
+      "saved": "0",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "filament_flush_volume": {
+      "saved": "0",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "filament_seam_gap_distance": {
+      "saved": "nil",
+      "classification": "structural_extrusion"
+    },
+    "first_layer_infill_speed": {
+      "saved": "100",
+      "classification": "speed_thermal_process"
+    },
+    "interlocking_beam": {
+      "saved": "0",
+      "classification": "geometry_disabled"
+    },
+    "interlocking_beam_layer_count": {
+      "saved": "2",
+      "classification": "geometry_disabled"
+    },
+    "interlocking_beam_width": {
+      "saved": "0.8",
+      "classification": "geometry_disabled"
+    },
+    "interlocking_boundary_avoidance": {
+      "saved": "2",
+      "classification": "geometry_disabled"
+    },
+    "interlocking_depth": {
+      "saved": "2",
+      "classification": "geometry_disabled"
+    },
+    "interlocking_orientation": {
+      "saved": "22.5",
+      "classification": "geometry_disabled"
+    },
+    "machine_max_junction_deviation": {
+      "saved": "0.01,0.01",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "over_bridge_speed": {
+      "saved": "35%",
+      "classification": "speed_thermal_process"
+    },
+    "scarf_seam_entire_loop": {
+      "saved": "0",
+      "classification": "geometry_disabled"
+    },
+    "scarf_seam_length": {
+      "saved": "20",
+      "classification": "geometry_disabled"
+    },
+    "scarf_seam_max_segment_length": {
+      "saved": "1",
+      "classification": "geometry_disabled"
+    },
+    "scarf_seam_on_inner_perimeters": {
+      "saved": "0",
+      "classification": "geometry_disabled"
+    },
+    "scarf_seam_only_on_smooth": {
+      "saved": "1",
+      "classification": "geometry_disabled"
+    },
+    "scarf_seam_placement": {
+      "saved": "nowhere",
+      "classification": "geometry_disabled"
+    },
+    "scarf_seam_start_height": {
+      "saved": "0%",
+      "classification": "geometry_disabled"
+    },
+    "seam_gap_distance": {
+      "saved": "15%",
+      "classification": "structural_extrusion"
+    },
+    "toolchange_ordering": {
+      "saved": "optimized",
+      "classification": "firmware_multimaterial_metadata"
+    },
+    "travel_short_distance_acceleration": {
+      "saved": "250",
+      "classification": "speed_thermal_process"
+    }
+  },
+  "missing_support_keys": [],
+  "exact_profile_reproduction": false,
+  "accepted_profile": "Explicit PrusaSlicer 2.8.1 effective configuration; all generated baseline paths are assessed as deposited, not inferred from historical profile.",
+  "shell": "2.8.1 source PrintConfigDef_ignore expressly lists ensure_vertical_shell_thickness: replaced by concentric ensuring in2.6.0-alpha5. Not a disabled structural-shell switch.",
+  "widths": "Automatic widths off; explicit0.45 general/perimeter/infill/solid,0.42 top,0.5 first,0.4 support retained.",
+  "seams": "Seam gap settings unavailable: do not claim identical seam extrusion or structural fatigue behavior. This affects part seams, not support segmentation parameters; actual baseline extrusion remains frozen and reviewable.",
+  "process": "First-layer infill uses legacy first_layer_speed40 instead of saved100. Cooling/bridge/acceleration differ. These are prototype process settings, not merely unrelated firmware metadata.",
+  "reslice_required_for_support_omissions": false,
+  "source": "https://raw.githubusercontent.com/prusa3d/PrusaSlicer/version_2.8.1/src/libslic3r/PrintConfig.cpp"
+}

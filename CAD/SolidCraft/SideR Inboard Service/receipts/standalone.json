@@ -1,0 +1,391 @@
+{
+  "final": "65edb697e5fada7203a1faef04e4a89144dd50954c5df1b4c825eed115edcf14",
+  "semantic_sha256": "5e11d007a133efac9bcb8ea90e0d1b685b0c83a40b7f27fe706d518223b77d52",
+  "base": "134e6b83f5dadbbc0ed1744dcd419548fdf93eb3c2db10054bdf5639772bfee8",
+  "native_stock_body_count": 546,
+  "changed_inherited_features": [
+    1683,
+    1684
+  ],
+  "added_features": {
+    "1839": {
+      "body_names": [
+        "SideRBackboneWeb"
+      ],
+      "component": 1837,
+      "components": [
+        {
+          "bodies": [
+            0
+          ],
+          "items": [
+            0
+          ],
+          "name": "Open CASCADE STEP translator 7.8 1",
+          "transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "file": "upper-web.step",
+      "id": 1839,
+      "inserted": true,
+      "name": "SideRBackboneWeb",
+      "records": null,
+      "records_blob": "blobs/4018b700510bc7237d9cdc5a6f2766cee887267b92bdc0b34ff480c3660f5158.records",
+      "step": "",
+      "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step",
+      "suppressed": false,
+      "type": "import"
+    },
+    "1840": {
+      "id": 1840,
+      "type": "combine",
+      "name": "SideR bypass | Continuous web over the shaft corridor",
+      "operation": "join",
+      "target": "AxialRightBayFrame",
+      "tools": [
+        "SideRBackboneWeb"
+      ],
+      "participants": [
+        "*"
+      ],
+      "keep_tools": false,
+      "suppressed": false
+    },
+    "1843": {
+      "body_names": [
+        "SideRShaftRelief"
+      ],
+      "component": 1841,
+      "components": [
+        {
+          "bodies": [
+            0
+          ],
+          "items": [
+            0
+          ],
+          "name": "Open CASCADE STEP translator 7.8 2",
+          "transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "file": "upper-cutter.step",
+      "id": 1843,
+      "inserted": true,
+      "name": "SideRShaftRelief",
+      "records": null,
+      "records_blob": "blobs/55289ea3f798bfe2c210a6ef0239eec40f97ecdd6e4f88c9e6aea0ab8c68fcc1.records",
+      "step": "",
+      "step_blob": "blobs/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.step",
+      "suppressed": false,
+      "type": "import"
+    },
+    "1844": {
+      "id": 1844,
+      "type": "combine",
+      "name": "SideR bypass | Remove lower shaft corridor from the right chassis",
+      "operation": "cut",
+      "target": "AxialRightBayFrame",
+      "tools": [
+        "SideRShaftRelief"
+      ],
+      "participants": [
+        "*"
+      ],
+      "keep_tools": false,
+      "suppressed": false
+    },
+    "1845": {
+      "id": 1845,
+      "type": "move",
+      "name": "SideR | pull and park the indexed pinion on the fork",
+      "bodies": [
+        "InstalledPiece220"
+      ],
+      "translate": [
+        "SideRPinionOutboard",
+        "SideRPinionParkY",
+        "0"
+      ],
+      "angle": "0",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d7380",
+        "d7381",
+        "d7382",
+        "d7383"
+      ],
+      "suppressed": false
+    },
+    "1846": {
+      "id": 1846,
+      "type": "move",
+      "name": "SideR | shift the intact motor around the parked pack",
+      "bodies": [
+        "SideRRotor",
+        "SideRStator"
+      ],
+      "translate": [
+        "0",
+        "-SideRServiceY",
+        "0"
+      ],
+      "angle": "0",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d7384",
+        "d7385",
+        "d7386",
+        "d7387"
+      ],
+      "suppressed": false
+    },
+    "1847": {
+      "id": 1847,
+      "type": "move",
+      "name": "SideR | park the supported keeper",
+      "bodies": [
+        "SideRBottomKeeper"
+      ],
+      "translate": [
+        "0",
+        "SideRKeeperParkY",
+        "0"
+      ],
+      "angle": "0",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d7388",
+        "d7389",
+        "d7390",
+        "d7391"
+      ],
+      "suppressed": false
+    },
+    "1848": {
+      "id": 1848,
+      "type": "move",
+      "name": "SideR | park both supported keeper screws",
+      "bodies": [
+        "SideRBottomKeeperM3_1",
+        "SideRBottomKeeperM3_2"
+      ],
+      "translate": [
+        "0",
+        "SideRKeeperScrewParkY",
+        "-SideRKeeperScrewExtraZ"
+      ],
+      "angle": "0",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotate_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "param_names": [
+        "d7392",
+        "d7393",
+        "d7394",
+        "d7395"
+      ],
+      "suppressed": false
+    }
+  },
+  "eight_independent_parameters": {
+    "ShellRoll": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "ShellRoll",
+      "unit": "deg"
+    },
+    "WS": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "WS",
+      "unit": "deg"
+    },
+    "SideLInput": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "SideLInput",
+      "unit": "deg"
+    },
+    "SideRInput": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "SideRInput",
+      "unit": "deg"
+    },
+    "PitchLInput": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "PitchLInput",
+      "unit": "deg"
+    },
+    "PitchRInput": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "PitchRInput",
+      "unit": "deg"
+    },
+    "HandLInput": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "HandLInput",
+      "unit": "deg"
+    },
+    "HandRInput": {
+      "expr": "0 deg",
+      "model": false,
+      "name": "HandRInput",
+      "unit": "deg"
+    }
+  },
+  "pitch_gear_dependencies": {
+    "PitchLPart009": {
+      "embedded_blob_sha256": "0befe22ad649b358223051cf8e9950df329ade9c74eb1a796693b0afc652862b",
+      "body_feature": 413,
+      "timeline_ids": [
+        1488,
+        1522
+      ]
+    },
+    "PitchLPart010": {
+      "embedded_blob_sha256": "431a2a8f964e71f0b1cc7516be16fa3cf5f706bb6b8db643aa3fa85330907e57",
+      "body_feature": 1314,
+      "timeline_ids": [
+        1490,
+        1522
+      ]
+    },
+    "PitchLPart011": {
+      "embedded_blob_sha256": "970b2e1a09e0276f7547ca5048f7519bb219fcdd63577a67226c45fae306789b",
+      "body_feature": 1317,
+      "timeline_ids": [
+        1490,
+        1522
+      ]
+    },
+    "PitchLPart012": {
+      "embedded_blob_sha256": "4fe133bc57de5be693ee560e8e634c09b1efe80236ad969a71eb1626f7f1ce0b",
+      "body_feature": 1320,
+      "timeline_ids": [
+        1500
+      ]
+    },
+    "PitchRPart009": {
+      "embedded_blob_sha256": "91bd63b3928f5b72c9cb3fe719b4951a3e230c460672428a0cde44c139bc798d",
+      "body_feature": 416,
+      "timeline_ids": [
+        1636,
+        1661
+      ]
+    },
+    "PitchRPart010": {
+      "embedded_blob_sha256": "68dfe9c2cb1f6915c7d4d4f1cd086f8ae468fa32f7e9213dffd5652e4fa908f5",
+      "body_feature": 1353,
+      "timeline_ids": [
+        1639,
+        1670
+      ]
+    },
+    "PitchRPart011": {
+      "embedded_blob_sha256": "cc674e035193d31106b2b0f1c852f1751a3af1586bf5df5c2056be4faa0240f1",
+      "body_feature": 1356,
+      "timeline_ids": [
+        1640,
+        1670
+      ]
+    },
+    "PitchRPart012": {
+      "embedded_blob_sha256": "23268aeb6e627fe1791c3bb9ed4d3765766fbd3c28d0e8d3c2ba976eb0c0fc2c",
+      "body_feature": 275,
+      "timeline_ids": [
+        1501,
+        1532,
+        1673
+      ]
+    }
+  },
+  "source_masked_parse": "{\"bytes\":20005664,\"ms\":13.526169,\"step\":\"read\"}\n{\"features\":715,\"ms\":379.01442099999997,\"saved_model\":false,\"step\":\"parse\"}\n"
+}

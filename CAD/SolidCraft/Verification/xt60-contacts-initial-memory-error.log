@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 512, in <module>
+    main()
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 494, in main
+    evidence = xt_contacts(sc, receipt)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 420, in xt_contacts
+    moved_dock = clearance(sc, [probe], ["Left shell XT60 window"], 0.03)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-delivery-verification/verify_delivery.py", line 239, in clearance
+    result = sc.execute("inspect.clearance", bodies=moving, against=fixed,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 78, in execute
+    return self.tool("execute", command=command, params=parameters, verbose=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oliver/.t3/projects/remotecontrolledball-cad-validation/outputs/solidcraft-220-mechanical-service/session.py", line 72, in tool
+    raise RuntimeError("; ".join(r.get("text", "") for r in result.get("content", [])))
+RuntimeError: invalid parameters for `inspect.clearance`: not enough available memory (116 MiB available, need at least 256 MiB) to continue inspect.clearance; reduce the number of bodies/pairs or close other sessions

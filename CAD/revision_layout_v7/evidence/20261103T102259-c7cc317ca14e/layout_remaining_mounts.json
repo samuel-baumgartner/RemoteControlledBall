@@ -1,0 +1,5167 @@
+{
+  "ready": true,
+  "candidate_sha256": "12692f558449fd05eb7d62d7ab1841d253ad1c17bb48c98dc574e8149637715f",
+  "generator_sha256": "b4934d333e788660b9db075400d315bcbfd6dd9d3949bfbacbf1a88b2fa1ace3",
+  "states": {
+    "Battery": [
+      {
+        "release_mm": 0.0,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": 0.0
+      },
+      {
+        "release_mm": 0.3,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": -0.00011189759243279696
+      },
+      {
+        "release_mm": 0.6,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": -0.00011191339581273496
+      },
+      {
+        "release_mm": 0.9,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": -0.00011192975216545165
+      },
+      {
+        "release_mm": 1.2,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": -0.00011194573016837239
+      }
+    ],
+    "Stepdown": [
+      {
+        "release_mm": 0.0,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": 0.0
+      },
+      {
+        "release_mm": 0.3,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": 1.5175406588241458e-05
+      },
+      {
+        "release_mm": 0.6,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": 1.7260288586840034e-05
+      },
+      {
+        "release_mm": 0.9,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": 1.9344472093507648e-05
+      },
+      {
+        "release_mm": 1.2,
+        "valid": true,
+        "solids": 1,
+        "volume_delta": 2.1428364561870694e-05
+      }
+    ]
+  },
+  "batches": {
+    "Stepdown": {
+      "complete": true,
+      "rows": [
+        {
+          "a": "Stepdown0.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.2",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown0.5",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown1.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown2.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown4.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown8.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown16.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown32.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown48.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown64.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown80.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "Battery",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Stepdown100.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "Battery": {
+      "complete": true,
+      "rows": [
+        {
+          "a": "Battery0.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.2",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery0.5",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery1.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery2.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery4.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery8.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery16.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery32.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery48.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery64.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": [
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308,
+            1.7976931348623157e+308,
+            -1.7976931348623157e+308
+          ]
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery80.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GSideExtL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmGearR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GSwitchKeeperB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GCoinRetainer1",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GXT60Gate",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmLidR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GBoard_steck",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmPinionL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmPinionR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GCoinRetainer0",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GSideExtR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GXT60",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GBoard_cnc",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GMainFork",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GSwitchA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "WSGearPrint",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "MainGear",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "CapL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "MainMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GBoard_stepdown",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "SideMotorL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmLidL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "CapR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GCoins",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmPlateR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "SideMotorR",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GSwitchKeeperA",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "WSMotor",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "BatteryCase",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GSwitchB",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "GArmGearL",
+          "volume": 0.0,
+          "bounds": null
+        },
+        {
+          "a": "Battery100.0",
+          "b": "released_frame",
+          "volume": 0.0,
+          "bounds": null
+        }
+      ],
+      "hits": []
+    }
+  }
+}

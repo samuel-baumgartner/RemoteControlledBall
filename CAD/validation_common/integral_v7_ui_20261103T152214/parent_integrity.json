@@ -1,0 +1,21 @@
+{
+  "ready": true,
+  "expected": [
+    {
+      "version": 7,
+      "candidate": "revision_integral_v7/candidate/Ball_v7.FCStd",
+      "module": "ballgen7_integral",
+      "model_sha256": "e79867f56cd2642b7dcbb2b13939ced7f0d9ae67c161b304a5c40b97c83bfb7f",
+      "generator_sha256": "819e8d48a821b0db2df5d8bb3b9f56c7cdc9cf845c9572bd20f9d512c5271075"
+    }
+  ],
+  "startup": [
+    {
+      "version": 7,
+      "proxy_module": "ballgen7_integral",
+      "proxy_class": "Gen",
+      "restored_proxies": 80
+    }
+  ],
+  "scope": "Exact V7/V8 integral-retention candidates; normal proxy restoration, coupled Apply/Cancel, saved colors/camera and independent current-BOM lean."
+}

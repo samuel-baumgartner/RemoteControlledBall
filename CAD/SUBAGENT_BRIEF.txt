@@ -1,0 +1,133 @@
+Reusable CAD task brief for V7–V8
+
+Current user scope: requested changes apply to V7 and V8 only. V8 is frozen
+unless explicitly requested. Prefer integral retention on larger useful parts
+over loose small clips. The user confirms stepper-shaft press fits are enough
+for pinion retention: preserve the bores/stock shafts and remove main, side
+and WS pinion thrust forks/keys. See CAD/DESIGN_NOTES.md. Integrate sun retention
+into the fixed gear itself; remove the loose finger-loop sun key. Strengthen
+cap catches with broad roots, roughly2mm or thicker working stock and enough
+simple free length for release; avoid thin skins or short stiff barbs.
+Restore the original smooth stadium cable spools with broad continuous oval
+flanges (original r3mm, flare7mm, lip1.5mm), retaining connected-cable access.
+Integral XT60 holder retention and V8's top-release WS motor latches are already
+implemented; preserve them and the complete annular WS rear-hook clearance.
+The user prefers V8's side-cap attachment style for a future V7 cap revision;
+this preference alone does not expand another requested change's scope.
+
+Reference for task boundaries and handoffs:
+https://learn.chatgpt.com/docs/agent-configuration/subagents?surface=app
+https://developers.openai.com/api/docs/guides/agents-api/multi-agent
+Checked 2026-11-03: delegate bounded independent tasks with a clear expected
+result; collect and inspect the actual completed evidence before accepting it.
+
+Assign one version to one agent. Give it this brief, the version's current
+native model, its generator/entry point, and the exact allowed output paths.
+The parent owns independent verification and canonical release promotion.
+Read the project AGENTS.md and its referenced execution policy first.
+
+Objective
+Deliver an assemblable, screw-free, printable FreeCAD model for V[NUMBER].
+Moving parts must follow their actual mechanical relationships. Preserve the
+saved component colors and working motion controls. Complete the task through
+verified native CAD, bed-oriented print files and a usable assembly sequence.
+A render or a promising prototype is not the completed deliverable.
+
+Fixed interfaces
+Use the user's current V2 shell and bearing geometry, including the modeled
+8 x 22 x 7.5 mm bearings and 24 x 5 mm printed pole seats. Preserve the actual
+printed shell surfaces, seam and 60T main ring. Keep stock motor shafts at
+23.5 mm. Read existing chats and project evidence for other measured parts;
+do not replace measured interfaces with a catalogue assumption. V8's swing
+cradle connects directly to the stock stepper D shaft. V7's coin banks belong
+below the swing axis. Preserve the selected drive ratios and identify them
+in the guide. Do not change unrelated firmware, web work or deleted assets.
+
+Connections and assembly
+Latest structural requirement: use broad rooted load paths and stable attachment
+shoulders. Reinforce rigid supports while preserving the real working flexures
+and accessible release directions. Do not thicken a spring into a rigid blocker.
+Latest user correction: minimize loose small orange pieces. Integrate retention
+into useful larger parts where their real insertion paths permit it; otherwise
+provide an exposed comfortable grip, robust printable leaf and clear release.
+Restore the earlier integral cable-coil form instead of separate winding caps
+and straps. Preserve connected-cable installation through a broad open lay-in
+slot. A disconnected compound exported as one STL is not a reduced part count.
+
+V7 and V8 must have equal actual left/right maximum equilibrium lean. Equal
+positive/negative swing angles alone do not establish that. Measure the actual
+current typed physical BOM, distinguish fixed and moving moments, and account
+for the main drive's lateral mass offset. Balance by repositioning existing battery, motor and electronics mass.
+Do not add fixed balance coins, pods or cassettes. Preserve the existing moving
+coin counts. Center the main motor as appropriate and extend the printed keyed
+hub rather than the stock metal shaft. Give physical calibration instructions.
+The mass model is an estimate until printed parts, cables and hardware are
+weighed; report assumptions and both extrema, never certify powered behavior.
+
+Use printed keys, forks, open slides or exposed snap leaves; no additional
+screws, nuts, grub screws, tapping, adhesive dependency or machined shafts.
+For each independent part, state its real insertion, retention and removal
+method. Check stock hardware without shrinking it. Check switch insertion
+with its button fully extended unless an actual measured travel is provided.
+A part being retained in six directions does not prove it can be installed.
+If a snap must flex, use its actual rooted leaf, a bounded release motion and
+an accessible finger/tool path; do not erase a blocker as a release model.
+Keep cables installable with their ends already connected. No permanent roof
+or enclosing wall may force cable ends through a hole. Check the restored
+integral winding form's lay-in slot, resting coils and surrounding boards.
+
+Printing
+Choose each part's print orientation before changing overhang geometry.
+Every printed terminal part must be one valid connected solid. Export every
+required part except the two explicitly reused V2 shells, one STL per part,
+with actual mesh vertices on the bed. Follow the project's no-floating-tip
+rule: a 45 degree shape starting in mid-air still needs support. Check the
+bed-oriented mesh layer by layer. For every floating region or overhang, name
+an actual accessible support-removal route and opening size. Open external
+supports are allowed; trapped supports or inaccessible narrow roofed cavities
+are not. Flat keys and caps should remain separate when needed for printing
+and service. Check mesh connectivity, watertightness, winding and bed height.
+
+Verification before handoff
+1. Keep literal PRINTED and HARDWARE lists and derive PHYSICAL from both.
+   Include every newly added keeper, gate or clip in static/moving/path checks.
+   Do not hide a failed part or remove it from the audit contract.
+2. Freeze the generator after targeted combined geometry passes. Rebuild the
+   native model normally from the preserved input, with actual dependency
+   links and current source/cache revisions. Do not freeze final recomputes,
+   strip proxies, patch ZIP/XML geometry, or keep only the largest solid.
+3. Audit the exact saved candidate. Check neutral and declared full motion
+   range, independent half-step samples, gear/pinion retention, all four motor
+   stators against translation and torque, bearing/journal roots, and the real
+   end-stop plunger contacts. Do not shorten a declared range to hide a clash.
+4. For every original board, battery, switch and connector, check both positive
+   retention and a finite insertion/removal path. Include all surrounding
+   installed parts or explicitly require their removal in the assembly order.
+   Check all new mechanisms together, including support/tool access and wires.
+5. Use CAD/tools/parallel_collision.py:check_pairs. Retain every labeled signed
+   result, including zero results. Negative/non-finite volumes, worker errors,
+   timeouts or missing pairs fail the check. No absolute-value correction or
+   incomplete batch may count as clear. Bound intentional snap interference
+   by a named contact region and magnitude; do not broadly waive a part pair.
+6. Make readiness an explicit conjunction of EVERY required check, with
+   expected pair/sample counts. Informational insertion rows omitted from
+   the final readiness condition are a failed audit, even if captures pass.
+   Never announce a batch passed from its progress counter. Wait for its
+   completed persisted report and inspect every hit, signed result, expected
+   count and final readiness flag. Failed prototypes remain explicit history.
+7. Reopen in a fresh FreeCAD process with normal installed proxy registration.
+   Every saved proxy must restore against the frozen source. The actual motion
+   panel must move coupled geometry, restore poses on Cancel and preserve
+   colors. Reject Invalid/Error objects, parent material overrides and camera
+   clipping. Inspect screenshots of the actual model tab, not the Start page.
+
+Handoff
+Save and fetch the candidate before announcing its path. Report exact model,
+generator, builder and checker SHA256 hashes, job IDs, complete pass/failure
+reports, the full print manifest and support-access review. Give ordinary
+numbered assembly and disassembly steps with real approach/release directions.
+Keep earlier failed prototypes clearly marked as history. Preserve the old
+canonical model and generator until the parent accepts all required evidence.
+Only the parent promotes the exact independently verified files. CAD checks
+do not establish printed fit, fatigue, clip force, motor torque or powered
+robot operation; those require a physical prototype.
