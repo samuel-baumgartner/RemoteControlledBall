@@ -1,0 +1,83 @@
+[
+ {
+  "command": "solid.remove",
+  "params": {
+   "bodies": [
+    "Hand_belt_GT2_92T_R",
+    "Hand_belt_GT2_92T_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    -66.02,
+    28.11,
+    40.14
+   ],
+   "axis": "X",
+   "radius": 2.8,
+   "height": 0.04,
+   "operation": "join",
+   "targets": [
+    "Drive_bulkhead_L"
+   ],
+   "name": "V3_pillar_bridge_L0"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    -66.02,
+    -28.11,
+    -40.14
+   ],
+   "axis": "X",
+   "radius": 2.8,
+   "height": 0.04,
+   "operation": "join",
+   "targets": [
+    "Drive_bulkhead_L"
+   ],
+   "name": "V3_pillar_bridge_L1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    -66.02,
+    -28.11,
+    40.14
+   ],
+   "axis": "X",
+   "radius": 2.8,
+   "height": 0.04,
+   "operation": "join",
+   "targets": [
+    "Drive_bulkhead_L"
+   ],
+   "name": "V3_pillar_bridge_L2"
+  }
+ },
+ {
+  "command": "solid.combine",
+  "params": {
+   "target": "Drive_bulkhead_L",
+   "tools": [
+    "Drive_bulkhead_L (2)",
+    "Drive_bulkhead_L (3)",
+    "Drive_bulkhead_L (4)"
+   ],
+   "operation": "join"
+  }
+ },
+ {
+  "command": "inspect.measure",
+  "params": {
+   "summary": true
+  }
+ }
+]

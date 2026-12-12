@@ -1,0 +1,78 @@
+[
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    -66.05,
+    28.11,
+    40.14
+   ],
+   "axis": "X",
+   "radius": 1.6,
+   "height": 0.1,
+   "operation": "cut",
+   "targets": [
+    "Drive_bulkhead_L"
+   ],
+   "name": "V3_pillar_bridge_hole_L0"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    -66.05,
+    -28.11,
+    40.14
+   ],
+   "axis": "X",
+   "radius": 1.6,
+   "height": 0.1,
+   "operation": "cut",
+   "targets": [
+    "Drive_bulkhead_L"
+   ],
+   "name": "V3_pillar_bridge_hole_L1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    -66.05,
+    -28.11,
+    -40.14
+   ],
+   "axis": "X",
+   "radius": 1.6,
+   "height": 0.1,
+   "operation": "cut",
+   "targets": [
+    "Drive_bulkhead_L"
+   ],
+   "name": "V3_pillar_bridge_hole_L2"
+  }
+ },
+ {
+  "command": "inspect.measure",
+  "params": {
+   "bodies": [
+    "Drive_bulkhead_L"
+   ],
+   "summary": true
+  }
+ },
+ {
+  "command": "inspect.interference",
+  "params": {
+   "bodies": [
+    "Drive_bulkhead_L",
+    "M3x10_sh_pillar_L0",
+    "M3x10_sh_pillar_L1",
+    "M3x10_sh_pillar_L2",
+    "M3x10_sh_pillar_L3"
+   ],
+   "budget_s": 60
+  }
+ }
+]
