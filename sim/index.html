@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+<title>Ball v2 – digital twin</title>
+<style>
+:root { color-scheme: dark; }
+body { font-family: system-ui, sans-serif; margin: 0; background: #111; color: #eee; }
+.layout { display: grid; grid-template-columns: minmax(320px, 420px) 1fr; gap: 1rem; padding: 1rem; max-width: 1500px; margin: 0 auto; }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+.panel { text-align: center; }
+h1 { font-size: 1.1rem; margin: 0 0 0.3rem 0; }
+.sub { font-size: 0.8rem; color: #9aa0a6; margin: 0 0 0.9rem 0; }
+.stick-base {
+  width: 280px; height: 280px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #2a2a2a, #1a1a1a 65%);
+  border: 2px solid #333; position: relative; touch-action: none; user-select: none;
+  margin: 0 auto;
+}
+.stick-cross-h, .stick-cross-v { position: absolute; background: #2c2c2c; }
+.stick-cross-h { left: 16px; right: 16px; top: 50%; height: 1px; transform: translateY(-50%); }
+.stick-cross-v { top: 16px; bottom: 16px; left: 50%; width: 1px; transform: translateX(-50%); }
+.stick-knob {
+  width: 70px; height: 70px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #8d8d8d, #626262 65%);
+  border: 2px solid #4a4a4a; position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35); pointer-events: none;
+}
+button {
+  border: 0; border-radius: 10px; padding: 0.7rem 1.2rem; font-weight: 700;
+  background: #2e7d32; color: #fff; font-size: 0.95rem; cursor: pointer;
+}
+button.stop { background: #b03030; }
+button.grey { background: #455a64; }
+button:disabled { background: #444; cursor: default; }
+.actions { display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.75rem; flex-wrap: wrap; }
+.info { font-size: 0.92rem; margin: 0.3rem 0; font-variant-numeric: tabular-nums; }
+.warn { color: #ff8a65; font-weight: 600; min-height: 1.2em; font-size: 0.9rem; }
+.box { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid #333; text-align: left; }
+.box h2 { font-size: 0.95rem; font-weight: 600; margin: 0 0 0.35rem 0; text-align: center; }
+.hint { font-size: 0.8rem; color: #9aa0a6; margin: 0 0 0.6rem 0; text-align: center; }
+select, .grid input { padding: 0.35rem 0.45rem; border-radius: 6px; border: 1px solid #444; background: #1e1e1e; color: #eee; font-size: 0.85rem; width: 100%; box-sizing: border-box; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 0.75rem; }
+.grid label { font-size: 0.78rem; color: #ccc; display: flex; flex-direction: column; gap: 0.2rem; }
+.grid label.check { flex-direction: row; align-items: center; gap: 0.5rem; grid-column: 1 / -1; }
+.grid label.check input { width: auto; }
+.grid label.wide { grid-column: 1 / -1; }
+.views { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.views .wide { grid-column: 1 / -1; }
+.view { background: #161616; border: 1px solid #2a2a2a; border-radius: 10px; padding: 0.4rem; }
+.view h3 { font-size: 0.78rem; color: #9aa0a6; font-weight: 600; margin: 0 0 0.25rem 0.25rem; }
+canvas { width: 100%; display: block; }
+table { border-collapse: collapse; width: 100%; font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid #2a2a2a; padding: 0.3rem 0.4rem; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { color: #9aa0a6; font-weight: 600; }
+td.best { color: #81c784; font-weight: 700; }
+td.bad { color: #ff8a65; }
+details summary { cursor: pointer; font-size: 0.85rem; color: #ccc; }
+.legend span { display: inline-block; margin-right: 0.8rem; font-size: 0.74rem; }
+.legend i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 4px; }
+</style>
+</head>
+<body>
+<div class="layout">
+  <div class="panel">
+    <h1>Ball v2 – digital twin</h1>
+    <p class="sub">Physics model from the CAD masses. Drive it like the real ball: knob, or arrow keys / WASD.</p>
+    <div id="stickBase" class="stick-base">
+      <div class="stick-cross-h"></div>
+      <div class="stick-cross-v"></div>
+      <div id="stickKnob" class="stick-knob"></div>
+    </div>
+    <p class="info">Drive <span id="cmdDrive">0</span> · Steer <span id="cmdSteer">0</span></p>
+    <p class="info">Speed <span id="vSpeed">--</span> m/s · Turn <span id="vYaw">--</span> °/s</p>
+    <p class="info">Pitch <span id="vPitch">--</span>° (ball reads <span id="vPitchFw">--</span>°) · Roll <span id="vRoll">--</span>°</p>
+    <p class="info">Weight <span id="vShift">--</span> mm · Main <span id="vSps">--</span> steps/s · Torque <span id="vTq">--</span> %</p>
+    <p id="warn" class="warn"></p>
+    <div class="actions">
+      <button id="stop" class="stop">STOP</button>
+      <button id="reset" class="grey">Reset ball</button>
+      <button id="pause" class="grey">Pause</button>
+      <select id="speedSel" style="width:auto">
+        <option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option><option value="2">2×</option>
+      </select>
+    </div>
+
+    <section class="box">
+      <h2>Controller</h2>
+      <p class="hint" id="ctlHint"></p>
+      <div class="grid">
+        <label class="wide">Controller <select id="ctlSel"></select></label>
+      </div>
+      <div class="grid" id="ctlParams" style="margin-top:0.5rem"></div>
+      <div class="actions"><button type="button" id="ctlApply" class="grey">Apply settings</button><button type="button" id="ctlDefaults" class="grey">Defaults</button></div>
+    </section>
+
+    <section class="box">
+      <h2>Ball and floor</h2>
+      <div class="grid">
+        <label>Floor <select id="floorSel"><option value="hard">Hard floor</option><option value="carpet">Carpet</option></select></label>
+        <label>Battery g <input id="battMass" type="number" step="5" value="80" /></label>
+        <label>Motor supply V <input id="supplyV" type="number" step="0.1" value="11.1" /></label>
+        <label>A4988 current limit A <input id="currentLimit" type="number" step="0.1" value="1.5" /></label>
+        <label class="check"><input id="trimChk" type="checkbox" checked /> <span id="trimLabel">Weight centre trimmed</span></label>
+        <label class="check"><input id="meshChk" type="checkbox" checked /> Main pinion turns the ring</label>
+      </div>
+      <p class="hint" id="motorInfo" style="margin-top:0.5rem"></p>
+      <p class="hint" style="margin-top:0.5rem">Changes here reset the ball.</p>
+    </section>
+
+    <section class="box">
+      <h2>Compare all controllers</h2>
+      <p class="hint">Same four test drives for every controller (about 15 s of computing).</p>
+      <div class="actions"><button type="button" id="runCmp">Run test drives</button></div>
+      <div id="cmpOut" style="margin-top:0.6rem"></div>
+    </section>
+
+    <section class="box">
+      <details>
+        <summary>Mass model</summary>
+        <div id="massOut" style="margin-top:0.5rem"></div>
+      </details>
+    </section>
+  </div>
+
+  <div class="views">
+    <div class="view wide"><h3>Top view (grid 0.25 m)</h3><canvas id="cvTop" width="900" height="380"></canvas></div>
+    <div class="view"><h3>Side view (forward →)</h3><canvas id="cvSide" width="440" height="300"></canvas></div>
+    <div class="view"><h3>Rear view (right →)</h3><canvas id="cvRear" width="440" height="300"></canvas></div>
+    <div class="view wide"><h3>Pitch [°]</h3>
+      <div class="legend"><span><i style="background:#e0e0e0"></i>true</span><span><i style="background:#ffb74d"></i>what the ball's IMU code reads</span><span><i style="background:#4fc3f7"></i>controller estimate</span></div>
+      <canvas id="cvPitch" width="900" height="150"></canvas></div>
+    <div class="view wide"><h3>Speed [m/s]</h3>
+      <div class="legend"><span><i style="background:#81c784"></i>speed</span><span><i style="background:#9575cd"></i>knob command</span></div>
+      <canvas id="cvSpeed" width="900" height="130"></canvas></div>
+    <div class="view wide"><h3>Roll [°] and weight shift [mm]</h3>
+      <div class="legend"><span><i style="background:#e0e0e0"></i>roll true</span><span><i style="background:#ffb74d"></i>roll the ball's IMU code reads</span><span><i style="background:#f06292"></i>weight shift</span></div>
+      <canvas id="cvRoll" width="900" height="130"></canvas></div>
+  </div>
+</div>
+<script src="params.js"></script>
+<script src="ballsim.js"></script>
+<script src="compare.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
